@@ -1,0 +1,323 @@
+{
+  "leçon": 12,
+  "titre": "把重要的东西放在我这儿吧",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "今天太阳从西边出来了吗？",
+          "traduction": "Aujourd'hui le soleil est-il sorti de l'ouest ? (C'est-à-dire, est-ce que quelque chose d'étrange s'est passé ?)",
+          "pinyin": "Jīntiān tàiyáng cóng xībiān chūlai le ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "怎么了？",
+          "traduction": "Qu'y a-t-il ?",
+          "pinyin": "Zěnme le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你怎么这么早就要睡觉了？以前都要12点以后才睡觉。",
+          "traduction": "Comment se fait-il que tu veuilles déjà dormir si tôt ? Avant, tu te couchais toujours après 12 heures.",
+          "pinyin": "Nǐ zěnme zhème zǎo jiù yào shuì jiào le? Yīqián dōu yào shí'ér diǎn yǐhòu cái shuì jiào."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我明天8点就要到公司。",
+          "traduction": "Demain, je dois être à l'entreprise à 8 heures.",
+          "pinyin": "Wǒ míngtiān bā diǎn jiù yào dào gōngsī."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "有事吗？",
+          "traduction": "Y a-t-il quelque chose ?",
+          "pinyin": "Yǒu shì ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "经理生气了，他告诉我，明天8点不到，以后就别来了。",
+          "traduction": "Le manager est en colère, il m'a dit que si demain je ne suis pas là à 8 heures, je n'ai plus besoin de venir.",
+          "pinyin": "Jīnglǐ shēng qì le, tā gàosu wǒ, míngtiān bā diǎn bú dào, yǐhòu jiù bié lái le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "太阳",
+          "traduction": "Soleil",
+          "pinyin": "tàiyáng",
+          "nature": "n."
+        },
+        {
+          "mot": "西",
+          "traduction": "Ouest",
+          "pinyin": "xī",
+          "nature": "n."
+        },
+        {
+          "mot": "生气",
+          "traduction": "Se fâcher, être en colère",
+          "pinyin": "shēng qì",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "我要跟周经理去外地办事，明天的飞机。",
+          "traduction": "Je dois aller travailler en dehors de la ville avec le manager Zhou, mon vol est demain.",
+          "pinyin": "Wǒ yào gēn Zhōu jīnglǐ qù wàidì bàn shì, míngtiān de fēijī."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "那我帮你把衣服放到行李箱里吧。什么时候回来？",
+          "traduction": "Alors, je vais t'aider à mettre tes vêtements dans la valise. Quand reviens-tu ?",
+          "pinyin": "Nà wǒ bāng nǐ bǎ yīfu fàng dào xíngli xiāng lǐ ba. Shénme shíhou huílai?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "一个星期就回来。",
+          "traduction": "Je reviendrai dans une semaine.",
+          "pinyin": "Yī ge xīngqī jiù huílai."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "啊？一个星期以后才回来？",
+          "traduction": "Ah ? Tu ne reviens qu'après une semaine ?",
+          "pinyin": "À? Yī ge xīngqī yǐhòu cái huílai?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你要自己照顾好自己，我已经给你准备好吃的和喝的了。",
+          "traduction": "Tu dois bien prendre soin de toi. Je t'ai déjà préparé à manger et à boire.",
+          "pinyin": "Nǐ yào zìjǐ zhàogù hǎo zìjǐ, wǒ yǐjīng gěi nǐ zhǔnbèi hǎo chī de hé hē de le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好吧。我已经把我的照片放在你的包里了。",
+          "traduction": "D'accord. J'ai déjà mis mes photos dans ton sac.",
+          "pinyin": "Hǎo ba. Wǒ yǐjīng bǎ wǒ de zhàopiàn fàng zài nǐ de bāo lǐ le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "行李箱",
+          "traduction": "Valise, bagage",
+          "pinyin": "xíngli xiāng",
+          "nature": "n."
+        },
+        {
+          "mot": "自己",
+          "traduction": "Soi-même",
+          "pinyin": "zìjǐ",
+          "nature": "pron."
+        },
+        {
+          "mot": "包",
+          "traduction": "Sac",
+          "pinyin": "bāo",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周明",
+          "texte": "你怎么才来？",
+          "traduction": "Comment se fait-il que tu n'arrives que maintenant ?",
+          "pinyin": "Zhōu Míng: Nǐ zěnme cái lái?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "对不起，周经理，来机场的路上我才发现忘带护照了。",
+          "traduction": "Désolé, Manager Zhou, sur le chemin de l'aéroport, je viens de découvrir que j'avais oublié mon passeport.",
+          "pinyin": "Duìbuqī, Zhōu jīnglǐ, lái jīchǎng de lùshang wǒ cái fāxiàn wàng dài hùzhào le."
+        },
+        {
+          "personnage": "周明",
+          "texte": "快点吧，飞机就要起飞了。",
+          "traduction": "Dépêche-toi, l'avion va bientôt décoller.",
+          "pinyin": "Kuài diǎnr ba, fēijī jiù yào qǐfēi le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "您有钱吗？司机把我送到机场的时候，我才发现忘记带钱包了。",
+          "traduction": "Avez-vous de l'argent ? Quand le chauffeur m'a déposé à l'aéroport, je viens de me rendre compte que j'avais oublié d'apporter mon portefeuille.",
+          "pinyin": "Nín yǒu qián ma? Sījī bǎ wǒ sòng dào jīchǎng de shíhou, wǒ cái fāxiàn wàngjì dài qiánbāo le."
+        },
+        {
+          "personnage": "周明",
+          "texte": "我看你还是把重要的东西放在我这儿吧。",
+          "traduction": "Je pense qu'il vaudrait mieux que tu mettes les choses importantes chez moi.",
+          "pinyin": "Wǒ kàn nǐ háishì bǎ zhòngyào de dōngxi fàng zài wǒ zhèr ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "发现",
+          "traduction": "Découvrir",
+          "pinyin": "fāxiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "护照",
+          "traduction": "Passeport",
+          "pinyin": "hùzhào",
+          "nature": "n."
+        },
+        {
+          "mot": "起飞",
+          "traduction": "Décoller (avion)",
+          "pinyin": "qǐfēi",
+          "nature": "v."
+        },
+        {
+          "mot": "司机",
+          "traduction": "Chauffeur, conducteur",
+          "pinyin": "sījī",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我是一个中学老师，教学生画画儿。每次下课前，我都会把下次学生需要带的东西写在黑板上，但是每次上课时，总会有学生忘了拿铅笔，所以我有点儿生气，不是因为他们没带铅笔，是因为他们没有好的学习习惯。",
+          "traduction": "Je suis un professeur de collège, j'enseigne aux élèves à dessiner. Avant chaque fin de cours, j'écris toujours au tableau ce que les élèves doivent apporter la prochaine fois, mais à chaque fois que le cours commence, il y a toujours des élèves qui oublient d'apporter leurs crayons. C'est pourquoi je suis un peu en colère, non pas parce qu'ils n'ont pas apporté de crayons, mais parce qu'ils n'ont pas de bonnes habitudes d'étude.",
+          "pinyin": "Wǒ shì yī ge zhōngxué lǎoshī, jiāo xuésheng huà huàr. Měi cì xià kè qián, wǒ dōu huì bǎ xià cì xuésheng xūyào dài de dōngxi xiě zài hēibǎn shang, dànshì měi cì shàng kè shí, zǒng huì yǒu xuésheng wàngle ná qiánbǐ, suǒyǐ wǒ yǒudiǎnr shēng qì, bú shì yīnwèi tāmen méi dài qiánbǐ, shì yīnwèi tāmen méiyǒu hǎo de xuéxí xíguàn."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“才” et “就” peuvent tous deux être placés avant un verbe en tant qu'adverbe.",
+      "sous_points": [
+        {
+          "structure": "Utilisation de “就”",
+          "description": "“就” indique, selon l'opinion du locuteur, que l'action s'est produite tôt, ou qu'elle s'est déroulée rapidement ou sans encombre.",
+          "exemples": [
+            {
+              "texte": "我早上五点就起床了。",
+              "traduction": "Je me suis levé à cinq heures du matin.",
+              "pinyin": "Wǒ zǎoshang wǔ diǎn jiù qǐchuáng le."
+            },
+            {
+              "texte": "坐飞机一个小时就到了。",
+              "traduction": "En avion, on arrive en une heure.",
+              "pinyin": "Zuò fēijī yī ge xiǎoshí jiù dào le."
+            },
+            {
+              "texte": "我很容易就找到了他的家。",
+              "traduction": "J'ai trouvé sa maison très facilement.",
+              "pinyin": "Wǒ hěn róngyì jiù zhǎodào le tā de jiā."
+            },
+            {
+              "texte": "你怎么这么早就要睡觉了？",
+              "traduction": "Comment se fait-il que tu veuilles déjà dormir si tôt ?",
+              "pinyin": "Nǐ zěnme zhème zǎo jiù yào shuì jiào le?"
+            }
+          ]
+        },
+        {
+          "structure": "Utilisation de “才”",
+          "description": "“才” indique, selon l'opinion du locuteur, que l'action s'est produite tard, ou qu'elle s'est déroulée lentement ou de manière insatisfaisante.",
+          "exemples": [
+            {
+              "texte": "八点上课，他九点才起床。",
+              "traduction": "Le cours commence à huit heures, il ne s'est levé qu'à neuf heures.",
+              "pinyin": "Bā diǎn shàng kè, tā jiǔ diǎn cái qǐchuáng."
+            },
+            {
+              "texte": "坐火车八个小时才能到。",
+              "traduction": "Il faut huit heures pour arriver en train.",
+              "pinyin": "Zuò huǒchē bā ge xiǎoshí cái néng dào."
+            },
+            {
+              "texte": "弟弟三个小时才做完作业。",
+              "traduction": "Mon jeune frère n'a fini ses devoirs qu'après trois heures.",
+              "pinyin": "Dìdi sān ge xiǎoshí cái zuò wán zuòyè."
+            },
+            {
+              "texte": "来机场的路上我才发现忘带护照了。",
+              "traduction": "Sur le chemin de l'aéroport, je viens juste de me rendre compte que j'avais oublié mon passeport.",
+              "pinyin": "Lái jīchǎng de lùshang wǒ cái fāxiàn wàng dài hùzhào le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La phrase avec '把' (Bǎ-Sentence) 2 : A把B + V + 在/到/给…",
+      "sous_points": [
+        {
+          "structure": "A把B + V + 在/到 + lieu",
+          "description": "En chinois, une phrase avec '把' est souvent utilisée pour indiquer qu'une certaine action est effectuée sur une personne ou une chose définie, ce qui entraîne un changement de lieu. La structure est 'A把B + V + 在/到 + lieu'.",
+          "exemples": [
+            {
+              "texte": "我把照片放在你包里了。",
+              "traduction": "J'ai mis les photos dans ton sac.",
+              "pinyin": "Wǒ bǎ zhàopiàn fàng zài nǐ bāo lǐ le."
+            },
+            {
+              "texte": "老师把作业放在桌子上了。",
+              "traduction": "Le professeur a mis les devoirs sur la table.",
+              "pinyin": "Lǎoshī bǎ zuòyè fàng zài zhuōzi shang le."
+            },
+            {
+              "texte": "我没把裤子放到椅子上。",
+              "traduction": "Je n'ai pas mis le pantalon sur la chaise.",
+              "pinyin": "Wǒ méi bǎ kùzi fàng dào yǐzi shang."
+            },
+            {
+              "texte": "我帮你把衣服放到行李箱里吧。",
+              "traduction": "Je vais t'aider à mettre les vêtements dans la valise.",
+              "pinyin": "Wǒ bāng nǐ bǎ yīfu fàng dào xíngli xiāng lǐ ba."
+            }
+          ]
+        },
+        {
+          "structure": "A把B + V + 给 + sb.",
+          "description": "Si une action a modifié le propriétaire ou l'utilisateur d'un objet défini, la structure 'A把B + V + 给 + sb.' est utilisée.",
+          "exemples": [
+            {
+              "texte": "我把鲜花送给老师了。",
+              "traduction": "J'ai donné les fleurs au professeur.",
+              "pinyin": "Wǒ bǎ xiānhuā sòng gěi lǎoshī le."
+            },
+            {
+              "texte": "我朋友把书借给我了。",
+              "traduction": "Mon ami m'a prêté le livre.",
+              "pinyin": "Wǒ péngyou bǎ shū jiè gěi wǒ le."
+            },
+            {
+              "texte": "弟弟没把钱还给哥哥。",
+              "traduction": "Le jeune frère n'a pas rendu l'argent au grand frère.",
+              "pinyin": "Dìdi méi bǎ qián huán gěi gēge."
+            },
+            {
+              "texte": "你帮我把这本书带给小刚。",
+              "traduction": "Tu m'aides à apporter ce livre à Xiaogang.",
+              "pinyin": "Nǐ bāng wǒ bǎ zhè běn shū dài gěi Xiǎogāng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

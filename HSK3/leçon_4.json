@@ -1,0 +1,356 @@
+{
+  "leçon": 4,
+  "titre": "她总是笑着跟客人说话",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "这是你们比赛的照片吗？",
+          "traduction": "Est-ce la photo de votre match/compétition ?",
+          "pinyin": "Xiǎomíng: Zhè shì nǐmen bǐsài de zhàopiàn ma?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "是，这是我们比赛后照的。",
+          "traduction": "Oui, c'est celle que nous avons prise après le match.",
+          "pinyin": "Mǎkě: Shì, zhè shì wǒmen bǐsài hòu zhào de."
+        },
+        {
+          "personnage": "小明",
+          "texte": "照得不错，你们都是一个年级的吗？",
+          "traduction": "La photo est bien prise. Vous êtes tous de la même année ?",
+          "pinyin": "Xiǎomíng: Zhào de búcuò, nǐmen dōu shì yí ge niánjí de ma?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "不是。那个又高又漂亮的女孩儿是二年级的。",
+          "traduction": "Non. Cette fille à la fois grande et jolie est en deuxième année.",
+          "pinyin": "Mǎkě: Bú shì. Nàge yòu gāo yòu piàoliang de nǚháir shì èr niánjí de."
+        },
+        {
+          "personnage": "小明",
+          "texte": "旁边那个拿着书笑的人是谁？",
+          "traduction": "Qui est la personne qui tient un livre et sourit à côté ?",
+          "pinyin": "Xiǎomíng: Pángbiān nàge názhe shū xiào de rén shì shéi?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "那是我！",
+          "traduction": "C'est moi !",
+          "pinyin": "Mǎkě: Nà shì wǒ!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "比赛",
+          "traduction": "match, compétition",
+          "pinyin": "bǐsài",
+          "nature": "n."
+        },
+        {
+          "mot": "照片",
+          "traduction": "photo",
+          "pinyin": "zhàopiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "年级",
+          "traduction": "année scolaire, niveau",
+          "pinyin": "niánjí",
+          "nature": "n."
+        },
+        {
+          "mot": "又",
+          "traduction": "à la fois... et...",
+          "pinyin": "yòu",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "你觉得小红怎么样？",
+          "traduction": "Que penses-tu de Xiaohong ?",
+          "pinyin": "Xiǎolì: Nǐ juéde Xiǎohóng zěnmeyàng?"
+        },
+        {
+          "personnage": "同学",
+          "texte": "她又聪明又热情，也很努力。",
+          "traduction": "Elle est à la fois intelligente et enthousiaste, et elle travaille aussi très dur.",
+          "pinyin": "Tóngxué: Tā yòu cōngmíng yòu rèqíng, yě hěn nǔlì."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我看她总是笑着回答老师的问题。",
+          "traduction": "Je la vois toujours sourire en répondant aux questions du professeur.",
+          "pinyin": "Xiǎolì: Wǒ kàn tā zǒngshì xiàozhe huídá lǎoshī de wèntí."
+        },
+        {
+          "personnage": "同学",
+          "texte": "她对每个人都笑，也常常对我笑。",
+          "traduction": "Elle sourit à tout le monde, et elle me sourit aussi souvent.",
+          "pinyin": "Tóngxué: Tā duì měi ge rén dōu xiào, yě chángcháng duì wǒ xiào."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你是不是喜欢她啊？",
+          "traduction": "Tu ne l'aimerais pas, par hasard ?",
+          "pinyin": "Xiǎolì: Nǐ shì bu shì xǐhuán tā a?"
+        },
+        {
+          "personnage": "同学",
+          "texte": "喜欢她的人太多了，你看那些拿着鲜花站在门口的，都是等她的。",
+          "traduction": "Il y a trop de gens qui l'aiment. Regarde ceux qui tiennent des fleurs et se tiennent à la porte, ils l'attendent tous.",
+          "pinyin": "Tóngxué: Xǐhuán tā de rén tài duō le, nǐ kàn nàxiē názhe xiānhuā zhàn zài ménkǒu de, dōu shì děng tā de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "聪明",
+          "traduction": "intelligent, astucieux",
+          "pinyin": "cōngmíng",
+          "nature": "adj."
+        },
+        {
+          "mot": "热情",
+          "traduction": "chaleureux, enthousiaste",
+          "pinyin": "rèqíng",
+          "nature": "adj."
+        },
+        {
+          "mot": "努力",
+          "traduction": "assidu, travailleur",
+          "pinyin": "nǔlì",
+          "nature": "adj."
+        },
+        {
+          "mot": "总是",
+          "traduction": "toujours",
+          "pinyin": "zǒngshì",
+          "nature": "adv."
+        },
+        {
+          "mot": "回答",
+          "traduction": "répondre",
+          "pinyin": "huídá",
+          "nature": "v."
+        },
+        {
+          "mot": "站",
+          "traduction": "se tenir debout",
+          "pinyin": "zhàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "我有点儿饿了，我们进超市买点儿东西吧。",
+          "traduction": "J'ai un peu faim, allons au supermarché acheter quelque chose.",
+          "pinyin": "Xiǎogāng: Wǒ yǒudiǎnr è le, wǒmen jìn chāoshì mǎi diǎnr dōngxi ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好啊，这家超市的蛋糕又便宜又好吃，一块只要2.99元。",
+          "traduction": "D'accord, le gâteau de ce supermarché est à la fois bon marché et délicieux, un morceau ne coûte que 2,99 yuans.",
+          "pinyin": "Xiǎolì: Hǎo a, zhè jiā chāoshì de dàngāo yòu piányi yòu hǎochī, yí kuàir zhī yào èr diǎn jiǔ jiǔ yuán."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我们买两块，回家吃着蛋糕看电视，怎么样？",
+          "traduction": "On en achète deux, et on rentre à la maison manger du gâteau en regardant la télé, qu'en dis-tu ?",
+          "pinyin": "Xiǎogāng: Wǒmen mǎi liǎng kuàir, huí jiā chīzhe dàngāo kàn diànshì, zěnmeyàng?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好啊，我再去买一些喝的。",
+          "traduction": "D'accord, je vais aussi acheter des boissons.",
+          "pinyin": "Xiǎolì: Hǎo a, wǒ zài qù mǎi yīxiē hē de."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "喝着咖啡吃蛋糕，太好了！",
+          "traduction": "Boire du café en mangeant du gâteau, c'est génial !",
+          "pinyin": "Xiǎogāng: Hēzhe kāfēi chī dàngāo, tài hǎo le!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "饿",
+          "traduction": "avoir faim",
+          "pinyin": "è",
+          "nature": "adj."
+        },
+        {
+          "mot": "超市",
+          "traduction": "supermarché",
+          "pinyin": "chāoshì",
+          "nature": "n."
+        },
+        {
+          "mot": "蛋糕",
+          "traduction": "gâteau",
+          "pinyin": "dàngāo",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "经理",
+          "texte": "您好！您找谁？",
+          "traduction": "Bonjour ! Qui cherchez-vous ?",
+          "pinyin": "Jīnglǐ: Nín hǎo! Nín zhǎo shéi?"
+        },
+        {
+          "personnage": "客人",
+          "texte": "你们这儿是不是有一个又年轻又漂亮的服务员？",
+          "traduction": "N'y a-t-il pas ici une serveuse à la fois jeune et jolie ?",
+          "pinyin": "Kèrén: Nǐmen zhèr shì bu shì yǒu yí ge yòu niánqīng yòu piàoliang de fúwùyuán?"
+        },
+        {
+          "personnage": "经理",
+          "texte": "我们这儿年轻、漂亮的服务员有很多。",
+          "traduction": "Nous avons beaucoup de serveuses jeunes et jolies ici.",
+          "pinyin": "Jīnglǐ: Wǒmen zhèr niánqīng, piàoliang de fúwùyuán yǒu hěn duō."
+        },
+        {
+          "personnage": "客人",
+          "texte": "她工作又认真又热情。",
+          "traduction": "Elle est à la fois sérieuse et enthousiaste dans son travail.",
+          "pinyin": "Kèrén: Tā gōngzuò yòu rènzhēn yòu rèqíng."
+        },
+        {
+          "personnage": "经理",
+          "texte": "您能再说说吗？",
+          "traduction": "Pouvez-vous en dire plus ?",
+          "pinyin": "Jīnglǐ: Nín néng zài shuōshuo ma?"
+        },
+        {
+          "personnage": "客人",
+          "texte": "她总是笑着跟客人说话。",
+          "traduction": "Elle parle toujours aux clients en souriant.",
+          "pinyin": "Kèrén: Tā zǒngshì xiàozhe gēn kèrén shuō huà."
+        },
+        {
+          "personnage": "经理",
+          "texte": "啊，我知道了，你说的是李小美吧？",
+          "traduction": "Ah, je sais, vous parlez de Li Xiaomei, n'est-ce pas ?",
+          "pinyin": "Jīnglǐ: À, wǒ zhīdào le, nǐ shuō de shì Lǐ Xiǎoměi ba?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "服务员",
+          "traduction": "serveur, serveuse",
+          "pinyin": "fúwùyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "客人",
+          "traduction": "client, invité",
+          "pinyin": "kèrén",
+          "nature": "n."
+        },
+        {
+          "mot": "经理",
+          "traduction": "manager, directeur",
+          "pinyin": "jīnglǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "年轻",
+          "traduction": "jeune",
+          "pinyin": "niánqīng",
+          "nature": "adj."
+        },
+        {
+          "mot": "认真",
+          "traduction": "sérieux, consciencieux",
+          "pinyin": "rènzhēn",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, la structure « 又Adj₁+又Adj₂ » est utilisée pour décrire deux qualités existant simultanément chez une personne ou une chose, comme « 又高又漂亮 » (à la fois grande et jolie).",
+      "sous_points": [
+        {
+          "structure": "又……又……",
+          "description": "La structure « 又Adj₁+又Adj₂ » est utilisée pour décrire deux qualités existant simultanément chez une personne ou une chose. Par exemple :",
+          "exemples": [
+            {
+              "texte": "这个西瓜又大又甜。",
+              "traduction": "Cette pastèque est à la fois grosse et sucrée.",
+              "pinyin": "Zhège xīguā yòu dà yòu tián."
+            },
+            {
+              "texte": "外边又黑又冷。",
+              "traduction": "Il fait à la fois sombre et froid dehors.",
+              "pinyin": "Wàibian yòu hēi yòu lěng."
+            },
+            {
+              "texte": "服务员又年轻又漂亮。",
+              "traduction": "La serveuse est à la fois jeune et jolie.",
+              "pinyin": "Fúwùyuán yòu niánqīng yòu piàoliang."
+            },
+            {
+              "texte": "她工作又认真又热情。",
+              "traduction": "Elle est à la fois sérieuse et enthousiaste dans son travail.",
+              "pinyin": "Tā gōngzuò yòu rènzhēn yòu rèqíng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure chinoise « V₁着 (O₁) + V₂ (O₂) » indique que deux actions se déroulent simultanément. V₁ exprime l'action d'accompagnement, c'est-à-dire l'état ou la manière de V₂. Par exemple, « 他们站着聊天儿 » signifie « ils discutent » en « se tenant debout », et non en « étant assis ».",
+      "sous_points": [
+        {
+          "structure": "V₁着 (O₁) + V₂ (O₂)",
+          "description": "Dans cette structure, V₁ exprime l'action d'accompagnement, c'est-à-dire l'état ou la manière de V₂. Par exemple :",
+          "exemples": [
+            {
+              "texte": "弟弟吃着苹果写作业。",
+              "traduction": "Le petit frère fait ses devoirs en mangeant une pomme.",
+              "pinyin": "Dìdi chīzhe píngguǒ xiě zuòyè."
+            },
+            {
+              "texte": "周先生和周太太坐着看电视。",
+              "traduction": "Monsieur et Madame Zhou regardent la télévision assis.",
+              "pinyin": "Zhōu xiānshēng hé Zhōu tàitai zuòzhe kàn diànshì."
+            },
+            {
+              "texte": "很多人拿着鲜花站在门口。",
+              "traduction": "Beaucoup de gens se tiennent à la porte en tenant des fleurs.",
+              "pinyin": "Hěn duō rén názhe xiānhuā zhàn zài ménkǒu."
+            },
+            {
+              "texte": "她总是笑着跟客人说话。",
+              "traduction": "Elle parle toujours aux clients en souriant.",
+              "pinyin": "Tā zǒngshì xiàozhe gēn kèrén shuō huà."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "leçon": 3,
+  "titre": "左边那个红色的是我的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "这块手表是你的吗?",
+          "traduction": "Est-ce que cette montre est la tienne ?",
+          "pinyin": "Zhè kuài shǒubiǎo shì nǐ de ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不是我的。是我爸爸的。",
+          "traduction": "Non, ce n'est pas la mienne. C'est celle de mon père.",
+          "pinyin": "Bú shì wǒ de. Shì wǒ bàba de."
+        },
+        {
+          "personnage": "A",
+          "texte": "多少钱买的?",
+          "traduction": "Combien a-t-elle coûté ?",
+          "pinyin": "Duōshǎo qián mǎi de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "三千多块。",
+          "traduction": "Plus de trois mille yuans.",
+          "pinyin": "Sānqiān duō kuài."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "手表",
+          "traduction": "montre",
+          "pinyin": "shǒubiǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "千",
+          "traduction": "mille",
+          "pinyin": "qiān",
+          "nature": "num."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "这是今天早上的报纸吗?",
+          "traduction": "Est-ce le journal de ce matin ?",
+          "pinyin": "Zhè shì jīntiān zǎoshang de bàozhǐ ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不是，是昨天的。",
+          "traduction": "Non, c'est celui d'hier.",
+          "pinyin": "Bú shì, shì zuótiān de."
+        },
+        {
+          "personnage": "A",
+          "texte": "你听，是不是送报纸的来了？",
+          "traduction": "Écoute, n'est-ce pas le livreur de journaux qui est arrivé ?",
+          "pinyin": "Nǐ tīng, shì bu shì sòng bàozhǐ de lái le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我看一下。不是，是送牛奶的。",
+          "traduction": "Je vais regarder un instant. Non, c'est le livreur de lait.",
+          "pinyin": "Wǒ kàn yíxià. Bú shì, shì sòng niúnǎi de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "报纸",
+          "traduction": "journal",
+          "pinyin": "bàozhǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "送",
+          "traduction": "envoyer, livrer",
+          "pinyin": "sòng",
+          "nature": "v."
+        },
+        {
+          "mot": "一下",
+          "traduction": "(utilisé après un verbe, indique une action brève ou un essai)",
+          "pinyin": "yíxià",
+          "nature": "num.-m."
+        },
+        {
+          "mot": "牛奶",
+          "traduction": "lait",
+          "pinyin": "niúnǎi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "这是谁的房间?",
+          "traduction": "C'est la chambre de qui ?",
+          "pinyin": "Zhè shì shéi de fángjiān?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这是我和我丈夫的，旁边那个小的房间是我女儿的。",
+          "traduction": "C'est celle de mon mari et la mienne, la petite chambre à côté est celle de ma fille.",
+          "pinyin": "Zhè shì wǒ hé wǒ zhàngfu de, pángbiān nàge xiǎo de fángjiān shì wǒ nǚ'ér de."
+        },
+        {
+          "personnage": "A",
+          "texte": "你女儿的房间真漂亮！都是粉色的。",
+          "traduction": "La chambre de ta fille est vraiment jolie ! Tout est rose.",
+          "pinyin": "Nǐ nǚ'ér de fángjiān zhēn piàoliang! Dōu shì fěnsè de."
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，粉色是我女儿最喜欢的颜色。",
+          "traduction": "Oui, le rose est la couleur préférée de ma fille.",
+          "pinyin": "Shì a, fěnsè shì wǒ nǚ'ér zuì xǐhuān de yánsè."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "房间",
+          "traduction": "pièce, chambre",
+          "pinyin": "fángjiān",
+          "nature": "n."
+        },
+        {
+          "mot": "丈夫",
+          "traduction": "mari",
+          "pinyin": "zhàngfu",
+          "nature": "n."
+        },
+        {
+          "mot": "旁边",
+          "traduction": "à côté",
+          "pinyin": "pángbiān",
+          "nature": "n."
+        },
+        {
+          "mot": "真",
+          "traduction": "vraiment, en effet",
+          "pinyin": "zhēn",
+          "nature": "adv."
+        },
+        {
+          "mot": "粉色",
+          "traduction": "rose (couleur)",
+          "pinyin": "fěnsè",
+          "nature": "n."
+        },
+        {
+          "mot": "粉",
+          "traduction": "rose",
+          "pinyin": "fěn",
+          "nature": "adj."
+        },
+        {
+          "mot": "颜色",
+          "traduction": "couleur",
+          "pinyin": "yánsè",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你看见我的杯子了吗?",
+          "traduction": "As-tu vu ma tasse ?",
+          "pinyin": "Nǐ kànjiàn wǒ de bēizi le ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这里有几个杯子，哪个是你的?",
+          "traduction": "Il y a quelques tasses ici, laquelle est la tienne ?",
+          "pinyin": "Zhèlǐ yǒu jǐ ge bēizi, nǎge shì nǐ de?"
+        },
+        {
+          "personnage": "A",
+          "texte": "左边那个红色的是我的。",
+          "traduction": "La rouge à gauche est la mienne.",
+          "pinyin": "Zuǒbiān nàge hóngsè de shì wǒ de."
+        },
+        {
+          "personnage": "B",
+          "texte": "给你。",
+          "traduction": "Tiens / Pour toi.",
+          "pinyin": "Gěi nǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "左边",
+          "traduction": "côté gauche, à gauche",
+          "pinyin": "zuǒbiān",
+          "nature": "n."
+        },
+        {
+          "mot": "红色",
+          "traduction": "rouge (couleur)",
+          "pinyin": "hóngsè",
+          "nature": "n."
+        },
+        {
+          "mot": "红",
+          "traduction": "rouge",
+          "pinyin": "hóng",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le syntagme avec “的”",
+      "sous_points": [
+        {
+          "structure": "的",
+          "description": "“的” peut être utilisé après un pronom, un adjectif ou un verbe pour former un syntagme équivalent à un syntagme nominal dont le mot principal est omis.",
+          "exemples": [
+            {
+              "texte": "这本书不是我的。",
+              "traduction": "Ce livre n'est pas le mien. (=mon livre)",
+              "pinyin": "Zhè běn shū bú shì wǒ de."
+            },
+            {
+              "texte": "这个杯子是昨天买的。",
+              "traduction": "Cette tasse a été achetée hier. (=la tasse achetée hier)",
+              "pinyin": "Zhè ge bēizi shì zuótiān mǎi de."
+            },
+            {
+              "texte": "这块手表是你的吗？",
+              "traduction": "Cette montre est-elle la tienne ? (=ta montre)",
+              "pinyin": "Zhè kuài shǒubiǎo shì nǐ de ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le classificateur numéral “一下”",
+      "sous_points": [
+        {
+          "structure": "动词 + 一下",
+          "description": "“一下” est utilisé après un verbe pour indiquer une action brève, similaire à la forme redoublée (AA) d'un verbe (voir la leçon 8). L'objet du verbe peut être omis.",
+          "exemples": [
+            {
+              "texte": "我看一下。",
+              "traduction": "Je regarde un instant.",
+              "pinyin": "Wǒ kàn yíxià."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe modal “真”",
+      "sous_points": [
+        {
+          "structure": "真 + adjectif",
+          "description": "La structure “真 + adjectif” exprime une humeur exclamative, signifiant « vraiment, en effet ».",
+          "exemples": [
+            {
+              "texte": "你真好！",
+              "traduction": "Tu es vraiment gentil !",
+              "pinyin": "Nǐ zhēn hǎo!"
+            },
+            {
+              "texte": "今天天气真好！",
+              "traduction": "Le temps est vraiment beau aujourd'hui !",
+              "pinyin": "Jīntiān tiānqì zhēn hǎo!"
+            },
+            {
+              "texte": "你女儿的房间真漂亮！",
+              "traduction": "La chambre de ta fille est vraiment jolie !",
+              "pinyin": "Nǐ nǚ'ér de fángjiān zhēn piàoliang!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

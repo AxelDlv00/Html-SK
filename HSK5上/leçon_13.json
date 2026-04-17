@@ -1,0 +1,354 @@
+{
+  "leçon": 13,
+  "titre": "锯掉生活的“筐底”",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "篮球运动是1891年由美国马萨诸塞州的体育教师詹姆士·奈史密斯博士发明的。那年的冬天特别冷，奈史密斯所在的训练学校缺乏在室内进行的球类比赛项目，他从当地人把球扔进桃子筐（当地产桃子，各家各户都备有装桃子的专用篮筐）的游戏中得到启发，将两只篮筐分别安装在体育馆两边看台的栏杆上，学生分为甲乙两队，以足球为比赛工具向篮内投，按得分多少决定输赢。",
+          "traduction": "Le basket-ball a été inventé en 1891 par le Dr James Naismith, professeur d'éducation physique dans l'État américain du Massachusetts. L'hiver de cette année-là était particulièrement froid, et l'école d'entraînement où Naismith travaillait manquait de jeux de balle en salle. Il a été inspiré par un jeu local où les gens jetaient des balles dans des paniers à pêches (la région produisait des pêches, et chaque famille avait des paniers spéciaux pour les pêches). Il a installé deux paniers sur les balustrades des tribunes des deux côtés du gymnase. Les étudiants ont été divisés en deux équipes, A et B, et ont utilisé un ballon de football comme outil de jeu pour lancer dans les paniers, décidant du vainqueur en fonction du nombre de points marqués.",
+          "pinyin": "Lánqiú yùndòng shì yī bā jiǔ yī nián yóu Měiguó Másāzhùsài Zhōu de tǐyù jiàoshī Zhānmǔshì·Nàishǐmìsī bóshì fāmíng de. Nà nián de dōngtiān tèbié lěng, Nàishǐmìsī suǒzài de xùnliàn xuéxiào quēfá zài shìnèi jìnxíng de qiúlèi bǐsài xiàngmù, tā cóng dāngdìrén bǎ qiú rēng jìn táozi kuāng (dāngdì chǎn táozi, gè jiā gè hù dōu bèi yǒu zhuāng táozi de zhuānyòng lánkuāng) de yóuxì zhōng dédào qǐfā, jiāng liǎng zhī lánkuāng fēnbié ānzhuāng zài tǐyùguǎn liǎngbiān kàntái de lángān shàng, xuéshēng fēnwéi jiǎ yǐ liǎng duì, yǐ zúqiú wéi bǐsài gōngjù xiàng lán nèi tóu, àn dé fēn duōshǎo juédìng shūyíng."
+        },
+        {
+          "personnage": null,
+          "texte": "这项运动很快流行起来。不过，由于栏杆上固定的是真正的筐，每当球投进时，就得有一个人踩着梯子上去把球取出来。这样的行为必须一再地重复，为此，比赛不得不断断续续地进行，缺少了激烈紧张的气氛，连运动员都不满意，更何况看比赛的球迷呢？为了解决这个问题，大家纷纷出主意，想出了很多取球的办法。有一位工程师甚至专门制造出一种机器，在下面一拉篮筐就能把球弹出来。可是，这些办法都没能让比赛顺畅起来。",
+          "traduction": "Ce sport est rapidement devenu populaire. Cependant, comme de vrais paniers étaient fixés sur les balustrades, chaque fois qu'un ballon était marqué, quelqu'un devait monter sur une échelle pour le récupérer. Ce processus devait être répété encore et encore, ce qui rendait le match intermittent et manquait d'une atmosphère intense et passionnante. Même les athlètes n'étaient pas satisfaits, sans parler des fans qui regardaient le match. Pour résoudre ce problème, tout le monde a proposé des idées, trouvant de nombreuses façons de récupérer le ballon. Un ingénieur a même fabriqué une machine spéciale qui pouvait faire ressortir le ballon en tirant sur le panier par le bas. Mais aucune de ces méthodes n'a réussi à rendre le match fluide.",
+          "pinyin": "Zhè xiàng yùndòng hěn kuài liúxíng qǐlái. Bùguò, yóuyú lángān shàng gùdìng de shì zhēnzhèng de kuāng, měi dāng qiú tóu jìn shí, jiù děi yǒu yī gè rén cǎizhe tīzi shàngqù bǎ qiú qǔ chūlái. Zhèyàng de xíngwéi bìxū yízài de chóngfù, wèicǐ, bǐsài bùdé bù duànduàn xùxù de jìnxíng, quēshǎo le jīliè jǐnzhāng de qìfēn, lián yùndòngyuán dōu bù mǎnyì, gèng hékuàng kàn bǐsài de qiúmí ne? Wèile jiějué zhège wèntí, dàjiā fēnfēn chū zhǔyì, xiǎng chū le hěn duō qǔ qiú de bànfǎ. Yǒu yī wèi gōngchéngshī shènzhì zhuānmén zhìzào chū yī zhǒng jīqì, zài xiàmiàn yī lā lánkuāng jiù néng bǎ qiú tán chūlái. Kěshì, zhèxiē bànfǎ dōu méi néng ràng bǐsài shùnchàng qǐlái."
+        },
+        {
+          "personnage": null,
+          "texte": "几年后的一天，一个上幼儿园的小男孩跟着父亲从一群正在进行篮球比赛的人旁边经过。看到大人们一次次辛苦地取球，小男孩好奇地问父亲：“何必这么麻烦呢？把篮筐的底去掉不就行了吗？”多亏了他这句话，人们如梦初醒，一位球员连忙找来一把锯子把篮筐的底锯掉。你瞧，困扰人们很长时间的取球问题就这样被一个小孩子解决了。",
+          "traduction": "Un jour, quelques années plus tard, un petit garçon de la maternelle passait avec son père à côté d'un groupe de personnes jouant au basket. Voyant les adultes récupérer le ballon avec tant d'efforts à maintes reprises, le petit garçon demanda curieusement à son père : « Pourquoi tant de problèmes ? Ne suffirait-il pas d'enlever le fond du panier ? » Grâce à cette phrase, les gens se sont réveillés comme d'un rêve. Un joueur a immédiatement trouvé une scie et a scié le fond du panier. Vous voyez, le problème de la récupération du ballon, qui troublait les gens depuis longtemps, a été résolu par un enfant.",
+          "pinyin": "Jǐ nián hòu de yī tiān, yī gè shàng yòu'éryuán de xiǎo nánhái gēnzhe fùqīn cóng yī qún zhèngzài jìnxíng lánqiú bǐsài de rén pángbiān jīngguò. Kàndào dàrénmen yīcìcì xīnkǔ de qǔ qiú, xiǎo nánhái hàoqí de wèn fùqīn: “Hébì zhème máfan ne? Bǎ lánkuāng de dǐ qùdiào bù jiùxíng le ma?” Duōkuī le tā zhè jù huà, rénmen rú mèng chū xǐng, yī wèi qiúyuán liánmáng zhǎo lái yī bǎ jùzi bǎ lánkuāng de dǐ jù diào. Nǐ qiáo, kùnrǎo rénmen hěn cháng shíjiān de qǔ qiú wèntí jiù zhèyàng bèi yī gè xiǎo háizi jiějué le."
+        },
+        {
+          "personnage": null,
+          "texte": "去掉篮筐的底，本是一件简单的事，可为什么那么多人都没有想到呢？说白了，因为我们的思维像篮球一样被篮筐的底挡在了半空中。于是，我们呆呆地去搬梯子、造机器……其实，世界上本来就没有太复杂的事，复杂都是我们自己造成的。生活仿佛篮筐，许多时候，我们需要的只不过是一把锯子，来锯掉那些阻碍我们的“筐底”。",
+          "traduction": "Enlever le fond du panier était une chose simple, alors pourquoi tant de gens n'y ont-ils pas pensé ? Pour le dire simplement, c'est parce que notre pensée était bloquée à mi-chemin comme le ballon par le fond du panier. Alors, nous sommes allés bêtement chercher des échelles, construire des machines... En fait, il n'y a pas de choses trop compliquées dans le monde à l'origine, la complexité est tout ce que nous créons nous-mêmes. La vie est comme un panier, souvent, tout ce dont nous avons besoin est juste une scie pour couper ces \"fonds de panier\" qui nous entravent.",
+          "pinyin": "Qùdiào lánkuāng de dǐ, běn shì yī jiàn jiǎndān de shì, kě wèishénme nàme duō rén dōu méiyǒu xiǎngdào ne? Shuō bái le, yīnwèi wǒmen de sīwéi xiàng lánqiú yīyàng bèi lánkuāng de dǐ dǎng zài le bànkōng zhōng. Yúshì, wǒmen dāidāi de qù bān tīzi, zào jīqì…… Qíshí, shìjiè shàng běnlái jiù méiyǒu tài fùzá de shì, fùzá dōu shì wǒmen zìjǐ zàochéng de. Shēnghuó fǎngfú lánkuāng, xǔduō shíhòu, wǒmen xūyào de zhǐ bùguò shì yī bǎ jùzi, lái jù diào nàxiē zǔ'ài wǒmen de “kuāngdǐ”."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "锯(子)",
+          "traduction": "scier; scie",
+          "pinyin": "jù(zi)",
+          "nature": "v./n."
+        },
+        {
+          "mot": "筐",
+          "traduction": "panier",
+          "pinyin": "kuāng",
+          "nature": "n."
+        },
+        {
+          "mot": "训练",
+          "traduction": "entraîner",
+          "pinyin": "xùnliàn",
+          "nature": "v."
+        },
+        {
+          "mot": "缺乏",
+          "traduction": "manquer de, être en manque de",
+          "pinyin": "quēfá",
+          "nature": "v."
+        },
+        {
+          "mot": "项目",
+          "traduction": "article, projet",
+          "pinyin": "xiàngmù",
+          "nature": "n."
+        },
+        {
+          "mot": "桃",
+          "traduction": "pêche",
+          "pinyin": "táo",
+          "nature": "n."
+        },
+        {
+          "mot": "装",
+          "traduction": "charger, contenir",
+          "pinyin": "zhuāng",
+          "nature": "v."
+        },
+        {
+          "mot": "启发",
+          "traduction": "éclairer, inspirer",
+          "pinyin": "qǐfā",
+          "nature": "v."
+        },
+        {
+          "mot": "安装",
+          "traduction": "installer, fixer",
+          "pinyin": "ānzhuāng",
+          "nature": "v."
+        },
+        {
+          "mot": "栏杆",
+          "traduction": "rambarde, balustrade",
+          "pinyin": "lángān",
+          "nature": "n."
+        },
+        {
+          "mot": "甲",
+          "traduction": "premier (rang)",
+          "pinyin": "jiǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "乙",
+          "traduction": "deuxième (rang)",
+          "pinyin": "yǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "工具",
+          "traduction": "outil, instrument",
+          "pinyin": "gōngjù",
+          "nature": "n."
+        },
+        {
+          "mot": "投篮",
+          "traduction": "tirer (au panier)",
+          "pinyin": "tóu lán",
+          "nature": "v."
+        },
+        {
+          "mot": "踩",
+          "traduction": "marcher sur, piétiner",
+          "pinyin": "cǎi",
+          "nature": "v."
+        },
+        {
+          "mot": "一再",
+          "traduction": "à plusieurs reprises, encore et encore",
+          "pinyin": "yízài",
+          "nature": "adv."
+        },
+        {
+          "mot": "重复",
+          "traduction": "répéter",
+          "pinyin": "chóngfù",
+          "nature": "v."
+        },
+        {
+          "mot": "断断续续",
+          "traduction": "par intermittence, interrompu",
+          "pinyin": "duànduàn xùxù",
+          "nature": "adj."
+        },
+        {
+          "mot": "激烈",
+          "traduction": "intense, acharné",
+          "pinyin": "jīliè",
+          "nature": "adj."
+        },
+        {
+          "mot": "气氛",
+          "traduction": "atmosphère",
+          "pinyin": "qìfēn",
+          "nature": "n."
+        },
+        {
+          "mot": "何况",
+          "traduction": "sans parler de, et encore moins (rhétorique)",
+          "pinyin": "hékuàng",
+          "nature": "conj."
+        },
+        {
+          "mot": "球迷",
+          "traduction": "fan de sport de ballon",
+          "pinyin": "qiúmí",
+          "nature": "n."
+        },
+        {
+          "mot": "工程师",
+          "traduction": "ingénieur",
+          "pinyin": "gōngchéngshī",
+          "nature": "n."
+        },
+        {
+          "mot": "机器",
+          "traduction": "machine",
+          "pinyin": "jīqì",
+          "nature": "n."
+        },
+        {
+          "mot": "顺畅",
+          "traduction": "fluide, sans entrave",
+          "pinyin": "shùnchàng",
+          "nature": "adj."
+        },
+        {
+          "mot": "幼儿园",
+          "traduction": "jardin d'enfants, maternelle",
+          "pinyin": "yòu'éryuán",
+          "nature": "n."
+        },
+        {
+          "mot": "好奇",
+          "traduction": "curieux",
+          "pinyin": "hàoqí",
+          "nature": "adj."
+        },
+        {
+          "mot": "何必",
+          "traduction": "pourquoi (faire ça) ; il n'est pas nécessaire de",
+          "pinyin": "hébì",
+          "nature": "adv."
+        },
+        {
+          "mot": "多亏",
+          "traduction": "grâce à, heureusement que",
+          "pinyin": "duōkuī",
+          "nature": "v."
+        },
+        {
+          "mot": "连忙",
+          "traduction": "immédiatement, à la hâte",
+          "pinyin": "liánmáng",
+          "nature": "adv."
+        },
+        {
+          "mot": "瞧",
+          "traduction": "regarder, voir",
+          "pinyin": "qiáo",
+          "nature": "v."
+        },
+        {
+          "mot": "困扰",
+          "traduction": "troubler, importuner",
+          "pinyin": "kùnrǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "思维",
+          "traduction": "pensée; penser",
+          "pinyin": "sīwéi",
+          "nature": "n./v."
+        },
+        {
+          "mot": "呆",
+          "traduction": "stupide, bête; stagner",
+          "pinyin": "dāi",
+          "nature": "adj./v."
+        },
+        {
+          "mot": "造成",
+          "traduction": "causer, provoquer",
+          "pinyin": "zàochéng",
+          "nature": "v."
+        },
+        {
+          "mot": "仿佛",
+          "traduction": "comme si; être comme, ressembler à",
+          "pinyin": "fǎngfú",
+          "nature": "adv./v."
+        },
+        {
+          "mot": "阻碍",
+          "traduction": "entraver, faire obstacle à",
+          "pinyin": "zǔ'ài",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La conjonction “何况” (hékuàng) est utilisée avec une tournure interrogative rhétorique pour exprimer une intensification ou une conclusion évidente. Elle peut se traduire par « sans parler de », « et encore moins », « à plus forte raison ». Elle peut aussi introduire une raison supplémentaire.",
+      "sous_points": [
+        {
+          "structure": "[Phrase 1], 更何况 [élément/phrase 2] 呢？",
+          "description": "Utilisé pour indiquer que la situation ou la condition du deuxième élément est encore plus prononcée ou évidente que celle du premier, souvent dans une interrogation rhétorique.",
+          "exemples": [
+            {
+              "texte": "……缺少了激烈紧张的气氛，连运动员都不满意，更何况看比赛的球迷呢？",
+              "traduction": "...l'atmosphère intense et excitante manquait, même les athlètes n'étaient pas satisfaits, sans parler des fans qui regardaient le match ?",
+              "pinyin": "……quēshǎo le jīliè jǐnzhāng de qìfēn, lián yùndòngyuán dōu bù mǎnyì, gèng hékuàng kàn bǐsài de qiúmí ne?"
+            },
+            {
+              "texte": "北京的发展变化太快，我这个土生土长的老北京还常迷路呢，何况你一个外地人。",
+              "traduction": "Le développement et les changements de Pékin sont trop rapides, même moi, un vieux Pékinois né et élevé ici, je me perds souvent, sans parler de toi qui viens d'ailleurs.",
+              "pinyin": "Běijīng de fāzhǎn biànhuà tài kuài, wǒ zhège tǔshēng tǔzhǎng de lǎo Běijīng hái cháng mílù ne, hékuàng nǐ yī gè wàidìrén."
+            }
+          ]
+        },
+        {
+          "structure": "[Situation], 又何况 [raison supplémentaire]",
+          "description": "Utilisé pour ajouter une raison supplémentaire à une situation donnée, renforçant l'argument ou l'explication. Peut être traduit par « et de plus », « et qui plus est ».",
+          "exemples": [
+            {
+              "texte": "这辆车外观漂亮，安全性高，又何况价钱也就比上次看的那辆贵了几千块，小王有点儿动心了。",
+              "traduction": "Cette voiture a une belle apparence, une grande sécurité, et de plus, le prix n'est que de quelques milliers de yuans de plus que celle que nous avons vue la dernière fois, alors Xiao Wang a été un peu tenté.",
+              "pinyin": "Zhè liàng chē wàiguān piàoliang, ānquánxìng gāo, yòu hékuàng jiàqián jiù bǐ shàng cì kàn de nà liàng guì le jǐ qiān kuài, Xiǎo Wáng yǒudiǎnr dòngxīn le."
+            },
+            {
+              "texte": "上海冬天没有暖气，屋子里冷得让人伸不出手，何况季阳还是病人，自然是受不了的。",
+              "traduction": "À Shanghai en hiver, il n'y a pas de chauffage, il fait si froid à l'intérieur que les gens ne peuvent pas étendre leurs mains, et qui plus est, Jiyang est malade, il ne peut naturellement pas le supporter.",
+              "pinyin": "Shànghǎi dōngtiān méiyǒu nuǎnqì, wūzi lǐ lěng de ràng rén shēn bù chū shǒu, hékuàng Jìyáng hái shì bìngrén, zìrán shì shòu bù liǎo de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe “何必” (hébì) est utilisé dans une interrogation rhétorique pour indiquer qu'il n'est pas nécessaire de faire quelque chose, ou que cela est inutile. Il peut se traduire par « pourquoi est-il nécessaire de », « il n'est pas nécessaire de » ou « à quoi bon ».",
+      "sous_points": [
+        {
+          "structure": "何必 [faire quelque chose] 呢？/ 不就行了吗？",
+          "description": "Exprime qu'une action est superflue ou qu'il y a une solution plus simple, souvent en finissant par une question rhétorique.",
+          "exemples": [
+            {
+              "texte": "何必这么麻烦呢？把篮筐的底去掉不就行了吗？",
+              "traduction": "Pourquoi tant de problèmes ? Ne suffirait-il pas d'enlever le fond du panier ?",
+              "pinyin": "Hébì zhème máfan ne? Bǎ lánkuāng de dǐ qùdiào bù jiùxíng le ma?"
+            },
+            {
+              "texte": "食堂楼下就有个小超市，何必去学校外边呢？",
+              "traduction": "Il y a un petit supermarché en bas de la cantine, pourquoi aller à l'extérieur de l'école ?",
+              "pinyin": "Shítáng lóu xià jiù yǒu gè xiǎo chāoshì, hébì qù xuéxiào wàibian ne?"
+            },
+            {
+              "texte": "你何必亲自送一趟呢？叫个快递不就行了？",
+              "traduction": "Pourquoi devrais-tu le livrer toi-même ? Ne suffirait-il pas d'appeler un coursier ?",
+              "pinyin": "Nǐ hébì qīnzì sòng yī tàng ne? Jiào gè kuàidì bù jiùxíng le?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe “多亏” (duōkuī) signifie « grâce à » ou « heureusement que ». Il est utilisé pour exprimer qu'une situation difficile ou malheureuse a été évitée, ou qu'un avantage a été obtenu, grâce à l'aide d'une personne ou à un facteur favorable.",
+      "sous_points": [
+        {
+          "structure": "多亏 [personne/facteur], [résultat positif]",
+          "description": "Indique que le résultat positif ou l'évitement d'une difficulté est dû à l'intervention ou à l'existence de la personne/du facteur mentionné.",
+          "exemples": [
+            {
+              "texte": "多亏了他这句话，人们如梦初醒。",
+              "traduction": "Grâce à cette phrase de sa part, les gens se sont réveillés comme d'un rêve.",
+              "pinyin": "Duōkuī le tā zhè jù huà, rénmen rú mèng chū xǐng."
+            },
+            {
+              "texte": "赵老师，谢谢您，多亏您给我那瓶药，很好用。",
+              "traduction": "Professeur Zhao, merci, grâce à vous pour m'avoir donné cette bouteille de médicaments, elle est très utile.",
+              "pinyin": "Zhào Lǎoshī, xièxie nín, duōkuī nín gěi wǒ nà píng yào, hěn hǎo yòng."
+            },
+            {
+              "texte": "今天搬家多亏有你在，你可帮我大忙了。",
+              "traduction": "Le déménagement d'aujourd'hui, c'est grâce à toi, tu m'as beaucoup aidé.",
+              "pinyin": "Jīntiān bānjiā duōkuī yǒu nǐ zài, nǐ kě bāng wǒ dà máng le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

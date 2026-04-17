@@ -1,0 +1,326 @@
+{
+  "leçon": 11,
+  "titre": "现在几点",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "现在几点？",
+          "traduction": "Quelle heure est-il ?",
+          "pinyin": "Xiànzài jǐ diǎn?"
+        },
+        {
+          "personnage": "B",
+          "texte": "现在十点十分。",
+          "traduction": "Il est dix heures dix.",
+          "pinyin": "Xiànzài shí diǎn shí fēn."
+        },
+        {
+          "personnage": "A",
+          "texte": "中午几点吃饭？",
+          "traduction": "À quelle heure mange-t-on le midi ?",
+          "pinyin": "Zhōngwǔ jǐ diǎn chī fàn?"
+        },
+        {
+          "personnage": "B",
+          "texte": "十二点吃饭。",
+          "traduction": "On mange à douze heures.",
+          "pinyin": "Shí'ér diǎn chī fàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "现在",
+          "traduction": "maintenant",
+          "pinyin": "xiànzài",
+          "nature": "n."
+        },
+        {
+          "mot": "点",
+          "traduction": "heure (pour indiquer l'heure)",
+          "pinyin": "diǎn",
+          "nature": "m."
+        },
+        {
+          "mot": "分",
+          "traduction": "minute",
+          "pinyin": "fēn",
+          "nature": "m."
+        },
+        {
+          "mot": "中午",
+          "traduction": "midi",
+          "pinyin": "zhōngwǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "吃饭",
+          "traduction": "manger un repas",
+          "pinyin": "chī fàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "爸爸什么时候回家?",
+          "traduction": "Quand papa rentre-t-il à la maison ?",
+          "pinyin": "Bàba shénme shíhou huí jiā?"
+        },
+        {
+          "personnage": "B",
+          "texte": "下午五点。",
+          "traduction": "À cinq heures de l'après-midi.",
+          "pinyin": "Xiàwǔ wǔ diǎn."
+        },
+        {
+          "personnage": "A",
+          "texte": "我们什么时候去看电影?",
+          "traduction": "Quand allons-nous voir le film ?",
+          "pinyin": "Wǒmen shénme shíhou qù kàn diànyīng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "六点三十分。",
+          "traduction": "À six heures trente.",
+          "pinyin": "Liù diǎn sānshí fēn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "时候",
+          "traduction": "heure, moment",
+          "pinyin": "shíhou",
+          "nature": "n."
+        },
+        {
+          "mot": "回",
+          "traduction": "revenir, rentrer",
+          "pinyin": "huí",
+          "nature": "v."
+        },
+        {
+          "mot": "我们",
+          "traduction": "nous",
+          "pinyin": "wǒmen",
+          "nature": "pron."
+        },
+        {
+          "mot": "电影",
+          "traduction": "film, cinéma",
+          "pinyin": "diànyīng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "我星期一去北京。",
+          "traduction": "J'irai à Pékin lundi.",
+          "pinyin": "Wǒ xīngqī yī qù Běijīng."
+        },
+        {
+          "personnage": "B",
+          "texte": "你想在北京住几天?",
+          "traduction": "Combien de jours veux-tu rester à Pékin ?",
+          "pinyin": "Nǐ xiǎng zài Běijīng zhù jǐ tiān?"
+        },
+        {
+          "personnage": "A",
+          "texte": "住三天。",
+          "traduction": "Je reste trois jours.",
+          "pinyin": "Zhù sān tiān."
+        },
+        {
+          "personnage": "B",
+          "texte": "星期五前能回家吗?",
+          "traduction": "Peux-tu rentrer avant vendredi ?",
+          "pinyin": "Xīngqī wǔ qián néng huí jiā ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "能。",
+          "traduction": "Oui, je peux.",
+          "pinyin": "Néng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "住",
+          "traduction": "habiter, rester",
+          "pinyin": "zhù",
+          "nature": "v."
+        },
+        {
+          "mot": "前",
+          "traduction": "avant, plus tôt que",
+          "pinyin": "qián",
+          "nature": "n."
+        },
+        {
+          "mot": "北京",
+          "traduction": "Pékin (capitale de la Chine)",
+          "pinyin": "Běijīng",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'expression du temps",
+      "sous_points": [
+        {
+          "structure": "« 点 » et « 分 »",
+          "description": "Le chinois utilise « 点 » (diǎn) et « 分 » (fēn) pour exprimer l'heure, en suivant le principe de l'unité la plus grande précédant l'unité la plus petite. « 点 » est utilisé pour indiquer une heure entière.",
+          "exemples": [
+            {
+              "texte": "九点",
+              "traduction": "Neuf heures",
+              "pinyin": "Jiǔ diǎn"
+            },
+            {
+              "texte": "十一点",
+              "traduction": "Onze heures",
+              "pinyin": "Shíyī diǎn"
+            },
+            {
+              "texte": "两点",
+              "traduction": "Deux heures",
+              "pinyin": "Liǎng diǎn"
+            }
+          ]
+        },
+        {
+          "structure": "Heures non entières",
+          "description": "Si ce n'est pas une heure entière, « 分 » (fēn) est utilisé. Le modèle est « …点…分 ». Note : Pour 2 heures, on dit « 两点 (liǎng diǎn) » et non « 二点 (èr diǎn) ».",
+          "exemples": [
+            {
+              "texte": "五点三十分",
+              "traduction": "Cinq heures trente",
+              "pinyin": "Wǔ diǎn sānshí fēn"
+            },
+            {
+              "texte": "十一点十分",
+              "traduction": "Onze heures dix",
+              "pinyin": "Shíyī diǎn shí fēn"
+            },
+            {
+              "texte": "两点零五分",
+              "traduction": "Deux heures cinq",
+              "pinyin": "Liǎng diǎn líng wǔ fēn"
+            }
+          ]
+        },
+        {
+          "structure": "Distinction matin/après-midi",
+          "description": "Pour distinguer une heure avant midi de celle de l'après-midi, le modèle « 上午 (shàngwǔ) …点（…分）» ou « 下午 (xiàwǔ) …点（…分）» est utilisé.",
+          "exemples": [
+            {
+              "texte": "上午八点",
+              "traduction": "Huit heures du matin",
+              "pinyin": "Shàngwǔ bā diǎn"
+            },
+            {
+              "texte": "下午三点十分",
+              "traduction": "Trois heures dix de l'après-midi",
+              "pinyin": "Xiàwǔ sān diǎn shí fēn"
+            },
+            {
+              "texte": "下午五点二十五分",
+              "traduction": "Cinq heures vingt-cinq de l'après-midi",
+              "pinyin": "Xiàwǔ wǔ diǎn èrshíwǔ fēn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot de temps utilisé comme complément adverbial",
+      "sous_points": [
+        {
+          "structure": "Sujet + Mot de temps + Verbe / Mot de temps + Sujet + Verbe",
+          "description": "Lorsqu'un mot de temps sert de complément adverbial dans une phrase, il suit souvent le sujet. Il peut parfois être placé avant le sujet.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le nom « 前 » (qián)",
+      "sous_points": [
+        {
+          "structure": "[Durée/Heure/Jour] + 前",
+          "description": "Le nom « 前 » peut être utilisé pour désigner une période antérieure au moment présent ou au moment mentionné.",
+          "exemples": [
+            {
+              "texte": "三天前",
+              "traduction": "Il y a trois jours / Avant trois jours",
+              "pinyin": "Sān tiān qián"
+            },
+            {
+              "texte": "一个星期前",
+              "traduction": "Il y a une semaine / Avant une semaine",
+              "pinyin": "Yīgè xīngqī qián"
+            },
+            {
+              "texte": "四点前",
+              "traduction": "Avant quatre heures",
+              "pinyin": "Sì diǎn qián"
+            },
+            {
+              "texte": "星期五前",
+              "traduction": "Avant vendredi",
+              "pinyin": "Xīngqī wǔ qián"
+            },
+            {
+              "texte": "A: 你什么时候去学校？ B: 八点前。",
+              "traduction": "A: Quand vas-tu à l'école ? B: Avant huit heures.",
+              "pinyin": "A: Nǐ shénme shíhou qù xuéxiào? B: Bā diǎn qián."
+            },
+            {
+              "texte": "A: 你什么时候回北京？ B: 星期六前。",
+              "traduction": "A: Quand rentres-tu à Pékin ? B: Avant samedi.",
+              "pinyin": "A: Nǐ shénme shíhou huí Běijīng? B: Xīngqī liù qián."
+            },
+            {
+              "texte": "A: (你) 星期五前能回家吗？ B: 能。",
+              "traduction": "A: Peux-tu rentrer avant vendredi ? B: Oui.",
+              "pinyin": "A: (Nǐ) Xīngqī wǔ qián néng huí jiā ma? B: Néng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La fonction des syllabes à ton neutre (Qīngshēng)",
+      "sous_points": [
+        {
+          "structure": "Distinction de sens par le ton neutre",
+          "description": "En chinois, le ton neutre n'est pas seulement un phénomène phonologique, mais aussi un moyen de distinguer les significations des mots.",
+          "exemples": [
+            {
+              "texte": "东西 (dōngxī) / 东西 (dōngxi)",
+              "traduction": "东西 (dōngxī) = directions (est et ouest), 东西 (dōngxi) = chose/objet",
+              "pinyin": "dōngxī / dōngxi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

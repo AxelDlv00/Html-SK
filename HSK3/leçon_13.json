@@ -1,0 +1,376 @@
+{
+  "leçon": 13,
+  "titre": "我是走回来的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "你终于回来了！从哪儿买回来这么多东西啊？",
+          "traduction": "Tu es enfin revenu ! D'où as-tu acheté tant de choses ?",
+          "pinyin": "Nǐ zhōngyú huílái le! Cóng nǎr mǎi huílái zhème duō dōngxi a?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "都是从那边的商店买回来的。",
+          "traduction": "Tout a été acheté dans le magasin là-bas.",
+          "pinyin": "Dōu shì cóng nàbiān de shāngdiàn mǎi huílái de."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "怎么还买红酒回来了？谁喝啊？",
+          "traduction": "Comment se fait-il que tu aies aussi acheté du vin rouge ? Qui va le boire ?",
+          "pinyin": "Zěnme hái mǎi hóngjiǔ huílái le? Shéi hē a?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "这是给爷爷的礼物，明天我们一起送过去，看看爷爷奶奶。",
+          "traduction": "C'est un cadeau pour grand-père. Demain, nous l'apporterons ensemble pour voir grand-père et grand-mère.",
+          "pinyin": "Zhè shì gěi yéye de lǐwù, míngtiān wǒmen yīqǐ sòng guòqù, kànkan yéye nǎinai."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "那我的礼物呢？快拿出来让我看看。",
+          "traduction": "Et mon cadeau ? Dépêche-toi de le sortir pour que je le voie.",
+          "pinyin": "Nà wǒ de lǐwù ne? Kuài ná chūlai ràng wǒ kànkan."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我不是已经回来了吗？",
+          "traduction": "Ne suis-je pas déjà revenu ?",
+          "pinyin": "Wǒ bú shì yǐjīng huílái le ma?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "终于",
+          "traduction": "Finalement",
+          "pinyin": "zhōngyú",
+          "nature": "adv."
+        },
+        {
+          "mot": "爷爷",
+          "traduction": "Grand-père",
+          "pinyin": "yéye",
+          "nature": "n."
+        },
+        {
+          "mot": "礼物",
+          "traduction": "Cadeau, présent",
+          "pinyin": "lǐwù",
+          "nature": "n."
+        },
+        {
+          "mot": "奶奶",
+          "traduction": "Grand-mère",
+          "pinyin": "nǎinai",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "我今天看见你和一个女的进了咖啡店，她是谁啊？",
+          "traduction": "Aujourd'hui, je t'ai vu entrer dans un café avec une femme, qui est-elle ?",
+          "pinyin": "Wǒ jīntiān kànjiàn nǐ hé yī ge nǚ de jìn le kāfēi diàn, tā shì shéi a?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "她是我今天在路上遇到的一个老同学。",
+          "traduction": "C'est une ancienne camarade de classe que j'ai rencontrée aujourd'hui sur la route.",
+          "pinyin": "Tā shì wǒ jīntiān zài lùshang yùdào de yī ge lǎo tóngxué."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你们就一起去喝咖啡了？",
+          "traduction": "Vous êtes donc allés boire un café ensemble ?",
+          "pinyin": "Nǐmen jiù yīqǐ qù hē kāfēi le?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "是啊，一边喝咖啡一边说了些过去的事。",
+          "traduction": "Oui, nous avons bu du café tout en parlant de choses passées.",
+          "pinyin": "Shì a, yìbiān hē kāfēi yìbiān shuō le xiē guòqù de shì."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你回来得这么晚，是说了很多过去的事吗？",
+          "traduction": "Tu es rentré si tard, c'est parce que vous avez beaucoup parlé du passé ?",
+          "pinyin": "Nǐ huílái de zhème wǎn, shì shuō le hěn duō guòqù de shì ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不是。没有公共汽车了，我是走回来的。",
+          "traduction": "Non. Il n'y avait plus de bus, je suis rentré à pied.",
+          "pinyin": "Bú shì. Méiyǒu gōnggòng qìchē le, wǒ shì zǒu huílái de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "遇到",
+          "traduction": "Rencontrer par hasard, tomber sur",
+          "pinyin": "yùdào",
+          "nature": "v."
+        },
+        {
+          "mot": "一边",
+          "traduction": "En même temps (indique deux actions simultanées)",
+          "pinyin": "yìbiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "过去",
+          "traduction": "Passé",
+          "pinyin": "guòqù",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "小丽，周末你一般跟小刚出去看电影吗？",
+          "traduction": "Collègue: Xiaoli, le week-end, vas-tu généralement au cinéma avec Xiaogang ?",
+          "pinyin": "Tóngshì: Xiǎolì, zhōumò nǐ yìbān gēn Xiǎogāng chūqù kàn diànyǐng ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我很少去电影院看电影，我更愿意在家看电视。",
+          "traduction": "Xiaoli: Je vais rarement au cinéma, je préfère regarder la télévision à la maison.",
+          "pinyin": "Xiǎolì: Wǒ hěn shǎo qù diànyǐngyuàn kàn diànyǐng, wǒ gèng yuànyì zài jiā kàn diànshì."
+        },
+        {
+          "personnage": "同事",
+          "texte": "看电视有什么意思啊？",
+          "traduction": "Collègue: Quel intérêt y a-t-il à regarder la télévision ?",
+          "pinyin": "Tóngshì: Kàn diànshì yǒu shénme yìsi a?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "可以一边吃一边看，坐久了还可以站起来休息一会儿。",
+          "traduction": "Xiaoli: On peut manger en regardant, et si on est assis trop longtemps, on peut se lever pour se reposer un moment.",
+          "pinyin": "Xiǎolì: Kěyǐ yìbiān chī yìbiān kàn, zuò jiǔ le hái kěyǐ zhàn qǐlai xiūxi yīhuìr."
+        },
+        {
+          "personnage": "同事",
+          "texte": "你应该多出去走走，这样你们的生活会更有意思。",
+          "traduction": "Collègue: Tu devrais sortir plus souvent, ainsi votre vie sera plus intéressante.",
+          "pinyin": "Tóngshì: Nǐ yīnggāi duō chūqù zǒuzou, zhèyàng nǐmen de shēnghuó huì gèng yǒu yìsi."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "有他在，我的生活已经很有意思了。",
+          "traduction": "Xiaoli: Avec lui, ma vie est déjà très intéressante.",
+          "pinyin": "Xiǎolì: Yǒu tā zài, wǒ de shēnghuó yǐjīng hěn yǒu yìsi le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "一般",
+          "traduction": "Général, habituel",
+          "pinyin": "yìbān",
+          "nature": "adj."
+        },
+        {
+          "mot": "愿意",
+          "traduction": "Vouloir bien, souhaiter",
+          "pinyin": "yuànyì",
+          "nature": "v."
+        },
+        {
+          "mot": "起来",
+          "traduction": "Se lever (indique un mouvement vers le haut)",
+          "pinyin": "qǐlai",
+          "nature": "v."
+        },
+        {
+          "mot": "应该",
+          "traduction": "Devoir (moralement), falloir",
+          "pinyin": "yīnggāi",
+          "nature": "v."
+        },
+        {
+          "mot": "生活",
+          "traduction": "Vie",
+          "pinyin": "shēnghuó",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "刚结婚的时候，我丈夫是中学老师，他喜欢每天早上起床后，一边吃早饭一边看报纸。十年过去了，现在他已经是校长了，因为太忙，每天早上我起床后都看不到他，晚上很晚他才回到家。我真怕他累坏了。希望他能少一些会议，多一些休息，可以经常和我还有孩子在一起。",
+          "traduction": "Quand nous venions de nous marier, mon mari était professeur de collège. Il aimait lire le journal en mangeant son petit-déjeuner chaque matin après s'être levé. Dix ans ont passé, et maintenant il est déjà directeur. Parce qu'il est trop occupé, je ne le vois jamais après m'être levée le matin, et il ne rentre à la maison que très tard le soir. J'ai vraiment peur qu'il soit épuisé. J'espère qu'il pourra avoir moins de réunions et plus de repos, et qu'il pourra souvent être avec moi et les enfants.",
+          "pinyin": "Gāng jiéhūn de shíhou, wǒ zhàngfu shì zhōngxué lǎoshī, tā xǐhuan měitiān zǎoshang qǐchuáng hòu, yìbiān chī zǎofàn yìbiān kàn bàozhǐ. Shí nián guòqù le, xiànzài tā yǐjīng shì xiàozhǎng le, yīnwèi tài máng, měitiān zǎoshang wǒ qǐchuáng hòu dōu kànbudào tā, wǎnshang hěn wǎn tā cái huídào jiā. Wǒ zhēn pà tā lèihuài le. Xīwàng tā néng shǎo yīxiē huìyì, duō yīxiē xiūxi, kěyǐ jīngcháng hé wǒ háiyǒu háizi zài yīqǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "校长",
+          "traduction": "Directeur (d'école)",
+          "pinyin": "xiàozhǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "坏",
+          "traduction": "Mauvais, cassé, ruiné (souvent dans V+坏了 pour indiquer l'épuisement)",
+          "pinyin": "huài",
+          "nature": "adj."
+        },
+        {
+          "mot": "经常",
+          "traduction": "Souvent",
+          "pinyin": "jīngcháng",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, un complément de direction composé est formé par un verbe suivi d'un complément de direction simple, décrivant la direction d'une action.",
+      "sous_points": [
+        {
+          "structure": "动词 + 简单趋向补语",
+          "description": "Le verbe est suivi d'un complément de direction simple.",
+          "exemples": [
+            {
+              "texte": "老师拿出一本书来。",
+              "traduction": "Le professeur a sorti un livre.",
+              "pinyin": "Lǎoshī ná chū yī běn shū lái."
+            },
+            {
+              "texte": "小狗从房间跑出来。",
+              "traduction": "Le chiot est sorti en courant de la pièce.",
+              "pinyin": "Xiǎogǒu cóng fángjiān pǎo chūlái."
+            },
+            {
+              "texte": "我给你拿过去吧。",
+              "traduction": "Je te l'apporterai.",
+              "pinyin": "Wǒ gěi nǐ ná guòqù ba."
+            },
+            {
+              "texte": "坐久了还可以站起来休息一会儿。",
+              "traduction": "Si tu t'assieds trop longtemps, tu peux aussi te lever et te reposer un peu.",
+              "pinyin": "Zuò jiǔ le hái kěyǐ zhàn qǐlái xiūxi yīhuìr."
+            }
+          ]
+        },
+        {
+          "structure": "宾语是处所",
+          "description": "Lorsque l'objet est un lieu, il doit être placé avant « 来/去 ».",
+          "exemples": [
+            {
+              "texte": "老师走进教室来。",
+              "traduction": "Le professeur est entré dans la salle de classe.",
+              "pinyin": "Lǎoshī zǒu jìn jiàoshì lái."
+            },
+            {
+              "texte": "弟弟跑下楼去。",
+              "traduction": "Le petit frère est descendu en courant.",
+              "pinyin": "Dìdi pǎo xià lóu qù."
+            },
+            {
+              "texte": "周太太走进咖啡店去。",
+              "traduction": "Madame Zhou est entrée dans le café.",
+              "pinyin": "Zhōu tàitai zǒu jìn kāfēidiàn qù."
+            },
+            {
+              "texte": "下课了，同学们走出教室去。",
+              "traduction": "Le cours est terminé, les élèves sont sortis de la salle de classe.",
+              "pinyin": "Xià kè le, tóngxuémen zǒu chū jiàoshì qù."
+            }
+          ]
+        },
+        {
+          "structure": "一般事物宾语",
+          "description": "Lorsque l'objet est un article général, il peut être placé avant ou après « 来/去 ».",
+          "exemples": [
+            {
+              "texte": "哥哥买回一个西瓜来。=哥哥买回来一个西瓜。",
+              "traduction": "Le grand frère a ramené une pastèque.",
+              "pinyin": "Gēge mǎi huí yī ge xīguā lái. = Gēge mǎi huílái yī ge xīguā."
+            },
+            {
+              "texte": "请大家拿出笔记本来。=请大家拿出来笔记本。",
+              "traduction": "Veuillez sortir vos cahiers.",
+              "pinyin": "Qǐng dàjiā ná chū bǐjìběn lái. = Qǐng dàjiā ná chūlái bǐjìběn."
+            },
+            {
+              "texte": "爸爸从国外带回一些礼物来。=爸爸从国外带回来一些礼物。",
+              "traduction": "Papa a ramené des cadeaux de l'étranger.",
+              "pinyin": "Bàba cóng guówài dài huí yī xiē lǐwù lái. = Bàba cóng guówài dài huílái yī xiē lǐwù."
+            },
+            {
+              "texte": "小刚买回来很多东西。=小刚买回很多东西来。",
+              "traduction": "Xiaogang a ramené beaucoup de choses.",
+              "pinyin": "Xiǎogāng mǎi huílái hěn duō dōngxi. = Xiǎogāng mǎi huí hěn duō dōngxi lái."
+            }
+          ]
+        },
+        {
+          "structure": "Note: action complétée et réalisée",
+          "description": "Si l'action a déjà été accomplie et réalisée, l'objet est généralement placé après « 来/去 ».",
+          "exemples": [
+            {
+              "texte": "哥哥买回来了一个西瓜。",
+              "traduction": "Mon grand frère a ramené une pastèque.",
+              "pinyin": "Gēge mǎi huílái le yī ge xīguā."
+            },
+            {
+              "texte": "爸爸带回来了一些礼物。",
+              "traduction": "Papa a ramené des cadeaux.",
+              "pinyin": "Bàba dài huílái le yī xiē lǐwù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "En chinois, « 一边……一边…… » est utilisé pour indiquer que deux actions se déroulent en même temps. Par exemple, « 一边听音乐一边做作业 » signifie que les deux actions « écouter de la musique » et « faire ses devoirs » se produisent simultanément. « 一 » peut être omis.",
+      "sous_points": [
+        {
+          "structure": "一边……一边……",
+          "description": "Indique deux actions simultanées.",
+          "exemples": [
+            {
+              "texte": "妈妈一边唱歌一边做饭。",
+              "traduction": "Maman chante en cuisinant.",
+              "pinyin": "Māma yìbiān chànggē yìbiān zuòfàn."
+            },
+            {
+              "texte": "老师边说边笑。",
+              "traduction": "Le professeur parlait et souriait en même temps.",
+              "pinyin": "Lǎoshī biān shuō biān xiào."
+            },
+            {
+              "texte": "小丽和老同学边喝咖啡边聊天儿。",
+              "traduction": "Xiaoli et son ancien camarade de classe buvaient du café tout en discutant.",
+              "pinyin": "Xiǎolì hé lǎo tóngxué biān hē kāfēi biān liáotiānr."
+            },
+            {
+              "texte": "我丈夫喜欢一边吃早饭一边看报纸。",
+              "traduction": "Mon mari aime lire le journal en prenant son petit-déjeuner.",
+              "pinyin": "Wǒ zhàngfu xǐhuan yìbiān chī zǎofàn yìbiān kàn bàozhǐ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

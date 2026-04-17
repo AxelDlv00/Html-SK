@@ -1,0 +1,470 @@
+{
+  "leçon": 13,
+  "titre": "喝着茶看京剧",
+  "textes": [
+    {
+      "texte_numero": "13-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小雨",
+          "texte": "小夏, 你爷爷京剧唱得真专业, 我还以为他是京剧演员呢。",
+          "traduction": "Xiaoxia, ton grand-père chante vraiment l'opéra de Pékin comme un professionnel, je pensais qu'il était un acteur d'opéra de Pékin !",
+          "pinyin": "Xiǎoyǔ: Xiǎo Xià, nǐ yéye jīngjù chàng de zhēn zhuānyè, wǒ hái yǐwéi tā shì jīngjù yǎnyuán ne."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "对啊, 他本来就是京剧演员, 年轻时在我们那儿很有名, 深受观众们的喜爱。",
+          "traduction": "Oui, il était acteur d'opéra de Pékin. Quand il était jeune, il était très célèbre dans notre région et très apprécié du public.",
+          "pinyin": "Xiǎo Xià: Duì a, tā běnlái jiù shì jīngjù yǎnyuán, niánqīng shí zài wǒmen nàr hěn yǒumíng, shēn shòu guānzhòngmen de xǐ'ài."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "你爷爷一定对京剧有着很深厚的感情。",
+          "traduction": "Ton grand-père doit avoir des sentiments très profonds pour l'opéra de Pékin.",
+          "pinyin": "Xiǎoyǔ: Nǐ yéye yídìng duì jīngjù yǒuzhe hěn shēnhòu de gǎnqíng."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "是呀, 他8岁就开始上台演出, 到现在大概唱了60多年了, 他对这门艺术的喜爱从来没有改变过。",
+          "traduction": "Oui, il a commencé à se produire sur scène à l'âge de 8 ans, et à ce jour, il a probablement chanté pendant plus de 60 ans. Son amour pour cet art n'a jamais changé.",
+          "pinyin": "Xiǎo Xià: Shì ya, tā bā suì jiù kāishǐ shàng tái yǎnchū, dào xiànzài dàgài chàngle liùshí duō nián le, tā duì zhè mén yìshù de xǐ'ài cónglái méiyǒu gǎibiànguo."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "这么说你喜欢听京剧也是受了你爷爷的影响?",
+          "traduction": "Donc, ton goût pour l'opéra de Pékin vient aussi de l'influence de ton grand-père ?",
+          "pinyin": "Xiǎoyǔ: Zhème shuō nǐ xǐhuān tīng jīngjù yě shì shòule nǐ yéye de yǐngxiǎng?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "我小时候经常去看他的演出。平时他还给我讲很多京剧里的历史故事, 让我学到了很多知识。",
+          "traduction": "Quand j'étais petite, j'allais souvent voir ses représentations. D'habitude, il me racontait aussi beaucoup d'histoires historiques sur l'opéra de Pékin, ce qui m'a appris beaucoup de choses.",
+          "pinyin": "Xiǎo Xià: Wǒ xiǎoshíhou jīngcháng qù kàn tā de yǎnchū. Píngshí tā hái gěi wǒ jiǎng hěn duō jīngjù lǐ de lìshǐ gùshí, ràng wǒ xuédàole hěn duō zhīshi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "京剧",
+          "traduction": "opéra de Pékin",
+          "pinyin": "jīngjù",
+          "nature": "n."
+        },
+        {
+          "mot": "演员",
+          "traduction": "acteur/actrice",
+          "pinyin": "yǎnyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "观众",
+          "traduction": "public, auditoire",
+          "pinyin": "guānzhòng",
+          "nature": "n."
+        },
+        {
+          "mot": "厚",
+          "traduction": "épais, profond (utilisé dans 深厚)",
+          "pinyin": "hòu",
+          "nature": "adj."
+        },
+        {
+          "mot": "演出",
+          "traduction": "se produire, donner une représentation",
+          "pinyin": "yǎnchū",
+          "nature": "v."
+        },
+        {
+          "mot": "大概",
+          "traduction": "environ, approximativement",
+          "pinyin": "dàgài",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": "13-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小雨",
+          "texte": "真没想到你一个来自美国的外国留学生，能把京剧唱得这么好。",
+          "traduction": "Je n'aurais jamais imaginé qu'un étudiant étranger américain comme toi puisse chanter l'opéra de Pékin si bien.",
+          "pinyin": "Xiǎoyǔ: Zhēn méi xiǎngdào nǐ yí ge láizì Měiguó de wàiguó liúxuéshēng, néng bǎ jīngjù chàng de zhème hǎo."
+        },
+        {
+          "personnage": "马克",
+          "texte": "我常常跟着电视学唱京剧，然后一遍一遍地练习，偶尔跟中国人一起唱上几句。",
+          "traduction": "Je suis souvent la télévision pour apprendre à chanter l'opéra de Pékin, puis je pratique encore et encore, et de temps en temps je chante quelques phrases avec des Chinois.",
+          "pinyin": "Mǎkè: Wǒ chángcháng gēnzhe diànshì xué chàng jīngjù, ránhòu yí biàn yí biàn de liànxí, ǒu'ěr gēn Zhōngguó rén yìqǐ chàngshàng jǐ jù."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "难道你从来没有接受过京剧方面的专门教育吗？",
+          "traduction": "Se pourrait-il que tu n'aies jamais reçu d'éducation spécialisée en opéra de Pékin ?",
+          "pinyin": "Xiǎoyǔ: Nándào nǐ cónglái méiyǒu jiēshòuguò jīngjù fāngmiàn de zhuānmén jiàoyù ma?"
+        },
+        {
+          "personnage": "马克",
+          "texte": "别吃惊，因为我以前学习过音乐，有一些音乐基础，又对京剧这种表演艺术非常感兴趣，所以能比较容易地学会它的唱法。",
+          "traduction": "Ne sois pas surpris, car j'ai étudié la musique auparavant, j'ai quelques bases musicales, et je suis très intéressé par cet art de la scène qu'est l'opéra de Pékin, donc j'ai pu apprendre sa technique de chant relativement facilement.",
+          "pinyin": "Mǎkè: Bié chī jīng, yīnwèi wǒ yǐqián xuéxíguò yīnyuè, yǒu yīxiē yīnyuè jīchǔ, yòu duì jīngjù zhè zhǒng biǎoyǎn yìshù fēicháng gǎn xìngqù, suǒyǐ néng bǐjiào róngyì de xuéhuì tā de chàngfǎ."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "你真厉害！竟然连很多中国人都听不懂的京剧也能学会。我还是比较喜欢听流行音乐。",
+          "traduction": "Tu es vraiment impressionnant ! Tu peux même apprendre l'opéra de Pékin que beaucoup de Chinois ne comprennent pas. Moi, je préfère écouter de la musique populaire.",
+          "pinyin": "Xiǎoyǔ: Nǐ zhēn lìhai! Jìngrán lián hěn duō Zhōngguó rén dōu tīngbudǒng de jīngjù yě néng xuéhuì. Wǒ háishì bǐjiào xǐhuān tīng liúxíng yīnyuè."
+        },
+        {
+          "personnage": "马克",
+          "texte": "那是你不了解京剧的唱法。在音乐方面，京剧给了我很多新的想法。我还把京剧的一些特点增加到了自己的音乐中，达到了很好的效果。",
+          "traduction": "C'est parce que tu ne connais pas les techniques de chant de l'opéra de Pékin. En matière de musique, l'opéra de Pékin m'a donné beaucoup de nouvelles idées. J'ai aussi ajouté certaines caractéristiques de l'opéra de Pékin à ma propre musique, obtenant de très bons résultats.",
+          "pinyin": "Mǎkè: Nà shì nǐ bù liǎojiě jīngjù de chàngfǎ. Zài yīnyuè fāngmiàn, jīngjù gěile wǒ hěn duō xīn de xiǎngfǎ. Wǒ hái bǎ jīngjù de yīxiē tèdiǎn zēngjiādào le zìjǐ de yīnyuè zhōng, dádào le hěn hǎo de xiàoguǒ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "表演",
+          "traduction": "jouer (un rôle), donner une représentation, spectacle, performance",
+          "pinyin": "biǎoyǎn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "基础",
+          "traduction": "fondation, base",
+          "pinyin": "jīchǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "遍",
+          "traduction": "classificateur (pour l'action complète d'un verbe)",
+          "pinyin": "biàn",
+          "nature": "m."
+        }
+      ]
+    },
+    {
+      "texte_numero": "13-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李老师",
+          "texte": "校长，因为外国留学生不了解中国文化，有时候会影响他们和中国人之间的正常交流，甚至还可能引起误会，带来麻烦，所以我们想申请举办一次中国传统文化节活动。",
+          "traduction": "Directeur, parce que les étudiants étrangers ne comprennent pas la culture chinoise, cela peut parfois affecter la communication normale entre eux et les Chinois, et même causer des malentendus et des problèmes. C'est pourquoi nous souhaiterions demander à organiser un festival de la culture traditionnelle chinoise.",
+          "pinyin": "Lǐ lǎoshī: Xiàozhǎng, yīnwèi wàiguó liúxuéshēng bù liǎojiě Zhōngguó wénhuà, yǒushíhou huì yǐngxiǎng tāmen hé Zhōngguó rén zhījiān de zhèngcháng jiāoliú, shènzhì hái kěnéng yǐnqǐ wùhuì, dàilái máfan, suǒyǐ wǒmen xiǎng shēnqǐng jǔbàn yí cì Zhōngguó chuántǒng wénhuà jié huódòng."
+        },
+        {
+          "personnage": "校长",
+          "texte": "你们的想法很好，举办文化节活动，一方面能让各国学生更好地了解中国，另一方面也能为学生们提供互相交流和学习的机会。",
+          "traduction": "Votre idée est très bonne. Organiser un festival culturel permettra d'une part aux étudiants de divers pays de mieux connaître la Chine, et d'autre part d'offrir aux étudiants une opportunité d'échange et d'apprentissage mutuel.",
+          "pinyin": "Xiàozhǎng: Nǐmen de xiǎngfǎ hěn hǎo, jǔbàn wénhuà jié huódòng, yì fāngmiàn néng ràng gè guó xuésheng gèng hǎo de liǎojiě Zhōngguó, lìng yì fāngmiàn yě néng wèi xuéshengmen tígōng hùxiāng jiāoliú hé xuéxí de jīhuì."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "谢谢您的支持！",
+          "traduction": "Merci pour votre soutien !",
+          "pinyin": "Lǐ lǎoshī: Xièxie nín de zhīchí!"
+        },
+        {
+          "personnage": "校长",
+          "texte": "上次的春游活动你们办得非常有趣，大家都玩儿得很开心，这次活动继续由你负责，相信也一定会很成功。",
+          "traduction": "La dernière activité de sortie de printemps que vous avez organisée était très intéressante, tout le monde s'est bien amusé. Cette fois-ci, tu continueras à être responsable de l'activité, et je suis sûr qu'elle sera également un grand succès.",
+          "pinyin": "Xiàozhǎng: Shàng cì de chūnyóu huódòng nǐmen bàn de fēicháng yǒuqù, dàjiā dōu wánr de hěn kāixīn, zhè cì huódòng jìxù yóu nǐ fùzé, xiāngxìn yě yídìng huì hěn chénggōng."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "我们回去就开会讨论，星期五之前把详细的计划书发给您。",
+          "traduction": "Nous allons retourner nous réunir pour discuter, et avant vendredi, nous vous enverrons le plan détaillé.",
+          "pinyin": "Lǐ lǎoshī: Wǒmen huíqu jiù kāi huì tǎolùn, xīngqīwǔ zhīqián bǎ xiángxì de jìhuàshū fāgěi nín."
+        },
+        {
+          "personnage": "校长",
+          "texte": "好的，准备过程中有什么问题，你们可以直接来找我。",
+          "traduction": "D'accord, s'il y a des problèmes pendant le processus de préparation, vous pouvez venir me voir directement.",
+          "pinyin": "Xiàozhǎng: Hǎo de, zhǔnbèi guòchéng zhōng yǒu shénme wèntí, nǐmen kěyǐ zhíjiē lái zhǎo wǒ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "正常",
+          "traduction": "normal, régulier",
+          "pinyin": "zhèngcháng",
+          "nature": "adj."
+        },
+        {
+          "mot": "申请",
+          "traduction": "demander, faire une demande (pour)",
+          "pinyin": "shēnqǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "有趣",
+          "traduction": "intéressant, amusant",
+          "pinyin": "yǒuqù",
+          "nature": "adj."
+        },
+        {
+          "mot": "开心",
+          "traduction": "joyeux, content",
+          "pinyin": "kāixīn",
+          "nature": "adj."
+        },
+        {
+          "mot": "继续",
+          "traduction": "continuer",
+          "pinyin": "jìxù",
+          "nature": "v."
+        },
+        {
+          "mot": "由",
+          "traduction": "par (quelqu'un)",
+          "pinyin": "yóu",
+          "nature": "prep."
+        },
+        {
+          "mot": "讨论",
+          "traduction": "discuter",
+          "pinyin": "tǎolùn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "13-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "筷子是由中国古代汉族人发明的一种非常具有民族特色的进食工具。中国人开始使用筷子，大约在三千多年以前。筷子看起来只是非常简单的两根小细棒，但它有挑、拨、夹、拌、扒等功能，而且使用方便，价廉物美。筷子是中餐中最主要的进餐用具。",
+          "traduction": "Les baguettes sont un outil pour manger avec des caractéristiques nationales très distinctives, inventé par le peuple Han de la Chine antique. Les Chinois ont commencé à utiliser les baguettes il y a environ plus de trois mille ans. Les baguettes ne semblent être que deux bâtonnets très simples, mais elles ont des fonctions telles que piquer, pousser, saisir, mélanger, racler, et elles sont faciles à utiliser, peu chères et de bonne qualité. Les baguettes sont l'ustensile principal pour manger les repas chinois.",
+          "pinyin": "Kuàizi shì yóu Zhōngguó gǔdài Hànzú rén fāmíng de yī zhǒng fēicháng jùyǒu mínzú tèsè de jìnshí gōngjù. Zhōngguó rén kāishǐ shǐyòng kuàizi, dàyuē zài sānqiān duō nián yǐqián. Kuàizi kàn qǐlái zhǐshì fēicháng jiǎndān de liǎng gēn xi bàng, dàn tā yǒu tiāo, bō, jiā, bàn, pā děng gōngnéng, érqiě shǐyòng fāngbiàn, jià lián wù měi. Kuàizi shì Zhōngcān zhōng zuì zhǔyào de jìnchān yòngjù."
+        },
+        {
+          "personnage": null,
+          "texte": "筷子要直、齐，而且一定要成双成对使用，体现了中国人的中正、和为贵、团结的文化观念。使用筷子需要注意礼节，比如吃饭时，应请长辈或客人先下筷子，不能把筷子含在嘴里、不能用筷子敲打碗盘、不能用筷子对着人或用餐时拿筷子指手画脚、不能将筷子插入碗里的米饭或面条中等。",
+          "traduction": "Les baguettes doivent être droites et de même longueur, et elles doivent être utilisées par paires, reflétant les concepts culturels chinois de droiture, de valeur de l'harmonie et de solidarité. L'utilisation des baguettes nécessite une attention particulière aux bonnes manières, par exemple, au moment de manger, il convient d'inviter les aînés ou les invités à prendre les baguettes en premier, ne pas garder les baguettes dans la bouche, ne pas taper les bols ou les assiettes avec les baguettes, ne pas pointer les baguettes vers les gens ni gesticuler avec elles pendant le repas, ne pas les planter dans le riz ou les nouilles du bol, etc.",
+          "pinyin": "Kuàizi yào zhí, qí, érqiě yīdìng yào chéng shuāng chéng duì shǐyòng, tǐxiàn le Zhōngguó rén de zhōngzhèng, hé wéi guì, tuánjié de wénhuà guānniàn. Shǐyòng kuàizi xūyào zhùyì lǐjié, bǐrú chīfàn shí, yīng qǐng zhǎngbèi huò kèren xiān xià kuàizi, bù néng bǎ kuàizi hán zài zuǐ lǐ, bù néng yòng kuàizi qiāodǎ wǎnpán, bù néng yòng kuàizi duìzhe rén huò yòngcān shí ná kuàizi zhǐshǒuhuàjiǎo, bù néng jiāng kuàizi chārù wǎn lǐ de mǐfàn huò miàntiáo zhōng děng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "筷子",
+          "traduction": "baguettes",
+          "pinyin": "kuàizi",
+          "nature": "n."
+        },
+        {
+          "mot": "古代",
+          "traduction": "temps anciens, antiquité",
+          "pinyin": "gǔdài",
+          "nature": "n."
+        },
+        {
+          "mot": "发明",
+          "traduction": "inventer, invention",
+          "pinyin": "fāmíng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "民族",
+          "traduction": "nation, ethnie",
+          "pinyin": "mínzú",
+          "nature": "n."
+        },
+        {
+          "mot": "特色",
+          "traduction": "particularité, caractéristique distinctive",
+          "pinyin": "tèsè",
+          "nature": "n."
+        },
+        {
+          "mot": "工具",
+          "traduction": "outil",
+          "pinyin": "gōngjù",
+          "nature": "n."
+        },
+        {
+          "mot": "功能",
+          "traduction": "fonction",
+          "pinyin": "gōngnéng",
+          "nature": "n."
+        },
+        {
+          "mot": "价廉物美",
+          "traduction": "bon marché et de bonne qualité",
+          "pinyin": "jiàliánwùměi",
+          "nature": "id."
+        },
+        {
+          "mot": "体现",
+          "traduction": "incarner, refléter",
+          "pinyin": "tǐxiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "观念",
+          "traduction": "concept, idée",
+          "pinyin": "guānniàn",
+          "nature": "n."
+        },
+        {
+          "mot": "礼节",
+          "traduction": "étiquette, courtoisie",
+          "pinyin": "lǐjié",
+          "nature": "n."
+        },
+        {
+          "mot": "长辈",
+          "traduction": "aîné(e)",
+          "pinyin": "zhǎngbèi",
+          "nature": "n."
+        },
+        {
+          "mot": "指手画脚",
+          "traduction": "gesticuler",
+          "pinyin": "zhǐshǒuhuàjiǎo",
+          "nature": "id."
+        },
+        {
+          "mot": "插入",
+          "traduction": "insérer, planter",
+          "pinyin": "chārù",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "13-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "最早的时候，茶只是被当作一种药，而不是饮料。后来，随着人们对茶的认识的加深，慢慢开始把它当作解渴的饮料，这才慢慢有了中国的茶文化。",
+          "traduction": "Au début, le thé était seulement considéré comme un médicament, et non comme une boisson. Plus tard, à mesure que la compréhension du thé par les gens s'est approfondie, ils ont commencé à le considérer comme une boisson pour étancher la soif, et c'est ainsi que la culture du thé chinoise est apparue.",
+          "pinyin": "Zuìzǎo de shíhou, chá zhǐ shì bèi dàngzuò yī zhǒng yào, ér bù shì yǐnliào. Hòulái, suízhe rénmen duì chá de rènshi de jiāshēn, mànman kāishǐ bǎ tā dàngzuò jiěkě de yǐnliào, zhè cái mànman yǒule Zhōngguó de chá wénhuà."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "药",
+          "traduction": "médicament",
+          "pinyin": "yào",
+          "nature": "n."
+        },
+        {
+          "mot": "饮料",
+          "traduction": "boisson",
+          "pinyin": "yǐnliào",
+          "nature": "n."
+        },
+        {
+          "mot": "随着",
+          "traduction": "à mesure que, suivant",
+          "pinyin": "suízhe",
+          "nature": "prep."
+        },
+        {
+          "mot": "认识",
+          "traduction": "connaissance, reconnaître, comprendre",
+          "pinyin": "rènshi",
+          "nature": "n./v."
+        },
+        {
+          "mot": "加深",
+          "traduction": "approfondir",
+          "pinyin": "jiāshēn",
+          "nature": "v."
+        },
+        {
+          "mot": "解渴",
+          "traduction": "étancher la soif",
+          "pinyin": "jiěkě",
+          "nature": "v.o."
+        },
+        {
+          "mot": "文化",
+          "traduction": "culture",
+          "pinyin": "wénhuà",
+          "nature": "n."
+        },
+        {
+          "mot": "普遍",
+          "traduction": "général, courant, répandu",
+          "pinyin": "pǔbiàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "苦",
+          "traduction": "amer",
+          "pinyin": "kǔ",
+          "nature": "adj."
+        },
+        {
+          "mot": "稍微",
+          "traduction": "un peu, légèrement",
+          "pinyin": "shāowēi",
+          "nature": "adv."
+        },
+        {
+          "mot": "商量",
+          "traduction": "discuter, consulter",
+          "pinyin": "shāngliang",
+          "nature": "v."
+        },
+        {
+          "mot": "数量",
+          "traduction": "quantité, nombre",
+          "pinyin": "shùliàng",
+          "nature": "n."
+        },
+        {
+          "mot": "质量",
+          "traduction": "qualité",
+          "pinyin": "zhìliàng",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“大概”, adverbe, est utilisé pour une estimation peu précise d'une quantité, d'une durée, ou pour une supposition de situation, indiquant une forte probabilité ; il peut aussi être un adjectif, signifiant \"pas très précis\" ou \"pas très détaillé\".",
+      "sous_points": [
+        {
+          "structure": "Usage de 大概 (Adverbe/Adjectif)",
+          "description": "Utilisé comme adverbe pour exprimer une estimation ou une forte probabilité. Utilisé comme adjectif pour indiquer l'imprécision ou le manque de détails.",
+          "exemples": [
+            {
+              "texte": "他8岁就开始上台演出，到现在大概唱了60多年了，他对这门艺术的喜爱从来没有改变过。",
+              "traduction": "Il a commencé à se produire sur scène à l'âge de 8 ans, et à ce jour, il a probablement chanté pendant plus de 60 ans. Son amour pour cet art n'a jamais changé.",
+              "pinyin": "Tā bā suì jiù kāishǐ shàng tái yǎnchū, dào xiànzài dàgài chàng le liùshí duō nián le, tā duì zhè mén yìshù de xǐ'ài cónglái méiyǒu gǎibiànguo."
+            },
+            {
+              "texte": "你的这个关于举办传统文化节活动的计划，我想校长大概会同意。",
+              "traduction": "Concernant ton plan d'organisation d'un festival de la culture traditionnelle, je pense que le directeur l'approuvera probablement.",
+              "pinyin": "Nǐ de zhège guānyú jǔbàn chuántǒng wénhuà jié huódòng de jìhuà, wǒ xiǎng xiàozhǎng dàgài huì tóngyì."
+            },
+            {
+              "texte": "经过这段时间的学习，他的汉语水平提高了不少，不但可以听懂一些较短的句子，还可以进行简单的交流，现在即使不用翻译也能理解大概的意思了。",
+              "traduction": "Après cette période d'études, son niveau de chinois s'est beaucoup amélioré. Non seulement il peut comprendre des phrases plus courtes, mais il peut aussi avoir des conversations simples. Maintenant, même sans traducteur, il peut comprendre le sens général.",
+              "pinyin": "Jīngguò zhè duàn shíjiān de xuéxí, tā de Hànyǔ shuǐpíng tígāo le bù shǎo, bùdàn kěyǐ tīngdǒng yīxiē jiào duǎn de jùzi, hái kěyǐ jìnxíng jiǎndān de jiāoliú, xiànzài jíshǐ bú yòng fānyì yě néng lǐjiě dàgài de yìsi le."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison : 大概 vs 也许",
+          "description": "Similarités: Les deux sont des adverbes, indiquant une supposition ou une estimation d'une situation donnée.\nDifférences: Dans le cas des suppositions, \"大概\" exprime un jugement plus fort et une signification plus affirmative ; tandis que \"也许\" indique une supposition avec une probabilité plus faible.",
+          "exemples": [
+            {
+              "texte": "他总说自己特别喜欢看书，可是这本书他看了一个月才看到第5页，大概/也许是因为工作太忙吧。但我觉得一个真正爱看书的人总能找出时间来阅读。",
+              "traduction": "Il dit toujours qu'il aime particulièrement lire, mais il a mis un mois pour arriver à la 5ème page de ce livre. C'est probablement/peut-être parce qu'il est trop occupé par le travail. Mais je pense qu'une personne qui aime vraiment lire trouve toujours le temps de lire.",
+              "pinyin": "Tā zǒng shuō zìjǐ tèbié xǐhuān kàn shū, kěshì zhè běn shū tā kàn le yī ge yuè cái kàn dào dì wǔ yè, dàgài/yěxǔ shì yīnwèi gōngzuò tài máng ba. Dàn wǒ juéde yī ge zhēnzhèng ài kàn shū de rén zǒng néng zhǎo chū shíjiān lái yuèdú."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "leçon": 6,
+  "titre": "我会说汉语",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你会说汉语吗?",
+          "traduction": "Sais-tu parler chinois ?",
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我会说汉语。",
+          "traduction": "Oui, je sais parler chinois.",
+          "pinyin": "Wǒ huì shuō Hànyǔ."
+        },
+        {
+          "personnage": "A",
+          "texte": "你妈妈会说汉语吗?",
+          "traduction": "Ta mère sait-elle parler chinois ?",
+          "pinyin": "Nǐ māma huì shuō Hànyǔ ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她不会说。",
+          "traduction": "Non, elle ne sait pas parler.",
+          "pinyin": "Tā bú huì shuō."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "会",
+          "traduction": "savoir (faire quelque chose), pouvoir",
+          "pinyin": "huì",
+          "nature": "mod."
+        },
+        {
+          "mot": "说",
+          "traduction": "parler, dire",
+          "pinyin": "shuō",
+          "nature": "v."
+        },
+        {
+          "mot": "妈妈",
+          "traduction": "mère",
+          "pinyin": "māma",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "中国菜好吃吗?",
+          "traduction": "La cuisine chinoise est-elle délicieuse ?",
+          "pinyin": "Zhōngguó cài hǎochī ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "中国菜很好吃。",
+          "traduction": "La cuisine chinoise est très délicieuse.",
+          "pinyin": "Zhōngguó cài hěn hǎochī."
+        },
+        {
+          "personnage": "A",
+          "texte": "你会做中国菜吗?",
+          "traduction": "Sais-tu cuisiner la cuisine chinoise ?",
+          "pinyin": "Nǐ huì zuò Zhōngguó cài ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不会做。",
+          "traduction": "Non, je ne sais pas cuisiner.",
+          "pinyin": "Wǒ bú huì zuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "菜",
+          "traduction": "plat, cuisine",
+          "pinyin": "cài",
+          "nature": "n."
+        },
+        {
+          "mot": "很",
+          "traduction": "très, assez",
+          "pinyin": "hěn",
+          "nature": "adv."
+        },
+        {
+          "mot": "好吃",
+          "traduction": "délicieux, savoureux",
+          "pinyin": "hǎochī",
+          "nature": "adj."
+        },
+        {
+          "mot": "做",
+          "traduction": "faire, produire",
+          "pinyin": "zuò",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你会写汉字吗?",
+          "traduction": "Sais-tu écrire des caractères chinois ?",
+          "pinyin": "Nǐ huì xiě Hànzì ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我会写。",
+          "traduction": "Oui, je sais écrire.",
+          "pinyin": "Wǒ huì xiě."
+        },
+        {
+          "personnage": "A",
+          "texte": "这个字怎么写？",
+          "traduction": "Comment écrit-on ce caractère ?",
+          "pinyin": "Zhège zì zěnme xiě?"
+        },
+        {
+          "personnage": "B",
+          "texte": "对不起，这个字我会读，不会写。",
+          "traduction": "Désolé, je sais lire ce caractère, mais je ne sais pas l'écrire.",
+          "pinyin": "Duìbuqī, zhège zì wǒ huì dú, bú huì xiě."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "写",
+          "traduction": "écrire",
+          "pinyin": "xiě",
+          "nature": "v."
+        },
+        {
+          "mot": "汉字",
+          "traduction": "caractère chinois",
+          "pinyin": "Hànzì",
+          "nature": "n."
+        },
+        {
+          "mot": "字",
+          "traduction": "caractère, mot",
+          "pinyin": "zì",
+          "nature": "n."
+        },
+        {
+          "mot": "怎么",
+          "traduction": "comment (indique la manière)",
+          "pinyin": "zěnme",
+          "nature": "pron."
+        },
+        {
+          "mot": "读",
+          "traduction": "lire",
+          "pinyin": "dú",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le verbe modal “会” (1)",
+      "sous_points": [
+        {
+          "structure": "会 / 不会",
+          "description": "Le verbe modal “会” est utilisé avant un verbe pour indiquer l'acquisition d'une capacité par l'apprentissage. Sa forme négative est “不会”.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Phrases avec un prédicat adjectival",
+      "sous_points": [
+        {
+          "structure": "Sujet + Adverbe de degré + Adjectif / Sujet + 不 + Adjectif",
+          "description": "Utilisé dans la structure \"sujet + adverbe de degré + adjectif\", l'adjectif décrit la nature ou l'état de quelqu'un ou de quelque chose, suivant généralement l'adverbe de degré \"很\". La forme négative est \"sujet + 不 + adjectif\".",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le pronom interrogatif “怎么” (1)",
+      "sous_points": [
+        {
+          "structure": "怎么 + Verbe",
+          "description": "Le pronom interrogatif \"怎么\" est utilisé avant un verbe pour interroger sur la manière d'une action.",
+          "exemples": [
+            {
+              "texte": "这个汉字怎么读?",
+              "traduction": "Comment lit-on ce caractère chinois ?",
+              "pinyin": "Zhège Hànzì zěnme dú?"
+            },
+            {
+              "texte": "你的汉语名字怎么写?",
+              "traduction": "Comment écrit-on ton nom chinois ?",
+              "pinyin": "Nǐ de Hànyǔ míngzi zěnme xiě?"
+            },
+            {
+              "texte": "这个字怎么写?",
+              "traduction": "Comment écrit-on ce caractère ?",
+              "pinyin": "Zhège zì zěnme xiě?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

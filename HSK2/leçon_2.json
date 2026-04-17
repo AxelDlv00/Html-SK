@@ -1,0 +1,403 @@
+{
+  "leçon": 2,
+  "titre": "我每天六点起床",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你很少生病，是不是喜欢运动？",
+          "traduction": "Tu tombes rarement malade, c'est parce que tu aimes faire du sport, n'est-ce pas ?",
+          "pinyin": "Nǐ hěn shǎo shēng bìng, shì bu shì xǐhuān yùndòng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，我每天早上都要出去跑步。",
+          "traduction": "Oui, je sors courir tous les matins.",
+          "pinyin": "Shì a, wǒ měi tiān zǎoshang dōu yào chūqu pǎo bù."
+        },
+        {
+          "personnage": "A",
+          "texte": "你每天几点起床？",
+          "traduction": "À quelle heure te lèves-tu tous les jours ?",
+          "pinyin": "Nǐ měi tiān jǐ diǎn qǐ chuáng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我每天六点起床。",
+          "traduction": "Je me lève à six heures tous les jours.",
+          "pinyin": "Wǒ měi tiān liù diǎn qǐ chuáng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "生病",
+          "traduction": "tomber malade, être malade",
+          "pinyin": "shēng bìng",
+          "nature": "v."
+        },
+        {
+          "mot": "每",
+          "traduction": "chaque, tout",
+          "pinyin": "měi",
+          "nature": "pron."
+        },
+        {
+          "mot": "早上",
+          "traduction": "matin",
+          "pinyin": "zǎoshang",
+          "nature": "n."
+        },
+        {
+          "mot": "跑步",
+          "traduction": "courir, faire du jogging",
+          "pinyin": "pǎo bù",
+          "nature": "v."
+        },
+        {
+          "mot": "起床",
+          "traduction": "se lever, sortir du lit",
+          "pinyin": "qǐ chuáng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "吃药了吗？现在身体怎么样？",
+          "traduction": "As-tu pris tes médicaments ? Comment va ton corps maintenant ?",
+          "pinyin": "Chī yào le ma? Xiànzài shēntǐ zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "吃了。现在好多了。",
+          "traduction": "Oui. Je me sens beaucoup mieux maintenant.",
+          "pinyin": "Chī le. Xiànzài hǎo duō le."
+        },
+        {
+          "personnage": "A",
+          "texte": "什么时候能出院？",
+          "traduction": "Quand pourras-tu sortir de l'hôpital ?",
+          "pinyin": "Shénme shíhou néng chū yuàn?"
+        },
+        {
+          "personnage": "B",
+          "texte": "医生说下个星期。",
+          "traduction": "Le médecin a dit la semaine prochaine.",
+          "pinyin": "Yīshēng shuō xià ge xīngqī."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "药",
+          "traduction": "médicament",
+          "pinyin": "yào",
+          "nature": "n."
+        },
+        {
+          "mot": "身体",
+          "traduction": "corps, santé",
+          "pinyin": "shēntǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "出院",
+          "traduction": "sortir de l'hôpital",
+          "pinyin": "chū yuàn",
+          "nature": "v."
+        },
+        {
+          "mot": "出",
+          "traduction": "sortir, aller dehors",
+          "pinyin": "chū",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "大卫 今年 多大?",
+          "traduction": "Quel âge a David cette année ?",
+          "pinyin": "Dàwèi jīnnián duō dà?"
+        },
+        {
+          "personnage": "B",
+          "texte": "二十多岁。",
+          "traduction": "Plus de vingt ans.",
+          "pinyin": "Èrshí duō suì."
+        },
+        {
+          "personnage": "A",
+          "texte": "他多 高?",
+          "traduction": "Quelle est sa taille ?",
+          "pinyin": "Tā duō gāo?"
+        },
+        {
+          "personnage": "B",
+          "texte": "一米八几。",
+          "traduction": "Il mesure plus d'un mètre quatre-vingt.",
+          "pinyin": "Yì mǐ bā jǐ."
+        },
+        {
+          "personnage": "A",
+          "texte": "你怎么知道这么多啊?",
+          "traduction": "Comment se fait-il que tu en saches autant sur lui ?",
+          "pinyin": "Nǐ zěnme zhīdào zhème duō a?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他是我 同学。",
+          "traduction": "C'est mon camarade de classe.",
+          "pinyin": "Tā shì wǒ tóngxué."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "高",
+          "traduction": "grand, haut",
+          "pinyin": "gāo",
+          "nature": "adj."
+        },
+        {
+          "mot": "米",
+          "traduction": "mètre",
+          "pinyin": "mǐ",
+          "nature": "m."
+        },
+        {
+          "mot": "知道",
+          "traduction": "savoir, connaître",
+          "pinyin": "zhīdào",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "张 老师星期六也不休息啊?",
+          "traduction": "Le professeur Zhang ne se repose pas non plus le samedi ?",
+          "pinyin": "Zhāng lǎoshī xīngqī liù yě bù xiūxi a?"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，他这几天很忙，没有时间休息。",
+          "traduction": "Oui, il a été très occupé ces derniers jours, il n'a pas le temps de se reposer.",
+          "pinyin": "Shì a, tā zhè jǐ tiān hěn máng, méiyǒu shíjiān xiūxi."
+        },
+        {
+          "personnage": "A",
+          "texte": "那会很累吧?",
+          "traduction": "Alors ça doit être très fatiguant, n'est-ce pas ?",
+          "pinyin": "Nà huì hěn lèi ba?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他每天回来都很累。",
+          "traduction": "Il est très fatigué chaque jour quand il rentre.",
+          "pinyin": "Tā měi tiān huílái dōu hěn lèi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "休息",
+          "traduction": "se reposer",
+          "pinyin": "xiūxi",
+          "nature": "v."
+        },
+        {
+          "mot": "忙",
+          "traduction": "occupé",
+          "pinyin": "máng",
+          "nature": "adj."
+        },
+        {
+          "mot": "时间",
+          "traduction": "temps",
+          "pinyin": "shíjiān",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les questions utilisant “是不是”",
+      "sous_points": [
+        {
+          "structure": "是不是",
+          "description": "Si la personne qui pose la question a une estimation assez certaine d'un fait ou d'une situation, elle peut utiliser ce type de phrase interrogative pour obtenir une confirmation. “是不是” (littéralement « oui ou non ») est généralement utilisé avant le prédicat ou au début ou à la fin d'une phrase.",
+          "exemples": [
+            {
+              "texte": "你很少生病，是不是喜欢运动？",
+              "traduction": "Tu tombes rarement malade, c'est parce que tu aimes faire du sport, n'est-ce pas ?",
+              "pinyin": "Nǐ hěn shǎo shēng bìng, shì bu shì xǐhuān yùndòng?"
+            },
+            {
+              "texte": "是不是明天爸爸休息？",
+              "traduction": "Est-ce que papa se repose demain ?",
+              "pinyin": "Shì bu shì míngtiān bàba xiūxi?"
+            },
+            {
+              "texte": "我们星期一去北京，是不是？",
+              "traduction": "Nous allons à Pékin lundi, n'est-ce pas ?",
+              "pinyin": "Wǒmen xīngqī yī qù Běijīng, shì bu shì?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le pronom “每”",
+      "sous_points": [
+        {
+          "structure": "每 + classificateur",
+          "description": "“每” est utilisé avant un classificateur, indiquant chaque ou tout individu ou groupe dans l'ensemble. Par exemple : “每天” (chaque jour), “每年” (chaque année), “每个月” (chaque mois) et “每个星期” (chaque semaine).",
+          "exemples": [
+            {
+              "texte": "山姆每年都去中国旅游。",
+              "traduction": "Sam va en Chine voyager chaque année.",
+              "pinyin": "Shānmǔ měi nián dōu qù Zhōngguó lǚyóu."
+            },
+            {
+              "texte": "你每个星期六都工作吗？",
+              "traduction": "Est-ce que tu travailles tous les samedis ?",
+              "pinyin": "Nǐ měi ge xīngqī liù dōu gōngzuò ma?"
+            },
+            {
+              "texte": "我每天六点起床。",
+              "traduction": "Je me lève à six heures tous les jours.",
+              "pinyin": "Wǒ měi tiān liù diǎn qǐ chuáng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le pronom interrogatif “多”",
+      "sous_points": [
+        {
+          "structure": "多 + adjectif",
+          "description": "Le pronom interrogatif “多” est utilisé avant un adjectif pour interroger sur le degré de quelque chose. Une quantité spécifique doit être donnée pour répondre à la question.",
+          "exemples": [
+            {
+              "texte": "A: 你多大？\nB: 我16岁。",
+              "traduction": "A: Quel âge as-tu ?\nB: J'ai 16 ans.",
+              "pinyin": "A: Nǐ duō dà?\nB: Wǒ shíliù suì."
+            },
+            {
+              "texte": "A: 王医生的儿子多高？\nB: 他儿子一米七。",
+              "traduction": "A: Quelle est la taille du fils du docteur Wang ?\nB: Son fils mesure 1m70.",
+              "pinyin": "A: Wáng yīshēng de érzi duō gāo?\nB: Tā érzi yì mǐ qī."
+            },
+            {
+              "texte": "A: 他多高？\nB: 一米八几。",
+              "traduction": "A: Quelle est sa taille ?\nB: Il mesure plus d'un mètre quatre-vingt.",
+              "pinyin": "A: Tā duō gāo?\nB: Yì mǐ bā jǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'accent dans les mots de trois syllabes",
+      "sous_points": [
+        {
+          "structure": "Format “Moyennement accentué + Léger + Accentué” (中轻重格式)",
+          "description": "La plupart des mots de trois syllabes entrent dans ce type de structure, où la première syllabe est moyennement accentuée et de longueur moyenne, la deuxième syllabe est légère et courte, et la troisième syllabe est accentuée et longue.",
+          "exemples": [
+            {
+              "texte": "收音机",
+              "traduction": "radio",
+              "pinyin": "shōuyīnjī"
+            },
+            {
+              "texte": "新加坡",
+              "traduction": "Singapour",
+              "pinyin": "Xīnjiāpō"
+            },
+            {
+              "texte": "好莱坞",
+              "traduction": "Hollywood",
+              "pinyin": "Hǎoláiwù"
+            },
+            {
+              "texte": "电视剧",
+              "traduction": "série télévisée",
+              "pinyin": "diànshìjù"
+            }
+          ]
+        },
+        {
+          "structure": "Format “Moyennement accentué + Accentué + Léger” (中重轻格式)",
+          "description": "Il n'y a pas beaucoup de mots de trois syllabes de ce type, où la deuxième syllabe est accentuée et longue, la première syllabe moyennement accentuée et de longueur moyenne, et la troisième syllabe légère et courte.",
+          "exemples": [
+            {
+              "texte": "胡萝卜",
+              "traduction": "carotte",
+              "pinyin": "húluóbo"
+            },
+            {
+              "texte": "没关系",
+              "traduction": "ce n'est pas grave, pas de problème",
+              "pinyin": "méiguānxi"
+            },
+            {
+              "texte": "老狐狸",
+              "traduction": "vieux renard",
+              "pinyin": "lǎo húli"
+            },
+            {
+              "texte": "毛孩子",
+              "traduction": "jeune enfant, enfant inexpérimenté",
+              "pinyin": "máoháizi"
+            }
+          ]
+        },
+        {
+          "structure": "Format “Accentué + Léger + Léger” (重轻轻格式)",
+          "description": "Il y a encore moins de mots de trois syllabes de cette structure, où la première syllabe est accentuée et les deux autres sont légères. La plupart de ces mots sont du langage courant.",
+          "exemples": [
+            {
+              "texte": "什么的",
+              "traduction": "etc., et ainsi de suite",
+              "pinyin": "shénmede"
+            },
+            {
+              "texte": "怪不得",
+              "traduction": "pas étonnant que",
+              "pinyin": "guàibude"
+            },
+            {
+              "texte": "姑娘家",
+              "traduction": "jeune femme, jeune fille",
+              "pinyin": "gūniangjia"
+            },
+            {
+              "texte": "好着呢",
+              "traduction": "très bien (familier)",
+              "pinyin": "hǎo zhe ne"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

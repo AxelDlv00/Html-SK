@@ -1,0 +1,247 @@
+{
+  "leçon": 15,
+  "titre": "我是坐飞机来的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你和李小姐是什么时候认识的？",
+          "traduction": "Quand vous et Mlle Li vous êtes-vous rencontrés pour la première fois ?",
+          "pinyin": "Nǐ hé Lǐ xiǎojiě shì shénme shíhou rènshì de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我们是2011年9月认识的。",
+          "traduction": "Nous nous sommes rencontrés en septembre 2011.",
+          "pinyin": "Wǒmen shì èr líng yī yī nián jiǔ yuè rènshì de."
+        },
+        {
+          "personnage": "A",
+          "texte": "你们在哪儿认识的？",
+          "traduction": "Où vous êtes-vous rencontrés ?",
+          "pinyin": "Nǐmen zài nǎr rènshì de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我们是在学校认识的，她是我大学同学。",
+          "traduction": "Nous nous sommes rencontrés à l'université. Elle était ma camarade de classe universitaire.",
+          "pinyin": "Wǒmen shì zài xuéxiào rènshì de, tā shì wǒ dàxué tóngxué."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "认识",
+          "traduction": "rencontrer, connaître",
+          "pinyin": "rènshì",
+          "nature": "v."
+        },
+        {
+          "mot": "年",
+          "traduction": "année",
+          "pinyin": "nián",
+          "nature": "n."
+        },
+        {
+          "mot": "大学",
+          "traduction": "université",
+          "pinyin": "dàxué",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你们是怎么来饭店的？",
+          "traduction": "Comment êtes-vous venus à l'hôtel ?",
+          "pinyin": "Nǐmen shì zěnme lái fàndiàn de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我们是坐出租车来的。",
+          "traduction": "Nous sommes venus en taxi.",
+          "pinyin": "Wǒmen shì zuò chūzǔchē lái de."
+        },
+        {
+          "personnage": "A",
+          "texte": "李先生呢？",
+          "traduction": "Et M. Li ?",
+          "pinyin": "Lǐ xiānshēng ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他是和朋友一起开车来的。",
+          "traduction": "Il est venu en voiture avec son ami.",
+          "pinyin": "Tā shì hé péngyou yìqǐ kāi chē lái de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "饭店",
+          "traduction": "hôtel, restaurant",
+          "pinyin": "fàndiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "出租车",
+          "traduction": "taxi",
+          "pinyin": "chūzǔchē",
+          "nature": "n."
+        },
+        {
+          "mot": "一起",
+          "traduction": "ensemble",
+          "pinyin": "yìqǐ",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "很高兴认识您！李小姐。",
+          "traduction": "Enchanté de vous rencontrer, Mlle Li !",
+          "pinyin": "Hěn gāoxìng rènshì nín! Lǐ xiǎojiě."
+        },
+        {
+          "personnage": "B",
+          "texte": "认识你我也很高兴！",
+          "traduction": "Enchanté de vous rencontrer aussi !",
+          "pinyin": "Rènshì nǐ wǒ yě hěn gāoxìng!"
+        },
+        {
+          "personnage": "A",
+          "texte": "听张先生说，您是坐飞机来北京的？",
+          "traduction": "J'ai entendu M. Zhang dire que vous êtes venue à Pékin en avion ?",
+          "pinyin": "Tīng Zhāng xiānshēng shuō, nín shì zuò fēijī lái Běijīng de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "是的。",
+          "traduction": "Oui.",
+          "pinyin": "Shì de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "高兴",
+          "traduction": "content, heureux",
+          "pinyin": "gāoxìng",
+          "nature": "adj."
+        },
+        {
+          "mot": "听",
+          "traduction": "écouter",
+          "pinyin": "tīng",
+          "nature": "v."
+        },
+        {
+          "mot": "飞机",
+          "traduction": "avion",
+          "pinyin": "fēijī",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure « 是…的 » est utilisée pour mettre l'accent sur le temps, le lieu ou la manière d'une action déjà connue. Le caractère « 是 » peut être omis dans les phrases affirmatives et interrogatives, mais ne peut pas être omis dans les phrases négatives.",
+      "sous_points": [
+        {
+          "structure": "Emphase sur le temps, le lieu ou la manière",
+          "description": "Utilisation de « 是…的 » pour souligner quand, où ou comment une action s'est produite. « 是 » peut être omis dans les phrases affirmatives et interrogatives.",
+          "exemples": [
+            {
+              "texte": "你和李小姐是什么时候认识的？",
+              "traduction": "Quand vous et Mlle Li vous êtes-vous rencontrés pour la première fois ?",
+              "pinyin": "Nǐ hé Lǐ xiǎojiě shì shénme shíhou rènshì de?"
+            },
+            {
+              "texte": "我们是2011年9月认识的。",
+              "traduction": "Nous nous sommes rencontrés en septembre 2011.",
+              "pinyin": "Wǒmen shì èr líng yī yī nián jiǔ yuè rènshì de."
+            },
+            {
+              "texte": "你们在哪儿认识的？",
+              "traduction": "Où vous êtes-vous rencontrés ?",
+              "pinyin": "Nǐmen zài nǎr rènshì de?"
+            },
+            {
+              "texte": "我们是在学校认识的，她是我大学同学。",
+              "traduction": "Nous nous sommes rencontrés à l'université. Elle était ma camarade de classe universitaire.",
+              "pinyin": "Wǒmen shì zài xuéxiào rènshì de, tā shì wǒ dàxué tóngxué."
+            },
+            {
+              "texte": "你们是怎么来饭店的？",
+              "traduction": "Comment êtes-vous venus à l'hôtel ?",
+              "pinyin": "Nǐmen shì zěnme lái fàndiàn de?"
+            },
+            {
+              "texte": "我们是坐出租车来的。",
+              "traduction": "Nous sommes venus en taxi.",
+              "pinyin": "Wǒmen shì zuò chūzǔchē lái de."
+            },
+            {
+              "texte": "他是和朋友一起开车来的。",
+              "traduction": "Il est venu en voiture avec son ami.",
+              "pinyin": "Tā shì hé péngyou yìqǐ kāi chē lái de."
+            },
+            {
+              "texte": "您是坐飞机来北京的？",
+              "traduction": "Vous êtes venue à Pékin en avion ?",
+              "pinyin": "Nín shì zuò fēijī lái Běijīng de?"
+            },
+            {
+              "texte": "是的。",
+              "traduction": "Oui.",
+              "pinyin": "Shì de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Expression d'une date (2) : année, mois, jour/numéro, jour de la semaine. Les dates chinoises sont écrites et lues de la plus grande unité à la plus petite. L'année est lue chiffre par chiffre, suivie de « 年 ». Le mois ou le jour est lu en entier suivi de « 月 » et « 日/号 » respectivement. Le jour de la semaine est exprimé par le mot « 星期 » plus un numéro spécifique.",
+      "sous_points": [
+        {
+          "structure": "Exemples de dates complètes",
+          "description": "Démonstration de la lecture des années, mois, jours et jours de la semaine.",
+          "exemples": [
+            {
+              "texte": "2008年8月8号，星期五",
+              "traduction": "Le 8 août 2008, vendredi.",
+              "pinyin": "èr líng líng bā nián bā yuè bā hào, xīngqī wǔ"
+            },
+            {
+              "texte": "明天是2014年5月11号。",
+              "traduction": "Demain, c'est le 11 mai 2014.",
+              "pinyin": "Míngtiān shì èr líng yī sì nián wǔ yuè shí yī hào."
+            },
+            {
+              "texte": "今天9月10号，星期三。",
+              "traduction": "Aujourd'hui, c'est le 10 septembre, mercredi.",
+              "pinyin": "Jīntiān jiǔ yuè shí hào, xīngqī sān."
+            },
+            {
+              "texte": "我们是2011年9月认识的。",
+              "traduction": "Nous nous sommes rencontrés en septembre 2011.",
+              "pinyin": "Wǒmen shì èr líng yī yī nián jiǔ yuè rènshì de."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

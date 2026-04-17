@@ -1,0 +1,296 @@
+{
+  "leçon": 7,
+  "titre": "你家离公司远吗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "大卫回来了吗？",
+          "traduction": "Est-ce que David est rentré ?",
+          "pinyin": "Dàwèi huílái le ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "没有，他还在教室学习呢。",
+          "traduction": "Non, il étudie toujours dans la salle de classe.",
+          "pinyin": "Méiyǒu, tā hái zài jiàoshì xuéxí ne."
+        },
+        {
+          "personnage": "A",
+          "texte": "已经9点多了，他怎么还在学习？",
+          "traduction": "Il est déjà plus de 9 heures, pourquoi étudie-t-il encore ?",
+          "pinyin": "Yǐjīng jiǔ diǎn duō le, tā zěnme hái zài xuéxí?"
+        },
+        {
+          "personnage": "B",
+          "texte": "明天有考试，他说今天要好好准备。",
+          "traduction": "Il y a un examen demain, il a dit qu'il devait bien se préparer aujourd'hui.",
+          "pinyin": "Míngtiān yǒu kǎoshì, tā shuō jīntiān yào hǎohǎo zhǔnbèi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "教室",
+          "traduction": "salle de classe",
+          "pinyin": "jiàoshì",
+          "nature": "n."
+        },
+        {
+          "mot": "考试",
+          "traduction": "examen, test",
+          "pinyin": "kǎo shì",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你现在在哪儿呢？",
+          "traduction": "Où es-tu maintenant ?",
+          "pinyin": "Nǐ xiànzài zài nǎr ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "在去机场的路上。你已经到了吗？",
+          "traduction": "Sur le chemin de l'aéroport. Es-tu déjà arrivé ?",
+          "pinyin": "Zài qù jīchǎng de lùshàng. Nǐ yìjīng dàole ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "我下飞机了。你还有多长时间能到这儿？",
+          "traduction": "Je suis descendu de l'avion. Combien de temps te faut-il encore pour arriver ici ?",
+          "pinyin": "Wǒ xià fēijī le. Nǐ hái yǒu duō cháng shíjiān néng dào zhèr?"
+        },
+        {
+          "personnage": "B",
+          "texte": "二十分钟就到。",
+          "traduction": "J'arrive dans 20 minutes.",
+          "pinyin": "Èrshí fēnzhōng jiù dào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "机场",
+          "traduction": "aéroport",
+          "pinyin": "jīchǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "路",
+          "traduction": "route, chemin, voie",
+          "pinyin": "lù",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你家离公司远吗?",
+          "traduction": "Est-ce que ta maison est loin de l'entreprise ?",
+          "pinyin": "Nǐ jiā lí gōngsī yuǎn ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "很远, 坐公共汽车要一个多小时呢!",
+          "traduction": "Très loin, il faut plus d'une heure en bus !",
+          "pinyin": "Hěn yuǎn, zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne!"
+        },
+        {
+          "personnage": "A",
+          "texte": "坐公共汽车太慢了, 你怎么不开车?",
+          "traduction": "Prendre le bus est trop lent, pourquoi ne conduis-tu pas ?",
+          "pinyin": "Zuò gōnggòng qìchē tài màn le, nǐ zěnme bù kāi chē?"
+        },
+        {
+          "personnage": "B",
+          "texte": "开车也不快, 路上车太多了!",
+          "traduction": "Conduire n'est pas rapide non plus, il y a trop de voitures sur la route !",
+          "pinyin": "Kāi chē yě bú kuài, lùshang chē tài duō le!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "离",
+          "traduction": "être éloigné de",
+          "pinyin": "lí",
+          "nature": "v."
+        },
+        {
+          "mot": "公司",
+          "traduction": "entreprise, société",
+          "pinyin": "gōngsī",
+          "nature": "n."
+        },
+        {
+          "mot": "远",
+          "traduction": "loin, distant",
+          "pinyin": "yuǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "公共汽车",
+          "traduction": "bus",
+          "pinyin": "gōnggòng qìchē",
+          "nature": "n."
+        },
+        {
+          "mot": "小时",
+          "traduction": "heure",
+          "pinyin": "xiǎoshí",
+          "nature": "n."
+        },
+        {
+          "mot": "慢",
+          "traduction": "lent",
+          "pinyin": "màn",
+          "nature": "adj."
+        },
+        {
+          "mot": "快",
+          "traduction": "rapide",
+          "pinyin": "kuài",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天晚上我们一起吃饭吧, 给你过生日。",
+          "traduction": "Mangeons ensemble ce soir pour fêter ton anniversaire.",
+          "pinyin": "Jīntiān wǎnshang wǒmen yìqǐ chī fàn ba, gěi nǐ guò shēngrì."
+        },
+        {
+          "personnage": "B",
+          "texte": "今天? 离我的生日还有一个多星期呢!",
+          "traduction": "Aujourd'hui ? Mon anniversaire est encore dans plus d'une semaine !",
+          "pinyin": "Jīntiān? Lí wǒ de shēngrì hái yǒu yí ge duō xīngqī ne!"
+        },
+        {
+          "personnage": "A",
+          "texte": "下个星期我要去北京, 今天过吧。",
+          "traduction": "La semaine prochaine, je vais à Pékin, fêtons-le aujourd'hui.",
+          "pinyin": "Xià ge xīngqī wǒ yào qù Běijīng, jīntiān guò ba."
+        },
+        {
+          "personnage": "B",
+          "texte": "好吧, 离这儿不远有一个中国饭馆, 走几分钟就到了。",
+          "traduction": "D'accord, il y a un restaurant chinois non loin d'ici, on y sera en quelques minutes à pied.",
+          "pinyin": "Hǎo ba, lí zhèr bù yuǎn yǒu yí ge Zhōngguó fànguǎn, zǒu jī fēnzhōng jiù dào le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "过",
+          "traduction": "passer (du temps), fêter (un anniversaire)",
+          "pinyin": "guò",
+          "nature": "v."
+        },
+        {
+          "mot": "走",
+          "traduction": "marcher, aller à pied",
+          "pinyin": "zǒu",
+          "nature": "v."
+        },
+        {
+          "mot": "到",
+          "traduction": "arriver, atteindre",
+          "pinyin": "dào",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe modal “还” (2)",
+      "sous_points": [
+        {
+          "structure": "还 (hái)",
+          "description": "Indique la continuation d'une action ou d'un état. La forme négative est “还没” (hái méi).",
+          "exemples": [
+            {
+              "texte": "八点了，他还在睡觉。",
+              "traduction": "Il est huit heures, il dort encore.",
+              "pinyin": "Bā diǎn le, tā hái zài shuìjiào."
+            },
+            {
+              "texte": "你怎么还没吃饭？",
+              "traduction": "Pourquoi n'as-tu pas encore mangé ?",
+              "pinyin": "Nǐ zěnme hái méi chīfàn?"
+            },
+            {
+              "texte": "他还在教室学习呢。",
+              "traduction": "Il est encore en train d'étudier dans la salle de classe.",
+              "pinyin": "Tā hái zài jiàoshì xuéxí ne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe de temps “就”",
+      "sous_points": [
+        {
+          "structure": "就 (jiù)",
+          "description": "Utilisé pour insister sur le fait que l'orateur pense que quelque chose s'est produit tôt ou s'est déroulé rapidement et bien. (Les exemples se trouvent dans un tableau non fourni dans les pages Markdown.)",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe “离”",
+      "sous_points": [
+        {
+          "structure": "离 (lí)",
+          "description": "Indique la distance par rapport à un lieu, un moment ou un but. (Les exemples se trouvent dans un tableau non fourni dans les pages Markdown.)",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La particule modale “呢”",
+      "sous_points": [
+        {
+          "structure": "呢 (ne)",
+          "description": "Utilisée à la fin d'une phrase déclarative ou après une phrase avec un prédicat adjectival ou verbal pour confirmer un fait et convaincre quelqu'un avec un ton exagéré.",
+          "exemples": [
+            {
+              "texte": "八点上课，时间还早呢。",
+              "traduction": "Le cours commence à huit heures, il est encore tôt !",
+              "pinyin": "Bā diǎn shàngkè, shíjiān hái zǎo ne."
+            },
+            {
+              "texte": "医院离我们这儿还远呢。",
+              "traduction": "L'hôpital est encore loin d'ici !",
+              "pinyin": "Yīyuàn lí wǒmen zhèr hái yuǎn ne."
+            },
+            {
+              "texte": "坐公共汽车要一个多小时呢！",
+              "traduction": "Il faut plus d'une heure en bus !",
+              "pinyin": "Zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

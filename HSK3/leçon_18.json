@@ -1,0 +1,326 @@
+{
+  "leçon": 18,
+  "titre": "我相信他们会同意的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "老周，我打算买房子了，想向你借点儿钱。",
+          "traduction": "Vieux Zhou, j'ai l'intention d'acheter une maison, je veux t'emprunter de l'argent.",
+          "pinyin": "Lǎo Zhōu, wǒ dǎsuàn mǎi fángzi le, xiǎng xiàng nǐ jiè diǎnr qián."
+        },
+        {
+          "personnage": "周明",
+          "texte": "没问题，只要我有，就一定会借给你的。还差多少？",
+          "traduction": "Pas de problème, tant que j'en ai, je te le prêterai certainement. Il manque encore combien ?",
+          "pinyin": "Méi wèntí, zhǐyào wǒ yǒu, jiù yídìng huì jiè gěi nǐ de. Hái chà duōshǎo?"
+        },
+        {
+          "personnage": "朋友",
+          "texte": "还差5万块钱。",
+          "traduction": "Il manque encore 50 000 yuans.",
+          "pinyin": "Hái chà wǔ wàn kuài qián."
+        },
+        {
+          "personnage": "周明",
+          "texte": "好，钱下午打给你。你打算在哪儿买房？",
+          "traduction": "D'accord, je te virerai l'argent cet après-midi. Où comptes-tu acheter une maison ?",
+          "pinyin": "Hǎo, qián xiàwǔ dǎ gěi nǐ. Nǐ dǎsuàn zài nǎr mǎi fáng?"
+        },
+        {
+          "personnage": "朋友",
+          "texte": "就在我们医院前面。",
+          "traduction": "Juste devant notre hôpital.",
+          "pinyin": "Jiù zài wǒmen yīyuàn qiánmiàn."
+        },
+        {
+          "personnage": "周明",
+          "texte": "那你以后去医院就方便了。",
+          "traduction": "Alors tu iras plus facilement à l'hôpital par la suite.",
+          "pinyin": "Nà nǐ yǐhòu qù yīyuàn jiù fāngbiàn le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "向",
+          "traduction": "Vers, à",
+          "pinyin": "xiàng",
+          "nature": "prep."
+        },
+        {
+          "mot": "万",
+          "traduction": "Dix mille",
+          "pinyin": "wàn",
+          "nature": "num."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "妈妈，你看那只狗多可爱，眼睛大大的，嘴小小的，我们买回去吧。",
+          "traduction": "Maman, regarde ce chien, comme il est mignon, ses grands yeux, sa petite bouche, achetons-le et ramenons-le à la maison.",
+          "pinyin": "Māmā, nǐ kàn nà zhī gǒu duō kě'ài, yǎnjīng dàdà de, zuǐ xiǎoxiǎo de, wǒmen mǎi huíqu ba."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "动物和小孩儿一样，都需要人照顾。买回家去，谁照顾它啊？",
+          "traduction": "Les animaux, comme les enfants, ont besoin de quelqu'un pour s'en occuper. Si on l'achète et le ramène à la maison, qui va s'en occuper ?",
+          "pinyin": "Dòngwù hé xiǎoháir yíyàng, dōu xūyào rén zhàogù. Mǎi huí jiā qù, shéi zhàogù tā a?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "我照顾啊。",
+          "traduction": "Je m'en occuperai.",
+          "pinyin": "Wǒ zhàogù a."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "这段时间你自己的衣服都没洗，你能照顾好它吗？",
+          "traduction": "Pendant cette période, tu n'as même pas lavé tes propres vêtements, peux-tu bien t'en occuper ?",
+          "pinyin": "Zhè duàn shíjiān nǐ zìjǐ de yīfu dōu méi xǐ, nǐ néng zhàogù hǎo tā ma?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "只要你给我买，我就能照顾好它。",
+          "traduction": "Tant que tu me l'achètes, je pourrai bien m'en occuper.",
+          "pinyin": "Zhǐyào nǐ gěi wǒ mǎi, wǒ jiù néng zhàogù hǎo tā."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "只",
+          "traduction": "Classificateur pour certains animaux",
+          "pinyin": "zhī",
+          "nature": "m."
+        },
+        {
+          "mot": "嘴",
+          "traduction": "Bouche",
+          "pinyin": "zuǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "动物",
+          "traduction": "Animal",
+          "pinyin": "dòngwù",
+          "nature": "n."
+        },
+        {
+          "mot": "段",
+          "traduction": "Section, période",
+          "pinyin": "duàn",
+          "nature": "m."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "经理",
+          "texte": "说说你为什么选择来我们公司工作。",
+          "traduction": "Dis-moi pourquoi tu as choisi de venir travailler dans notre entreprise.",
+          "pinyin": "Shuōshuō nǐ wèi shénme xuǎnzé lái wǒmen gōngsī gōngzuò."
+        },
+        {
+          "personnage": "学生",
+          "texte": "贵公司不但很有名，而且工作环境好。",
+          "traduction": "Votre entreprise est non seulement très célèbre, mais l'environnement de travail est aussi bon.",
+          "pinyin": "Guì gōngsī bùdàn hěn yǒumíng, érqiě gōngzuò huánjīng hǎo."
+        },
+        {
+          "personnage": "经理",
+          "texte": "做这个工作有点儿累，需要经常去外地。你家人同意吗？",
+          "traduction": "Ce travail est un peu fatigant, il faut souvent se déplacer. Ta famille est-elle d'accord ?",
+          "pinyin": "Zuò zhège gōngzuò yǒudiǎnr lèi, xūyào jīngcháng qù wàidì. Nǐ jiārén tóngyì ma?"
+        },
+        {
+          "personnage": "学生",
+          "texte": "只要我愿意，我相信他们就会同意的。",
+          "traduction": "Tant que je suis volontaire, je crois qu'ils seront d'accord.",
+          "pinyin": "Zhǐyào wǒ yuànyì, wǒ xiāngxìn tāmen jiù huì tóngyì de."
+        },
+        {
+          "personnage": "经理",
+          "texte": "好，那你明天来上班吧。关于这个工作，还有什么问题吗？",
+          "traduction": "D'accord, alors viens travailler demain. As-tu d'autres questions concernant ce travail ?",
+          "pinyin": "Hǎo, nà nǐ míngtiān lái shàngbān ba. Guānyú zhège gōngzuò, hái yǒu shénme wèntí ma?"
+        },
+        {
+          "personnage": "学生",
+          "texte": "没有了，谢谢您给我这个机会，我会努力的。",
+          "traduction": "Non, merci de me donner cette opportunité, je ferai de mon mieux.",
+          "pinyin": "Méiyǒu le, xièxie nín gěi wǒ zhège jīhuì, wǒ huì nǔlì de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "不但……而且……",
+          "traduction": "Non seulement... mais aussi...",
+          "pinyin": "búdàn……ěrqiē……",
+          "nature": "conj."
+        },
+        {
+          "mot": "有名",
+          "traduction": "Célèbre, renommé",
+          "pinyin": "yǒumíng",
+          "nature": "adj."
+        },
+        {
+          "mot": "同意",
+          "traduction": "Être d'accord, approuver",
+          "pinyin": "tóngyì",
+          "nature": "v."
+        },
+        {
+          "mot": "相信",
+          "traduction": "Croire",
+          "pinyin": "xiāngxìn",
+          "nature": "v."
+        },
+        {
+          "mot": "关于",
+          "traduction": "À propos de, concernant",
+          "pinyin": "guānyú",
+          "nature": "prep."
+        },
+        {
+          "mot": "机会",
+          "traduction": "Opportunité, chance",
+          "pinyin": "jīhuì",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "不同的国家有不同的文化，每种文化都有自己的特点。",
+          "traduction": "Différents pays ont différentes cultures, et chaque culture a ses propres caractéristiques.",
+          "pinyin": "Bùtóng de guójiā yǒu bùtóng de wénhuà, měi zhǒng wénhuà dōu yǒu zìjǐ de tèdiǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "到了一个新环境，你会觉得什么都很新鲜，而且还会觉得有点奇怪：",
+          "traduction": "Lorsque vous arrivez dans un nouvel environnement, vous trouverez tout très nouveau, et vous vous sentirez même un peu étrange :",
+          "pinyin": "Dàole yí ge xīn huánjīng, nǐ huì juéde shénme dōu hěn xīnxiān, érqiě hái huì juéde yǒudiǎnr qíguài:"
+        },
+        {
+          "personnage": null,
+          "texte": "有些国家的人名写在姓前面，有些国家的人名写在姓后面，但是只要经过一段时间，就会慢慢地习惯。",
+          "traduction": "dans certains pays, les prénoms sont écrits avant les noms de famille, et dans d'autres, les prénoms sont écrits après les noms de famille, mais tant que l'on passe un certain temps, on s'y habituera lentement.",
+          "pinyin": "yǒuxiē guójiā de rénmíng xiě zài xìng qiánmiàn, yǒuxiē guójiā de rénmíng xiě zài xìng hòumiàn, dànshì zhǐyào jīngguò yí duàn shíjiān, jiù huì mànman de xíguàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "国家",
+          "traduction": "Pays, nation",
+          "pinyin": "guójiā",
+          "nature": "n."
+        },
+        {
+          "mot": "种",
+          "traduction": "Sorte, type (classificateur)",
+          "pinyin": "zhǒng",
+          "nature": "m."
+        },
+        {
+          "mot": "特点",
+          "traduction": "Caractéristique, particularité",
+          "pinyin": "tèdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "奇怪",
+          "traduction": "Étrange, bizarre",
+          "pinyin": "qíguài",
+          "nature": "adj."
+        },
+        {
+          "mot": "地",
+          "traduction": "(particule pour les compléments adverbiaux)",
+          "pinyin": "de",
+          "nature": "part."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“只要……就……” connecte une phrase complexe conditionnelle, où “只要” introduit une condition nécessaire et “就” est suivi du résultat conséquent. Le sujet peut être placé avant ou après “只要”. S'il y a un second sujet dans la phrase, il est placé juste avant “就”.",
+      "sous_points": [
+        {
+          "structure": "只要 + Condition, 就 + Résultat",
+          "description": "Exprime qu'une action ou un état se produira si la condition nécessaire est remplie.",
+          "exemples": [
+            {
+              "texte": "只要我有时间，就一定跟你去旅游。",
+              "traduction": "Tant que j'ai du temps, j'irai certainement voyager avec toi.",
+              "pinyin": "Zhǐyào wǒ yǒu shíjiān, jiù yídìng gēn nǐ qù lǚyóu."
+            },
+            {
+              "texte": "我只要喜欢，就一定会买。",
+              "traduction": "Tant que j'aime, je l'achèterai certainement.",
+              "pinyin": "Wǒ zhǐyào xǐhuān, jiù yídìng huì mǎi."
+            },
+            {
+              "texte": "只要你想去，我就跟你去。",
+              "traduction": "Tant que tu veux y aller, j'irai avec toi.",
+              "pinyin": "Zhǐyào nǐ xiǎng qù, wǒ jiù gēn nǐ qù."
+            },
+            {
+              "texte": "只要你给我买，我就能照顾好它。",
+              "traduction": "Tant que tu me l'achètes, je pourrai bien m'en occuper.",
+              "pinyin": "Zhǐyào nǐ gěi wǒ mǎi, wǒ jiù néng zhàogù hǎo tā."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“关于” est utilisé avant un nom, introduisant l'objet dont on va parler.",
+      "sous_points": [
+        {
+          "structure": "关于 + Nom",
+          "description": "Utilisé pour indiquer le sujet ou l'objet d'une discussion, d'une information ou d'une action.",
+          "exemples": [
+            {
+              "texte": "我最近看了一些关于中国文化的电影。",
+              "traduction": "J'ai récemment regardé quelques films sur la culture chinoise.",
+              "pinyin": "Wǒ zuìjìn kàn le yì xiē guānyú Zhōngguó wénhuà de diànyǐng."
+            },
+            {
+              "texte": "关于这件事，我们还没有决定呢。",
+              "traduction": "Concernant cette affaire, nous n'avons pas encore décidé.",
+              "pinyin": "Guānyú zhè jiàn shì, wǒmen hái méiyǒu juédìng ne."
+            },
+            {
+              "texte": "关于出国学习的事，妈妈已经同意了。",
+              "traduction": "Ma mère a déjà accepté la question des études à l'étranger.",
+              "pinyin": "Guānyú chūguó xuéxí de shì, māma yǐjīng tóngyì le."
+            },
+            {
+              "texte": "关于这个工作，还有什么问题吗？",
+              "traduction": "Concernant ce travail, avez-vous d'autres questions ?",
+              "pinyin": "Guānyú zhège gōngzuò, hái yǒu shénme wèntí ma?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "leçon": 14,
+  "titre": "她买了不少衣服",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天上午你去哪儿了？",
+          "traduction": "Où es-tu allé hier matin ?",
+          "pinyin": "Zuótiān shàngwǔ nǐ qù nǎr le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我去商店买东西了。",
+          "traduction": "Je suis allé faire des courses au magasin.",
+          "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你买什么了？",
+          "traduction": "Qu'as-tu acheté ?",
+          "pinyin": "Nǐ mǎi shénme le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我买了一点儿苹果。",
+          "traduction": "J'ai acheté quelques pommes.",
+          "pinyin": "Wǒ mǎile yìdiǎnr píngguǒ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "东西",
+          "traduction": "chose, affaire",
+          "pinyin": "dōngxi",
+          "nature": "n."
+        },
+        {
+          "mot": "一点儿",
+          "traduction": "un peu de, quelques",
+          "pinyin": "yìdiǎnr",
+          "nature": "num.-m."
+        },
+        {
+          "mot": "苹果",
+          "traduction": "pomme",
+          "pinyin": "píngguǒ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你看见张先生了吗？",
+          "traduction": "As-tu vu M. Zhang ?",
+          "pinyin": "Nǐ kànjiàn Zhāng xiānsheng le ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "看见了，他去学开车了。",
+          "traduction": "Oui, je l'ai vu. Il est allé prendre une leçon de conduite.",
+          "pinyin": "Kànjiàn le, tā qù xué kāi chē le."
+        },
+        {
+          "personnage": "A",
+          "texte": "他什么时候能回来？",
+          "traduction": "Quand pourra-t-il revenir ?",
+          "pinyin": "Tā shénme shíhou néng huílái?"
+        },
+        {
+          "personnage": "B",
+          "texte": "40分钟后回来。",
+          "traduction": "Il reviendra dans 40 minutes.",
+          "pinyin": "Sìshí fēnzhōng hòu huílái."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "看见",
+          "traduction": "voir",
+          "pinyin": "kànjiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "先生",
+          "traduction": "monsieur, M.",
+          "pinyin": "xiānsheng",
+          "nature": "n."
+        },
+        {
+          "mot": "开",
+          "traduction": "conduire, ouvrir",
+          "pinyin": "kāi",
+          "nature": "v."
+        },
+        {
+          "mot": "车",
+          "traduction": "voiture, véhicule",
+          "pinyin": "chē",
+          "nature": "n."
+        },
+        {
+          "mot": "回来",
+          "traduction": "revenir",
+          "pinyin": "huílái",
+          "nature": "v."
+        },
+        {
+          "mot": "分钟",
+          "traduction": "minute",
+          "pinyin": "fēnzhōng",
+          "nature": "n."
+        },
+        {
+          "mot": "后",
+          "traduction": "après, plus tard",
+          "pinyin": "hòu",
+          "nature": "n."
+        },
+        {
+          "mot": "张",
+          "traduction": "Zhang (nom de famille chinois)",
+          "pinyin": "Zhāng",
+          "nature": "n.pr."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "王方的衣服太漂亮了！",
+          "traduction": "La robe de Wang Fang est si jolie !",
+          "pinyin": "Wáng Fāng de yīfu tài piàoliang le!"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，她买了不少衣服。",
+          "traduction": "Oui, elle a acheté pas mal de vêtements.",
+          "pinyin": "Shì a, tā mǎile bùshǎo yīfu."
+        },
+        {
+          "personnage": "A",
+          "texte": "你买什么了？",
+          "traduction": "Qu'as-tu acheté ?",
+          "pinyin": "Nǐ mǎi shénme le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我没买，这些都是王方的东西。",
+          "traduction": "Je n'ai rien acheté. Tout ça, ce sont les affaires de Wang Fang.",
+          "pinyin": "Wǒ méi mǎi, zhèxiē dōu shì Wáng Fāng de dōngxi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "衣服",
+          "traduction": "vêtements",
+          "pinyin": "yīfu",
+          "nature": "n."
+        },
+        {
+          "mot": "漂亮",
+          "traduction": "beau, joli",
+          "pinyin": "piàoliang",
+          "nature": "adj."
+        },
+        {
+          "mot": "啊",
+          "traduction": "particule modale (marque une confirmation ou une défense)",
+          "pinyin": "a",
+          "nature": "part."
+        },
+        {
+          "mot": "少",
+          "traduction": "peu, peu nombreux",
+          "pinyin": "shǎo",
+          "nature": "adj."
+        },
+        {
+          "mot": "不少",
+          "traduction": "pas mal, beaucoup",
+          "pinyin": "bùshǎo",
+          "nature": "adj."
+        },
+        {
+          "mot": "这些",
+          "traduction": "ceux-ci, celles-ci",
+          "pinyin": "zhèxiē",
+          "nature": "pron."
+        },
+        {
+          "mot": "都",
+          "traduction": "tout, tous",
+          "pinyin": "dōu",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“了” indiquant une occurrence ou un achèvement",
+      "sous_points": [
+        {
+          "structure": "Verbe + 了 (+ (Quantificateur/Adjectif/Pronom) + Objet)",
+          "description": "Lorsque “了” est placé immédiatement après un verbe, surtout lorsqu'il est suivi d'un objet, il y a généralement un modificateur (comme un classificateur numéral, un adjectif ou un pronom) devant l'objet. Cette structure indique l'achèvement ou l'occurrence d'une action.",
+          "exemples": [
+            {
+              "texte": "我买了一个苹果。",
+              "traduction": "J'ai acheté une pomme.",
+              "pinyin": "Wǒ mǎile yí ge píngguǒ."
+            },
+            {
+              "texte": "我买了一点儿苹果。",
+              "traduction": "J'ai acheté quelques pommes.",
+              "pinyin": "Wǒ mǎile yìdiǎnr píngguǒ."
+            },
+            {
+              "texte": "他买了不少衣服。",
+              "traduction": "Il a acheté pas mal de vêtements.",
+              "pinyin": "Tā mǎile bù shǎo yīfu."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe (+ Objet) + 了",
+          "description": "“了” peut également être placé à la fin d'une phrase, après le verbe ou après le groupe verbal (verbe-objet), pour indiquer l'achèvement d'une action ou l'occurrence d'un événement.",
+          "exemples": [
+            {
+              "texte": "她去商店了。",
+              "traduction": "Elle est allée au magasin.",
+              "pinyin": "Tā qù shāngdiàn le."
+            },
+            {
+              "texte": "我昨天看书了。",
+              "traduction": "J'ai lu un livre hier.",
+              "pinyin": "Wǒ zuótiān kàn shū le."
+            }
+          ]
+        },
+        {
+          "structure": "没 + Verbe (+ Objet)",
+          "description": "La forme négative des phrases avec “了” est construite en utilisant “没 (méi)” avant le verbe. La particule “了” est omise dans la forme négative.",
+          "exemples": [
+            {
+              "texte": "我没买苹果。",
+              "traduction": "Je n'ai pas acheté de pommes.",
+              "pinyin": "Wǒ méi mǎi píngguǒ."
+            },
+            {
+              "texte": "她没去商店。",
+              "traduction": "Elle n'est pas allée au magasin.",
+              "pinyin": "Tā méi qù shāngdiàn."
+            },
+            {
+              "texte": "大卫没学做中国菜。",
+              "traduction": "David n'a pas appris à cuisiner chinois.",
+              "pinyin": "Dàwèi méi xué zuò Zhōngguó cài."
+            },
+            {
+              "texte": "我没看书。",
+              "traduction": "Je n'ai pas lu de livre.",
+              "pinyin": "Wǒ méi kàn shū."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le nom \"后\"",
+      "sous_points": [
+        {
+          "structure": "[Expression de temps] + 后 ou [Expression de temps] + 后 + Verbe",
+          "description": "Le nom \"后\" indique une période après le moment présent ou le moment mentionné.",
+          "exemples": [
+            {
+              "texte": "五点后",
+              "traduction": "Après cinq heures",
+              "pinyin": "Wǔ diǎn hòu"
+            },
+            {
+              "texte": "40分钟后",
+              "traduction": "Après 40 minutes",
+              "pinyin": "Sìshí fēnzhōng hòu"
+            },
+            {
+              "texte": "星期三后",
+              "traduction": "Après mercredi",
+              "pinyin": "Xīngqīsān hòu"
+            },
+            {
+              "personnage": "A",
+              "texte": "你几点去工作?",
+              "traduction": "À quelle heure vas-tu travailler ?",
+              "pinyin": "Nǐ jǐ diǎn qù gōngzuò?"
+            },
+            {
+              "personnage": "B",
+              "texte": "八点后。",
+              "traduction": "Après huit heures.",
+              "pinyin": "Bā diǎn hòu."
+            },
+            {
+              "personnage": "A",
+              "texte": "你什么时候回家?",
+              "traduction": "Quand rentreras-tu à la maison ?",
+              "pinyin": "Nǐ shénme shíhou huí jiā?"
+            },
+            {
+              "personnage": "B",
+              "texte": "五点后。",
+              "traduction": "Après cinq heures.",
+              "pinyin": "Wǔ diǎn hòu."
+            },
+            {
+              "personnage": "A",
+              "texte": "他什么时候能回来?",
+              "traduction": "Quand pourra-t-il revenir ?",
+              "pinyin": "Tā shénme shíhou néng huílái?"
+            },
+            {
+              "personnage": "B",
+              "texte": "40分钟后回来。",
+              "traduction": "Il reviendra dans 40 minutes.",
+              "pinyin": "Sìshí fēnzhōng hòu huílái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La particule modale “啊”",
+      "sous_points": [
+        {
+          "structure": "[Phrase affirmative] + 啊",
+          "description": "La particule modale “啊” est utilisée à la fin d'une phrase déclarative pour donner une nuance émotionnelle. La prononciation de “啊” varie selon la finale de la syllabe précédente, et en chinois écrit, les variantes sont parfois représentées par des caractères différents.",
+          "exemples": [
+            {
+              "personnage": "A",
+              "texte": "你是王小姐吗?",
+              "traduction": "Êtes-vous Mlle Wang ?",
+              "pinyin": "Nǐ shì Wáng xiǎojiě ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "是啊。",
+              "traduction": "Oui.",
+              "pinyin": "Shì a."
+            },
+            {
+              "personnage": "A",
+              "texte": "你想去吃中国菜吗?",
+              "traduction": "Voudrais-tu aller manger de la cuisine chinoise ?",
+              "pinyin": "Nǐ xiǎng qù chī Zhōngguó cài ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "好啊。",
+              "traduction": "D'accord.",
+              "pinyin": "Hǎo a."
+            },
+            {
+              "personnage": "A",
+              "texte": "王方的衣服太漂亮了！",
+              "traduction": "Les vêtements de Wang Fang sont si beaux !",
+              "pinyin": "Wáng Fāng de yīfu tài piàoliang le!"
+            },
+            {
+              "personnage": "B",
+              "texte": "是啊，她买了不少衣服。",
+              "traduction": "Oui, elle a acheté pas mal de vêtements.",
+              "pinyin": "Shì a, tā mǎile bù shǎo yīfu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'adverbe “都”",
+      "sous_points": [
+        {
+          "structure": "[Sujet] + 都 + [Prédicat]",
+          "description": "L'adverbe “都” (dōu) signifie \"tous\" ou \"toutes\". Il indique que ce qui est dit s'applique à l'ensemble du groupe ou des objets mentionnés. Le sujet résumé par “都” doit être placé avant “都”.",
+          "exemples": [
+            {
+              "texte": "我们都是中国人。",
+              "traduction": "Nous sommes tous Chinois.",
+              "pinyin": "Wǒmen dōu shì Zhōngguó rén."
+            },
+            {
+              "texte": "他们都喜欢喝茶。",
+              "traduction": "Ils aiment tous boire du thé.",
+              "pinyin": "Tāmen dōu xǐhuān hē chá."
+            },
+            {
+              "texte": "这些都是王方的东西。",
+              "traduction": "Ce sont toutes les affaires de Wang Fang.",
+              "pinyin": "Zhèxiē dōu shì Wáng Fāng de dōngxi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

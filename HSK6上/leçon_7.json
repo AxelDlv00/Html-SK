@@ -1,0 +1,484 @@
+{
+  "leçon": 7,
+  "titre": "我的人生我做主",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "最近，小王正为工作的事伤脑筋。毕业于3年前的他，一直做会计，成天和数字打交道，枯燥而且压力大，他做梦都想换一份工作。小王对艺术、心理学都感兴趣，觉得当老师也不错，可他不确定自己真正擅长什么，怕万一选错了，要付出很大的时间成本和经济成本，为此他变得急躁、紧张、顾虑重重。",
+          "traduction": "Récemment, Xiao Wang se cassait la tête à propos de son travail. Diplômé il y a 3 ans, il a toujours été comptable, passant ses journées à travailler avec des chiffres, ce qui est monotone et stressant. Il rêvait de changer de travail. Xiao Wang s'intéresse à l'art et à la psychologie, et pense qu'être professeur ne serait pas mal, mais il n'est pas sûr de ce qu'il maîtrise vraiment, craignant qu'en cas de mauvais choix, il doive payer un coût élevé en temps et en argent. Pour cette raison, il est devenu impatient, nerveux et rempli d'appréhensions.",
+          "pinyin": "Zuìjìn, Xiǎo Wáng zhèng wèi gōngzuò de shì shāng nǎojīn. Bìyè yú 3 nián qián de tā, yīzhí zuò kuàijì, chéngtiān hé shùzì dǎ jiāodao, kūzào érqiě yālì dà, tā zuòmèng dōu xiǎng huàn yī fèn gōngzuò. Xiǎo Wáng duì yìshù, xīnlǐxué dōu gǎn xìngqù, juéde dāng lǎoshī yě bùcuò, kě tā bù quèdìng zìjǐ zhēnzhèng shàncháng shénme, pà wàn yī xuǎn cuò le, yào fùchū hěn dà de shíjiān chéngběn hé jīngjì chéngběn, wèi cǐ tā biànde jízào, jǐnzhāng, gùlǜ chóngchóng."
+        },
+        {
+          "personnage": null,
+          "texte": "心理专家认为，对自己缺乏信心，对未来过度悲观致使小王出现以上现象。悲观主要包括：我不敢想最坏的结果是什么；我无法承受这个结果；一旦选错，终身悔恨，甚至会觉得人生都没有希望了。其实，类似小王这样的年轻人并非少数，不知道小王们是否读过下面这段对话：",
+          "traduction": "Les psychologues pensent que le manque de confiance en soi et un pessimisme excessif envers l'avenir ont conduit Xiao Wang à ces phénomènes. Le pessimisme inclut principalement : « Je n'ose pas imaginer le pire résultat ; je ne peux pas supporter ce résultat ; une fois que j'ai fait le mauvais choix, je le regretterai toute ma vie, et je sentirai même que la vie n'a plus d'espoir. » En fait, les jeunes comme Xiao Wang ne sont pas minoritaires, et je me demande si les « Xiao Wang » ont lu le dialogue suivant :",
+          "pinyin": "Xīnlǐ zhuānjiā rènwéi, duì zìjǐ quēfá xìnxīn, duì wèilái guòdù bēiguān zhìshǐ Xiǎo Wáng chūxiàn yǐshàng xiànxiàng. Bēiguān zhǔyào bāokuò: wǒ bù gǎn xiǎng zuì huài de jiéguǒ shì shénme; wǒ wúfǎ chéngshòu zhège jiéguǒ; yīdàn xuǎn cuò, zhōngshēn huǐhèn, shènzhì huì juéde rénshēng dōu méiyǒu xīwàng le. Qíshí, lèisì Xiǎo Wáng zhèyàng de niánqīngrén bìngfēi shǎoshù, bù zhīdào Xiǎo Wángmen shìfǒu dúguo xiàmiàn zhè duàn duìhuà:"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "年轻人",
+          "texte": "你的智慧从哪里来？",
+          "traduction": "D'où vient ta sagesse ?",
+          "pinyin": "Nǐ de zhìhuì cóng nǎlǐ lái?"
+        },
+        {
+          "personnage": "乔布斯",
+          "texte": "来自精确的判断力。",
+          "traduction": "Elle vient d'un jugement précis.",
+          "pinyin": "Láizì jīngquè de pànduànlì."
+        },
+        {
+          "personnage": "年轻人",
+          "texte": "精确的判断力从哪里来？",
+          "traduction": "D'où vient un jugement précis ?",
+          "pinyin": "Jīngquè de pànduànlì cóng nǎlǐ lái?"
+        },
+        {
+          "personnage": "乔布斯",
+          "texte": "来自经验的积累。",
+          "traduction": "Il vient de l'accumulation d'expériences.",
+          "pinyin": "Láizì jīngyàn de jīlěi."
+        },
+        {
+          "personnage": "年轻人",
+          "texte": "那你的经验又从哪里来？",
+          "traduction": "Alors, d'où vient ton expérience ?",
+          "pinyin": "Nà nǐ de jīngyàn yòu cóng nǎlǐ lái?"
+        },
+        {
+          "personnage": "乔布斯",
+          "texte": "来自无数错误的判断。",
+          "traduction": "Elle vient d'innombrables jugements erronés.",
+          "pinyin": "Láizì wúshù cuòwù de pànduàn."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "做决定是一种能力，而能力不是天生的，是通过实践和挫折得来的，在这个过程中，人同时具有了坚定的意志力和敏锐的判断力，不畏惧付出和失败，勇于承担责任，这就是成长。",
+          "traduction": "Prendre des décisions est une capacité, et cette capacité n'est pas innée ; elle s'acquiert par la pratique et les revers. Au cours de ce processus, les gens acquièrent simultanément une volonté ferme et un jugement aiguisé, ils n'ont pas peur de l'effort et de l'échec, et ils osent prendre leurs responsabilités. C'est cela, la croissance.",
+          "pinyin": "Zuò juédìng shì yī zhǒng nénglì, ér nénglì bú shì tiānshēng de, shì tōngguò shíjiàn hé cuòzhé dé lái de, zài zhège guòchéng zhōng, rén tóngshí jùyǒu le jiāndìng de yìzhìlì hé mǐnruì de pànduànlì, bú wèijù fùchū hé shībài, yǒngyú chéngdān zérèn, zhè jiù shì chéngzhǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "事实上，伴随着经济全球化，生活中的不确定因素日益增多。昔日风光无限的世界一流企业也会亏损，也会倒闭；一次金融危机，就会使一些连年盈利、运行很好的企业不得不裁员。这意味着，原本英明的决定今天看来可能并非如此了。",
+          "traduction": "En fait, avec la mondialisation économique, les facteurs d'incertitude dans la vie augmentent de jour en jour. Les entreprises de premier ordre qui étaient autrefois très prospères subissent également des pertes et ferment ; une crise financière peut obliger des entreprises qui réalisaient des bénéfices et fonctionnaient très bien pendant des années à licencier du personnel. Cela signifie que des décisions initialement sages peuvent ne plus l'être aujourd'hui.",
+          "pinyin": "Shìshí shàng, bànsuí zhe jīngjì quánqiúhuà, shēnghuó zhōng de bù quèdìng yīnsù rìyì zēngduō. Xīrì fēngguāng wúxiàn de shìjiè yīliú qǐyè yě huì kuīsǔn, yě huì dǎobì; yī cì jīnróng wēijī, jiù huì shǐ yīxiē liánnián yínglì, yùnxíng hěn hǎo de qǐyè bùdébù cáiyuán. Zhè yìwèizhe, yuánběn yīngmíng de juédìng jīntiān kàn lái kěnéng bìngfēi rúcǐ le."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "依我看，无论你怎么选择，都不太可能选一份称心如意的工作安安稳稳一辈子，由于经济环境的不确定，企业的寿命越来越短，现在，人们要经历更多次的职业选择。除此以外，由于人们争先恐后报考热门专业，以致人才饱和，就业困难。而一些新职业的出现，需要新型人才的加入，谁能够及早抓住机会，谁就赢得了机遇。",
+          "traduction": "À mon avis, quelle que soit ton choix, il est peu probable que tu choisisses un travail entièrement satisfaisant et que tu restes tranquille toute ta vie. En raison de l'incertitude de l'environnement économique, la durée de vie des entreprises est de plus en plus courte. Aujourd'hui, les gens doivent faire face à plus de choix de carrière. En outre, parce que les gens se précipitent pour s'inscrire dans des spécialités populaires, cela conduit à une saturation des talents et à des difficultés d'emploi. L'émergence de nouvelles professions, nécessitant l'arrivée de nouveaux types de talents, fait que celui qui saisit l'opportunité tôt remporte l'occasion.",
+          "pinyin": "Yī wǒ kàn, wúlùn nǐ zěnme xuǎnzé, dōu bù tài kěnéng xuǎn yī fèn chènxīn rúyì de gōngzuò ān'ān wěnwěn yī bèizi, yóuyú jīngjì huánjìng de bù quèdìng, qǐyè de shòumìng yuè lái yuè duǎn, xiànzài, rénmen yào jīnglì gèng duō cì de zhíyè xuǎnzé. Chú cǐ yǐwài, yóuyú rénmen zhēngxiān kǒnghòu bàokǎo rèmén zhuānyè, yǐzhì réncái bǎohé, jiùyè kùnnán. Ér yīxiē xīn zhíyè de chūxiàn, xūyào xīnxíng réncái de jiārù, shuí nénggòu jí zǎo zhuāzhù jīhuì, shuí jiù yíngdé le jīyù."
+        },
+        {
+          "personnage": null,
+          "texte": "不要怕犯错，不要害怕走弯路，犯些小错并非坏事，它会增加我们的心灵免疫力。不确定中充满成长的机会，只有不断提升自己的决策能力，才能真正为自己的人生做主。",
+          "traduction": "N'aie pas peur de faire des erreurs, n'aie pas peur de prendre des détours. Faire de petites erreurs n'est pas une mauvaise chose ; cela augmentera notre immunité mentale. L'incertitude est pleine d'opportunités de croissance. Ce n'est qu'en améliorant continuellement votre capacité de prise de décision que vous pourrez véritablement prendre en main votre vie.",
+          "pinyin": "Búyào pà fàncuò, búyào hàipà zǒu wānlù, fàn xiē xiǎo cuò bìngfēi huàishì, tā huì zēngjiā wǒmen de xīnlíng miǎnyìlì. Bù quèdìng zhōng chōngmǎn chéngzhǎng de jīhuì, zhǐyǒu búduàn tíshēng zìjǐ de juécè nénglì, cáinéng zhēnzhèng wèi zìjǐ de rénshēng zuò zhǔ."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "做主",
+      "traduction": "décider, prendre ses propres décisions",
+      "pinyin": "zuò zhǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "伤脑筋",
+      "traduction": "causer des maux de tête à quelqu'un, tracasser",
+      "pinyin": "shāng nǎojīn",
+      "nature": "v."
+    },
+    {
+      "mot": "枯燥",
+      "traduction": "ennuyeux, sans intérêt",
+      "pinyin": "kūzào",
+      "nature": "adj."
+    },
+    {
+      "mot": "擅长",
+      "traduction": "être bon en, exceller dans",
+      "pinyin": "shàncháng",
+      "nature": "v."
+    },
+    {
+      "mot": "成本",
+      "traduction": "coût",
+      "pinyin": "chéngběn",
+      "nature": "n."
+    },
+    {
+      "mot": "急躁",
+      "traduction": "irritable, colérique, impatient",
+      "pinyin": "jízào",
+      "nature": "adj."
+    },
+    {
+      "mot": "顾虑",
+      "traduction": "appréhension, souci",
+      "pinyin": "gùlǜ",
+      "nature": "n."
+    },
+    {
+      "mot": "过度",
+      "traduction": "excessif, démesuré",
+      "pinyin": "guòdù",
+      "nature": "adj."
+    },
+    {
+      "mot": "致使",
+      "traduction": "causer, entraîner",
+      "pinyin": "zhìshǐ",
+      "nature": "v./conj."
+    },
+    {
+      "mot": "终身",
+      "traduction": "à vie, toute une vie",
+      "pinyin": "zhōngshēn",
+      "nature": "n."
+    },
+    {
+      "mot": "悔恨",
+      "traduction": "regretter profondément, être rempli de remords",
+      "pinyin": "huǐhèn",
+      "nature": "v."
+    },
+    {
+      "mot": "类似",
+      "traduction": "être similaire",
+      "pinyin": "lèisì",
+      "nature": "v."
+    },
+    {
+      "mot": "并非",
+      "traduction": "ne pas être",
+      "pinyin": "bìngfēi",
+      "nature": "v."
+    },
+    {
+      "mot": "精确",
+      "traduction": "précis, exact",
+      "pinyin": "jīngquè",
+      "nature": "adj."
+    },
+    {
+      "mot": "天生",
+      "traduction": "inné",
+      "pinyin": "tiānshēng",
+      "nature": "adj."
+    },
+    {
+      "mot": "挫折",
+      "traduction": "revers, échec",
+      "pinyin": "cuòzhé",
+      "nature": "n."
+    },
+    {
+      "mot": "意志",
+      "traduction": "volonté",
+      "pinyin": "yìzhì",
+      "nature": "n."
+    },
+    {
+      "mot": "敏锐",
+      "traduction": "vif, aiguisé, perspicace",
+      "pinyin": "mǐnruì",
+      "nature": "adj."
+    },
+    {
+      "mot": "畏惧",
+      "traduction": "craindre, redouter",
+      "pinyin": "wèijù",
+      "nature": "v."
+    },
+    {
+      "mot": "勇于",
+      "traduction": "être courageux pour, avoir le courage de",
+      "pinyin": "yǒngyú",
+      "nature": "v."
+    },
+    {
+      "mot": "伴随",
+      "traduction": "accompagner, suivre",
+      "pinyin": "bànsuí",
+      "nature": "v."
+    },
+    {
+      "mot": "日益",
+      "traduction": "de jour en jour, de plus en plus",
+      "pinyin": "rìyì",
+      "nature": "adv."
+    },
+    {
+      "mot": "昔日",
+      "traduction": "autrefois, jadis",
+      "pinyin": "xīrì",
+      "nature": "n."
+    },
+    {
+      "mot": "风光",
+      "traduction": "grandiose, impressionnant",
+      "pinyin": "fēngguāng",
+      "nature": "adj."
+    },
+    {
+      "mot": "亏损",
+      "traduction": "subir des pertes, être en déficit",
+      "pinyin": "kuīsǔn",
+      "nature": "v."
+    },
+    {
+      "mot": "倒闭",
+      "traduction": "faire faillite, fermer",
+      "pinyin": "dǎobì",
+      "nature": "v."
+    },
+    {
+      "mot": "金融",
+      "traduction": "finance, bancaire",
+      "pinyin": "jīnróng",
+      "nature": "n."
+    },
+    {
+      "mot": "危机",
+      "traduction": "crise",
+      "pinyin": "wēijī",
+      "nature": "n."
+    },
+    {
+      "mot": "盈利",
+      "traduction": "faire des bénéfices",
+      "pinyin": "yínglì",
+      "nature": "v."
+    },
+    {
+      "mot": "运行",
+      "traduction": "fonctionner, opérer, être en mouvement",
+      "pinyin": "yùnxíng",
+      "nature": "v."
+    },
+    {
+      "mot": "裁员",
+      "traduction": "licencier des employés, réduire les effectifs",
+      "pinyin": "cáiyuán",
+      "nature": "v."
+    },
+    {
+      "mot": "意味着",
+      "traduction": "signifier, impliquer",
+      "pinyin": "yìwèizhe",
+      "nature": "v."
+    },
+    {
+      "mot": "英明",
+      "traduction": "sage, brillant",
+      "pinyin": "yīngmíng",
+      "nature": "adj."
+    },
+    {
+      "mot": "称心如意",
+      "traduction": "à son gré, entièrement satisfaisant",
+      "pinyin": "chènxīn rúyì",
+      "nature": "adj."
+    },
+    {
+      "mot": "安安稳稳",
+      "traduction": "tranquillement et en sécurité, calmement",
+      "pinyin": "ān'ān wěnwěn",
+      "nature": "adv."
+    },
+    {
+      "mot": "争先恐后",
+      "traduction": "rivaliser pour être le premier, se précipiter",
+      "pinyin": "zhēngxiān kǒnghòu",
+      "nature": "id."
+    },
+    {
+      "mot": "热门",
+      "traduction": "populaire, très demandé",
+      "pinyin": "rèmén",
+      "nature": "adj."
+    },
+    {
+      "mot": "饱和",
+      "traduction": "saturer, saturation",
+      "pinyin": "bǎohé",
+      "nature": "v./n."
+    },
+    {
+      "mot": "就业",
+      "traduction": "trouver un emploi, emploi",
+      "pinyin": "jiùyè",
+      "nature": "v./n."
+    },
+    {
+      "mot": "及早",
+      "traduction": "le plus tôt possible, sans tarder",
+      "pinyin": "jí zǎo",
+      "nature": "adv."
+    },
+    {
+      "mot": "机遇",
+      "traduction": "occasion favorable, opportunité",
+      "pinyin": "jīyù",
+      "nature": "n."
+    },
+    {
+      "mot": "弯路",
+      "traduction": "détour",
+      "pinyin": "wānlù",
+      "nature": "n."
+    },
+    {
+      "mot": "免疫力",
+      "traduction": "immunité",
+      "pinyin": "miǎnyìlì",
+      "nature": "n."
+    },
+    {
+      "mot": "决策",
+      "traduction": "prendre une décision, décision",
+      "pinyin": "juécè",
+      "nature": "v./n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La préposition “于” (yú)",
+      "sous_points": [
+        {
+          "structure": "① Indiquer le temps ou le lieu, équivalent à “在”",
+          "description": "“于” est une préposition utilisée dans le langage écrit. Dans ce cas, elle a un sens similaire à “在” (zài).",
+          "exemples": [
+            {
+              "texte": "毕业于3年前的他，一直做会计，成天和数字打交道，枯燥而且压力大。",
+              "traduction": "Lui, qui a obtenu son diplôme il y a 3 ans, a toujours été comptable, passant ses journées à travailler avec des chiffres, ce qui est monotone et stressant.",
+              "pinyin": "Bìyè yú 3 nián qián de tā, yīzhí zuò kuàijì, chéngtiān hé shùzì dǎ jiāodao, kūzào érqiě yālì dà."
+            },
+            {
+              "texte": "著名的西湖龙井茶产于浙江省的西湖一带。",
+              "traduction": "Le célèbre thé Longjing du Lac de l'Ouest est produit dans la région du Lac de l'Ouest, province du Zhejiang.",
+              "pinyin": "Zhùmíng de Xīhú Lóngjǐngchá chǎn yú Zhèjiāng shěng de Xīhú yīdài."
+            }
+          ]
+        },
+        {
+          "structure": "② Indiquer un aspect, une cause ou un but",
+          "description": "Dans ce cas, “于” introduit l'aspect, la cause ou le but de l'action.",
+          "exemples": [
+            {
+              "texte": "我一直想和他一起去旅行，只是苦于没有时间。",
+              "traduction": "J'ai toujours voulu voyager avec lui, mais je souffre de ne pas avoir le temps.",
+              "pinyin": "Wǒ yīzhí xiǎng hé tā yīqǐ qù lǚxíng, zhǐshì kǔ yú méiyǒu shíjiān."
+            },
+            {
+              "texte": "做决定是一种能力，而能力不是天生的，是通过实践和挫折得来的，在这个过程中，人同时具有了坚定的意志力和敏锐的判断力，不畏惧付出和失败，勇于承担责任，这就是成长。",
+              "traduction": "Prendre des décisions est une capacité, et cette capacité n'est pas innée ; elle s'acquiert par la pratique et les revers. Au cours de ce processus, les gens acquièrent simultanément une volonté ferme et un jugement aiguisé, ils n'ont pas peur de l'effort et de l'échec, et ils osent prendre leurs responsabilités. C'est cela, la croissance.",
+              "pinyin": "Zuò juédìng shì yī zhǒng nénglì, ér nénglì bú shì tiānshēng de, shì tōngguò shíjiàn hé cuòzhé dé lái de, zài zhège guòchéng zhōng, rén tóngshí jùyǒu le jiāndìng de yìzhìlì hé mǐnruì de pànduànlì, bú wèijù fùchū hé shībài, yǒngyú chéngdān zérèn, zhè jiù shì chéngzhǎng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le verbe/conjonction “致使” (zhìshǐ)",
+      "sous_points": [
+        {
+          "structure": "① “致使” comme verbe",
+          "description": "Utilisé comme verbe, “致使” indique que, en raison d'une certaine cause, un résultat est survenu. Ce résultat est souvent négatif ou indésirable par le locuteur.",
+          "exemples": [
+            {
+              "texte": "他的粗心致使试验失败。",
+              "traduction": "Sa négligence a causé l'échec de l'expérience.",
+              "pinyin": "Tā de cūxīn zhìshǐ shìyàn shībài."
+            },
+            {
+              "texte": "对自己缺乏信心，对未来过度悲观致使小王出现以上现象。",
+              "traduction": "Le manque de confiance en soi et un pessimisme excessif envers l'avenir ont conduit Xiao Wang à ces phénomènes.",
+              "pinyin": "Duì zìjǐ quēfá xìnxīn, duì wèilái guòdù bēiguān zhìshǐ Xiǎo Wáng chūxiàn yǐshàng xiànxiàng."
+            }
+          ]
+        },
+        {
+          "structure": "② “致使” comme conjonction",
+          "description": "Utilisé comme conjonction, “致使” se place au début de la proposition suivante pour indiquer le résultat causé par la raison mentionnée précédemment. Le résultat est généralement négatif ou indésirable.",
+          "exemples": [
+            {
+              "texte": "因为人类对木材的需求与日俱增，致使森林面积大幅度减少。",
+              "traduction": "Parce que la demande humaine en bois augmente de jour en jour, cela a entraîné une réduction significative de la superficie des forêts.",
+              "pinyin": "Yīnwèi rénlèi duì mùcái de xūqiú yǔ rì jù zēng, zhìshǐ sēnlín miànjī dàfúdù jiǎnshǎo."
+            },
+            {
+              "texte": "由于新产品研发能力有限，致使企业逐渐失去竞争力。",
+              "traduction": "En raison de la capacité limitée de recherche et développement de nouveaux produits, l'entreprise a progressivement perdu sa compétitivité.",
+              "pinyin": "Yóuyú xīn chǎnpǐn yánfā nénglì yǒuxiàn, zhìshǐ qǐyè zhújiàn shīqù jìngzhēnglì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe “并非” (bìngfēi)",
+      "sous_points": [
+        {
+          "structure": "Usage général de “并非”",
+          "description": "“并非” est un verbe qui signifie “n'est pas”. Le caractère “并” placé devant le mot négatif “非” sert à renforcer le ton de la négation, soulignant que quelque chose n'est absolument pas le cas.",
+          "exemples": [
+            {
+              "texte": "类似小王这样的年轻人并非少数。",
+              "traduction": "Les jeunes comme Xiao Wang ne sont pas minoritaires.",
+              "pinyin": "Lèisì Xiǎo Wáng zhèyàng de niánqīngrén bìngfēi shǎoshù."
+            },
+            {
+              "texte": "昔日风光无限的世界一流企业也会亏损，也会倒闭；一次金融危机，就会使一些连年盈利、运行很好的企业不得不裁员。这意味着，原本英明的决定今天看来可能并非如此了。",
+              "traduction": "Les entreprises de premier ordre qui étaient autrefois très prospères subissent également des pertes et ferment ; une crise financière peut obliger des entreprises qui réalisaient des bénéfices et fonctionnaient très bien pendant des années à licencier du personnel. Cela signifie que des décisions initialement sages peuvent ne plus l'être aujourd'hui.",
+              "pinyin": "Xīrì fēngguāng wúxiàn de shìjiè yīliú qǐyè yě huì kuīsǔn, yě huì dǎobì; yī cì jīnróng wēijī, jiù huì shǐ yīxiē liánnián yínglì, yùnxíng hěn hǎo de qǐyè bùdébù cáiyuán. Zhè yìwèizhe, yuánběn yīngmíng de juédìng jīntiān kàn lái kěnéng bìngfēi rúcǐ le."
+            },
+            {
+              "texte": "不要怕犯错，不要害怕走弯路。犯些小错并非坏事，它会增加我们的心灵免疫力。",
+              "traduction": "N'aie pas peur de faire des erreurs, n'aie pas peur de prendre des détours. Faire de petites erreurs n'est pas une mauvaise chose ; cela augmentera notre immunité mentale.",
+              "pinyin": "Búyào pà fàncuò, búyào hàipà zǒu wānlù. Fàn xiē xiǎo cuò bìngfēi huàishì, tā huì zēngjiā wǒmen de xīnlíng miǎnyìlì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Distinction entre 日益 (rìyì) et 越来越 (yuèláiyuè)",
+      "sous_points": [
+        {
+          "structure": "Comparaison et usage",
+          "description": "Cette section introduit la distinction entre les adverbes '日益' (de jour en jour, de plus en plus) et '越来越' (de plus en plus). Les détails spécifiques de leur distinction et de leur usage ne sont pas fournis dans les pages Markdown actuelles, faisant référence à un tableau externe [tbl-1.md].",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "leçon": 12,
+  "titre": "你穿得太少了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你每天早上几点起床?",
+          "traduction": "À quelle heure te lèves-tu chaque matin ?",
+          "pinyin": "Nǐ měi tiān zǎoshang jǐ diǎn qǐ chuáng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "六点多。",
+          "traduction": "Un peu plus de six heures.",
+          "pinyin": "Liù diǎn duō."
+        },
+        {
+          "personnage": "A",
+          "texte": "你比我早起一个小时。",
+          "traduction": "Tu te lèves une heure plus tôt que moi.",
+          "pinyin": "Nǐ bǐ wǒ zǎo qǐ yí ge xiǎoshí."
+        },
+        {
+          "personnage": "B",
+          "texte": "我睡得也早，我每天晚上十点就睡觉。早睡早起身体好。",
+          "traduction": "Je me couche tôt aussi, je vais me coucher à dix heures tous les soirs. Se coucher tôt et se lever tôt est bon pour la santé.",
+          "pinyin": "Wǒ shuì de yě zǎo, wǒ měi tiān wǎnshang shí diǎn jiù shuì jiào. Zǎo shuì zǎo qǐ shēntǐ hǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "得",
+          "traduction": "particule structurelle (utilisée après un verbe ou un adjectif pour introduire un complément de degré ou de résultat)",
+          "pinyin": "de",
+          "nature": "part."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "再来点儿米饭吧，你吃得太少了。",
+          "traduction": "Reprends un peu de riz, tu as mangé trop peu.",
+          "pinyin": "Zài lái diǎnr mǐfàn ba, nǐ chī de tài shǎo le."
+        },
+        {
+          "personnage": "B",
+          "texte": "不少了，今天吃得很好，太谢谢你了。",
+          "traduction": "J'ai assez mangé (ce n'est pas peu), j'ai très bien mangé aujourd'hui, merci beaucoup.",
+          "pinyin": "Bù shǎo le, jīntiān chī de hěn hǎo, tài xièxie nǐ le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你做饭做得怎么样？",
+          "traduction": "Comment cuisines-tu ?",
+          "pinyin": "Nǐ zuò fàn zuò de zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不怎么样，我妻子比我做得好。",
+          "traduction": "Pas très bien, ma femme cuisine mieux que moi.",
+          "pinyin": "Bù zěnmeyàng, wǒ qīzi bǐ wǒ zuò de hǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "妻子",
+          "traduction": "épouse",
+          "pinyin": "qīzi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "下雪了, 今天真冷。",
+          "traduction": "Il neige. Il fait vraiment froid aujourd'hui.",
+          "pinyin": "Xià xuě le, jīntiān zhēn lěng."
+        },
+        {
+          "personnage": "B",
+          "texte": "有零下10度吧?",
+          "traduction": "Il fait probablement moins 10 degrés, n'est-ce pas ?",
+          "pinyin": "Yǒu líng xià shí dù ba?"
+        },
+        {
+          "personnage": "A",
+          "texte": "是啊, 你穿得太少了, 我们进房间吧。",
+          "traduction": "Oui, tu es trop peu vêtu. Entrons dans la pièce.",
+          "pinyin": "Shì a, nǐ chuān de tài shǎo le, wǒmen jìn fángjiān ba."
+        },
+        {
+          "personnage": "B",
+          "texte": "好吧。",
+          "traduction": "D'accord.",
+          "pinyin": "Hǎo ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "雪",
+          "traduction": "neige",
+          "pinyin": "xuě",
+          "nature": "n."
+        },
+        {
+          "mot": "零",
+          "traduction": "zéro",
+          "pinyin": "líng",
+          "nature": "num."
+        },
+        {
+          "mot": "度",
+          "traduction": "degré",
+          "pinyin": "dù",
+          "nature": "n."
+        },
+        {
+          "mot": "穿",
+          "traduction": "porter (vêtements), mettre",
+          "pinyin": "chuān",
+          "nature": "v."
+        },
+        {
+          "mot": "进",
+          "traduction": "entrer",
+          "pinyin": "jìn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你在忙什么呢?",
+          "traduction": "Qu'est-ce que tu es en train de faire ?",
+          "pinyin": "Nǐ zài máng shénme ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我弟弟让我帮他找个房子，现在他家离公司有点儿远。",
+          "traduction": "Mon petit frère m'a demandé de l'aider à trouver une maison, maintenant sa maison est un peu loin de l'entreprise.",
+          "pinyin": "Wǒ dìdì ràng wǒ bāng tā zhǎo ge fángzi, xiànzài tā jiā lí gōngsī yǒudiǎnr yuǎn."
+        },
+        {
+          "personnage": "A",
+          "texte": "住得远真的很累!",
+          "traduction": "Habiter loin est vraiment fatigant !",
+          "pinyin": "Zhù de yuǎn zhēn de hěn lèi!"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊, 他也希望能住得近一点儿。",
+          "traduction": "Oui, il espère aussi pouvoir habiter un peu plus près.",
+          "pinyin": "Shì a, tā yě xīwàng néng zhù de jìn yìdiǎnr."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "弟弟",
+          "traduction": "petit frère",
+          "pinyin": "dìdi",
+          "nature": "n."
+        },
+        {
+          "mot": "近",
+          "traduction": "près, proche",
+          "pinyin": "jìn",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "下雪",
+      "traduction": "neiger",
+      "pinyin": "xià xuě",
+      "nature": "v."
+    },
+    {
+      "mot": "睡觉",
+      "traduction": "dormir",
+      "pinyin": "shuì jiào",
+      "nature": "v."
+    },
+    {
+      "mot": "起床",
+      "traduction": "se lever (du lit)",
+      "pinyin": "qǐ chuáng",
+      "nature": "v."
+    },
+    {
+      "mot": "房间",
+      "traduction": "chambre, pièce",
+      "pinyin": "fángjiān",
+      "nature": "n."
+    },
+    {
+      "mot": "房子",
+      "traduction": "maison",
+      "pinyin": "fángzi",
+      "nature": "n."
+    },
+    {
+      "mot": "雪",
+      "traduction": "neige",
+      "pinyin": "xuě",
+      "nature": "n."
+    },
+    {
+      "mot": "零",
+      "traduction": "zéro",
+      "pinyin": "líng",
+      "nature": "num."
+    },
+    {
+      "mot": "度",
+      "traduction": "degré",
+      "pinyin": "dù",
+      "nature": "n."
+    },
+    {
+      "mot": "穿",
+      "traduction": "porter (vêtements), mettre",
+      "pinyin": "chuān",
+      "nature": "v."
+    },
+    {
+      "mot": "进",
+      "traduction": "entrer",
+      "pinyin": "jìn",
+      "nature": "v."
+    },
+    {
+      "mot": "弟弟",
+      "traduction": "petit frère",
+      "pinyin": "dìdi",
+      "nature": "n."
+    },
+    {
+      "mot": "近",
+      "traduction": "près, proche",
+      "pinyin": "jìn",
+      "nature": "adj."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le complément de degré avec “得”",
+      "sous_points": [
+        {
+          "structure": "Verbe / Adjectif + 得 + Adjectif / Syntagme verbal",
+          "description": "La particule structurale “得” est utilisée après un verbe ou un adjectif pour introduire un complément qui décrit le degré ou le résultat de l'action ou de l'état.",
+          "exemples": [
+            {
+              "texte": "我睡得也早。",
+              "traduction": "Je dors tôt aussi.",
+              "pinyin": "Wǒ shuì de yě zǎo."
+            },
+            {
+              "texte": "你吃得太少了。",
+              "traduction": "Tu as mangé trop peu.",
+              "pinyin": "Nǐ chī de tài shǎo le."
+            },
+            {
+              "texte": "今天吃得很好。",
+              "traduction": "Aujourd'hui, j'ai très bien mangé.",
+              "pinyin": "Jīntiān chī de hěn hǎo."
+            },
+            {
+              "texte": "你做饭做得怎么样？",
+              "traduction": "Comment cuisines-tu ?",
+              "pinyin": "Nǐ zuò fàn zuò de zěnmeyàng?"
+            },
+            {
+              "texte": "我妻子比我做得好。",
+              "traduction": "Ma femme cuisine mieux que moi.",
+              "pinyin": "Wǒ qīzi bǐ wǒ zuò de hǎo."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe (+ Objet) + Verbe + 得 + Complément OU Objet + Verbe + 得 + Complément",
+          "description": "Si le verbe prend un objet, l'objet doit être placé avant le verbe, ou le verbe doit être répété.",
+          "exemples": []
+        },
+        {
+          "structure": "Verbe/Adjectif + 得 + 不 + Complément",
+          "description": "Sous la forme négative, le mot de négation doit être placé après la particule structurale “得”.",
+          "exemples": []
+        },
+        {
+          "structure": "Verbe/Adjectif + 得 + Adjectif + 不 + Adjectif ?",
+          "description": "Sous la forme interrogative, “得” est suivi de la structure “Adj + 不 + Adj”, formant une question affirmative-négative.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La phrase avec “比” (2)",
+      "sous_points": [
+        {
+          "structure": "Sujet 1 + 比 + Sujet 2 + Verbe + 得 + Complément OU Sujet 1 + Verbe + 得 + 比 + Sujet 2 + Complément",
+          "description": "Si un verbe prend un complément de degré, “比” peut être placé avant le verbe ou avant le complément.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

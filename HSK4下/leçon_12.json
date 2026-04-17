@@ -1,0 +1,597 @@
+{
+  "leçon": 12,
+  "titre": "用心发现世界",
+  "textes": [
+    {
+      "texte_numero": "12-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王经理",
+          "texte": "听说这次生意你到现在还没谈成。",
+          "traduction": "J'ai entendu dire que cette affaire n'est toujours pas conclue.",
+          "pinyin": "Tīngshuō zhè cì shēngyí nǐ dào xiànzài hái méi tánchéng."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "按我以前的经验，早应该谈成了，这次我也不知道哪儿出了问题。",
+          "traduction": "Selon mon expérience passée, elle aurait dû être conclue depuis longtemps, cette fois je ne sais pas où est le problème.",
+          "pinyin": "Àn wǒ yǐqián de jīngyàn, zǎo yīnggāi tánchéng le, zhè cì wǒ yě bù zhīdào nǎr chūle wèntí."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "有句话叫“规定和经验是死的，人是活的”。当“规定”和“经验”不能解决问题时，建议你改变一下自己的态度和想法。",
+          "traduction": "Il y a un dicton qui dit 'les règles et l'expérience sont figées, l'homme est vivant'. Quand les 'règles' et l''expérience' ne peuvent pas résoudre un problème, je te suggère de changer un peu ton attitude et tes idées.",
+          "pinyin": "Yǒu jù huà jiào “guīdìng hé jīngyàn shì sǐ de, rén shì huó de”. Dāng “guīdìng” hé “jīngyàn” bù néng jiějué wèntí shí, jiànyì nǐ gǎibiàn yíxià zìjǐ de tàidù hé xiǎngfǎ."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "很多时候，我都习惯根据过去的经验做事，可惜，经验不是全部都是对的。",
+          "traduction": "Souvent, j'ai l'habitude d'agir selon mon expérience passée, malheureusement, l'expérience n'est pas toujours entièrement juste.",
+          "pinyin": "Hěn duō shíhou, wǒ dōu xíguàn gēnjù guòqù de jīngyàn zuò shì, kěxī, jīngyàn bú shì quánbù dōu shì duì de."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "遇到不能解决的问题时，我们应该试着走走以前从来没走过的路，也许这样就能找到解决问题的方法了。",
+          "traduction": "Quand on rencontre des problèmes qu'on ne peut pas résoudre, nous devrions essayer de prendre des chemins que nous n'avons jamais empruntés auparavant, peut-être qu'ainsi nous pourrons trouver une solution au problème.",
+          "pinyin": "Yùdào bù néng jiějué de wèntí shí, wǒmen yīnggāi shìzhe zǒuzou yǐqián cónglái méi zǒuguo de lù, yěxǔ zhèyàng jiù néng zhǎodào jiějué wèntí de fāngfǎ le."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "好，我再跟同事商量商量，希望能及时发现问题，并且准确地找到解决问题的方法。",
+          "traduction": "D'accord, je vais en discuter avec mes collègues, en espérant pouvoir identifier le problème à temps et trouver la solution exacte.",
+          "pinyin": "Hǎo, wǒ zài gēn tóngshì shāngliang shāngliang, xīwàng néng jíshí fāxiàn wèntí, bìngqiě zhǔnquè de zhǎodào jiějué wèntí de fāngfǎ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "规定",
+          "traduction": "règle, règlement",
+          "pinyin": "guīdìng",
+          "nature": "n."
+        },
+        {
+          "mot": "死",
+          "traduction": "rigide, inflexible",
+          "pinyin": "sǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "可惜",
+          "traduction": "dommage, regrettable",
+          "pinyin": "kěxī",
+          "nature": "adj."
+        },
+        {
+          "mot": "全部",
+          "traduction": "tout, l'ensemble",
+          "pinyin": "quánbù",
+          "nature": "n."
+        },
+        {
+          "mot": "也许",
+          "traduction": "peut-être",
+          "pinyin": "yěxǔ",
+          "nature": "adv."
+        },
+        {
+          "mot": "商量",
+          "traduction": "discuter, consulter",
+          "pinyin": "shāngliang",
+          "nature": "v."
+        },
+        {
+          "mot": "并且",
+          "traduction": "et, de plus",
+          "pinyin": "bìngqiě",
+          "nature": "conj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "12-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "女儿",
+          "texte": "妈，您看我刚买的裤子，洗完以后颜色怎么变得这么难看呢？",
+          "traduction": "Maman, regarde le pantalon que je viens d'acheter, pourquoi sa couleur est-elle devenue si moche après lavage ?",
+          "pinyin": "Mā, nín kàn wǒ gāng mǎi de kùzi, xǐwán yǐhòu yánsè zěnme biànde zhème nánkàn ne?"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "看来是掉颜色了，你洗的时候在水里加点儿盐就不会这样了。",
+          "traduction": "Il semble qu'il ait déteint. Quand tu le laves, si tu ajoutes un peu de sel dans l'eau, ça n'arrivera pas.",
+          "pinyin": "Kàn lái shì diào yánsè le, nǐ xǐ de shíhou zài shuǐ lǐ jiā diǎnr yán jiù bú huì zhèyàng le."
+        },
+        {
+          "personnage": "女儿",
+          "texte": "放盐？！盐不是用来做饭的吗？难道它还能让衣服不掉颜色？",
+          "traduction": "Mettre du sel ?! Le sel n'est-il pas fait pour cuisiner ? Se pourrait-il qu'il puisse aussi empêcher les vêtements de déteindre ?",
+          "pinyin": "Fàng yán?! Yán bú shì yònglái zuò fàn de ma? Nándào tā hái néng ràng yīfu bú diào yánsè?"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "当然。有些衣服第一次洗的时候会掉颜色，其实，有很多方法可以解决这个问题。在水里加勺盐再洗是最简单的方法。用盐水来洗新衣服，这样穿得再久、洗的次数再多，衣服也不容易掉颜色。",
+          "traduction": "Bien sûr. Certains vêtements déteignent la première fois qu'on les lave. En fait, il existe de nombreuses façons de résoudre ce problème. Ajouter une cuillère de sel dans l'eau avant de laver est la méthode la plus simple. Laver les nouveaux vêtements avec de l'eau salée, ainsi, même si tu les portes longtemps et les laves souvent, les vêtements ne déteindront pas facilement.",
+          "pinyin": "Dāngrán. Yǒuxiē yīfu dì-yī cì xǐ de shíhou huì diào yánsè, qíshí, yǒu hěn duō fāngfǎ kěyǐ jiějué zhège wèntí. Zài shuǐ lǐ jiā sháo yán zài xǐ shì zuì jiǎndān de fāngfǎ. Yòng yánshuǐ lái xǐ xīn yīfu, zhèyàng chuān de zài jiǔ, xǐ de cìshù zài duō, yīfu yě bú róngyì diào yánsè."
+        },
+        {
+          "personnage": "女儿",
+          "texte": "我第一次听说盐有保护衣服颜色的作用，生活中还真有不少课本上无法学到的知识。",
+          "traduction": "C'est la première fois que j'entends dire que le sel a un rôle protecteur pour la couleur des vêtements. Il y a vraiment beaucoup de connaissances dans la vie qu'on ne peut pas apprendre dans les manuels scolaires.",
+          "pinyin": "Wǒ dì-yī cì tīngshuō yán yǒu bǎohù yīfu yánsè de zuòyòng, shēnghuó zhōng hái zhēn yǒu bú shǎo kèběn shang wúfǎ xuédào de zhīshi."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "实际上，很多问题的答案都可以从生活中找到。但这需要你用眼睛去发现，用心去总结。",
+          "traduction": "En fait, les réponses à de nombreux problèmes peuvent être trouvées dans la vie. Mais cela nécessite que tu utilises tes yeux pour découvrir et ton cœur pour résumer.",
+          "pinyin": "Shíjì shang, hěn duō wèntí de dá'àn dōu kěyǐ cóng shēnghuó zhōng zhǎodào. Dàn zhè xūyào nǐ yòng yǎnjīng qù fāxiàn, yòng xīn qù zǒngjié."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "裤子",
+          "traduction": "pantalon",
+          "pinyin": "kùzi",
+          "nature": "n."
+        },
+        {
+          "mot": "颜色",
+          "traduction": "couleur",
+          "pinyin": "yánsè",
+          "nature": "n."
+        },
+        {
+          "mot": "难看",
+          "traduction": "laid, pas beau à voir",
+          "pinyin": "nánkàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "掉",
+          "traduction": "tomber, perdre (déteindre)",
+          "pinyin": "diào",
+          "nature": "v."
+        },
+        {
+          "mot": "盐",
+          "traduction": "sel",
+          "pinyin": "yán",
+          "nature": "n."
+        },
+        {
+          "mot": "难道",
+          "traduction": "se pourrait-il que...?",
+          "pinyin": "nándào",
+          "nature": "adv."
+        },
+        {
+          "mot": "作用",
+          "traduction": "rôle, fonction, effet",
+          "pinyin": "zuòyòng",
+          "nature": "n."
+        },
+        {
+          "mot": "实际",
+          "traduction": "réalité, pratique",
+          "pinyin": "shíjì",
+          "nature": "n."
+        },
+        {
+          "mot": "实际上",
+          "traduction": "en fait, en réalité",
+          "pinyin": "shíjì shang",
+          "nature": "adv."
+        },
+        {
+          "mot": "总结",
+          "traduction": "résumer, faire le bilan",
+          "pinyin": "zǒngjié",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "12-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "高老师",
+          "texte": "王教授，今天听完您的这节课，我终于明白为什么您的课那么受学生欢迎了。",
+          "traduction": "Professeur Wang, après avoir assisté à votre cours aujourd'hui, j'ai enfin compris pourquoi votre cours est si populaire auprès des étudiants.",
+          "pinyin": "Wáng jiàoshòu, jīntiān tīngwán nín de zhè jié kè, wǒ zhōngyú míngbai wèi shénme nín de kè nàme shòu xuésheng huānyíng le."
+        },
+        {
+          "personnage": "王教授",
+          "texte": "谢谢！您能详细谈谈对我的课的看法吗？",
+          "traduction": "Merci ! Pourriez-vous me parler en détail de votre avis sur mon cours ?",
+          "pinyin": "Xièxie! Nín néng xiángxì tántan duì wǒ de kè de kànfǎ ma?"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "我发现您对学生特别了解，而且总是能用最简单的方法把复杂的问题解释清楚，让每个学生都能听懂，这一点真是值得我们好好儿学习。",
+          "traduction": "J'ai découvert que vous connaissez très bien les étudiants, et que vous pouvez toujours utiliser la méthode la plus simple pour expliquer clairement les problèmes complexes, afin que chaque étudiant puisse comprendre. C'est vraiment un point que nous devrions bien étudier.",
+          "pinyin": "Wǒ fāxiàn nín duì xuésheng tèbié liǎojiě, érqiě zǒngshì néng yòng zuì jiǎndān de fāngfǎ bǎ fùzá de wèntí jiěshì qīngchu, ràng měi ge xuésheng dōu néng tīngdǒng, zhè yì diǎn zhēn shì zhídé wǒmen hǎohǎor xuéxí."
+        },
+        {
+          "personnage": "王教授",
+          "texte": "哪里哪里，这只是因为我对每个学生的能力水平比较了解。",
+          "traduction": "Oh, pas du tout (C'est gentil), c'est juste parce que je connais assez bien le niveau de compétence de chaque étudiant.",
+          "pinyin": "Nǎlǐ nǎlǐ, zhè zhǐshì yīnwèi wǒ duì měi ge xuésheng de nénglì shuǐpíng bǐjiào liǎojiě."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "那您认为对于老师来说，什么是最难做到的？",
+          "traduction": "Alors, selon vous, qu'est-ce qui est le plus difficile à réaliser pour un enseignant ?",
+          "pinyin": "Nà nín rènwéi duìyú lǎoshī lái shuō, shénme shì zuì nán zuòdào de?"
+        },
+        {
+          "personnage": "王教授",
+          "texte": "世界上没有完全相同的叶子，同样地，世界上也没有完全一样的人。所以，在教育学生时，要根据学生的特点选择不同的方法，我想这应该是最不容易做到的。",
+          "traduction": "Il n'y a pas deux feuilles absolument identiques dans le monde, de même, il n'y a pas deux personnes absolument identiques dans le monde. C'est pourquoi, lors de l'enseignement aux étudiants, il faut choisir des méthodes différentes en fonction de leurs caractéristiques. Je pense que c'est ce qui est le plus difficile à réaliser.",
+          "pinyin": "Shìjiè shang méiyǒu wánquán xiāngtóng de yèzi, tóngyàng de, shìjiè shang yě méiyǒu wánquán yíyàng de rén. Suǒyǐ, zài jiàoyù xuésheng shí, yào gēnjù xuésheng de tèdiǎn xuǎnzé bù tóng de fāngfǎ, wǒ xiǎng zhè yīnggāi shì zuì bù róngyì zuòdào de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "详细",
+          "traduction": "détaillé, en détail",
+          "pinyin": "xiángxì",
+          "nature": "adj."
+        },
+        {
+          "mot": "解释",
+          "traduction": "expliquer",
+          "pinyin": "jiěshì",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "12-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "人人都会使用语言，但是怎么用语言把话说好却是一门艺术。看一个人怎么说话，往往可以比较准确地判断出他是一个什么样的人。有的人心里怎么想，嘴上就怎么说，即使是别人的缺点，他也会直接说出来，这样的人虽然很诚实，但是可能会引起别人的误会；有的人虽然也看到了别人的缺点，但却不会直接指出来，而是通过别的方法来提醒，让他认识到自己的缺点，这样的人会让人觉得更友好。",
+          "traduction": "Tout le monde sait utiliser le langage, mais savoir bien s'exprimer est un art. En observant la manière dont une personne parle, on peut souvent juger avec une relative précision quel genre de personne elle est. Certaines personnes disent ce qu'elles pensent, même si ce sont les défauts des autres, elles les expriment directement. De telles personnes sont honnêtes, mais elles peuvent provoquer des malentendus. D'autres, bien qu'elles voient aussi les défauts des autres, ne les soulignent pas directement, mais les rappellent par d'autres méthodes pour qu'ils prennent conscience de leurs propres défauts. De telles personnes donnent une impression plus amicale.",
+          "pinyin": "Rénrén dōu huì shǐyòng yǔyán, dànshì zěnme yòng yǔyán bǎ huà shuō hǎo què shì yī mén yìshù. Kàn yī ge rén zěnme shuō huà, wǎngwǎng kěyǐ bǐjiào zhǔnquè de pànduàn chū tā shì yī ge shénme yàng de rén. Yǒu de rén xīn lǐ zěnme xiǎng, zuǐ shang jiù zěnme shuō, jíshǐ shì biérén de quēdiǎn, tā yě huì zhíjiē shuō chūlái, zhèyàng de rén suīrán hěn chéngshí, dànshì kěnéng huì yǐnqǐ biérén de wùhuì; yǒu de rén suīrán yě kàn dào le biérén de quēdiǎn, dàn què bú huì zhíjiē zhǐ chūlái, ér shì tōngguò bié de fāngfǎ lái tíxǐng, ràng tā rènshí dào zìjǐ de quēdiǎn, zhèyàng de rén huì ràng rén juéde gèng yǒuhǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "引起",
+          "traduction": "provoquer, causer, attirer",
+          "pinyin": "yǐnqǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "直接",
+          "traduction": "direct, directement",
+          "pinyin": "zhíjiē",
+          "nature": "adv./adj."
+        },
+        {
+          "mot": "使用",
+          "traduction": "utiliser",
+          "pinyin": "shǐyòng",
+          "nature": "v."
+        },
+        {
+          "mot": "信用卡",
+          "traduction": "carte de crédit",
+          "pinyin": "xìnyòngkǎ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "12-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "无论做什么事情，都要注意方法，学习尤其是这样。使用正确的方法，我们做起事来能“事半功倍”，也就是说，能节约时间，用较少的力气，取得更好的效果。相反，如果方法不对，可能花五倍甚至十倍的时间都不能完成任务，结果变成了“事倍功半”。有一点需要提醒大家，别人的方法也许很有效，但是并不一定适合自己。因此，我们应该在听取别人意见的同时，仔细考虑一下，再根据不同的情况选择不同的方法，这样才能达到最好的效果。",
+          "traduction": "Quelle que soit la tâche, il faut prêter attention à la méthode, et c'est particulièrement vrai pour l'apprentissage. En utilisant la bonne méthode, nous pouvons \"obtenir le double de résultats avec la moitié de l'effort\", c'est-à-dire économiser du temps, utiliser moins de force et obtenir de meilleurs résultats. Au contraire, si la méthode est incorrecte, il peut falloir cinq, voire dix fois plus de temps pour accomplir une tâche, et le résultat sera \"la moitié de l'effort pour le double de résultats\". Une chose à rappeler à tous est que la méthode des autres est peut-être très efficace, mais elle ne vous convient pas nécessairement. Par conséquent, tout en écoutant les opinions des autres, nous devrions examiner attentivement et choisir différentes méthodes en fonction des différentes situations, ce n'est qu'ainsi que nous pourrons atteindre les meilleurs résultats.",
+          "pinyin": "Wúlùn zuò shénme shìqing, dōu yào zhùyì fāngfǎ, xuéxí yóuqí shì zhèyàng. Shǐyòng zhèngquè de fāngfǎ, wǒmen zuò qǐ shì lái néng “shìbàngōngbèi”, yě jiù shì shuō, néng jiéyuē shíjiān, yòng jiào shǎo de lìqi, qǔdé gèng hǎo de xiàoguǒ. Xiāngfǎn, rúguǒ fāngfǎ bù duì, kěnéng huā wǔ bèi shènzhì shí bèi de shíjiān dōu bù néng wánchéng rènwu, jiéguǒ biàn chéng le “shìbèigōngbàn”. Yǒu yì diǎn xūyào tíxǐng dàjiā, biérén de fāngfǎ yěxǔ hěn yǒuxiào, dànshì bìng bù yīdìng shìhé zìjǐ. Yīncǐ, wǒmen yīnggāi zài tīngqǔ biérén yìjiàn de tóngshí, zǐxì kǎolǜ yíxià, zài gēnjù bù tóng de qíngkuàng xuǎnzé bù tóng de fāngfǎ, zhèyàng cái néng dá dào zuì hǎo de xiàoguǒ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "仔细",
+          "traduction": "attentif, minutieux, soigneux",
+          "pinyin": "zǐxì",
+          "nature": "adj."
+        },
+        {
+          "mot": "力气",
+          "traduction": "force, énergie",
+          "pinyin": "lìqi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "12-6",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "孔子（公元前551—公元前479）是中国古代著名的教育家和思想家。他教育学生的思想和方法，对中国的教育产生了深远的影响，“因材施教”就是其中一个方面。孔子有两个学生，一个叫子路，一个叫冉有。这两个学生分别问了孔子同样的问题——“如果听到一种正确的意见，可以马上去做吗？”，但是孔子对这同一个问题的回答却不同。子路做事情考虑得不够仔细，所以孔子让他跟父亲、哥哥再商量一下；冉有做事常常犹豫，所以孔子鼓励他应该马上去做。孔子的故事告诉我们一个道理，老师应该根据学生的特点和能力，选择不同的教育方法，因材施教，这样才能使学生发挥长处，弥补不足。",
+          "traduction": "Confucius (551 av. J.-C. — 479 av. J.-C.) était un éducateur et un penseur célèbre de la Chine ancienne. Ses idées et méthodes d'enseignement ont eu une influence profonde sur l'éducation chinoise, et \"enseigner selon les aptitudes\" en est un aspect. Confucius avait deux étudiants, l'un s'appelait Zilu, l'autre Ranyou. Ces deux étudiants ont posé séparément la même question à Confucius — \"Si j'entends une opinion juste, puis-je la mettre en pratique immédiatement ?\", mais la réponse de Confucius à cette même question était différente. Zilu ne réfléchissait pas assez attentivement avant d'agir, alors Confucius lui a demandé d'en discuter d'abord avec son père et son frère ; Ranyou, quant à lui, hésitait souvent à agir, alors Confucius l'a encouragé à le faire immédiatement. L'histoire de Confucius nous enseigne une vérité : les enseignants doivent choisir des méthodes d'enseignement différentes en fonction des caractéristiques et des capacités des élèves, enseigner selon leurs aptitudes, c'est seulement ainsi qu'ils pourront développer leurs forces et compenser leurs faiblesses.",
+          "pinyin": "Kǒngzǐ (gōngyuánqián wǔbǎi wǔshíyī — gōngyuánqián sìbǎi qīshíjiǔ) shì Zhōngguó gǔdài zhùmíng de jiàoyùjiā hé sīxiǎngjiā. Tā jiàoyù xuésheng de sīxiǎng hé fāngfǎ, duì Zhōngguó de jiàoyù chǎnshēng le shēnyuǎn de yǐngxiǎng, “yīncáishījiào” jiù shì qízhōng yī ge fāngmiàn. Kǒngzǐ yǒu liǎng ge xuésheng, yī ge jiào Zǐlù, yī ge jiào Rǎnyǒu. Zhè liǎng ge xuésheng fēnbié wèn le Kǒngzǐ tóngyàng de wèntí — “rúguǒ tīng dào yī zhǒng zhèngquè de yìjiàn, kěyǐ mǎshàng qù zuò ma?”, dànshì Kǒngzǐ duì zhè tóng yī ge wèntí de huídá què bù tóng. Zǐlù zuò shìqing kǎolǜ de bù gòu zǐxì, suǒyǐ Kǒngzǐ ràng tā gēn fùqin, gēge zài shāngliang yīxià; Rǎnyǒu zuò shì chángcháng yóuyù, suǒyǐ Kǒngzǐ gǔlì tā yīnggāi mǎshàng qù zuò. Kǒngzǐ de gùshi gàosu wǒmen yī ge dàoli, lǎoshī yīnggāi gēnjù xuésheng de tèdiǎn hé nénglì, xuǎnzé bù tóng de jiàoyù fāngfǎ, yīncáishījiào, zhèyàng cái néng shǐ xuésheng fāhuī chángchù, míbǔ bùzú."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "教育家",
+          "traduction": "éducateur",
+          "pinyin": "jiàoyùjiā",
+          "nature": "n."
+        },
+        {
+          "mot": "思想家",
+          "traduction": "penseur",
+          "pinyin": "sīxiǎngjiā",
+          "nature": "n."
+        },
+        {
+          "mot": "深远",
+          "traduction": "profond, de grande portée",
+          "pinyin": "shēnyuǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "影响",
+          "traduction": "influence, influencer",
+          "pinyin": "yǐngxiǎng",
+          "nature": "n./v."
+        },
+        {
+          "mot": "因材施教",
+          "traduction": "enseigner selon les aptitudes individuelles",
+          "pinyin": "yīncáishījiào",
+          "nature": "exp."
+        },
+        {
+          "mot": "分别",
+          "traduction": "séparément, respectivement",
+          "pinyin": "fēnbié",
+          "nature": "adv."
+        },
+        {
+          "mot": "犹豫",
+          "traduction": "hésiter",
+          "pinyin": "yóuyù",
+          "nature": "v."
+        },
+        {
+          "mot": "鼓励",
+          "traduction": "encourager",
+          "pinyin": "gǔlì",
+          "nature": "v."
+        },
+        {
+          "mot": "道理",
+          "traduction": "raison, principe, vérité",
+          "pinyin": "dàoli",
+          "nature": "n."
+        },
+        {
+          "mot": "发挥",
+          "traduction": "mettre en jeu, développer (ses capacités)",
+          "pinyin": "fāhuī",
+          "nature": "v."
+        },
+        {
+          "mot": "长处",
+          "traduction": "point fort, qualité",
+          "pinyin": "chángchù",
+          "nature": "n."
+        },
+        {
+          "mot": "弥补",
+          "traduction": "compenser, réparer",
+          "pinyin": "míbǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "不足",
+          "traduction": "insuffisance, lacune, insuffisant",
+          "pinyin": "bùzú",
+          "nature": "n./adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“并且”, conjonction, peut être utilisé pour connecter des verbes ou des adjectifs coordonnés, indiquant plusieurs actions ou qualités qui ont lieu ou existent en même temps, ou pour connecter des phrases, indiquant un sens supplémentaire.",
+      "sous_points": [
+        {
+          "structure": "[Verbe/Adjectif/Phrase], 并且 [Verbe/Adjectif/Phrase]",
+          "description": "Utilisé pour connecter des actions simultanées, des qualités coexistantes, ou des phrases avec un sens additionnel.",
+          "exemples": [
+            {
+              "texte": "他做事很认真，并且有丰富的经验，让他负责很合适。",
+              "traduction": "Il est très sérieux dans son travail, et a une riche expérience, il est donc très approprié de le laisser prendre la responsabilité.",
+              "pinyin": "Tā zuò shì hěn rènzhēn, bìngqiě yǒu fēngfù de jīngyàn, ràng tā fùzé hěn héshì."
+            },
+            {
+              "texte": "这种植物开的花比普通的花大很多，并且特别漂亮。",
+              "traduction": "Les fleurs de cette plante sont beaucoup plus grandes que les fleurs ordinaires, et elles sont particulièrement belles.",
+              "pinyin": "Zhè zhǒng zhíwù kāi de huā bǐ pǔtōng de huā dà hěn duō, bìngqiě tèbié piàoliang."
+            },
+            {
+              "texte": "这房子家具全，电视、空调、冰箱都很新，并且价格也便宜，真的很值得考虑。",
+              "traduction": "Cette maison est entièrement meublée, la télévision, le climatiseur, le réfrigérateur sont tous neufs, et le prix est également bon marché, elle vaut vraiment la peine d'être considérée.",
+              "pinyin": "Zhè fángzi jiājù quán, diànshì, kōngtiáo, bīngxiāng dōu hěn xīn, bìngqiě jiàgé yě piányi, zhēn de hěn zhídé kǎolǜ."
+            },
+            {
+              "texte": "好，我再跟同事商量商量，希望能及时发现问题，并且准确地找到解决问题的方法。",
+              "traduction": "D'accord, je vais en discuter avec mes collègues, en espérant pouvoir identifier le problème à temps et trouver la solution exacte.",
+              "pinyin": "Hǎo, wǒ zài gēn tóngshì shāngliang shāngliang, xīwàng néng jíshí fāxiàn wèntí, bìngqiě zhǔnquè de zhǎodào jiějué wèntí de fāngfǎ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure “再……也……” est généralement utilisée dans une phrase hypothétique indiquant une concession. “再” peut être suivi d'un verbe, d'un adjectif ou d'une phrase, signifiant “même si, peu importe comment”.",
+      "sous_points": [
+        {
+          "structure": "再 + [Verbe/Adjectif/Phrase] + 也 + ...",
+          "description": "Exprime une concession, signifiant 'même si', 'peu importe combien/comment'.",
+          "exemples": [
+            {
+              "texte": "事情已经发生了，你再后悔也无法改变，别伤心了。",
+              "traduction": "Les choses sont déjà arrivées, même si tu regrettes, tu ne pourras pas les changer, ne sois pas triste.",
+              "pinyin": "Shìqing yǐjīng fāshēng le, nǐ zài hòuhuǐ yě wúfǎ gǎibiàn, bié shāngxīn le."
+            },
+            {
+              "texte": "用盐水来洗新衣服，这样穿得再久、洗的次数再多，衣服也不容易掉颜色。",
+              "traduction": "Lavez les nouveaux vêtements avec de l'eau salée, ainsi, même si vous les portez longtemps et les lavez souvent, les vêtements ne déteindront pas facilement.",
+              "pinyin": "Yòng yánshuǐ lái xǐ xīn yīfu, zhèyàng chuān de zài jiǔ, xǐ de cìshù zài duō, yīfu yě bù róngyì diào yánsè."
+            },
+            {
+              "texte": "如果我们有什么看法或者意见，不管别人再怎么不同意、不支持，也应该说出来，让别人知道我们的想法和态度。",
+              "traduction": "Si nous avons une opinion ou un avis, peu importe à quel point les autres sont en désaccord ou ne nous soutiennent pas, nous devrions le dire pour que les autres connaissent nos pensées et notre attitude.",
+              "pinyin": "Rúguǒ wǒmen yǒu shénme kànfǎ huòzhě yìjiàn, bùguǎn biérén zài zěnme bù tóngyì, bù zhīchí, yě yīnggāi shuō chūlái, ràng biérén zhīdào wǒmen de xiǎngfǎ hé tàidù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“对于”, préposition, introduit l'objet qu'une certaine attitude ou situation concerne. “对于...” peut précéder ou suivre le sujet.",
+      "sous_points": [
+        {
+          "structure": "对于 + Objet / Objet + 对于",
+          "description": "Indique l'objet concerné par une action, une attitude ou une situation.",
+          "exemples": [
+            {
+              "texte": "对于这件事，我跟大家的看法不同。",
+              "traduction": "Concernant cette affaire, mon point de vue est différent de celui de tout le monde.",
+              "pinyin": "Duìyú zhè jiàn shì, wǒ gēn dàjiā de kànfǎ bù tóng."
+            },
+            {
+              "texte": "对于中国人来说，春节是一年之中最重要的节日，春节的时候人们会举行各种各样的迎新年活动。",
+              "traduction": "Pour les Chinois, le Festival du Printemps est la fête la plus importante de l'année. Pendant le Festival du Printemps, les gens organisent diverses activités pour accueillir le Nouvel An.",
+              "pinyin": "Duìyú Zhōngguórén lái shuō, Chūnjié shì yì nián zhī zhōng zuì zhòngyào de jiérì, Chūnjié de shíhou rénmen huì jǔxíng gè zhǒng gè yàng de yíng xīnnián huódòng."
+            },
+            {
+              "texte": "那您认为对于老师来说，什么是最难做到的？",
+              "traduction": "Alors, selon vous, qu'est-ce qui est le plus difficile à réaliser pour un enseignant ?",
+              "pinyin": "Nà nín rènwéi duìyú lǎoshī lái shuō, shénme shì zuì nán zuòdào de?"
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 对于 vs 关于",
+          "description": "Détaille les différences entre '对于' et '关于'.\n1. Signification: '对于' met l'accent sur l'objet (patient ou chose liée à une situation) ; '关于' met l'accent sur la portée (ce dont on parle).\n2. Position: '对于' peut être avant ou après le sujet ; '关于' ne peut être qu'avant le sujet.\n3. Titres: '关于...' peut apparaître dans les titres de livres/articles ; '对于' n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "对于这次调查计划，经理特别满意。",
+              "traduction": "Concernant ce plan d'enquête, le directeur est particulièrement satisfait.",
+              "pinyin": "Duìyú zhè cì diàochá jìhuà, jīnglǐ tèbié mǎnyì."
+            },
+            {
+              "texte": "关于这次调查计划，经理说有很多不清楚的地方。",
+              "traduction": "Concernant ce plan d'enquête, le directeur a dit qu'il y avait beaucoup de points peu clairs.",
+              "pinyin": "Guānyú zhè cì diàochá jìhuà, jīnglǐ shuō yǒu hěn duō bù qīngchu de dìfang."
+            },
+            {
+              "texte": "对于每个需要帮助的人，他都会热情、耐心地提供帮助。",
+              "traduction": "Pour toute personne ayant besoin d'aide, il offrira une aide chaleureuse et patiente.",
+              "pinyin": "Duìyú měi ge xūyào bāngzhù de rén, tā dōu huì rèqíng, nàixīn de tígōng bāngzhù."
+            },
+            {
+              "texte": "他对于每个需要帮助的人都会热情、耐心地提供帮助。",
+              "traduction": "Il offrira une aide chaleureuse et patiente à toute personne ayant besoin d'aide.",
+              "pinyin": "Tā duìyú měi ge xūyào bāngzhù de rén dōu huì rèqíng, nàixīn de tígōng bāngzhù."
+            },
+            {
+              "texte": "关于什么是幸福，每个人都有自己不同的看法。",
+              "traduction": "Concernant ce qu'est le bonheur, chacun a sa propre opinion différente.",
+              "pinyin": "Guānyú shénme shì xìngfú, měi ge rén dōu yǒu zìjǐ bù tóng de kànfǎ."
+            },
+            {
+              "texte": "《关于中国经济的几个问题》",
+              "traduction": "« Quelques questions sur l'économie chinoise »",
+              "pinyin": "《Guānyú Zhōngguó jīngjì de jǐ ge wèntí》"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La redoublement des noms/classificateurs est souvent utilisée sous la forme \"AA\" pour exprimer le sens de \"chaque\". Après redoublement, les noms/classificateurs peuvent servir de sujet, d'attribut du sujet et d'adverbial, mais pas d'objet ni d'attribut de l'objet.",
+      "sous_points": [
+        {
+          "structure": "AA (Nom/Classificateur redoublé)",
+          "description": "Utilisé pour exprimer 'chaque' ou 'tous les' avec des noms ou classificateurs. Peut fonctionner comme sujet, attribut du sujet ou adverbial.",
+          "exemples": [
+            {
+              "texte": "人人都会使用语言，但是怎么用语言把话说好却是一门艺术。",
+              "traduction": "Tout le monde sait utiliser le langage, mais savoir bien s'exprimer est un art.",
+              "pinyin": "Rénrén dōu huì shǐyòng yǔyán, dànshì zěnme yòng yǔyán bǎ huà shuō hǎo què shì yī mén yìshù."
+            },
+            {
+              "texte": "白先生天天都去那家咖啡馆坐一会儿，因为他觉得，工作了一天，只有安静的地方才能让他得到放松。",
+              "traduction": "Monsieur Bai va tous les jours s'asseoir un moment dans ce café, car il pense qu'après une journée de travail, seul un endroit calme peut lui permettre de se détendre.",
+              "pinyin": "Bái xiānsheng tiāntiān dōu qù nà jiā kāfēiguǎn zuò yīhuìr, yīnwèi tā juéde, gōngzuò le yī tiān, zhǐyǒu ānjìng de dìfang cái néng ràng tā dédào fàngsōng."
+            },
+            {
+              "texte": "做好小事是完成大事的第一步，因此，件件小事都应该被看成是一次学习的机会。",
+              "traduction": "Bien faire les petites choses est le premier pas pour accomplir de grandes choses, c'est pourquoi chaque petite chose devrait être considérée comme une occasion d'apprendre.",
+              "pinyin": "Zuò hǎo xiǎoshì shì wánchéng dàshì de dì-yī bù, yīncǐ, jiànjiàn xiǎoshì dōu yīnggāi bèi kànchéng shì yī cì xuéxí de jīhuì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Le mot “相反” peut être utilisé comme conjonction ou comme adjectif, indiquant des sens contraires ou opposés.",
+      "sous_points": [
+        {
+          "structure": "[Phrase], 相反, [Phrase]",
+          "description": "“相反”, conjonction, est utilisé au début ou au milieu de la phrase suivante pour indiquer une transition ou un approfondissement du sens.",
+          "exemples": [
+            {
+              "texte": "如果还是使用以前的办法，不但不能解决任何问题，相反，会使问题变得更复杂。",
+              "traduction": "Si l'on continue d'utiliser les anciennes méthodes, non seulement aucun problème ne sera résolu, mais au contraire, les problèmes deviendront plus complexes.",
+              "pinyin": "Rúguǒ háishì shǐyòng yǐqián de bànfǎ, bùdàn bù néng jiějué rènhé wèntí, xiāngfǎn, huì shǐ wèntí biànde gèng fùzá."
+            },
+            {
+              "texte": "使用正确的方法，我们做起事来能“事半功倍”……相反，如果方法不对，可能花五倍甚至十倍的时间都不能完成任务，结果变成了“事倍功半”。",
+              "traduction": "En utilisant la bonne méthode, nous pouvons \"obtenir le double de résultats avec la moitié de l'effort\"... Au contraire, si la méthode est incorrecte, il peut falloir cinq, voire dix fois plus de temps pour accomplir une tâche, et le résultat sera \"la moitié de l'effort pour le double de résultats\".",
+              "pinyin": "Shǐyòng zhèngquè de fāngfǎ, wǒmen zuò qǐ shì lái néng “shìbàngōngbèi”... Xiāngfǎn, rúguǒ fāngfǎ bù duì, kěnéng huā wǔ bèi shènzhì shí bèi de shíjiān dōu bù néng wánchéng rènwu, jiéguǒ biàn chéng le “shìbèigōngbàn”."
+            }
+          ]
+        },
+        {
+          "structure": "[Sujet] + 相反",
+          "description": "“相反”, adjectif, indique que deux aspects d'une chose s'opposent ou s'excluent mutuellement. Il peut servir de prédicat. Lorsqu'il modifie un nom, il doit être suivi de “的” (e.g., 相反的方向).",
+          "exemples": [
+            {
+              "texte": "调查结果和他们想的几乎完全相反，他们不得不改变原来的计划。",
+              "traduction": "Les résultats de l'enquête étaient presque complètement opposés à ce qu'ils pensaient, ils ont dû changer leur plan initial.",
+              "pinyin": "Diàochá jiéguǒ hé tāmen xiǎng de jīhū wánquán xiāngfǎn, tāmen bù dé bù gǎibiàn yuánlái de jìhuà."
+            },
+            {
+              "texte": "我本来以为任务能顺利完成，没想到事情正好向相反的方向发展。",
+              "traduction": "Je pensais au départ que la tâche serait accomplie sans problème, mais je ne m'attendais pas à ce que les choses évoluent exactement dans la direction opposée.",
+              "pinyin": "Wǒ běnlái yǐwéi rènwu néng shùnlì wánchéng, méi xiǎngdào shìqing zhènghǎo xiàng xiāngfǎn de fāngxiàng fāzhǎn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

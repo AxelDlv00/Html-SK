@@ -1,0 +1,679 @@
+{
+  "leçon": 5,
+  "titre": "济南的泉水",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "济南的泉水，历史悠久，最早的文字记载可以推到3000多年前。许多文人都对它的声音、颜色、形状、味道进行过描写，留下了许多赞美泉水的诗文。而济南的老百姓住在泉边，喝着",
+          "traduction": "Les sources de Jinan ont une longue histoire, les premières traces écrites peuvent être datées de plus de 3000 ans. De nombreux lettrés ont décrit leur son, leur couleur, leur forme et leur goût, laissant de nombreux poèmes et essais louant les sources. Et les habitants de Jinan vivent près des sources, buvant...",
+          "pinyin": "Jǐnán de quánshuǐ, lìshǐ yōujiǔ, zuìzǎo de wénzì jìzǎi kěyǐ tuīdào sānyīqiān duō nián qián. Xǔduō wénrén dōu duì tā de shēngyīn, yánsè, xíngzhuàng, wèidào jìnxíng guò miáoxiě, liúxià le xǔduō zànměi quánshuǐ de shīwén. Ér Jǐnán de lǎobǎixìng zhù zài quán biān, hēzhe"
+        },
+        {
+          "personnage": null,
+          "texte": "这甜美的泉水，自然对它充满感激之情，从而也产生了许多关于泉水的美丽传说。",
+          "traduction": "...cette eau de source douce, ils sont naturellement remplis de gratitude envers elle, ce qui a aussi donné naissance à de nombreuses belles légendes sur les sources.",
+          "pinyin": "zhè tiánměi de quánshuǐ, zìrán duì tā chōngmǎn gǎnjī zhī qíng, cóng'ér yě chǎnshēng le xǔduō guānyú quánshuǐ de měilì chuánshuō."
+        },
+        {
+          "personnage": null,
+          "texte": "相传很久以前，济南城里有个善良的青年，名叫鲍全，他学习医术，救了很多人。一次，他在路边救了一位晕倒的老人，并把老人接回家照顾。这老人其实是东海龙王的哥哥。通过老人的介绍，鲍全从龙王那儿求到了治病救人的白玉壶。为了不被坏人抢走，他把壶埋入地下藏了起来，于是就变成了今天有“天下第一泉”美名的趵突泉。",
+          "traduction": "Selon la légende, il y a longtemps, dans la ville de Jinan, il y avait un jeune homme bienveillant nommé Bao Quan, qui étudiait la médecine et sauvait beaucoup de gens. Une fois, il a sauvé un vieil homme qui s'était évanoui au bord de la route et l'a ramené chez lui pour s'en occuper. Ce vieil homme était en fait le frère du Roi Dragon de la mer de l'Est. Grâce à l'introduction de l'vieil homme, Bao Quan a obtenu du Roi Dragon une gourde de jade blanc capable de soigner les maladies et de sauver des vies. Pour éviter que des personnes malintentionnées ne la volent, il a enterré la gourde sous terre pour la cacher, et c'est ainsi qu'elle est devenue la source Baotu, aujourd'hui réputée comme la « Première source sous le ciel ».",
+          "pinyin": "Xiāngchuán hěn jiǔ yǐqián, Jǐnán chéng lǐ yǒu gè shànliáng de qīngnián, míng jiào Bào Quán, tā xuéxí yīshù, jiù le hěnduō rén. Yī cì, tā zài lù biān jiù le yī wèi yūndǎo de lǎorén, bìng bǎ lǎorén jiē huí jiā zhàogù. Zhè lǎorén qíshí shì Dōnghǎi Lóngwáng de gēge. Tōngguò lǎorén de jièshào, Bào Quán cóng Lóngwáng nàr qiú dào le zhìbìng jiùrén de báiyù hú. Wèile bù bèi huàirén qiǎng zǒu, tā bǎ hú mái rù dìxià cáng le qǐlái, yúshì jiù biànchéng le jīntiān yǒu “tiānxià dì yī quán” měimíng de Bàotūquán."
+        },
+        {
+          "personnage": null,
+          "texte": "如今的济南市区内，分布着大大小小七百多个天然泉，这在国内外城市中是极为少有的。有如此之多的泉，名字当然也少不了。济南泉水的优美，还可从那独特的名字上反映出来，如：以人名命名的舜泉，以动物命名的黑虎泉，以形状命名的珍珠泉，等等。",
+          "traduction": "De nos jours, dans le centre-ville de Jinan, sont distribuées plus de sept cents sources naturelles, grandes et petites, ce qui est extrêmement rare parmi les villes nationales et étrangères. Avec un tel nombre de sources, les noms ne manquent évidemment pas. La beauté des sources de Jinan peut également se refléter dans leurs noms uniques, par exemple : la source Shun, nommée d'après un nom de personne ; la source Tigre Noir, nommée d'après un animal ; la source Perle, nommée d'après une forme, etc.",
+          "pinyin": "Rújīn de Jǐnán shìqū nèi, fēnbùzhe dàdà xiǎoxiǎo qībǎi duō gè tiānrán quán, zhè zài guónèi wàichéngshì zhōng shì jíwéi shǎoyǒu de. Yǒu rúcǐ zhī duō de quán, míngzi dāngrán yě shǎobuliǎo. Jǐnán quánshuǐ de yōuměi, hái kě cóng nà dútè de míngzi shàng fǎnyìng chūlái, rú: Yǐ rénmíng mìngmíng de Shùn Quán, yǐ dòngwù mìngmíng de Hēihǔ Quán, yǐ xíngzhuàng mìngmíng de Zhēnzhū Quán, děngděng."
+        },
+        {
+          "personnage": null,
+          "texte": "说到这里，您也许要问，这么多、这么好的泉水是如何形成的呢？济南的泉水，来自于济南市以南的广大山区，这些山区的岩石是大约四亿年前形成的一层厚厚的石灰岩。在这种石灰岩地区，陆地表面的水很容易进入地下。山区的石灰岩层，以大约三十度的角度，由南向北斜，因此大量的地下水向济南运动。而济南市区的地下岩石变为了火成岩，地下水流到这里，碰到火成岩挡住了路，就积蓄起来，越积越多。它无处可流，就得另找出路。济南旧城一带，地势低，有的地方甚至低过了地下水的水面，地下水就冲出地表，形成了众多的泉水。这就是济南“泉城”美名得来的原因。",
+          "traduction": "En parlant de cela, vous vous demandez peut-être comment se sont formées tant et de si bonnes sources ? Les sources de Jinan proviennent des vastes régions montagneuses au sud de la ville de Jinan. Les roches de ces régions montagneuses sont une épaisse couche de calcaire formée il y a environ quatre cents millions d'années. Dans ce type de région calcaire, l'eau de surface pénètre facilement sous terre. La couche calcaire des régions montagneuses est inclinée d'environ trente degrés du sud vers le nord, c'est pourquoi une grande quantité d'eau souterraine se déplace vers Jinan. Or, les roches souterraines du centre-ville de Jinan sont devenues des roches ignées ; lorsque l'eau souterraine arrive ici, elle rencontre les roches ignées qui bloquent son passage, elle s'accumule donc de plus en plus. N'ayant nulle part où s'écouler, elle doit trouver une autre issue. Dans la zone de l'ancienne ville de Jinan, le terrain est bas, et certains endroits sont même plus bas que le niveau de l'eau souterraine, l'eau souterraine jaillit alors de la surface, formant de nombreuses sources. C'est la raison pour laquelle Jinan a acquis la réputation de « Ville des Sources ».",
+          "pinyin": "Shuōdào zhèlǐ, nín yěxǔ yào wèn, zhèmeduō, zhèmehǎo de quánshuǐ shì rúhé xíngchéng de ne? Jǐnán de quánshuǐ, láizì Jǐnán shì yǐ nán de guǎngdà shānqū, zhèxiē shānqū de yánshí shì dàyuē sìyì nián qián xíngchéng de yī céng hòuhou de shíhuīyán. Zài zhè zhǒng shíhuīyán dìqū, lùdì biǎomiàn de shuǐ hěn róngyì jìnrù dìxià. Shānqū de shíhuīyán céng, yǐ dàyuē sānshí dù de jiǎodù, yóu nán xiàng běi xié, yīncǐ dàliàng de dìxiàshuǐ xiàng Jǐnán yùndòng. Ér Jǐnán shìqū de dìxià yánshí biàn wéi le huǒchéngyán, dìxiàshuǐ liú dào zhèlǐ, pèng dào huǒchéngyán dǎng zhù le lù, jiù jīxù qǐlái, yuè jī yuè duō. Tā wúchù kě liú, jiù děi lìng zhǎo chūlù. Jǐnán jiùchéng yīdài, dìshì dī, yǒu de dìfang shènzhì dī guò le dìxiàshuǐ de shuǐmiàn, dìxiàshuǐ jiù chōng chū dìbiǎo, xíngchéng le zhòngduō de quánshuǐ. Zhè jiùshì Jǐnán “Quánchéng” měimíng dé lái de yuányīn."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "济南的泉水分布广、水量大、水质好，身边有这么好的泉水，生活在这里的济南人当然是幸福的。可是你知道吗？前些年，由于气候干旱（gānhàn, dry）和人们不注意节水，济南很多泉水都干了。这可急坏了爱泉的济南人，人们想了许多办法来解决这个问题。在政府（zhèngfǔ, government）和百姓的共同努力下，2003年，趵突泉终于再次流出了甜美的泉水。水是大自然送给我们的宝贵（bǎoguì, precious）礼物，可是，生活中，水常常不被我们重视。趵突泉水的从有到无，又从无到有，使我们看到了水的重要。",
+          "traduction": "Les sources de Jinan sont largement distribuées, avec un grand volume d'eau et une bonne qualité d'eau. Les habitants de Jinan qui vivent ici, entourés de si bonnes sources, sont naturellement heureux. Mais saviez-vous ? Il y a quelques années, en raison du climat sec (gānhàn, sec) et du fait que les gens ne prêtaient pas attention à l'économie d'eau, de nombreuses sources de Jinan se sont asséchées. Cela a beaucoup inquiété les habitants de Jinan qui aiment les sources. Les gens ont trouvé de nombreuses façons de résoudre ce problème. Grâce aux efforts conjoints du gouvernement (zhèngfǔ, gouvernement) et des citoyens, en 2003, la source Baotu a finalement fait jaillir à nouveau sa douce eau de source. L'eau est un cadeau précieux (bǎoguì, précieux) que la nature nous offre, mais dans la vie, l'eau n'est souvent pas valorisée par nous. L'histoire de l'eau de la source Baotu, qui est passée de présente à absente, puis de nouveau présente, nous a fait prendre conscience de l'importance de l'eau.",
+          "pinyin": "Jǐnán de quánshuǐ fēnbù guǎng, shuǐliàng dà, shuǐzhì hǎo, shēnbiān yǒu zhème hǎo de quánshuǐ, shēnghuó zài zhèlǐ de Jǐnán rén dāngrán shì xìngfú de. Kěshì nǐ zhīdào ma? Qián xiē nián, yóuyú qìhòu gānhàn (gānhàn, dry) hé rénmen bù zhùyì jiéshuǐ, Jǐnán hěnduō quánshuǐ dōu gān le. Zhè kě jí huài le ài quán de Jǐnán rén, rénmen xiǎng le xǔduō bànfǎ lái jiějué zhège wèntí. Zài zhèngfǔ (zhèngfǔ, government) hé bǎixìng de gòngtóng nǔlì xià, 2003 nián, Bàotūquán zhōngyú zàicì liú chū le tiánměi de quánshuǐ. Shuǐ shì dàzìrán sòng gěi wǒmen de bǎoguì (bǎoguì, precious) lǐwù, kěshì, shēnghuó zhōng, shuǐ chángcháng bù bèi wǒmen zhòngshì. Bàotūquán shuǐ de cóng yǒu dào wú, yòu cóng wú dào yǒu, shǐ wǒmen kàn dào le shuǐ de zhòngyào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "背景",
+          "traduction": "arrière-plan, fond",
+          "pinyin": "bèijǐng",
+          "nature": "n."
+        },
+        {
+          "mot": "干旱",
+          "traduction": "sec, aride",
+          "pinyin": "gānhàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "节水",
+          "traduction": "économiser l'eau",
+          "pinyin": "jiéshuǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "政府",
+          "traduction": "gouvernement",
+          "pinyin": "zhèngfǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "共同",
+          "traduction": "commun, conjoint",
+          "pinyin": "gòngtóng",
+          "nature": "adj."
+        },
+        {
+          "mot": "努力",
+          "traduction": "s'efforcer, effort",
+          "pinyin": "nǔlì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "再次",
+          "traduction": "de nouveau, une seconde fois",
+          "pinyin": "zàicì",
+          "nature": "adv."
+        },
+        {
+          "mot": "宝贵",
+          "traduction": "précieux, de valeur",
+          "pinyin": "bǎoguì",
+          "nature": "adj."
+        },
+        {
+          "mot": "重视",
+          "traduction": "accorder de l'importance à, valoriser",
+          "pinyin": "zhòngshì",
+          "nature": "v."
+        },
+        {
+          "mot": "滴",
+          "traduction": "goutte",
+          "pinyin": "dī",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "悠久",
+      "traduction": "de longue date, ancien",
+      "pinyin": "yōujiǔ",
+      "nature": "adj."
+    },
+    {
+      "mot": "文字",
+      "traduction": "langue écrite",
+      "pinyin": "wénzì",
+      "nature": "n."
+    },
+    {
+      "mot": "记载",
+      "traduction": "enregistrer, mettre par écrit",
+      "pinyin": "jìzǎi",
+      "nature": "v."
+    },
+    {
+      "mot": "形状",
+      "traduction": "forme",
+      "pinyin": "xíngzhuàng",
+      "nature": "n."
+    },
+    {
+      "mot": "描写",
+      "traduction": "décrire, dépeindre",
+      "pinyin": "miáoxiě",
+      "nature": "v."
+    },
+    {
+      "mot": "赞美",
+      "traduction": "louer, vanter",
+      "pinyin": "zànměi",
+      "nature": "v."
+    },
+    {
+      "mot": "诗",
+      "traduction": "poème",
+      "pinyin": "shī",
+      "nature": "n."
+    },
+    {
+      "mot": "老百姓",
+      "traduction": "gens ordinaires, civils",
+      "pinyin": "lǎobǎixìng",
+      "nature": "n."
+    },
+    {
+      "mot": "充满",
+      "traduction": "être rempli de",
+      "pinyin": "chōngmǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "感激",
+      "traduction": "être reconnaissant",
+      "pinyin": "gǎnjī",
+      "nature": "v."
+    },
+    {
+      "mot": "从而",
+      "traduction": "ainsi, par conséquent",
+      "pinyin": "cóng'ér",
+      "nature": "conj."
+    },
+    {
+      "mot": "产生",
+      "traduction": "émerger, apparaître",
+      "pinyin": "chǎnshēng",
+      "nature": "v."
+    },
+    {
+      "mot": "传说",
+      "traduction": "légende",
+      "pinyin": "chuánshuō",
+      "nature": "n."
+    },
+    {
+      "mot": "善良",
+      "traduction": "bienveillant",
+      "pinyin": "shànliáng",
+      "nature": "adj."
+    },
+    {
+      "mot": "救",
+      "traduction": "sauver, secourir",
+      "pinyin": "jiù",
+      "nature": "v."
+    },
+    {
+      "mot": "晕",
+      "traduction": "s'évanouir",
+      "pinyin": "yūn",
+      "nature": "v."
+    },
+    {
+      "mot": "龙",
+      "traduction": "dragon",
+      "pinyin": "lóng",
+      "nature": "n."
+    },
+    {
+      "mot": "治",
+      "traduction": "traiter, soigner",
+      "pinyin": "zhì",
+      "nature": "v."
+    },
+    {
+      "mot": "玉",
+      "traduction": "jade",
+      "pinyin": "yù",
+      "nature": "n."
+    },
+    {
+      "mot": "壶",
+      "traduction": "pot, bouilloire",
+      "pinyin": "hú",
+      "nature": "n."
+    },
+    {
+      "mot": "抢",
+      "traduction": "voler, arracher",
+      "pinyin": "qiǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "埋",
+      "traduction": "enterrer",
+      "pinyin": "mái",
+      "nature": "v."
+    },
+    {
+      "mot": "藏",
+      "traduction": "cacher",
+      "pinyin": "cáng",
+      "nature": "v."
+    },
+    {
+      "mot": "如今",
+      "traduction": "de nos jours, à présent",
+      "pinyin": "rújīn",
+      "nature": "n."
+    },
+    {
+      "mot": "分布",
+      "traduction": "être distribué (sur une zone), être dispersé",
+      "pinyin": "fēnbù",
+      "nature": "v."
+    },
+    {
+      "mot": "天然",
+      "traduction": "naturel",
+      "pinyin": "tiānrán",
+      "nature": "adj."
+    },
+    {
+      "mot": "优美",
+      "traduction": "gracieux, beau",
+      "pinyin": "yōuměi",
+      "nature": "adj."
+    },
+    {
+      "mot": "独特",
+      "traduction": "unique, distinctif",
+      "pinyin": "dútè",
+      "nature": "adj."
+    },
+    {
+      "mot": "反映",
+      "traduction": "refléter, témoigner",
+      "pinyin": "fǎnyìng",
+      "nature": "v."
+    },
+    {
+      "mot": "珍珠",
+      "traduction": "perle",
+      "pinyin": "zhēnzhǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "形成",
+      "traduction": "se former, prendre forme",
+      "pinyin": "xíngchéng",
+      "nature": "v."
+    },
+    {
+      "mot": "于",
+      "traduction": "de, depuis, à, pour, par rapport à",
+      "pinyin": "yú",
+      "nature": "prep."
+    },
+    {
+      "mot": "广大",
+      "traduction": "vaste, étendu",
+      "pinyin": "guǎngdà",
+      "nature": "adj."
+    },
+    {
+      "mot": "岩石",
+      "traduction": "roche",
+      "pinyin": "yánshí",
+      "nature": "n."
+    },
+    {
+      "mot": "亿",
+      "traduction": "cent millions",
+      "pinyin": "yì",
+      "nature": "num."
+    },
+    {
+      "mot": "石灰岩",
+      "traduction": "calcaire",
+      "pinyin": "shíhuīyán",
+      "nature": "n."
+    },
+    {
+      "mot": "地区",
+      "traduction": "région, zone",
+      "pinyin": "dìqū",
+      "nature": "n."
+    },
+    {
+      "mot": "表面",
+      "traduction": "surface",
+      "pinyin": "biǎomiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "角度",
+      "traduction": "angle",
+      "pinyin": "jiǎodù",
+      "nature": "n."
+    },
+    {
+      "mot": "斜",
+      "traduction": "oblique, incliné",
+      "pinyin": "xié",
+      "nature": "adj."
+    },
+    {
+      "mot": "为",
+      "traduction": "devenir",
+      "pinyin": "wéi",
+      "nature": "v."
+    },
+    {
+      "mot": "火成岩",
+      "traduction": "roche ignée",
+      "pinyin": "huǒchéngyán",
+      "nature": "n."
+    },
+    {
+      "mot": "碰",
+      "traduction": "rencontrer, tomber sur",
+      "pinyin": "pèng",
+      "nature": "v."
+    },
+    {
+      "mot": "挡",
+      "traduction": "bloquer, obstruer",
+      "pinyin": "dǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "地势",
+      "traduction": "terrain, topographie",
+      "pinyin": "dìshì",
+      "nature": "n."
+    },
+    {
+      "mot": "冲",
+      "traduction": "se précipiter, jaillir",
+      "pinyin": "chōng",
+      "nature": "v."
+    },
+    {
+      "mot": "美丽",
+      "traduction": "beau, magnifique",
+      "pinyin": "měilì",
+      "nature": "adj."
+    },
+    {
+      "mot": "济南",
+      "traduction": "Jinan (ville de Chine)",
+      "pinyin": "Jǐnán",
+      "nature": "n."
+    },
+    {
+      "mot": "鲍全",
+      "traduction": "Bao Quan (nom de personne)",
+      "pinyin": "Bào Quán",
+      "nature": "n."
+    },
+    {
+      "mot": "龙王",
+      "traduction": "Roi Dragon",
+      "pinyin": "Lóngwáng",
+      "nature": "n."
+    },
+    {
+      "mot": "趵突泉",
+      "traduction": "Source Baotu",
+      "pinyin": "Bàotūquán",
+      "nature": "n."
+    },
+    {
+      "mot": "舜泉",
+      "traduction": "Source Shun",
+      "pinyin": "Shùn Quán",
+      "nature": "n."
+    },
+    {
+      "mot": "黑虎泉",
+      "traduction": "Source Tigre Noir",
+      "pinyin": "Hēihǔ Quán",
+      "nature": "n."
+    },
+    {
+      "mot": "珍珠泉",
+      "traduction": "Source Perle",
+      "pinyin": "Zhēnzhū Quán",
+      "nature": "n."
+    },
+    {
+      "mot": "舜",
+      "traduction": "Shun (dirigeant légendaire de la Chine antique)",
+      "pinyin": "Shùn",
+      "nature": "n."
+    },
+    {
+      "mot": "背景",
+      "traduction": "arrière-plan, fond",
+      "pinyin": "bèijǐng",
+      "nature": "n."
+    },
+    {
+      "mot": "干旱",
+      "traduction": "sec, aride",
+      "pinyin": "gānhàn",
+      "nature": "adj."
+    },
+    {
+      "mot": "节水",
+      "traduction": "économiser l'eau",
+      "pinyin": "jiéshuǐ",
+      "nature": "v."
+    },
+    {
+      "mot": "政府",
+      "traduction": "gouvernement",
+      "pinyin": "zhèngfǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "共同",
+      "traduction": "commun, conjoint",
+      "pinyin": "gòngtóng",
+      "nature": "adj."
+    },
+    {
+      "mot": "努力",
+      "traduction": "s'efforcer, effort",
+      "pinyin": "nǔlì",
+      "nature": "v./n."
+    },
+    {
+      "mot": "再次",
+      "traduction": "de nouveau, une seconde fois",
+      "pinyin": "zàicì",
+      "nature": "adv."
+    },
+    {
+      "mot": "宝贵",
+      "traduction": "précieux, de valeur",
+      "pinyin": "bǎoguì",
+      "nature": "adj."
+    },
+    {
+      "mot": "重视",
+      "traduction": "accorder de l'importance à, valoriser",
+      "pinyin": "zhòngshì",
+      "nature": "v."
+    },
+    {
+      "mot": "滴",
+      "traduction": "goutte",
+      "pinyin": "dī",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le suffixe verbal `起来` (qǐlái).",
+      "sous_points": [
+        {
+          "structure": "Verbe + 起来 (由分散到集中)",
+          "description": "Utilisé après un verbe, `起来` indique un mouvement de dispersion à concentration, c'est-à-dire rassembler ou accumuler des choses.",
+          "exemples": [
+            {
+              "texte": "地下水流到这里，碰到火成岩挡住了路，就积蓄起来，越积越多。",
+              "traduction": "Lorsque l'eau souterraine arrive ici, elle rencontre les roches ignées qui bloquent son passage, elle s'accumule donc de plus en plus.",
+              "pinyin": "Dìxiàshuǐ liú dào zhèlǐ, pèng dào huǒchéngyán dǎng zhù le lù, jiù jīxù qǐlái, yuè jī yuè duō."
+            },
+            {
+              "texte": "渔夫想，这一网收起来，鱼一定可以装满整条船。",
+              "traduction": "Le pêcheur pensait, une fois cette prise (avec le filet) ramassée, les poissons pourraient certainement remplir tout le bateau.",
+              "pinyin": "Yúfū xiǎng, zhè yī wǎng shōu qǐlái, yú yīdìng kěyǐ zhuāngmǎn zhěng tiáo chuán."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + 起来 (由显露到隐蔽)",
+          "description": "Utilisé après un verbe, `起来` peut aussi indiquer un mouvement de 'mis à la vue' à 'caché' ou 'dissimulé'.",
+          "exemples": [
+            {
+              "texte": "刘丽知道自己做得不对，躲起来不敢见我。",
+              "traduction": "Liu Li savait qu'elle avait fait quelque chose de mal, elle s'est cachée et n'osait pas me voir.",
+              "pinyin": "Liú Lì zhīdào zìjǐ zuò de bùduì, duǒ qǐlái bù gǎn jiàn wǒ."
+            },
+            {
+              "texte": "为了不被坏人抢走，他把壶埋入地下藏了起来，……",
+              "traduction": "Pour éviter que des personnes malintentionnées ne la volent, il a enterré la gourde sous terre pour la cacher,……",
+              "pinyin": "Wèile bù bèi huàirén qiǎng zǒu, tā bǎ hú mái rù dìxià cáng le qǐlái,……"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La préposition `于` (yú) peut être équivalente à `在` (zài, à/dans), `从` (cóng, de/depuis), `对` (duì, envers/pour), `向` (xiàng, vers), `比` (bǐ, comparer à) etc.",
+      "sous_points": [
+        {
+          "structure": "于 (pour indiquer le temps)",
+          "description": "Utilisé pour situer une action ou un événement dans le temps.",
+          "exemples": [
+            {
+              "texte": "这家公司成立于1997年。",
+              "traduction": "Cette entreprise a été fondée en 1997.",
+              "pinyin": "Zhè jiā gōngsī chénglì yú 1997 nián."
+            }
+          ]
+        },
+        {
+          "structure": "于 (pour indiquer la portée/le domaine)",
+          "description": "Utilisé pour spécifier le domaine d'application ou la portée de quelque chose.",
+          "exemples": [
+            {
+              "texte": "这种药主要用于感冒的治疗。",
+              "traduction": "Ce médicament est principalement utilisé pour le traitement du rhume.",
+              "pinyin": "Zhè zhǒng yào zhǔyào yòng yú gǎnmào de zhìliáo."
+            }
+          ]
+        },
+        {
+          "structure": "于 (pour indiquer le lieu)",
+          "description": "Utilisé pour indiquer l'origine ou l'emplacement de quelque chose.",
+          "exemples": [
+            {
+              "texte": "济南的泉水，来自于济南市以南的广大山区，……",
+              "traduction": "Les sources de Jinan proviennent des vastes régions montagneuses au sud de la ville de Jinan,……",
+              "pinyin": "Jǐnán de quánshuǐ, láizì yú Jǐnán shì yǐ nán de guǎngdà shānqū,……"
+            }
+          ]
+        },
+        {
+          "structure": "于 (pour indiquer l'objet)",
+          "description": "Utilisé pour désigner l'objet ou la cible d'une action ou d'un sentiment.",
+          "exemples": [
+            {
+              "texte": "运动有助于健康。",
+              "traduction": "Le sport est bénéfique pour la santé.",
+              "pinyin": "Yùndòng yǒu zhù yú jiànkāng."
+            },
+            {
+              "texte": "李明半年没找到工作了，没办法，只好求助于当经理的老同学王峰了。",
+              "traduction": "Li Ming n'a pas trouvé de travail depuis six mois, il n'y peut rien, il a dû demander de l'aide à son ancien camarade de classe Wang Feng qui est devenu directeur.",
+              "pinyin": "Lǐ Míng bànián méi zhǎodào gōngzuò le, méi bànfǎ, zhǐhǎo qiúzhù yú dāng jīnglǐ de lǎo tóngxué Wáng Fēng le."
+            }
+          ]
+        },
+        {
+          "structure": "于 (pour indiquer la comparaison)",
+          "description": "Utilisé pour faire une comparaison.",
+          "exemples": [
+            {
+              "texte": "队员们都认为对方的水平远远高于自己。",
+              "traduction": "Tous les membres de l'équipe pensent que le niveau de l'adversaire est bien supérieur au leur.",
+              "pinyin": "Duìyuánmen dōu rènwéi duìfāng de shuǐpíng yuǎnyuǎn gāo yú zìjǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La conjonction `从而` (cóng'ér) est utilisée entre deux propositions. La proposition précédente exprime une cause, une méthode, etc., et la proposition suivante exprime un résultat, un but, etc.",
+      "sous_points": [
+        {
+          "structure": "Clause 1 (cause/méthode) + 从而 + Clause 2 (résultat/but)",
+          "description": "`从而` relie une cause ou une méthode à son résultat ou but.",
+          "exemples": [
+            {
+              "texte": "比赛前做好思想准备可以减少运动员的压力，从而取得比赛的成功。",
+              "traduction": "Bien se préparer mentalement avant une compétition peut réduire le stress des athlètes et ainsi mener au succès de la compétition.",
+              "pinyin": "Bǐsài qián zuò hǎo sīxiǎng zhǔnbèi kěyǐ jiǎnshǎo yùndòngyuán de yālì, cóng'ér qǔdé bǐsài de chénggōng."
+            },
+            {
+              "texte": "在学习过程中及时复习，可以尽早发现和解决问题，加深理解，从而取得更好的成绩。",
+              "traduction": "Réviser à temps pendant le processus d'apprentissage permet de détecter et de résoudre les problèmes le plus tôt possible, d'approfondir la compréhension, et ainsi d'obtenir de meilleurs résultats.",
+              "pinyin": "Zài xuéxí guòchéng zhōng jíshí fùxí, kěyǐ jǐnzǎo fāxiàn hé jiějué wèntí, jiāshēn lǐjiě, cóng'ér qǔdé gèng hǎo de chéngjī."
+            },
+            {
+              "texte": "而济南的老百姓住在泉边，喝着这甜美的泉水，自然对它充满感激之情，从而也产生了许多关于泉水的美丽传说。",
+              "traduction": "Et les habitants de Jinan vivent près des sources, buvant cette eau de source douce, ils sont naturellement remplis de gratitude envers elle, ce qui a aussi donné naissance à de nombreuses belles légendes sur les sources.",
+              "pinyin": "Ér Jǐnán de lǎobǎixìng zhù zài quán biān, hēzhe zhè tiánměi de quánshuǐ, zìrán duì tā chōngmǎn gǎnjī zhī qíng, cóng'ér yě chǎnshēng le xǔduō guānyú quánshuǐ de měilì chuánshuō."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le verbe `为` (wéi).",
+      "sous_points": [
+        {
+          "structure": "Verbe + 为 (sens de '成' ou '成为')",
+          "description": "`为` est souvent utilisé comme complément après un verbe pour exprimer le sens de 'devenir' ou 'se transformer en'.",
+          "exemples": [
+            {
+              "texte": "而济南市区的地下岩石变为了火成岩，……",
+              "traduction": "Or, les roches souterraines du centre-ville de Jinan sont devenues des roches ignées,……",
+              "pinyin": "Ér Jǐnán shìqū de dìxià yánshí biàn wéi le huǒchéngyán,……"
+            },
+            {
+              "texte": "每个人都会遇到各种压力，可是，压力也可以变为动力。",
+              "traduction": "Tout le monde rencontrera diverses pressions, mais la pression peut aussi se transformer en motivation.",
+              "pinyin": "Měi gèrén dōu huì yùdào gè zhǒng yālì, kěshì, yālì yě kěyǐ biàn wéi dònglì."
+            }
+          ]
+        },
+        {
+          "structure": "X 为 Y (sens de '作为' ou '算作')",
+          "description": "`为` peut également signifier 'servir de, être considéré comme, compter comme'.",
+          "exemples": [
+            {
+              "texte": "找工作时，很多人会以收入多少为第一标准，这种想法或不能接受。",
+              "traduction": "Lorsque l'on cherche un emploi, beaucoup de gens prennent le montant du revenu comme premier critère, cette idée est peut-être inacceptable.",
+              "pinyin": "Zhǎo gōngzuò shí, hěn duō rén huì yǐ shōurù duōshǎo wéi dì yī biāozhǔn, zhè zhǒng xiǎngfǎ huò bùnéng jiēshòu."
+            },
+            {
+              "texte": "在他看来，没有工作的生活就不能称其为生活。",
+              "traduction": "À son avis, une vie sans travail ne peut être considérée comme une vie.",
+              "pinyin": "Zài tā kàn lái, méiyǒu gōngzuò de shēnghuó jiù bùnéng chēng qí wéi shēnghuó."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

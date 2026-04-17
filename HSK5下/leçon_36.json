@@ -1,0 +1,69 @@
+{
+  "leçon": 36,
+  "titre": "老舍与养花",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "作家老舍先生爱花，他养的花很多，满满摆了一院子。可除非是那些好种易活、自己会奋斗的花草，否则他是不养的。因为他知道北京的气候对养花来说，不算很好，想把南方的名花养活并非易事。",
+          "traduction": "L'écrivain Monsieur Lao She aimait les fleurs. Il en cultivait beaucoup, remplissant toute une cour. Mais à moins qu'il ne s'agisse de fleurs et d'herbes faciles à planter, faciles à vivre et qui se débrouillent seules, il n'en cultivait pas. Car il savait que le climat de Pékin n'était pas très propice à la culture des fleurs, et qu'il n'était pas facile d'élever des fleurs célèbres du sud.",
+          "pinyin": "Zuòjiā Lǎo Shě xiānshēng ài huā, tā yǎng de huā hěn duō, mǎnmǎn bǎi le yī yuànzi. Kě chúfēi shì nàxiē hǎo zhòng yì huó, zìjǐ huì fèndòu de huācǎo, fǒuzé tā shì bù yǎng de. Yīnwèi tā zhīdào Běijīng de qìhòu duì yǎng huā lái shuō, bù suàn hěn hǎo, xiǎng bǎ nánfāng de mínghuā yǎnghuó bìngfēi yìshì."
+        },
+        {
+          "personnage": null,
+          "texte": "老舍把养花当作一种生活乐趣。他不在乎花开得大小好坏，只要开花，他就高兴。每天老舍像好朋友似的照管着花草。工作的时候，经常写几十个字，就到院中去转转，瞧瞧这棵，看看那朵，有时拿起剪刀给它",
+          "traduction": "Lao She considérait le jardinage comme une joie de vivre. Il ne se souciait pas de la taille ou de la qualité des fleurs, tant qu'elles fleurissaient, il était heureux. Chaque jour, Lao She s'occupait des fleurs comme un bon ami. Quand il travaillait, il écrivait souvent quelques dizaines de caractères, puis allait faire un tour dans la cour, regardait cette plante, voyait cette fleur, et prenait parfois des ciseaux pour lui...",
+          "pinyin": "Lǎo Shě bǎ yǎng huā dàng zuò yī zhǒng shēnghuó lèqù. Tā bù zàihu huā kāi de dàxiǎo hǎohuài, zhǐyào kāihuā, tā jiù gāoxìng. Měitiān Lǎo Shě xiàng hǎo péngyǒu sì de zhàoguǎnzhe huācǎo. Gōngzuò de shíhou, jīngcháng xiě jǐ shí gè zì, jiù dào yuàn zhōng qù zhuànzhuàn, qiáoqiáo zhè kē, kànkàn nà duǒ, yǒushí ná qǐ jiǎndāo gěi tā"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "养",
+          "traduction": "élever, cultiver, entretenir",
+          "pinyin": "yǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "除非",
+          "traduction": "seulement si, à moins que",
+          "pinyin": "chúféi",
+          "nature": "conj."
+        },
+        {
+          "mot": "奋斗",
+          "traduction": "lutter, s'efforcer, se battre",
+          "pinyin": "fèndòu",
+          "nature": "v."
+        },
+        {
+          "mot": "乐趣",
+          "traduction": "joie, plaisir",
+          "pinyin": "lèqù",
+          "nature": "n."
+        },
+        {
+          "mot": "在乎",
+          "traduction": "se soucier, s'en faire pour",
+          "pinyin": "zàihu",
+          "nature": "v."
+        },
+        {
+          "mot": "朵",
+          "traduction": "classificateur pour les fleurs et les nuages",
+          "pinyin": "duǒ",
+          "nature": "m."
+        },
+        {
+          "mot": "剪刀",
+          "traduction": "ciseaux",
+          "pinyin": "jiǎndāo",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": []
+}

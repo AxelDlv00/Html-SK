@@ -1,0 +1,371 @@
+{
+  "leçon": 33,
+  "titre": "以堵治堵——缓解交通有妙招",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "城市汽车的数量迅速增长，最初还被视为是社会发展、经济繁荣的体现。",
+          "traduction": "Le nombre de voitures en ville a augmenté rapidement, ce qui était initialement considéré comme une manifestation du développement social et de la prospérité économique.",
+          "pinyin": "Chéngshì qìchē de shùliàng xùnsù zēngzhǎng, zuìchū hái bèi shìwéi shì shèhuì fāzhǎn, jīngjì fánróng de tǐxiàn."
+        },
+        {
+          "personnage": null,
+          "texte": "但很快人们就发现了问题。随着车流量的增加，道路变得格外拥挤，堵车在大城市中已经成了家常便饭。",
+          "traduction": "Mais très vite, les gens ont découvert le problème. Avec l'augmentation du volume de trafic, les routes sont devenues exceptionnellement encombrées, et les embouteillages sont devenus monnaie courante dans les grandes villes.",
+          "pinyin": "Dàn hěn kuài rénmen jiù fāxiàn le wèntí. Suízhe chē liúliàng de zēngjiā, dàolù biànde géwài yōngjǐ, dǔchē zài dà chéngshì zhōng yǐjīng chéng le jiāchángbiànfàn."
+        },
+        {
+          "personnage": null,
+          "texte": "解决交通拥堵的问题就要减少单位面积道路内的汽车数量，新建或",
+          "traduction": "Pour résoudre le problème des embouteillages, il faut réduire le nombre de voitures par unité de surface de route, construire de nouvelles [routes] ou...",
+          "pinyin": "Jiějué jiāotōng yōngdǔ de wèntí jiù yào jiǎnshǎo dānwèi miànjī dàolù nèi de qìchē shùliàng, xīn jiàn huò"
+        },
+        {
+          "personnage": null,
+          "texte": "加宽道路被公认为最基本的方法。但事实证明这只是我们美好的主观愿望，道路扩建的速度远远跟不上车流量增加的速度，面积的增加并未使道路空出空间来，甚至还会无形之中鼓励更多的司机开车上路，使得市中心的道路更加拥挤。",
+          "traduction": "Élargir les routes est considéré comme la méthode la plus fondamentale. Mais les faits prouvent que ce n'est qu'un de nos beaux désirs subjectifs : la vitesse d'élargissement des routes ne peut absolument pas suivre la vitesse d'augmentation du volume de trafic, l'augmentation de la surface n'a pas libéré d'espace sur les routes, et elle encourage même, de manière invisible, davantage de conducteurs à prendre la route, rendant les routes du centre-ville encore plus encombrées.",
+          "pinyin": "Jiākuān dàolù bèi gōngrèn wéi zuì jīběn de fāngfǎ. Dàn shìshí zhèngmíng zhè zhǐshì wǒmen měihǎo de zhǔguān yuànwàng, dàolù kuòjiàn de sùdù yuǎnyuǎn gēn bù shàng chē liúliàng zēngjiā de sùdù, miànjī de zēngjiā bìng wèi shǐ dàolù kōngchū kōngjiān lái, shènzhì hái huì wúxíng zhī zhōng gǔlì gèng duō de sījī kāichē shàng lù, shǐde shì zhōngxīn de dàolù gèngjiā yōngjǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "那么，如何根治交通拥堵呢？这里我们不妨听听佩·詹森的故事。",
+          "traduction": "Alors, comment résoudre radicalement les embouteillages ? Ici, nous pourrions écouter l'histoire de Pay Jensen.",
+          "pinyin": "Nàme, rúhé gēzhì jiāotōng yōngdǔ ne? Zhèlǐ wǒmen bùfáng tīng tīng Pèi·Zhānsēn de gùshì."
+        },
+        {
+          "personnage": null,
+          "texte": "詹森一到欧洲环境保护署交通部工作，就接到了研究如何解决城市拥堵问题的任务。于是，他开始展开调查，研究收集上来的数据，归纳问题特点，并虚心咨询了有关专家。",
+          "traduction": "Dès que Jensen a commencé à travailler au département des transports de l'Agence européenne pour l'environnement, il a été chargé d'étudier comment résoudre les problèmes d'embouteillages urbains. Il a donc commencé à mener des enquêtes, à étudier les données collectées, à résumer les caractéristiques du problème et à consulter humblement les experts concernés.",
+          "pinyin": "Zhānsēn yī dào Ōuzhōu Huánjìng Bǎohù Shǔ jiāotōng bù gōngzuò, jiù jiē dào le yánjiū rúhé jiějué chéngshì yōngdǔ wèntí de rénwù. Yúshì, tā kāishǐ zhǎnkāi diàochá, yánjiū shōují shànglái de shùjù, guīnà wèntí tèdiǎn, bìng xūxīn zīxún le yǒuguān zhuānjiā."
+        },
+        {
+          "personnage": null,
+          "texte": "九月中旬的一天早晨，詹森照常提前出门赶在早高峰之前去交通部。他看到一个健身的人慢跑通过一个有过街天桥的路口时，为图省事没上天桥，而是横穿马路。结果，他被一辆车撞倒在地，虽然最后他只是受了点轻伤，而且有保险可以赔偿，但司机还是被吓得不轻。",
+          "traduction": "Un matin à la mi-septembre, Jensen est parti tôt comme d'habitude pour se rendre au département des transports avant l'heure de pointe du matin. Il a vu une personne qui faisait du fitness et courait passer une intersection avec une passerelle piétonne ; pour gagner du temps, elle n'est pas montée sur la passerelle, mais a traversé la route. En conséquence, elle a été renversée par une voiture, bien qu'elle n'ait subi que des blessures légères et qu'il y ait une assurance pour la compenser, le conducteur a quand même eu une grosse frayeur.",
+          "pinyin": "Jiǔ yuè zhōngxún de yītiān zǎochén, Zhānsēn zhàocháng tíqián chūmén gǎnzài zǎogāofēng zhīqián qù jiāotōng bù. Tā kàn dào yīgè jiànshēn de rén mànpǎo tōngguò yīgè yǒu guòjiē tiānqiáo de lùkǒu shí, wéi tú shěngshì méi shàng tiānqiáo, ér shì héngchuān mǎlù. Jiéguǒ, tā bèi yī liàng chē zhuàngdǎo zài dì, suīrán zuìhòu tā zhǐshì shòu le diǎn qīngshāng, érqiě yǒu bǎoxiǎn kěyǐ péicháng, dàn sījī háishì bèi xià de bù qīng."
+        },
+        {
+          "personnage": null,
+          "texte": "不过这件事倒是给了詹森启发：开车出行是为了省时省力，但如果情况相反呢？他决定要改变市民出行的观念，反其道而行之——让城市先堵起来，给司机制造麻烦，以堵治堵。",
+          "traduction": "Cependant, cet incident a donné une inspiration à Jensen : conduire pour voyager est pour gagner du temps et de l'effort, mais si la situation était l'inverse ? Il a décidé de changer la conception des déplacements des citoyens, en faisant le contraire — laisser la ville s'embouteiller d'abord, créer des problèmes pour les conducteurs, et combattre les embouteillages par les embouteillages.",
+          "pinyin": "Bùguò zhè jiàn shì dàoshì gěi le Zhānsēn qǐfā: Kāichē chūxíng shì wèile shěng shí shěng lì, dàn rúguǒ qíngkuàng xiāngfǎn ne? Tā juédìng yào gǎibiàn shìmín chūxíng de guānniàn, fǎn qí dào ér xíng zhī — ràng chéngshì xiān dǔ qǐlái, gěi sījī zhìzào máfan, yǐ dǔ zhì dǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "经过多次努力，政府批准了他提出的改革措施，比如，增设红绿灯，让车辆不得不走走停停；在主要十字路口取消地下通道，让行人从地下重返地面；在购物广场、商务大厦的附近不建停车场等。同时，大力发展公共交通。",
+          "traduction": "Après de nombreux efforts, le gouvernement a approuvé les mesures de réforme qu'il a proposées, par exemple, augmenter le nombre de feux de signalisation, forçant les véhicules à s'arrêter et à repartir ; annuler les passages souterrains aux intersections principales, permettant aux piétons de remonter du sous-sol à la surface ; et ne pas construire de parkings à proximité des centres commerciaux et des immeubles de bureaux. En même temps, développer vigoureusement les transports en commun.",
+          "pinyin": "Jīngguò duō cì nǔlì, zhèngfǔ pīzhǔn le tā tíchū de gǎigé cuòshī, bǐrú, zēngshè hónglǜdēng, ràng chēliàng bùdébù zǒu zǒu tíng tíng; zài zhǔyào shízìlùkǒu qǔxiāo dìxià tōngdào, ràng xíngrén cóng dìxià chóng fǎn dìmiàn; zài gòuwù guǎngchǎng, shāngwù dàshà de fùjìn bù jiàn tíngchēchǎng děng. Tóngshí, dàlì fāzhǎn gōnggòng jiāotōng."
+        },
+        {
+          "personnage": null,
+          "texte": "半年过去了，虽然市民们有些抱怨，但效果非常明显，自愿放弃开私家车出门的人越来越多。这也难怪，与其堵在路上浪费时间和汽油，污染环境，倒不如改乘公交出行。这样一来，道路拥堵大为缓解。",
+          "traduction": "Six mois passèrent, et bien que les citoyens se soient un peu plaints, l'effet était très évident : de plus en plus de gens ont volontairement renoncé à prendre leur voiture privée. Ce n'est pas étonnant, plutôt que de perdre du temps et de l'essence dans les embouteillages et de polluer l'environnement, il vaut mieux prendre les transports en commun. De cette façon, les embouteillages routiers ont été grandement soulagés.",
+          "pinyin": "Bànnián guòqù le, suīrán shìmínmen yǒuxiē bàoyuàn, dàn xiàoguǒ fēicháng míngxiǎn, zìyuàn fàngqì kāi sījiāchē chūmén de rén yuè lái yuè duō. Zhè yě nánguài, yǔqí dǔ zài lùshàng làngfèi shíjiān hé qìyóu, wūrǎn huánjìng, dàobùrú gǎichéng gōngjiāo chūxíng. Zhèyàng yī lái, dàolù yōngdǔ dà wéi huǎnjiě."
+        },
+        {
+          "personnage": null,
+          "texte": "城市本是为人而建，如今却被汽车占有，詹森的目标很明确，就是期待能够解放城市，使之更适合人类生活。",
+          "traduction": "Les villes étaient à l'origine construites pour les gens, mais elles sont maintenant occupées par les voitures. L'objectif de Jensen est très clair : il espère pouvoir libérer les villes et les rendre plus adaptées à la vie humaine.",
+          "pinyin": "Chéngshì běn shì wéi rén ér jiàn, rújīn què bèi qìchē zhànyǒu, Zhānsēn de mùbiāo hěn míngquè, jiùshì qīdài nénggòu jiěfàng chéngshì, shǐ zhī gèng shìhé rénlèi shēnghuó."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "缓解",
+          "traduction": "alléger, soulager",
+          "pinyin": "huǎnjiě",
+          "nature": "v."
+        },
+        {
+          "mot": "招(儿)",
+          "traduction": "astuce, coup, méthode",
+          "pinyin": "zhāo(r)",
+          "nature": "n."
+        },
+        {
+          "mot": "繁荣",
+          "traduction": "prospère, florissant",
+          "pinyin": "fánróng",
+          "nature": "adj."
+        },
+        {
+          "mot": "体现",
+          "traduction": "incarner, refléter",
+          "pinyin": "tǐxiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "拥挤",
+          "traduction": "bondé, encombré",
+          "pinyin": "yōngjǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "家常",
+          "traduction": "vie quotidienne d'une famille, routine",
+          "pinyin": "jiācháng",
+          "nature": "n."
+        },
+        {
+          "mot": "面积",
+          "traduction": "surface, espace",
+          "pinyin": "miànjī",
+          "nature": "n."
+        },
+        {
+          "mot": "宽",
+          "traduction": "large, vaste",
+          "pinyin": "kuān",
+          "nature": "adj."
+        },
+        {
+          "mot": "主观",
+          "traduction": "subjectif",
+          "pinyin": "zhǔguān",
+          "nature": "adj."
+        },
+        {
+          "mot": "扩（大）",
+          "traduction": "élargir, étendre",
+          "pinyin": "kuò(dà)",
+          "nature": "v."
+        },
+        {
+          "mot": "根治",
+          "traduction": "guérir radicalement",
+          "pinyin": "gēnzhì",
+          "nature": "v."
+        },
+        {
+          "mot": "不妨",
+          "traduction": "pourrait aussi bien",
+          "pinyin": "bùfáng",
+          "nature": "adv."
+        },
+        {
+          "mot": "展开",
+          "traduction": "lancer, déployer, mener à bien",
+          "pinyin": "zhǎnkāi",
+          "nature": "v."
+        },
+        {
+          "mot": "归纳",
+          "traduction": "déduire, résumer",
+          "pinyin": "guīnà",
+          "nature": "v."
+        },
+        {
+          "mot": "虚心",
+          "traduction": "ouvert d'esprit, modeste",
+          "pinyin": "xūxīn",
+          "nature": "adj."
+        },
+        {
+          "mot": "咨询",
+          "traduction": "consulter, demander conseil",
+          "pinyin": "zīxún",
+          "nature": "v."
+        },
+        {
+          "mot": "中旬",
+          "traduction": "deuxième décade du mois (du 11 au 20)",
+          "pinyin": "zhōngxún",
+          "nature": "n."
+        },
+        {
+          "mot": "照常",
+          "traduction": "comme d'habitude",
+          "pinyin": "zhào cháng",
+          "nature": "adv."
+        },
+        {
+          "mot": "健身",
+          "traduction": "faire de la gym, se maintenir en forme",
+          "pinyin": "jiàn shēn",
+          "nature": "v."
+        },
+        {
+          "mot": "图",
+          "traduction": "viser à, chercher à, convoiter",
+          "pinyin": "tú",
+          "nature": "v."
+        },
+        {
+          "mot": "受（伤）",
+          "traduction": "être blessé, être blessée",
+          "pinyin": "shòu (shāng)",
+          "nature": "v."
+        },
+        {
+          "mot": "保险",
+          "traduction": "assurance",
+          "pinyin": "bǎoxiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "赔偿",
+          "traduction": "indemniser, dédommager",
+          "pinyin": "péicháng",
+          "nature": "v."
+        },
+        {
+          "mot": "政府",
+          "traduction": "gouvernement",
+          "pinyin": "zhèngfǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "批准",
+          "traduction": "approuver, ratifier",
+          "pinyin": "pīzhǔn",
+          "nature": "v."
+        },
+        {
+          "mot": "改革",
+          "traduction": "réformer",
+          "pinyin": "gǎigé",
+          "nature": "v."
+        },
+        {
+          "mot": "取消",
+          "traduction": "annuler, supprimer",
+          "pinyin": "qǔxiāo",
+          "nature": "v."
+        },
+        {
+          "mot": "行人",
+          "traduction": "piéton",
+          "pinyin": "xíng rén",
+          "nature": "n."
+        },
+        {
+          "mot": "广场",
+          "traduction": "place, esplanade",
+          "pinyin": "guǎngchǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "商务",
+          "traduction": "affaires commerciales, commerce",
+          "pinyin": "shāngwù",
+          "nature": "n."
+        },
+        {
+          "mot": "大厦",
+          "traduction": "grand bâtiment, gratte-ciel",
+          "pinyin": "dàshà",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot '照常' (zhàocháng) peut être utilisé comme verbe ou comme adverbe, signifiant 'comme d'habitude' ou indiquant qu'une situation continue sans changement.",
+      "sous_points": [
+        {
+          "structure": "照常 (en tant que verbe)",
+          "description": "Signifie 'comme d'habitude' ou 'rester inchangé'.",
+          "exemples": [
+            {
+              "texte": "虽然战争临近，但这里的日常生活，一切照常。",
+              "traduction": "Bien que la guerre approche, la vie quotidienne ici est comme d'habitude.",
+              "pinyin": "Suīrán zhànzhēng línjìn, dàn zhèlǐ de rìcháng shēnghuó, yīqiè zhàocháng."
+            },
+            {
+              "texte": "大火对东区的商业活动没有造成大的影响，区内商业活动照常。",
+              "traduction": "Le grand incendie n'a pas eu d'impact majeur sur les activités commerciales du quartier est, les activités commerciales dans le quartier se sont déroulées comme d'habitude.",
+              "pinyin": "Dàhuǒ duì dōng qū de shāngyè huódòng méiyǒu zàochéng dà de yǐngxiǎng, qūnèi shāngyè huódòng zhàocháng."
+            }
+          ]
+        },
+        {
+          "structure": "照常 (en tant qu'adverbe)",
+          "description": "Indique qu'une situation continue sans modification, souvent avant un verbe.",
+          "exemples": [
+            {
+              "texte": "在东方广场的迎新活动照常举行。",
+              "traduction": "L'événement d'accueil des nouveaux étudiants sur la Place de l'Orient a eu lieu comme d'habitude.",
+              "pinyin": "Zài Dōngfāng Guǎngchǎng de yíngxīn huódòng zhàocháng jǔxíng."
+            },
+            {
+              "texte": "九月中旬的一天早晨，詹森照常提前出门赶在早高峰之前去交通部。",
+              "traduction": "Un matin à la mi-septembre, Jensen est parti tôt comme d'habitude pour se rendre au département des transports avant l'heure de pointe du matin.",
+              "pinyin": "Jiǔ yuè zhōngxún de yītiān zǎochén, Zhānsēn zhàocháng tíqián chūmén gǎnzài zǎogāofēng zhīqián qù jiāotōng bù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot '难怪' (nánguài) peut être utilisé comme verbe pour exprimer la compréhension ou le pardon, ou comme adverbe pour indiquer que l'on ne trouve plus une situation étrange après en avoir compris la raison.",
+      "sous_points": [
+        {
+          "structure": "难怪 (en tant que verbe)",
+          "description": "Signifie qu'il ne faut pas critiquer ou se plaindre, souvent avec un ton de compréhension ou de pardon.",
+          "exemples": [
+            {
+              "texte": "这也难怪，他每天那么忙，哪儿有时间操心孩子的事啊！",
+              "traduction": "Ce n'est pas étonnant, il est si occupé chaque jour, comment pourrait-il avoir le temps de se soucier des affaires de ses enfants !",
+              "pinyin": "Zhè yě nánguài, tā měitiān nàme máng, nǎr yǒu shíjiān cāoxīn háizi de shì a!"
+            },
+            {
+              "texte": "这也难怪，与其堵在路上浪费时间和汽油，污染环境，倒不如改乘公交出行。",
+              "traduction": "Ce n'est pas étonnant, plutôt que de perdre du temps et de l'essence dans les embouteillages et de polluer l'environnement, il vaut mieux prendre les transports en commun.",
+              "pinyin": "Zhè yě nánguài, yǔqí dǔ zài lùshàng làngfèi shíjiān hé qìyóu, wūrǎn huánjìng, dàobùrú gǎichéng gōngjiāo chūxíng."
+            }
+          ]
+        },
+        {
+          "structure": "难怪 (en tant qu'adverbe)",
+          "description": "Indique que l'on a compris la raison d'une situation et qu'elle ne semble plus étrange.",
+          "exemples": [
+            {
+              "texte": "你的抽屉真乱，难怪总是找不到东西。",
+              "traduction": "Ton tiroir est vraiment en désordre, pas étonnant que tu ne trouves jamais rien.",
+              "pinyin": "Nǐ de chōuti zhēn luàn, nánguài zǒng shì zhǎo bù dào dōngxi."
+            },
+            {
+              "texte": "他都18岁了，还不敢一个人走夜路，难怪大家都叫他胆小鬼。",
+              "traduction": "Il a déjà 18 ans et n'ose toujours pas marcher seul la nuit, pas étonnant que tout le monde l'appelle 'trouillard'.",
+              "pinyin": "Tā dōu shíbā suì le, hái bù gǎn yīgèrén zǒu yèlù, nánguài dàjiā dōu jiào tā dǎnxiǎoguǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La conjonction '与其' (yǔqí) est utilisée pour comparer deux situations ou choix. '与其' est placé devant l'option qui est abandonnée, et est souvent suivi de '不如' (bùrú) ou '宁可' (nìngkě) pour introduire l'option préférée.",
+      "sous_points": [
+        {
+          "structure": "与其 A，不如 B / 宁可 B",
+          "description": "Plutôt que A, il vaut mieux B / je préfère B. Exprime une préférence pour B par rapport à A.",
+          "exemples": [
+            {
+              "texte": "与其说是采访，不如说是向他学习。",
+              "traduction": "Plutôt que de dire que c'est une interview, c'est plutôt apprendre de lui.",
+              "pinyin": "Yǔqí shuō shì cǎifǎng, bùrú shuō shì xiàng tā xuéxí."
+            },
+            {
+              "texte": "与其找个不认真的小时工，我宁可自己打扫。",
+              "traduction": "Plutôt que de prendre un travailleur horaire peu sérieux, je préfère faire le ménage moi-même.",
+              "pinyin": "Yǔqí zhǎo gè bù rènzhēn de xiǎoshígōng, wǒ nìngkě zìjǐ dǎsǎo."
+            },
+            {
+              "texte": "这也难怪，与其堵在路上浪费时间和汽油，污染环境，倒不如改乘公交出行。",
+              "traduction": "Ce n'est pas étonnant, plutôt que de perdre du temps et de l'essence dans les embouteillages et de polluer l'environnement, il vaut mieux prendre les transports en commun.",
+              "pinyin": "Zhè yě nánguài, yǔqí dǔ zài lùshàng làngfèi shíjiān hé qìyóu, wūrǎn huánjìng, dàobùrú gǎichéng gōngjiāo chūxíng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

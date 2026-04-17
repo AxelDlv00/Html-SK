@@ -1,0 +1,524 @@
+{
+  "leçon": 30,
+  "titre": "竞争让市场更高效",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "西班牙人特别喜欢吃沙丁鱼。",
+          "traduction": "Les Espagnols aiment particulièrement manger des sardines.",
+          "pinyin": "Xībānyárén tèbié xǐhuān chī shādīngyú."
+        },
+        {
+          "personnage": null,
+          "texte": "但沙丁鱼对离开大海后的环境极不适应，运输就成了问题。",
+          "traduction": "Mais les sardines s'adaptent très mal à l'environnement après avoir quitté la mer, et le transport est devenu un problème.",
+          "pinyin": "Dàn shādīngyú duì líkāi dàhǎi hòu de huánjìng jí bù shìyìng, yùnshū jiù chéng le wèntí."
+        },
+        {
+          "personnage": null,
+          "texte": "鱼上岸后，过不了多久就会死去。",
+          "traduction": "Après que les poissons aient atteint la côte, ils mourraient en peu de temps.",
+          "pinyin": "Yú shàng àn hòu, guò bù liǎo duōjiǔ jiù huì sǐ qù."
+        },
+        {
+          "personnage": null,
+          "texte": "而死掉的沙丁鱼口感很差，作为商品销售，价格就会便宜很多。",
+          "traduction": "Les sardines mortes ont une très mauvaise texture, et lorsqu'elles sont vendues comme marchandise, leur prix est beaucoup moins cher.",
+          "pinyin": "Ér sǐ diào de shādīngyú kǒugǎn hěn chà, zuòwéi shāngpǐn xiāoshòu, jiàgé jiù huì piányi hěn duō."
+        },
+        {
+          "personnage": null,
+          "texte": "如果上岸时沙丁鱼还活着，鱼的卖价可以涨很多倍。",
+          "traduction": "Si les sardines étaient encore vivantes en arrivant à terre, leur prix de vente pouvait augmenter de nombreuses fois.",
+          "pinyin": "Rúguǒ shàng àn shí shādīngyú hái huózhe, yú de màijià kěyǐ zhǎng hěn duō bèi."
+        },
+        {
+          "personnage": null,
+          "texte": "为了延长沙丁鱼的存活期，减少经济损失，渔民们想了很多办法，但情况仍然没有得到太大的改善。",
+          "traduction": "Afin de prolonger la durée de survie des sardines et de réduire les pertes économiques, les pêcheurs ont imaginé de nombreuses méthodes, mais la situation ne s'est toujours pas beaucoup améliorée.",
+          "pinyin": "Wèile yáncháng shādīngyú de cúnhuóqī, jiǎnshǎo jīngjì sǔnshī, yúmínmen xiǎng le hěn duō bànfǎ, dàn qíngkuàng réngrán méiyǒu dédào tài dà de gǎishàn."
+        },
+        {
+          "personnage": null,
+          "texte": "后来一位渔民无意中发现了一种巧妙而实用的方法：把几条沙丁鱼的天敌鲇鱼放进装鱼的设备中。",
+          "traduction": "Plus tard, un pêcheur a accidentellement découvert une méthode ingénieuse et pratique : mettre quelques poissons-chats, les ennemis naturels des sardines, dans le conteneur à poissons.",
+          "pinyin": "Hòulái yī wèi yúmín wúyì zhōng fāxiàn le yī zhǒng qiǎomiào ér shíyòng de fāngfǎ: bǎ jǐ tiáo shādīngyú de tiāndí niányú fàng jìn zhuāng yú de shèbèi zhōng."
+        },
+        {
+          "personnage": null,
+          "texte": "因为鲇鱼是食肉鱼，无法和沙丁鱼和平共处，它会四处游动寻找小鱼吃，对沙丁鱼构成威胁。",
+          "traduction": "Parce que le poisson-chat est un poisson carnivore et ne peut pas coexister pacifiquement avec les sardines, il nagera partout à la recherche de petits poissons à manger, ce qui constitue une menace pour les sardines.",
+          "pinyin": "Yīnwèi niányú shì shí ròu yú, wúfǎ hé shādīngyú hépíng gòngchǔ, tā huì sìchù yóudòng xúnzhǎo xiǎo yú chī, duì shādīngyú gòuchéng wēixié."
+        },
+        {
+          "personnage": null,
+          "texte": "为了逃避天敌，沙丁鱼自然会不断地加速游动，从而保持了旺盛的生命力，存活的比例大大提高。",
+          "traduction": "Pour échapper à leurs prédateurs naturels, les sardines nageront naturellement de plus en plus vite, maintenant ainsi une vitalité débordante et augmentant considérablement leur taux de survie.",
+          "pinyin": "Wèile táobì tiāndí, shādīngyú zìrán huì bùduàn de jiāsù yóudòng, cóng'ér bǎochí le wàngshèng de shēngmìnglì, cúnhuó de bǐlì dàdà tígāo."
+        },
+        {
+          "personnage": null,
+          "texte": "看到这里，你有什么感想和体会呢？",
+          "traduction": "En voyant cela, quelles sont vos réflexions et impressions ?",
+          "pinyin": "Kàndào zhèlǐ, nǐ yǒu shénme gǎnxiǎng hé tǐhuì ne?"
+        },
+        {
+          "personnage": null,
+          "texte": "其实，这在经济学上被称为“鲇鱼效应”。",
+          "traduction": "En fait, cela est appelé « l'effet poisson-chat » en économie.",
+          "pinyin": "Qíshí, zhè zài jīngjìxué shàng bèi chēng wèi “niányú xiàoyìng”."
+        },
+        {
+          "personnage": null,
+          "texte": "鲇鱼效应对于市场经济以及现代企业管理都有着重要的启发作用。",
+          "traduction": "L'effet poisson-chat a un rôle inspirant important pour l'économie de marché et la gestion des entreprises modernes.",
+          "pinyin": "Niányú xiàoyìng duìyú shìchǎng jīngjì yǐjí xiàndài qǐyè guǎnlǐ dōu yǒu zhe zhòngyào de qǐfā zuòyòng."
+        },
+        {
+          "personnage": null,
+          "texte": "这个概念的核心是：一个市场如果能采取一种措施，刺激企业活跃起来，就能使企业获得足够的活力，在市场中积极参与竞争而不至于落后，同时这样反过来又能促使市场更为高效。",
+          "traduction": "Le cœur de ce concept est le suivant : si un marché peut prendre des mesures pour stimuler l'activité des entreprises, celles-ci peuvent acquérir une vitalité suffisante pour participer activement à la concurrence sur le marché sans prendre de retard, et cela, à son tour, peut rendre le marché plus efficace.",
+          "pinyin": "Zhège gàiniàn de héxīn shì: yī gè shìchǎng rúguǒ néng cǎiqǔ yī zhǒng cuòshī, cìjī qǐyè huóyuè qǐlái, jiù néng shǐ qǐyè huòdé zúgòu de huólì, zài shìchǎng zhōng jījí cānyǔ jìngzhēng ér bùzhìyú luòhòu, tóngshí zhèyàng fǎn guòlái yòu néng cùshǐ shìchǎng gēng wéi gāoxiào."
+        },
+        {
+          "personnage": null,
+          "texte": "从本质上说，“鲇鱼效应”使得企业和员工产生一种危机感，其实就是一种压力效应。",
+          "traduction": "Essentiellement, « l'effet poisson-chat » fait naître un sentiment de crise chez les entreprises et les employés ; c'est en fait un effet de pression.",
+          "pinyin": "Cóng běnzhì shàng shuō, “niányú xiàoyìng” shǐdé qǐyè hé yuángōng chǎnshēng yī zhǒng wēijīgǎn, qíshí jiù shì yī zhǒng yālì xiàoyìng."
+        },
+        {
+          "personnage": null,
+          "texte": "很多研究发现，适度的压力有利于我们保持良好的状态，更加有助于挖掘我们的潜力，从而提高个人的工作效率。",
+          "traduction": "De nombreuses études ont montré qu'une pression modérée nous aide à maintenir un bon état, et contribue davantage à exploiter notre potentiel, améliorant ainsi l'efficacité du travail individuel.",
+          "pinyin": "Hěn duō yánjiū fāxiàn, shìdù de yālì yǒulì yú wǒmen bǎochí liánghǎo de zhuàngtài, gèngjiā yǒu zhù yú wājué wǒmen de qiánlì, cóng'ér tígāo gèrén de gōngzuò xiàolǜ."
+        },
+        {
+          "personnage": null,
+          "texte": "比如运动员每到参加比赛，尤其是决赛时，一定要将自己调整到接近最佳状态，让自己感到适度的压力，如果他不紧张、没压力感，则不利于出成绩。",
+          "traduction": "Par exemple, les athlètes, chaque fois qu'ils participent à une compétition, surtout en finale, doivent s'ajuster à un état proche de leur meilleure forme, et ressentir une pression modérée. S'ils ne sont pas nerveux et n'ont pas de sentiment de pression, cela ne favorisera pas de bons résultats.",
+          "pinyin": "Bǐrú yùndòngyuán měi dào cānjiā bǐsài, yóuqí shì juésài shí, yīdìng yào jiāng zìjǐ tiáozhěng dào jiējìn zuì jiā zhuàngtài, ràng zìjǐ gǎndào shìdù de yālì, rúguǒ tā bù jǐnzhāng, méi yālì gǎn, zé bù lìyú chū chéngjī."
+        },
+        {
+          "personnage": null,
+          "texte": "因此，“鲇鱼效应”的确对挖掘员工潜力、提高企业活力具有积极的意义。",
+          "traduction": "Par conséquent, « l'effet poisson-chat » a en effet une signification positive pour exploiter le potentiel des employés et améliorer la vitalité des entreprises.",
+          "pinyin": "Yīncǐ, “niányú xiàoyìng” díquè duì wājué yuángōng qiánlì, tígāo qǐyè huólì jùyǒu jījí de yìyì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "沙丁鱼",
+          "traduction": "sardine",
+          "pinyin": "shādīngyú",
+          "nature": "n."
+        },
+        {
+          "mot": "运输",
+          "traduction": "transporter, acheminer",
+          "pinyin": "yùnshū",
+          "nature": "v."
+        },
+        {
+          "mot": "岸",
+          "traduction": "rive, berge, côte",
+          "pinyin": "àn",
+          "nature": "n."
+        },
+        {
+          "mot": "商品",
+          "traduction": "marchandise, produit",
+          "pinyin": "shāngpǐn",
+          "nature": "n."
+        },
+        {
+          "mot": "延长",
+          "traduction": "prolonger, rallonger",
+          "pinyin": "yáncháng",
+          "nature": "v."
+        },
+        {
+          "mot": "存活",
+          "traduction": "survivre, exister",
+          "pinyin": "cúnhuó",
+          "nature": "v."
+        },
+        {
+          "mot": "改善",
+          "traduction": "améliorer, rendre quelque chose meilleur",
+          "pinyin": "gǎishàn",
+          "nature": "v."
+        },
+        {
+          "mot": "无意",
+          "traduction": "accidentellement, par inadvertance",
+          "pinyin": "wúyì",
+          "nature": "adv."
+        },
+        {
+          "mot": "巧妙",
+          "traduction": "ingénieux, habile",
+          "pinyin": "qiǎomiào",
+          "nature": "adj."
+        },
+        {
+          "mot": "实用",
+          "traduction": "pratique",
+          "pinyin": "shíyòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "天敌",
+          "traduction": "ennemi naturel",
+          "pinyin": "tiāndí",
+          "nature": "n."
+        },
+        {
+          "mot": "鲇鱼",
+          "traduction": "poisson-chat",
+          "pinyin": "niányú",
+          "nature": "n."
+        },
+        {
+          "mot": "设备",
+          "traduction": "(réf. à un conteneur dans ce texte) équipement, dispositif",
+          "pinyin": "shèbèi",
+          "nature": "n."
+        },
+        {
+          "mot": "和平",
+          "traduction": "paisible",
+          "pinyin": "hépíng",
+          "nature": "adj."
+        },
+        {
+          "mot": "构成",
+          "traduction": "composer, former, constituer, poser (une menace)",
+          "pinyin": "gòuchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "逃避",
+          "traduction": "s'échapper, éviter",
+          "pinyin": "táobì",
+          "nature": "v."
+        },
+        {
+          "mot": "不断",
+          "traduction": "continuellement, sans cesse",
+          "pinyin": "bùduàn",
+          "nature": "adv."
+        },
+        {
+          "mot": "旺盛",
+          "traduction": "exubérant, dynamique",
+          "pinyin": "wàngshèng",
+          "nature": "adj."
+        },
+        {
+          "mot": "比例",
+          "traduction": "proportion, échelle",
+          "pinyin": "bǐlì",
+          "nature": "n."
+        },
+        {
+          "mot": "感想",
+          "traduction": "impressions, réflexions",
+          "pinyin": "gǎnxiǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "体会",
+          "traduction": "ressentir, comprendre (par expérience)",
+          "pinyin": "tǐhuì",
+          "nature": "n."
+        },
+        {
+          "mot": "概念",
+          "traduction": "concept, notion",
+          "pinyin": "gàiniàn",
+          "nature": "n."
+        },
+        {
+          "mot": "核心",
+          "traduction": "noyau, cœur",
+          "pinyin": "héxīn",
+          "nature": "n."
+        },
+        {
+          "mot": "刺激",
+          "traduction": "stimuler, exciter",
+          "pinyin": "cìjī",
+          "nature": "v."
+        },
+        {
+          "mot": "活力",
+          "traduction": "vigueur, vitalité",
+          "pinyin": "huólì",
+          "nature": "n."
+        },
+        {
+          "mot": "落后",
+          "traduction": "prendre du retard, être à la traîne",
+          "pinyin": "luòhòu",
+          "nature": "v."
+        },
+        {
+          "mot": "本质",
+          "traduction": "essence, nature, qualité intrinsèque",
+          "pinyin": "běnzhì",
+          "nature": "n."
+        },
+        {
+          "mot": "员工",
+          "traduction": "personnel, employé",
+          "pinyin": "yuángōng",
+          "nature": "n."
+        },
+        {
+          "mot": "危机",
+          "traduction": "crise",
+          "pinyin": "wēijī",
+          "nature": "n."
+        },
+        {
+          "mot": "有利",
+          "traduction": "bénéfique, avantageux",
+          "pinyin": "yǒulì",
+          "nature": "adj."
+        },
+        {
+          "mot": "挖掘",
+          "traduction": "creuser, déterrer, exploiter",
+          "pinyin": "wājué",
+          "nature": "v."
+        },
+        {
+          "mot": "潜力",
+          "traduction": "potentiel",
+          "pinyin": "qiánlì",
+          "nature": "n."
+        },
+        {
+          "mot": "决赛",
+          "traduction": "finale, match final",
+          "pinyin": "juésài",
+          "nature": "n."
+        },
+        {
+          "mot": "接近",
+          "traduction": "s'approcher, être proche de",
+          "pinyin": "jiējìn",
+          "nature": "v."
+        },
+        {
+          "mot": "佳",
+          "traduction": "bon, excellent",
+          "pinyin": "jiā",
+          "nature": "adj."
+        },
+        {
+          "mot": "的确",
+          "traduction": "en effet, vraiment",
+          "pinyin": "díquè",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "科学研究表明，在竞争过程中，人处于紧张的情绪状态，这能激发人的创造精神，使人反应灵活，想象丰富，有利于个体潜力的发挥。",
+          "traduction": "La recherche scientifique montre que, pendant la compétition, les gens sont dans un état émotionnel tendu, ce qui peut stimuler leur esprit créatif, les rendre réactifs, imaginatifs, et propice au développement du potentiel individuel.",
+          "pinyin": "Kēxué yánjiū biǎomíng, zài jìngzhēng guòchéng zhōng, rén chǔyú jǐnzhāng de qíngxù zhuàngtài, zhè néng jīfā rén de chuàngzào jīngshén, shǐ rén fǎnyìng línghuó, xiǎngxiàng fēngfù, yǒulì yú gètǐ qiánlì de fāhuī."
+        },
+        {
+          "personnage": null,
+          "texte": "竞争的好处确实不少，它有利于运动员创造好成绩，可以增强企业的活力，能够推动经济和社会的发展。",
+          "traduction": "Les avantages de la compétition sont effectivement nombreux : elle aide les athlètes à obtenir de bons résultats, peut renforcer la vitalité des entreprises, et peut promouvoir le développement économique et social.",
+          "pinyin": "Jìngzhēng de hǎochù quèshí bù shǎo, tā yǒulì yú yùndòngyuán chuàngzào hǎo chéngjī, kěyǐ zēngqiáng qǐyè de huólì, nénggòu tuīdòng jīngjì hé shèhuì de fāzhǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "但竞争也有不利的一面，有些失败者会丧失信心、产生自卑感，竞争的压力可能导致我们情绪过分紧张和焦虑，甚至有些人会把别人的成绩看作一种威胁，引发怨恨和妒忌，损害人际关系。",
+          "traduction": "Cependant, la compétition a aussi un inconvénient : certains perdants peuvent perdre confiance en eux et développer un complexe d'infériorité. La pression de la compétition peut nous rendre excessivement tendus et anxieux, et certaines personnes peuvent même considérer les succès des autres comme une menace, provoquant du ressentiment et de la jalousie, et nuisant aux relations interpersonnelles.",
+          "pinyin": "Dàn jìngzhēng yě yǒu bùlì de yī miàn, yǒuxiē shībàizhě huì sàngshī xìnxīn, chǎnshēng zìběigǎn, jìngzhēng de yālì kěnéng dǎozhì wǒmen qíngxù guòfèn jǐnzhāng hé jiāolù, shènzhì yǒuxiē rén huì bǎ biérén de chéngjī kàn zuò yī zhǒng wēixié, yǐnfā yuànhèn hé dùjì, sǔnhài rénjì guānxì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "自卑感",
+          "traduction": "complexe d'infériorité",
+          "pinyin": "zìběigǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "焦虑",
+          "traduction": "anxieux",
+          "pinyin": "jiāolù",
+          "nature": "adj."
+        },
+        {
+          "mot": "妒忌",
+          "traduction": "être jaloux de",
+          "pinyin": "dùjì",
+          "nature": "v."
+        },
+        {
+          "mot": "弊",
+          "traduction": "désavantage",
+          "pinyin": "bì",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Usage de 无意 (wúyì)",
+      "sous_points": [
+        {
+          "structure": "无意 (v.)",
+          "description": "En tant que verbe, 无意 signifie \"ne pas vouloir, ne pas avoir l'intention de\".",
+          "exemples": [
+            {
+              "texte": "他无意伤害任何人。",
+              "traduction": "Il n'avait pas l'intention de blesser qui que ce soit.",
+              "pinyin": "Tā wúyì shānghài rènhé rén."
+            },
+            {
+              "texte": "我无意打扰您，不过我可以跟您谈一会儿吗？",
+              "traduction": "Je n'ai pas l'intention de vous déranger, mais puis-je vous parler un instant ?",
+              "pinyin": "Wǒ wúyì dǎrǎo nín, búguò wǒ kěyǐ gēn nín tán yīhuìr ma?"
+            }
+          ]
+        },
+        {
+          "structure": "无意 (adv.)",
+          "description": "En tant qu'adverbe, 无意 signifie \"non intentionnellement, par accident\". On l'utilise souvent dans la structure \"无意中……\" (wúyì zhōng...).",
+          "exemples": [
+            {
+              "texte": "后来一位渔民无意中发现了一种巧妙而实用的方法。",
+              "traduction": "Plus tard, un pêcheur a accidentellement découvert une méthode ingénieuse et pratique.",
+              "pinyin": "Hòulái yī wèi yúmín wúyì zhōng fāxiàn le yī zhǒng qiǎomiào ér shíyòng de fāngfǎ."
+            },
+            {
+              "texte": "她在收拾花园时，无意地找到了这只耳环。",
+              "traduction": "En rangeant le jardin, elle a trouvé cette boucle d'oreille par hasard.",
+              "pinyin": "Tā zài shōushi huāyuán shí, wúyì de zhǎodào le zhè zhī ěrhuán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Usage de 有利 (yǒulì)",
+      "sous_points": [
+        {
+          "structure": "有利 (adj.) / 有利于 (yǒulì yú)",
+          "description": "En tant qu'adjectif, 有利 signifie \"bénéfique, avantageux\". On utilise souvent \"有利于\" pour exprimer qu'une chose est bénéfique ou utile pour quelqu'un ou quelque chose. La forme négative est \"不利\" (bù lì).",
+          "exemples": [
+            {
+              "texte": "高高的个子、漂亮的外表，都是他的有利条件。",
+              "traduction": "Une grande taille et une belle apparence sont toutes ses conditions avantageuses.",
+              "pinyin": "Gāogāo de gèzi, piàoliang de wàibiǎo, dōu shì tā de yǒulì tiáojiàn."
+            },
+            {
+              "texte": "很多研究发现，适度的压力有利于我们保持良好的状态，……",
+              "traduction": "De nombreuses études ont montré qu'une pression modérée nous aide à maintenir un bon état, ...",
+              "pinyin": "Hěn duō yánjiū fāxiàn, shìdù de yālì yǒulì yú wǒmen bǎochí liánghǎo de zhuàngtài,……"
+            },
+            {
+              "texte": "笑能促进心肺活动，改善肌肉紧张状况，对睡眠也是有利的。",
+              "traduction": "Le rire peut favoriser l'activité cardiorespiratoire, améliorer la tension musculaire, et est également bénéfique pour le sommeil.",
+              "pinyin": "Xiào néng cùjìn xīnfèi huódòng, gǎishàn jīròu jǐnzhāng zhuàngkuàng, duì shuìmián yě shì yǒulì de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Usage de 的确 (díquè)",
+      "sous_points": [
+        {
+          "structure": "的确 (adv.)",
+          "description": "En tant qu'adverbe, 的确 signifie \"tout à fait vrai, réellement, en effet\". Il peut être redoublé en \"的的确确\" (de díquè què).",
+          "exemples": [
+            {
+              "texte": "因此，“鲇鱼效应”的确对挖掘员工潜力、提高企业活力具有积极的正面意义。",
+              "traduction": "Par conséquent, « l'effet poisson-chat » a en effet une signification positive pour exploiter le potentiel des employés et améliorer la vitalité des entreprises.",
+              "pinyin": "Yīncǐ, “niányú xiàoyìng” díquè duì wājué yuángōng qiánlì, tígāo qǐyè huólì jùyǒu jījí de zhèngmiàn yìyì."
+            },
+            {
+              "texte": "他的确是我所教过的学生中最聪明的。",
+              "traduction": "Il est vraiment le plus intelligent des étudiants que j'ai enseignés.",
+              "pinyin": "Tā díquè shì wǒ suǒ jiàoguò de xuéshēng zhōng zuì cōngmíng de."
+            },
+            {
+              "texte": "咱们总裁选择李阳负责的的确确有些冒险，因为他太年轻了。",
+              "traduction": "Notre PDG a vraiment pris un risque en choisissant Li Yang pour la responsabilité, car il est trop jeune.",
+              "pinyin": "Zánmen zǒngcái xuǎnzé Lǐ Yáng fùzé de díquè què yǒuxiē màoxiǎn, yīnwèi tā tài niánqīng le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Distinction entre 接近 (jiējìn) et 靠近 (kàojìn)",
+      "sous_points": [
+        {
+          "structure": "接近 (jiējìn)",
+          "description": "Peut être un verbe ou un adjectif. En tant que verbe, signifie \"s'approcher, être proche\". Peut être utilisé pour une distance spatiale ou temporelle, et aussi pour des situations abstraites comme des nombres, des niveaux ou des émotions. En tant qu'adjectif, signifie \"proche de, similaire à\".",
+          "exemples": [
+            {
+              "texte": "我们已经接近目的地了。",
+              "traduction": "Nous sommes déjà proches de notre destination.",
+              "pinyin": "Wǒmen yǐjīng jiējìn mùdìdì le."
+            },
+            {
+              "texte": "现在是冬天，气温接近零度。",
+              "traduction": "C'est l'hiver, la température est proche de zéro degré.",
+              "pinyin": "Xiànzài shì dōngtiān, qìwēn jiējìn língdù."
+            },
+            {
+              "texte": "他的表演达到了接近完美的程度。",
+              "traduction": "Sa performance a atteint un niveau proche de la perfection.",
+              "pinyin": "Tā de biǎoyǎn dádào le jiējìn wánměi de chéngdù."
+            }
+          ]
+        },
+        {
+          "structure": "靠近 (kàojìn)",
+          "description": "Principalement un verbe, signifie \"s'approcher, être près de\". Il est généralement utilisé pour décrire l'approche physique dans l'espace ou la distance entre des objets ou des personnes. Il met l'accent sur l'action de se rapprocher ou la proximité physique. Ne peut pas être utilisé pour des concepts abstraits comme des nombres ou des niveaux.",
+          "exemples": [
+            {
+              "texte": "请不要靠近火炉。",
+              "traduction": "Veuillez ne pas vous approcher du poêle.",
+              "pinyin": "Qǐng bùyào kàojìn huǒlú."
+            },
+            {
+              "texte": "我喜欢坐在靠近窗户的位置。",
+              "traduction": "J'aime m'asseoir près de la fenêtre.",
+              "pinyin": "Wǒ xǐhuān zuò zài kàojìn chuānghù de wèizhì."
+            },
+            {
+              "texte": "他慢慢地靠近了那只猫。",
+              "traduction": "Il s'est lentement approché du chat.",
+              "pinyin": "Tā mànman de kàojìn le nà zhī māo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

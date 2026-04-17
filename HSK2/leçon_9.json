@@ -1,0 +1,344 @@
+{
+  "leçon": 9,
+  "titre": "你好！请问张欢在吗？",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你好！请问张欢在吗？",
+          "traduction": "Bonjour ! Puis-je demander si Zhang Huan est là ?",
+          "pinyin": "Nǐ hǎo! Qǐngwèn Zhāng Huān zài ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "你打错了，我们这儿没有叫张欢的。",
+          "traduction": "Vous avez fait erreur, il n'y a personne qui s'appelle Zhang Huan ici.",
+          "pinyin": "Nǐ dǎcuò le, wǒmen zhèr méiyǒu jiào Zhāng Huān de."
+        },
+        {
+          "personnage": "A",
+          "texte": "对不起。",
+          "traduction": "Désolé(e).",
+          "pinyin": "Duìbuqǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "错",
+          "traduction": "faux, incorrect",
+          "pinyin": "cuò",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "您从几岁开始学习跳舞？",
+          "traduction": "À quel âge avez-vous commencé à apprendre la danse ?",
+          "pinyin": "Nín cóng jǐ suì kāishǐ xuéxí tiào wǔ?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我第一次跳舞是在七岁的时候。",
+          "traduction": "J'ai dansé pour la première fois à l'âge de sept ans.",
+          "pinyin": "Wǒ dì yī cì tiào wǔ shì zài qī suì de shíhou."
+        },
+        {
+          "personnage": "A",
+          "texte": "我女儿今年也七岁了。我希望她能跟您学跳舞，可以吗？",
+          "traduction": "Ma fille a aussi sept ans cette année. J'espère qu'elle pourra apprendre la danse avec vous, est-ce possible ?",
+          "pinyin": "Wǒ nǚ'ér jīnnián yě qī suì le. Wǒ xīwàng tā néng gēn nín xué tiào wǔ, kěyǐ ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "没问题，非常欢迎。",
+          "traduction": "Pas de problème, vous êtes la bienvenue.",
+          "pinyin": "Méi wèntí, fēicháng huānyíng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "从",
+          "traduction": "depuis, de",
+          "pinyin": "cóng",
+          "nature": "prep."
+        },
+        {
+          "mot": "跳舞",
+          "traduction": "danser",
+          "pinyin": "tiào wǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "第一",
+          "traduction": "premier",
+          "pinyin": "dì yī",
+          "nature": "num."
+        },
+        {
+          "mot": "希望",
+          "traduction": "espérer, souhaiter",
+          "pinyin": "xīwàng",
+          "nature": "v."
+        },
+        {
+          "mot": "问题",
+          "traduction": "question, problème",
+          "pinyin": "wèntí",
+          "nature": "n."
+        },
+        {
+          "mot": "欢迎",
+          "traduction": "accueillir",
+          "pinyin": "huānyíng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你知道吗？大卫找到工作了。",
+          "traduction": "Tu savais ? David a trouvé un travail.",
+          "pinyin": "Nǐ zhīdào ma? Dàwèi zhǎodào gōngzuò le."
+        },
+        {
+          "personnage": "B",
+          "texte": "太好了！他从什么时候开始上班？",
+          "traduction": "Génial ! Quand commence-t-il à travailler ?",
+          "pinyin": "Tài hǎo le! Tā cóng shénme shíhou kāishǐ shàng bān?"
+        },
+        {
+          "personnage": "A",
+          "texte": "从下个星期一开始。",
+          "traduction": "À partir de lundi prochain.",
+          "pinyin": "Cóng xià ge xīngqī yī kāishǐ."
+        },
+        {
+          "personnage": "B",
+          "texte": "这是他的第一个工作，希望他能喜欢。",
+          "traduction": "C'est son premier travail, j'espère qu'il l'aimera.",
+          "pinyin": "Zhè shì tā de dì yī ge gōngzuò, xīwàng tā néng xǐhuan."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "上班",
+          "traduction": "aller au travail, travailler",
+          "pinyin": "shàng bān",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天的考试怎么样？你都听懂了吗？",
+          "traduction": "Comment était l'examen d'hier ? As-tu tout compris à l'écoute ?",
+          "pinyin": "Zuótiān de kǎoshì zěnmeyàng? Nǐ dōu tīng dǒng le ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "听懂了。",
+          "traduction": "J'ai compris.",
+          "pinyin": "Tīng dǒng le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你都做完了没有？",
+          "traduction": "As-tu tout fini de faire ?",
+          "pinyin": "Nǐ dōu zuò wán le méiyǒu?"
+        },
+        {
+          "personnage": "B",
+          "texte": "题太多，我没做完。",
+          "traduction": "Il y avait trop de questions, je n'ai pas tout terminé.",
+          "pinyin": "Tí tài duō, wǒ méi zuò wán."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "懂",
+          "traduction": "comprendre, savoir",
+          "pinyin": "dǒng",
+          "nature": "v."
+        },
+        {
+          "mot": "完",
+          "traduction": "finir, terminer",
+          "pinyin": "wán",
+          "nature": "v."
+        },
+        {
+          "mot": "题",
+          "traduction": "question, problème",
+          "pinyin": "tí",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les compléments de résultat (结果补语)",
+      "sous_points": [
+        {
+          "structure": "Verbe + Complément de Résultat",
+          "description": "Certains verbes ou adjectifs peuvent être placés après un verbe pour compléter ou expliquer le résultat d'une action. Ils sont appelés compléments de résultat.",
+          "exemples": [
+            {
+              "texte": "看见",
+              "traduction": "voir (avec succès)",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "texte": "听懂",
+              "traduction": "comprendre (par l'écoute)",
+              "pinyin": "tīngdǒng"
+            },
+            {
+              "texte": "买到",
+              "traduction": "acheter (avec succès)",
+              "pinyin": "mǎidào"
+            },
+            {
+              "texte": "做完",
+              "traduction": "finir (de faire)",
+              "pinyin": "zuòwán"
+            },
+            {
+              "texte": "学好",
+              "traduction": "bien apprendre",
+              "pinyin": "xuéhǎo"
+            }
+          ]
+        },
+        {
+          "structure": "没(有) + Verbe + Complément de Résultat",
+          "description": "Pour former la forme négative d'un complément de résultat, on ajoute «没（有）» avant le verbe. Dans ce cas, «了» ne peut pas apparaître à la fin de la phrase.",
+          "exemples": [
+            {
+              "texte": "A: 昨天的考试你听懂了吗？ B: 我没听懂。",
+              "traduction": "A: As-tu compris l'examen d'hier à l'écoute ? B: Je n'ai pas compris.",
+              "pinyin": "A: Zuótiān de kǎoshì nǐ tīng dǒng le ma? B: Wǒ méi tīng dǒng."
+            },
+            {
+              "texte": "A: 饭做好了吗？ B: 还没做好。",
+              "traduction": "A: Le repas est-il prêt ? B: Pas encore.",
+              "pinyin": "A: Fàn zuò hǎo le ma? B: Hái méi zuò hǎo."
+            },
+            {
+              "texte": "我没看见他。",
+              "traduction": "Je ne l'ai pas vu.",
+              "pinyin": "Wǒ méi kànjiàn tā."
+            },
+            {
+              "texte": "他没买到电影票。",
+              "traduction": "Il n'a pas réussi à acheter les billets de cinéma.",
+              "pinyin": "Tā méi mǎidào diànyǐngpiào."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + Complément de Résultat + 了没有?",
+          "description": "Pour former une question, «（了）没有» est souvent ajouté à la fin de la phrase.",
+          "exemples": [
+            {
+              "texte": "你听懂了没有？",
+              "traduction": "As-tu compris ?",
+              "pinyin": "Nǐ tīng dǒng le méiyǒu?"
+            },
+            {
+              "texte": "你做完了没有？",
+              "traduction": "As-tu terminé ?",
+              "pinyin": "Nǐ zuò wán le méiyǒu?"
+            },
+            {
+              "texte": "你看见他了没有？",
+              "traduction": "L'as-tu vu ?",
+              "pinyin": "Nǐ kànjiàn tā le méiyǒu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La préposition «从»",
+      "sous_points": [
+        {
+          "structure": "从 (cóng)",
+          "description": "La préposition «从» introduit le point de départ d'une période de temps, d'une distance, d'un processus ou d'une séquence. Elle est souvent utilisée avec «到» (dào).",
+          "exemples": [
+            {
+              "texte": "从八点到十二点",
+              "traduction": "de huit heures à douze heures",
+              "pinyin": "cóng bādiǎn dào shí'èr diǎn"
+            },
+            {
+              "texte": "从学校到我家",
+              "traduction": "de l'école à ma maison",
+              "pinyin": "cóng xuéxiào dào wǒ jiā"
+            },
+            {
+              "texte": "从昨天开始下雨了",
+              "traduction": "il a commencé à pleuvoir depuis hier",
+              "pinyin": "cóng zuótiān kāishǐ xiàyǔ le"
+            },
+            {
+              "texte": "从今天开始，我学习汉语",
+              "traduction": "À partir d'aujourd'hui, j'apprends le chinois.",
+              "pinyin": "cóng jīntiān kāishǐ, wǒ xuéxí Hànyǔ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "«第~» indiquant l'ordre",
+      "sous_points": [
+        {
+          "structure": "第 + Numéral + Classificateur",
+          "description": "«第» est souvent placé avant un groupe numéral-classificateur pour indiquer l'ordre.",
+          "exemples": [
+            {
+              "texte": "第一次",
+              "traduction": "la première fois",
+              "pinyin": "dì yī cì"
+            },
+            {
+              "texte": "第二个",
+              "traduction": "le deuxième",
+              "pinyin": "dì èr ge"
+            },
+            {
+              "texte": "第三十课",
+              "traduction": "la trentième leçon",
+              "pinyin": "dì sānshí kè"
+            },
+            {
+              "texte": "第八个星期",
+              "traduction": "la huitième semaine",
+              "pinyin": "dì bā ge xīngqī"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "leçon": 17,
+  "titre": "谁都有办法看好你的“病”",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "周经理，下个星期我可以请几天假吗？",
+          "traduction": "Manager Zhou, puis-je prendre quelques jours de congé la semaine prochaine ?",
+          "pinyin": "Zhōu jīnglǐ, xià ge xīngqī wǒ kěyǐ qǐng jǐ tiān jià ma?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "你有什么事？",
+          "traduction": "Quel est le problème ?",
+          "pinyin": "Nǐ yǒu shénme shì?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我的一个老朋友结婚，我跟他两年没见了。",
+          "traduction": "Un de mes vieux amis se marie, je ne l'ai pas vu depuis deux ans.",
+          "pinyin": "Wǒ de yí ge lǎo péngyou jié hūn, wǒ gēn tā liǎng nián méi jiàn le."
+        },
+        {
+          "personnage": "周明",
+          "texte": "你一共想请几天假？",
+          "traduction": "Combien de jours de congé souhaites-tu prendre au total ?",
+          "pinyin": "Nǐ yígòng xiǎng qǐng jǐ tiān jià?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "三天。",
+          "traduction": "Trois jours.",
+          "pinyin": "Sān tiān."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "请假",
+          "traduction": "Demander un congé",
+          "pinyin": "qǐng jià",
+          "nature": "v."
+        },
+        {
+          "mot": "一共",
+          "traduction": "Au total",
+          "pinyin": "yígòng",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "小丽，那个高高的男人是你们公司的吗？你对他了解吗？",
+          "traduction": "Xiao Li, cet homme grand est-il de votre entreprise ? Le connais-tu bien ?",
+          "pinyin": "Xiǎolì, nàge gāogāo de nánrén shì nǐmen gōngsī de ma? Nǐ duì tā liǎojiě ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我们过去是邻居，后来是大学同学，关系一直很不错。",
+          "traduction": "Nous étions voisins autrefois, puis camarades de classe à l'université, notre relation a toujours été très bonne.",
+          "pinyin": "Wǒmen guòqù shì línjū, hòulái shì dàxué tóngxué, guānxì yīzhí hěn bùcuò."
+        },
+        {
+          "personnage": "同事",
+          "texte": "他一般喜欢做什么？",
+          "traduction": "Qu'est-ce qu'il aime faire généralement ?",
+          "pinyin": "Tā yìbān xǐhuan zuò shénme?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "他有很多爱好，唱歌、画画儿、踢足球，什么都会。",
+          "traduction": "Il a de nombreux passe-temps : chanter, peindre, jouer au football, il sait tout faire.",
+          "pinyin": "Tā yǒu hěn duō àihào, chàng gē, huà huàr, tī zúqiú, shénme dōu huì."
+        },
+        {
+          "personnage": "同事",
+          "texte": "真的？那你介绍我们认识认识吧。",
+          "traduction": "Vraiment ? Alors présente-nous l'un à l'autre.",
+          "pinyin": "Zhēn de? Nà nǐ jièshào wǒmen rènshi rènshi ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "不行，现在他是我丈夫。",
+          "traduction": "Non, maintenant c'est mon mari.",
+          "pinyin": "Bù xíng, xiànzài tā shì wǒ zhàngfu."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "后来",
+          "traduction": "Plus tard, ensuite",
+          "pinyin": "hòulái",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "最近我觉得哪儿都不舒服，你带我去医院检查检查吧。",
+          "traduction": "Récemment, je ne me sens pas bien du tout, emmène-moi à l'hôpital pour un examen.",
+          "pinyin": "Zuìjìn wǒ juéde nǎr dōu bù shūfu, nǐ dài wǒ qù yīyuàn jiǎnchá jiǎncha ba."
+        },
+        {
+          "personnage": "周明",
+          "texte": "不用去医院，谁都有办法看好你的“病”。我问你，你多久没运动了？",
+          "traduction": "Pas besoin d'aller à l'hôpital, n'importe qui a un moyen de guérir ta « maladie ». Je te demande, depuis combien de temps n'as-tu pas fait d'exercice ?",
+          "pinyin": "Bùyòng qù yīyuàn, shéi dōu yǒu bànfǎ kànhǎo nǐ de “bìng”. Wǒ wèn nǐ, nǐ duō jiǔ méi yùndòng le?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "我三年没运动了。",
+          "traduction": "Je n'ai pas fait d'exercice depuis trois ans.",
+          "pinyin": "Wǒ sān nián méi yùndòng le."
+        },
+        {
+          "personnage": "周明",
+          "texte": "谁都知道运动对身体好。但是你吃饱了就睡。",
+          "traduction": "Tout le monde sait que le sport est bon pour le corps. Mais tu dors dès que tu as mangé à ta faim.",
+          "pinyin": "Shéi dōu zhīdào yùndòng duì shēntǐ hǎo. Dànshì nǐ chībāole jiù shuì."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "为了健康，我真应该多锻炼锻炼了。从明天起，我决定每天去长跑。",
+          "traduction": "Pour ma santé, je devrais vraiment faire plus d'exercice. À partir de demain, je décide de faire de la course à pied tous les jours.",
+          "pinyin": "Wèile jiànkāng, wǒ zhēn yīnggāi duō duànliàn duànliàn le. Cóng míngtiān qǐ, wǒ juédìng měi tiān qù chángpǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "办法",
+          "traduction": "Moyen, méthode",
+          "pinyin": "bànfǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "为了",
+          "traduction": "Pour, dans le but de",
+          "pinyin": "wèile",
+          "nature": "prep."
+        },
+        {
+          "mot": "决定",
+          "traduction": "Décider",
+          "pinyin": "juédìng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "“运动很重要”这句话谁都懂。但是你知道怎么运动吗？",
+          "traduction": "Tout le monde comprend la phrase « le sport est très important ». Mais savez-vous comment faire du sport ?",
+          "pinyin": "“Yùndòng hěn zhòngyào” zhè jù huà shéi dōu dǒng. Dànshì nǐ zhīdào zěnme yùndòng ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "第一，要选择“对”的时间。一般来说，早上9点是最好的时间，冬天要再晚一些。",
+          "traduction": "Premièrement, il faut choisir le « bon » moment. Généralement, 9 heures du matin est le meilleur moment, en hiver, il faut un peu plus tard.",
+          "pinyin": "Dì yī, yào xuǎnzé “duì” de shíjiān. Yībān lái shuō, zǎoshang jiǔ diǎn shì zuì hǎo de shíjiān, dōngtiān yào zài wǎn yīxiē."
+        },
+        {
+          "personnage": null,
+          "texte": "第二，要选择“对”的地点，公园、山上、游泳馆，这些地方都可以运动。",
+          "traduction": "Deuxièmement, il faut choisir le « bon » endroit : les parcs, les montagnes, les piscines, tous ces endroits sont propices à l'exercice.",
+          "pinyin": "Dì èr, yào xuǎnzé “duì” de dìdiǎn, gōngyuán, shānshang, yóuyǒngguǎn, zhèxiē dìfāng dōu kěyǐ yùndòng."
+        },
+        {
+          "personnage": null,
+          "texte": "第三，必须要根据自己的健康情况运动。",
+          "traduction": "Troisièmement, il faut absolument faire du sport en fonction de son état de santé.",
+          "pinyin": "Dì sān, bìxū yào gēnjù zìjǐ de jiànkāng qíngkuàng yùndòng."
+        },
+        {
+          "personnage": null,
+          "texte": "如果你很久没爬山或者游泳了，运动一会儿就一定要休息休息。",
+          "traduction": "Si vous n'avez pas fait de randonnée ou de natation depuis longtemps, après avoir fait de l'exercice pendant un moment, vous devez absolument vous reposer.",
+          "pinyin": "Rúguǒ nǐ hěn jiǔ méi pá shān huòzhě yóu yǒng le, yùndòng yíhuìr jiù yídìng yào xiūxi xiūxi."
+        },
+        {
+          "personnage": null,
+          "texte": "还要记得刚运动完口渴的时候，不要马上喝水。",
+          "traduction": "Il faut aussi se souvenir de ne pas boire d'eau immédiatement quand on a soif juste après l'exercice.",
+          "pinyin": "Hái yào jìde gāng yùndòng wán kǒu kě de shíhou, bùyào mǎshàng hē shuǐ."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "邻居",
+      "traduction": "Voisin",
+      "pinyin": "línjū",
+      "nature": "n."
+    },
+    {
+      "mot": "爱好",
+      "traduction": "Hobby, centre d'intérêt",
+      "pinyin": "àihào",
+      "nature": "n."
+    },
+    {
+      "mot": "选择",
+      "traduction": "Choisir, sélection",
+      "pinyin": "xuǎnzé",
+      "nature": "v."
+    },
+    {
+      "mot": "饱",
+      "traduction": "Rassasié, plein",
+      "pinyin": "bǎo",
+      "nature": "adj."
+    },
+    {
+      "mot": "渴",
+      "traduction": "Avoir soif, assoiffé",
+      "pinyin": "kě",
+      "nature": "adj."
+    },
+    {
+      "mot": "冬天",
+      "traduction": "Hiver",
+      "pinyin": "dōngtiān",
+      "nature": "n."
+    },
+    {
+      "mot": "请假",
+      "traduction": "Demander un congé",
+      "pinyin": "qǐng jià",
+      "nature": "v."
+    },
+    {
+      "mot": "一共",
+      "traduction": "Au total",
+      "pinyin": "yígòng",
+      "nature": "adv."
+    },
+    {
+      "mot": "后来",
+      "traduction": "Plus tard, ensuite",
+      "pinyin": "hòulái",
+      "nature": "n."
+    },
+    {
+      "mot": "办法",
+      "traduction": "Moyen, méthode",
+      "pinyin": "bànfǎ",
+      "nature": "n."
+    },
+    {
+      "mot": "为了",
+      "traduction": "Pour, dans le but de",
+      "pinyin": "wèile",
+      "nature": "prep."
+    },
+    {
+      "mot": "决定",
+      "traduction": "Décider",
+      "pinyin": "juédìng",
+      "nature": "v."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La réduplication des verbes disyllabiques",
+      "sous_points": [
+        {
+          "structure": "ABAB (ex: 休息休息)",
+          "description": "La forme d'un verbe disyllabique réduit est « ABAB », comme « 休息休息 », indiquant une action de courte durée ou une tentative.",
+          "exemples": [
+            {
+              "texte": "他是谁？你介绍我们认识认识吧。",
+              "traduction": "Qui est-il ? Présente-le-nous.",
+              "pinyin": "Tā shì shéi? Nǐ jièshào wǒmen rènshi rènshi ba."
+            },
+            {
+              "texte": "他是新来的，有时间你帮助帮助他吧。",
+              "traduction": "Il est nouveau, si tu as le temps, aide-le un peu.",
+              "pinyin": "Tā shì xīn lái de, yǒu shíjiān nǐ bāngzhù bāngzhù tā ba."
+            },
+            {
+              "texte": "这是本新书，你学习学习吧。",
+              "traduction": "C'est un nouveau livre, tu peux l'étudier un peu.",
+              "pinyin": "Zhè shì běn xīn shū, nǐ xuéxí xuéxí ba."
+            },
+            {
+              "texte": "我真应该多锻炼锻炼了。",
+              "traduction": "Je devrais vraiment faire plus d'exercice.",
+              "pinyin": "Wǒ zhēn yīnggāi duō duànliàn duànliàn le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Utilisation flexible des pronoms interrogatifs 3",
+      "sous_points": [
+        {
+          "structure": "Pronom interrogatif + 都/也 + (不/没) + Verbe/Adjectif",
+          "description": "En chinois, les pronoms interrogatifs tels que “谁”, “什么”, “怎么” et “哪儿” peuvent être utilisés pour désigner chaque membre d'un certain domaine, indiquant que tous sont identiques d'une certaine manière, sans exception.",
+          "exemples": [
+            {
+              "texte": "谁都喜欢小丽。",
+              "traduction": "Tout le monde aime Xiao Li.",
+              "pinyin": "Shéi dōu xǐhuan Xiǎolì."
+            },
+            {
+              "texte": "小刚什么都喜欢吃。",
+              "traduction": "Xiaogang aime manger de tout.",
+              "pinyin": "Xiǎogāng shénme dōu xǐhuan chī."
+            },
+            {
+              "texte": "我们怎么去公园都可以。",
+              "traduction": "Nous pouvons aller au parc de n'importe quelle manière.",
+              "pinyin": "Wǒmen zěnme qù gōngyuán dōu kěyǐ."
+            },
+            {
+              "texte": "最近我觉得哪儿都不舒服。",
+              "traduction": "Récemment, je ne me sens pas bien du tout.",
+              "pinyin": "Zuìjìn wǒ juéde nǎr dōu bù shūfu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

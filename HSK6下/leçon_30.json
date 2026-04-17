@@ -1,0 +1,474 @@
+{
+  "leçon": 30,
+  "titre": "你睡好了吗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "对普通人来说，睡觉只是惯例，可是对于患有顽固失眠症的人来说，睡觉却成了难得的奢侈。",
+          "traduction": "Pour les gens ordinaires, dormir n'est qu'une routine, mais pour ceux qui souffrent d'insomnie tenace, dormir est devenu un luxe rare.",
+          "pinyin": "Duì pǔtōngrén lái shuō, shuìjiào zhǐ shì guànlì, kěshì duìyú huàn yǒu wángù shīmiánzhèng de rén lái shuō, shuìjiào què chéngle nándé de shēchǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "近日，中国发布的睡眠指数总得分66.5分，超过 36.2% 的居民得分低于及格线60分。统计数字显示，睡眠指数的得分随着城市层级的升高而下降，一线城市①的平均睡眠指数为60.3分，三线城市为61.4分，而农村和小城镇得分均在70分以上。可见，当前失眠症正扰乱着人们的情绪，摧残着城市人群的健康。",
+          "traduction": "Récemment, l'indice de sommeil publié en Chine a obtenu un score total de 66,5 points, plus de 36,2% des résidents ayant obtenu un score inférieur à la ligne de passage de 60 points. Les statistiques montrent que le score de l'indice de sommeil diminue à mesure que le niveau de la ville augmente : l'indice de sommeil moyen des villes de premier rang① est de 60,3 points, celui des villes de troisième rang est de 61,4 points, tandis que les zones rurales et les petites villes ont toutes des scores supérieurs à 70 points. On voit donc que l'insomnie actuelle perturbe les émotions des gens et ravage la santé des populations urbaines.",
+          "pinyin": "Jìnrì, Zhōngguó fābù de shuìmián zhǐshù zǒng défēn 66.5 fēn, chāoguò 36.2% de jūmín défēn dī yú jí gēxiàn 60 fēn. Tǒngjì shùzì xiǎnshì, shuìmián zhǐshù de défēn suízhe chéngshì céngjí de shēnggāo ér xiàjiàng, yīxiàn chéngshì ① de píngjūn shuìmián zhǐshù wèi 60.3 fēn, sānxian chéngshì wèi 61.4 fēn, ér nóngcūn hé xiǎo chéngzhèn défēn jūn zài 70 fēn yǐshàng. Kějiàn, dāngqián shīmiánzhèng zhèng rǎoluànzhe rénmen de qíngxù, cuīcánzhe chéngshì rénqún de jiànkāng."
+        },
+        {
+          "personnage": null,
+          "texte": "调查发现，该睡时不睡，是影响成人健康睡眠的重要因素。手机和平板电脑的普及，使睡前上网的习惯日渐盛行，不少人临睡前再过过网瘾成了常态。而电子产品严重的光污染不仅影响了人体褪黑素②的正常分泌，还会使人体生物钟后移，结果就是晚上睡不着，早上睡不醒。",
+          "traduction": "L'enquête a révélé que ne pas dormir quand on le devrait est un facteur important affectant le sommeil sain des adultes. La popularité des téléphones portables et des tablettes a rendu l'habitude de surfer sur Internet avant de dormir de plus en plus courante, et pour beaucoup de gens, satisfaire leur dépendance à Internet avant de dormir est devenu la norme. La grave pollution lumineuse des produits électroniques non seulement affecte la sécrétion normale de mélatonine② par le corps humain, mais décale également l'horloge biologique du corps, ce qui a pour conséquence de ne pas pouvoir s'endormir le soir et de ne pas pouvoir se réveiller le matin.",
+          "pinyin": "Diàochá fāxiàn, gāi shuì shí bù shuì, shì yǐngxiǎng chéngrén jiànkāng shuìmián de zhòngyào yīnsù. Shǒujī hé píngbǎn diànnǎo de pǔjí, shǐ shuì qián shàngwǎng de xíguàn rìjiàn shèngxíng, bù shǎo rén lín shuì qián zài guò guò wǎng yǐn chéngle chángtài. Ér diànzǐ chǎnpǐn yánzhòng de guāng wūrǎn bùjǐn yǐngxiǎng le réntǐ tuìhēisù ② de zhèngcháng fēnmì, hái huì shǐ réntǐ shēngwùzhōng hòuyí, jiéguǒ jiù shì wǎnshàng shuì bù zháo, zǎoshang shuì bù xǐng."
+        },
+        {
+          "personnage": null,
+          "texte": "褪黑素是什么？据研究，褪黑素是保证人体健康的重要物质之一，它的职能包括增强人体免疫力、抗衰老、调剂睡眠等。当人体内褪黑素分泌不正常时，人体细胞组织和器官的作用和活动能力都会受到影响，各种疾病，包括恶性肿瘤，也就是我们常说的癌症，就会随之而来。",
+          "traduction": "Qu'est-ce que la mélatonine ? Selon les recherches, la mélatonine est l'une des substances importantes garantissant la santé humaine. Ses fonctions incluent l'amélioration de l'immunité humaine, l'anti-âge, la régulation du sommeil, etc. Lorsque la sécrétion de mélatonine dans le corps humain n'est pas normale, les fonctions et les capacités d'activité des tissus et des organes des cellules humaines seront affectées, et diverses maladies, y compris les tumeurs malignes, que nous appelons communément cancer, en découleront.",
+          "pinyin": "Tuìhēisù shì shénme? Jù yánjiū, tuìhēisù shì bǎozhèng réntǐ jiànkāng de zhòngyào wùzhì zhī yī, tā de zhínéng bāokuò zēngqiáng réntǐ miǎnyìlì, kàng shuāilǎo, tiáojì shuìmián děng. Dāng réntǐ nèi tuìhēisù fēnmì bù zhèngcháng shí, réntǐ xìbǎo zǔzhī hé qìguān de zuòyòng hé huódòng nénglì dōu huì shòudào yǐngxiǎng, gè zhǒng jíbìng, bāokuò èxìng zhǒngliú, yě jiù shì wǒmen cháng shuō de áizhèng, jiù huì suízhi ér lái."
+        },
+        {
+          "personnage": null,
+          "texte": "除了睡不着，还有人睡不好。中国有睡眠障碍的人约为 38.2%，因此，在中国专治睡眠障碍的医生总是供不应求。",
+          "traduction": "En plus de ne pas pouvoir s'endormir, il y a aussi des gens qui dorment mal. Environ 38,2% des personnes en Chine ont des troubles du sommeil, c'est pourquoi les médecins spécialisés dans le traitement des troubles du sommeil en Chine sont toujours en sous-effectif (litt. l'offre ne suffit pas à la demande).",
+          "pinyin": "Chúle shuì bù zháo, hái yǒurén shuì bù hǎo. Zhōngguó yǒu shuìmián zhàng'ài de rén yuē wèi 38.2%, yīncǐ, zài Zhōngguó zhuān zhì shuìmián zhàng'ài de yīshēng zǒng shì gōngbúyìngqiú."
+        },
+        {
+          "personnage": null,
+          "texte": "睡眠障碍表现为入睡困难，头在枕头上，就是睡不着，翻来覆去瞎折腾，心烦意乱得无法容忍，白天又老是犯困。此外，入睡后噩梦连连，一会儿蹬腿，一会儿摔拳头，不时大声叫喊，也是睡眠障碍的典型症状。",
+          "traduction": "Les troubles du sommeil se manifestent par des difficultés à s'endormir : la tête sur l'oreiller, on ne peut tout simplement pas dormir, on se tourne et se retourne sans cesse, on est tellement agité qu'on ne peut le tolérer, et le jour, on a toujours sommeil. De plus, après s'être endormi, on fait des cauchemars répétés, on donne des coups de pied, on frappe du poing, on crie fort de temps en temps, ce sont aussi des symptômes typiques des troubles du sommeil.",
+          "pinyin": "Shuìmián zhàng'ài biǎoxiàn wèi rùshuì kùnnán, tóu zài zhěntou shàng, jiù shì shuì bù zháo, fānlai-fùqù xiā zhēteng, xīnfányìluàn dé wúfǎ róngrén, báitiān yòu lǎo shì fànkùn. Cǐwài, rùshuì hòu èmèng liánlián, yīhuìr dēng tuǐ, yīhuìr shuāi quántou, bùshí dàshēng jiàohǎn, yě shì shuìmián zhàng'ài de diǎnxíng zhèngzhuàng."
+        },
+        {
+          "personnage": null,
+          "texte": "睡眠不足会使人气色不好，行为能力偏离正常轨道，据悉，一个 17～19 个小时没睡觉的人，其行为能力与一个血液中酒精浓度为 0.05% 的人不相上下。即便一周内每天少睡两个小时，疲劳也会累积在一起，并在不适宜的场合引发事故，我们曾见过这样一个不可思议的案例，一位技术熟练的老司机把车开上了逆行道，而这就是疲劳驾驶造成的。",
+          "traduction": "Le manque de sommeil peut ternir le teint, et les capacités comportementales s'écarter de la normale. Il est rapporté qu'una personne qui n'a pas dormi pendant 17 à 19 heures a des capacités comportementales comparables à celles d'une personne dont le taux d'alcoolémie est de 0,05 %. Même si l'on dort deux heures de moins chaque jour pendant une semaine, la fatigue s'accumulera et provoquera des accidents dans des situations inappropriées. Nous avons déjà vu un cas incroyable : un vieux chauffeur expérimenté a conduit sa voiture à contresens, et cela était dû à la conduite en état de fatigue.",
+          "pinyin": "Shuìmián bùzú huì shǐ rén qìsè bù hǎo, xíngwéi nénglì piānlí zhèngcháng guǐdào, jù xī, yī gè 17～19 gè xiǎoshí méi shuìjiào de rén, qí xíngwéi nénglì yǔ yī gè xuèyè zhōng jiǔjīng nóngdù wèi 0.05% de rén bùxiāng-shàngxià. Jíbiàn yī zhōu nèi měitiān shǎo shuì liǎng gè xiǎoshí, píláo yě huì léijī zài yīqǐ, bìng zài bù shìyí de chǎnghé yǐnfā shìgù, wǒmen céng jiànguo zhèyàng yī gè bùkěsīyì de ànlì, yī wèi jìshù shúliàn de lǎo sījī bǎ chē kāi shàng le nìxíngdào, ér zhè jiù shì píláo jiàshǐ zàochéng de."
+        },
+        {
+          "personnage": null,
+          "texte": "此外，长期睡眠不足还会使人注意力下降、表情茫然、丢三落四、情绪起伏不定，动不动就发呆，继而记性越来越差，到了更严重的地步，会思维混乱，健康状况逐步恶化，进而诱发慢性疾病。总而言之，睡眠好坏对人体健康举足轻重，因此，医生呼吁，不要对失眠症状无动于衷，要弄清病因，并根据不同情况竭尽全力进行治疗。",
+          "traduction": "De plus, le manque de sommeil chronique peut entraîner une baisse de l'attention, une expression vide, des oublis fréquents, des sautes d'humeur, des moments d'apathie fréquents, une mémoire de plus en plus défaillante. À un stade plus grave, cela peut provoquer une confusion mentale, une détérioration progressive de l'état de santé, et ainsi induire des maladies chroniques. En résumé, bon ou mauvais, le sommeil est d'une importance capitale pour la santé humaine. C'est pourquoi les médecins appellent à ne pas rester indifférent aux symptômes de l'insomnie, à en identifier la cause et à tout mettre en œuvre pour la traiter en fonction des différentes situations.",
+          "pinyin": "Cǐwài, chángqī shuìmián bùzú hái huì shǐ rén zhùyìlì xiàjiàng, biǎoqíng mángrán, diǔsān-làsì, qíngxù qǐfú bùdìng, dòng bù dòng jiù fādāi, jì'ér jìxìng yuè lái yuè chà, dào le gèng yánzhòng de dìbù, huì sīwéi hùnluàn, jiànkāng zhuàngkuàng zhúbù èhuà, jìn'ér yòufā mànxìng jíbìng. Zǒng'éryánzhī, shuìmián hǎohuài duì réntǐ jiànkāng jǔzúqīngzhòng, yīncǐ, yīshēng hūyù, bùyào duì shīmián zhèngzhuàng wúdòngyúzhōng, yào nòng qīng bìngyīn, bìng gēnjù bùtóng qíngkuàng jiéjìn quánlì jìnxíng zhìliáo."
+        },
+        {
+          "personnage": null,
+          "texte": "不可否认的是，很多人原本睡眠是没有问题的，导致问题的根源多多少少与不健康的生活方式有关，因此，对付失眠症的方法就是纠正不好的生活习惯，不要糟蹋自己的身体，不要自己迫害自己，不要让坏习惯毁灭我们的健康。",
+          "traduction": "Il est indéniable que beaucoup de gens n'avaient initialement pas de problèmes de sommeil, et que la racine des problèmes est plus ou moins liée à un mode de vie malsain. Par conséquent, la méthode pour lutter contre l'insomnie est de corriger les mauvaises habitudes de vie, de ne pas gâcher son corps, de ne pas se nuire à soi-même, et de ne pas laisser les mauvaises habitudes détruire notre santé.",
+          "pinyin": "Bùkě fǒurèn de shì, hěn duō rén yuánběn shuìmián shì méiyǒu wèntí de, dǎozhì wèntí de gēnyuán duōduōshǎoshǎo yǔ bù jiànkāng de shēnghuó fāngshì yǒuguān, yīncǐ, duìfù shīmiánzhèng de fāngfǎ jiù shì jiūzhèng bù hǎo de shēnghuó xíguàn, bùyào zāotà zìjǐ de shēntǐ, bùyào zìjǐ pòhài zìjǐ, bùyào ràng huài xíguàn huǐmiè wǒmen de jiànkāng."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "惯例",
+      "traduction": "routine",
+      "pinyin": "guànlì",
+      "nature": "n."
+    },
+    {
+      "mot": "顽固",
+      "traduction": "stubborn",
+      "pinyin": "wángù",
+      "nature": "adj."
+    },
+    {
+      "mot": "奢侈",
+      "traduction": "luxurious",
+      "pinyin": "shēchǐ",
+      "nature": "adj."
+    },
+    {
+      "mot": "指数",
+      "traduction": "index",
+      "pinyin": "zhǐshù",
+      "nature": "n."
+    },
+    {
+      "mot": "居民",
+      "traduction": "resident",
+      "pinyin": "jūmín",
+      "nature": "n."
+    },
+    {
+      "mot": "当前",
+      "traduction": "current, at present",
+      "pinyin": "dāngqián",
+      "nature": "n."
+    },
+    {
+      "mot": "扰乱",
+      "traduction": "to disrupt, to disturb",
+      "pinyin": "rǎoluàn",
+      "nature": "v."
+    },
+    {
+      "mot": "摧残",
+      "traduction": "to destroy, to damage",
+      "pinyin": "cuīcán",
+      "nature": "v."
+    },
+    {
+      "mot": "普及",
+      "traduction": "to popularize",
+      "pinyin": "pǔjí",
+      "nature": "v."
+    },
+    {
+      "mot": "盛行",
+      "traduction": "to prevail",
+      "pinyin": "shèngxíng",
+      "nature": "v."
+    },
+    {
+      "mot": "过瘾",
+      "traduction": "satisfying a craving",
+      "pinyin": "guò yǐn",
+      "nature": "adj."
+    },
+    {
+      "mot": "分泌",
+      "traduction": "to secrete",
+      "pinyin": "fēnmì",
+      "nature": "v."
+    },
+    {
+      "mot": "职能",
+      "traduction": "function",
+      "pinyin": "zhínéng",
+      "nature": "n."
+    },
+    {
+      "mot": "衰老",
+      "traduction": "aging",
+      "pinyin": "shuāilǎo",
+      "nature": "adj."
+    },
+    {
+      "mot": "调剂",
+      "traduction": "to adjust, to regulate",
+      "pinyin": "tiáojì",
+      "nature": "v."
+    },
+    {
+      "mot": "细胞",
+      "traduction": "cell",
+      "pinyin": "xìbǎo",
+      "nature": "n."
+    },
+    {
+      "mot": "肿瘤",
+      "traduction": "tumor",
+      "pinyin": "zhōngliú",
+      "nature": "n."
+    },
+    {
+      "mot": "癌症",
+      "traduction": "cancer",
+      "pinyin": "áizhèng",
+      "nature": "n."
+    },
+    {
+      "mot": "供不应求",
+      "traduction": "The supply is not adequate for the demand.",
+      "pinyin": "gōngbúyìngqiú",
+      "nature": ""
+    },
+    {
+      "mot": "枕头",
+      "traduction": "pillow",
+      "pinyin": "zhěntou",
+      "nature": "n."
+    },
+    {
+      "mot": "折腾",
+      "traduction": "to turn from side to side, to toss about",
+      "pinyin": "zhēteng",
+      "nature": "v."
+    },
+    {
+      "mot": "容忍",
+      "traduction": "to bear, to tolerate",
+      "pinyin": "róngrén",
+      "nature": "v."
+    },
+    {
+      "mot": "蹬",
+      "traduction": "to kick",
+      "pinyin": "dēng",
+      "nature": "v."
+    },
+    {
+      "mot": "拳头",
+      "traduction": "fist",
+      "pinyin": "quántóu",
+      "nature": "n."
+    },
+    {
+      "mot": "不时",
+      "traduction": "from time to time",
+      "pinyin": "bùshí",
+      "nature": "adv."
+    },
+    {
+      "mot": "气色",
+      "traduction": "complexion, look",
+      "pinyin": "qìsè",
+      "nature": "n."
+    },
+    {
+      "mot": "轨道",
+      "traduction": "track, rail",
+      "pinyin": "guǐdào",
+      "nature": "n."
+    },
+    {
+      "mot": "酒精",
+      "traduction": "alcohol",
+      "pinyin": "jiǔjīng",
+      "nature": "n."
+    },
+    {
+      "mot": "不相上下",
+      "traduction": "equally matched",
+      "pinyin": "bùxiāng-shàngxià",
+      "nature": ""
+    },
+    {
+      "mot": "适宜",
+      "traduction": "suitable, appropriate",
+      "pinyin": "shìyí",
+      "nature": "adj."
+    },
+    {
+      "mot": "场合",
+      "traduction": "occasion, situation",
+      "pinyin": "chǎnghé",
+      "nature": "n."
+    },
+    {
+      "mot": "逆行",
+      "traduction": "(of vehicles) to go in a direction not allowed by traffic regulations",
+      "pinyin": "nìxíng",
+      "nature": "v."
+    },
+    {
+      "mot": "茫然",
+      "traduction": "blank, vacant",
+      "pinyin": "mángrán",
+      "nature": "adj."
+    },
+    {
+      "mot": "丢三落四",
+      "traduction": "to be forgetful, to miss this and that",
+      "pinyin": "diǔsān-làsi",
+      "nature": ""
+    },
+    {
+      "mot": "起伏",
+      "traduction": "to rise and fall, to go up and down",
+      "pinyin": "qǐfú",
+      "nature": "v."
+    },
+    {
+      "mot": "发呆",
+      "traduction": "to stare blankly",
+      "pinyin": "fā dāi",
+      "nature": "v."
+    },
+    {
+      "mot": "记性",
+      "traduction": "memory",
+      "pinyin": "jìxìng",
+      "nature": "n."
+    },
+    {
+      "mot": "地步",
+      "traduction": "situation, point",
+      "pinyin": "dìbù",
+      "nature": "n."
+    },
+    {
+      "mot": "混乱",
+      "traduction": "in chaos, confused, disordered",
+      "pinyin": "hùnluàn",
+      "nature": "adj."
+    },
+    {
+      "mot": "恶化",
+      "traduction": "to deteriorate, to worsen",
+      "pinyin": "èhuà",
+      "nature": "v."
+    },
+    {
+      "mot": "慢性",
+      "traduction": "chronic",
+      "pinyin": "mànxìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "总而言之",
+      "traduction": "all in all, in short",
+      "pinyin": "zǒng'éryánzhī",
+      "nature": ""
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe `不时` (bùshí) indique qu'une action ou un comportement se produit de manière répétée ou fréquente sur une courte période. Il peut être suivi de `地`. Il est utilisé dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "不时",
+          "description": "Indique des actions répétées ou fréquentes sur une courte période.",
+          "exemples": [
+            {
+              "texte": "入睡后噩梦连连，一会儿蹬腿，一会儿摔拳头，不时（地）大声叫喊，也是睡眠障碍的典型症状。",
+              "traduction": "Après s'être endormi, on fait des cauchemars répétés, on donne des coups de pied, on frappe du poing, on crie fort de temps en temps, ce sont aussi des symptômes typiques des troubles du sommeil.",
+              "pinyin": "Rùshuì hòu èmèng liánlián, yīhuìr dēng tuǐ, yīhuìr shuāi quántou, bùshí (de) dàshēng jiàohǎn, yě shì shuìmián zhàng'ài de diǎnxíng zhèngzhuàng."
+            },
+            {
+              "texte": "这里人喜欢桂花，不管是街边还是庭院，有块地方就有人栽上桂花树，这里的八月，秋高气爽，不冷不热，走在街上，阵阵桂花香不时扑面而来。",
+              "traduction": "Les gens d'ici aiment l'osmanthus. Que ce soit au bord de la rue ou dans la cour, s'il y a un espace, quelqu'un y plantera un osmanthus. En août ici, l'automne est vif et frais, ni froid ni chaud, et en marchant dans la rue, des bouffées de parfum d'osmanthus vous arrivent de temps en temps au visage.",
+              "pinyin": "Zhèlǐ rén xǐhuān guìhuā, bùguǎn shì jiē biān háishì tíngyuàn, yǒu kuài dìfang jiù yǒurén zāi shàng guìhuāshù, zhèlǐ de bāyuè, qiūgāoqìshuǎng, bù lěng bù rè, zǒu zài jiē shàng, zhènzhèn guìhuā xiāng bùshí pūmiàn ér lái."
+            },
+            {
+              "texte": "天刚蒙蒙亮，世界还没有睡醒，只有不时传来的几声鸟叫提醒我们，新的一天又开始了。",
+              "traduction": "Le jour venait à peine de poindre, le monde ne s'était pas encore réveillé, seuls quelques chants d'oiseaux qui arrivaient de temps en temps nous rappelaient qu'un nouveau jour avait commencé.",
+              "pinyin": "Tiān gāng méngméng liàng, shìjiè hái méiyǒu shuì xǐng, zhǐyǒu bùshí chuánlái de jǐ shēng niǎojiào tíxǐng wǒmen, xīn de yī tiān yòu kāishǐ le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe `多多少少` (duōduōshǎoshǎo) est la forme redoublée de `多少` (duōshao). Il signifie \"plus ou moins\" ou \"dans une certaine mesure\".",
+      "sous_points": [
+        {
+          "structure": "多多少少",
+          "description": "Exprime une quantification ou une influence qui est \"plus ou moins\" ou \"dans une certaine mesure\".",
+          "exemples": [
+            {
+              "texte": "不可否认的是，很多人原本睡眠是没有问题的，导致问题的根源多多少少与不健康的生活方式有关。",
+              "traduction": "Il est indéniable que beaucoup de gens n'avaient initialement pas de problèmes de sommeil, et que la racine des problèmes est plus ou moins liée à un mode de vie malsain.",
+              "pinyin": "Bùkě fǒurèn de shì, hěn duō rén yuánběn shuìmián shì méiyǒu wèntí de, dǎozhì wèntí de gēnyuán duōduōshǎoshǎo yǔ bù jiànkāng de shēnghuó fāngshì yǒuguān."
+            },
+            {
+              "texte": "春天遭了雹灾，别人家的桃子都没有收成，我家的果园在山后，多多少少还收了一些。",
+              "traduction": "Au printemps, il y a eu une grêle, les pêches des autres familles n'ont rien donné, mais mon verger est derrière la montagne, et nous avons quand même récolté un peu, plus ou moins.",
+              "pinyin": "Chūntiān zāo le báozāi, biérén jiā de táozi dōu méiyǒu shōuchéng, wǒ jiā de guǒyuán zài shānhòu, duōduōshǎoshǎo hái shōu le yīxiē."
+            },
+            {
+              "texte": "在火车开动的一刹那，我才发现，尽管自己很想去外面闯荡，可离开父母多多少少还是让自己有些感伤。",
+              "traduction": "Au moment où le train s'est mis en marche, j'ai réalisé que, même si je voulais vraiment partir à l'aventure, quitter mes parents m'a quand même rendu un peu mélancolique.",
+              "pinyin": "Zài huǒchē kāidòng de yī chànà, wǒ cái fāxiàn, jǐnguǎn zìjǐ hěn xiǎng qù wàimiàn chuǎngdàng, kě líkāi fùmǔ duōduōshǎoshǎo háishì ràng zìjǐ yǒuxiē gǎnshāng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Cette section compare les verbes `容忍` (róngrén) et `忍受` (rěnshòu), qui peuvent tous deux se traduire par 'tolérer' ou 'supporter', mais avec des nuances distinctes quant à leur objet et leur connotation.",
+      "sous_points": [
+        {
+          "structure": "容忍 (róngrén)",
+          "description": "Signifie permettre à quelque chose d'irrationnel ou d'illégal d'exister ou de se produire sans intervenir. Exprime l'acceptation involontaire d'un certain comportement ou d'une situation, avec une connotation de tolérance. Peut être suivi ou non d'un objet. S'emploie souvent pour des actions ou comportements d'autrui.",
+          "exemples": [
+            {
+              "texte": "心烦意乱得无法容忍。",
+              "traduction": "Tellement agité qu'on ne peut le tolérer.",
+              "pinyin": "Xīnfányìluàn dé wúfǎ róngrén."
+            },
+            {
+              "texte": "这孩子太不听话了，我们不能再容忍他了。",
+              "traduction": "Cet enfant est trop désobéissant, nous ne pouvons plus le tolérer.",
+              "pinyin": "Zhè háizi tài bù tīnghuà le, wǒmen bù néng zài róngrén tā le."
+            },
+            {
+              "texte": "我真不知道他是怎么容忍他女朋友的坏脾气的。",
+              "traduction": "Je ne sais vraiment pas comment il fait pour tolérer le mauvais caractère de sa petite amie.",
+              "pinyin": "Wǒ zhēn bù zhīdào tā shì zěnme róngrén tā nǚ péngyou de huài píqi de."
+            }
+          ]
+        },
+        {
+          "structure": "忍受 (rěnshòu)",
+          "description": "Signifie supporter à contrecœur, se réfère souvent à l'endurance de la douleur physique ou mentale, des difficultés ou des situations désagréables, mettant l'accent sur la capacité personnelle à supporter la souffrance. Peut être suivi ou non d'un objet. L'objet est souvent des termes négatifs tels que \"douleur\", \"solitude\", \"froid\".",
+          "exemples": [
+            {
+              "texte": "他一个人在异乡忍受着孤独和寂寞。",
+              "traduction": "Il supporte la solitude et l'isolement seul dans un pays étranger.",
+              "pinyin": "Tā yīgèrén zài yìxiāng rěnshòu zhe gūdú hé jìmò."
+            },
+            {
+              "texte": "那里条件太差了，我实在忍受不了了。",
+              "traduction": "Les conditions là-bas sont trop mauvaises, je ne peux vraiment plus les supporter.",
+              "pinyin": "Nàlǐ tiáojiàn tài chà le, wǒ shízài rěnshòu bù liǎo le."
+            },
+            {
+              "texte": "为了自己的理想，他忍受了许多困难。",
+              "traduction": "Pour ses idéaux, il a enduré de nombreuses difficultés.",
+              "pinyin": "Wèile zìjǐ de lǐxiǎng, tā rěnshòu le xǔduō kùnnán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Les connecteurs dans le discours sont des mots ayant des significations claires, qui aident à comprendre les relations sémantiques entre les phrases. Ils peuvent indiquer une succession d'événements, une progression ou une amplification, ou une conclusion.",
+      "sous_points": [
+        {
+          "structure": "继而 (jì'ér)",
+          "description": "Exprime une succession d'événements ou de situations, indiquant qu'une action ou un état suit immédiatement un autre. Implique une séquence temporelle ou logique.",
+          "exemples": [
+            {
+              "texte": "长期睡眠不足还会使人注意力下降、表情茫然、丢三落四、情绪起伏不定，动不动就发呆，继而记性越来越差。",
+              "traduction": "De plus, le manque de sommeil chronique peut entraîner une baisse de l'attention, une expression vide, des oublis fréquents, des sautes d'humeur, des moments d'apathie fréquents, et par la suite une mémoire de plus en plus défaillante.",
+              "pinyin": "Chángqī shuìmián bùzú hái huì shǐ rén zhùyìlì xiàjiàng, biǎoqíng mángrán, diūsān-làsì, qíngxù qǐfú bùdìng, dòng bù dòng jiù fādāi, jì'ér jìxìng yuè lái yuè chà."
+            }
+          ]
+        },
+        {
+          "structure": "进而 (jìn'ér)",
+          "description": "Indique une progression ou une amplification, où l'événement suivant est une conséquence ou un développement plus avancé du précédent. Implique une conséquence ou une étape supérieure.",
+          "exemples": [
+            {
+              "texte": "到了更严重的地步，会思维混乱，健康状况逐步恶化，进而诱发慢性疾病。",
+              "traduction": "À un stade plus grave, cela peut provoquer une confusion mentale, une détérioration progressive de l'état de santé, et ainsi induire des maladies chroniques.",
+              "pinyin": "Dào le gèng yánzhòng de dìbù, huì sīwéi hùnluàn, jiànkāng zhuàngkuàng zhúbù èhuà, jìn'ér yòufā mànxìng jíbìng."
+            }
+          ]
+        },
+        {
+          "structure": "总而言之 (zǒng'éryánzhī)",
+          "description": "Utilisé pour résumer ou conclure ce qui a été dit précédemment. Signifie 'en bref', 'en résumé', 'en un mot'.",
+          "exemples": [
+            {
+              "texte": "总而言之，睡眠好坏对人体健康举足轻重，因此，医生呼吁，不要对失眠症状无动于衷，要弄清病因，并根据不同情况竭尽全力进行治疗。",
+              "traduction": "En résumé, bon ou mauvais, le sommeil est d'une importance capitale pour la santé humaine. C'est pourquoi les médecins appellent à ne pas rester indifférent aux symptômes de l'insomnie, à en identifier la cause et à tout mettre en œuvre pour la traiter en fonction des différentes situations.",
+              "pinyin": "Zǒng'éryánzhī, shuìmián hǎohuài duì réntǐ jiànkāng jǔzúqīngzhòng, yīncǐ, yīshēng hūyù, bùyào duì shīmián zhèngzhuàng wúdòngyúzhōng, yào nòng qīng bìngyīn, bìng gēnjù bùtóng qíngkuàng jiéjìn quánlì jìnxíng zhìliáo."
+            }
+          ]
+        },
+        {
+          "structure": "此外 (cǐwài)",
+          "description": "Utilisé pour ajouter des informations supplémentaires ou un autre aspect à ce qui vient d'être dit, signifiant 'en outre', 'de plus', 'par ailleurs'.",
+          "exemples": [
+            {
+              "texte": "睡眠障碍表现为入睡困难，头在枕头上，就是睡不着，翻来覆去瞎折腾，心烦意乱得无法容忍，白天又老是犯困。此外，入睡后噩梦连连，一会儿蹬腿，一会儿摔拳头，不时大声叫喊，也是睡眠障碍的典型症状。",
+              "traduction": "Les troubles du sommeil se manifestent par des difficultés à s'endormir : la tête sur l'oreiller, on ne peut tout simplement pas dormir, on se tourne et se retourne sans cesse, on est tellement agité qu'on ne peut le tolérer, et le jour, on a toujours sommeil. De plus, après s'être endormi, on fait des cauchemars répétés, on donne des coups de pied, on frappe du poing, on crie fort de temps en temps, ce sont aussi des symptômes typiques des troubles du sommeil.",
+              "pinyin": "Shuìmián zhàng'ài biǎoxiàn wèi rùshuì kùnnán, tóu zài zhěntou shàng, jiù shì shuì bù zháo, fānlai-fùqù xiā zhēteng, xīnfányìluàn dé wúfǎ róngrén, báitiān yòu lǎo shì fànkùn. Cǐwài, rùshuì hòu èmèng liánlián, yīhuìr dēng tuǐ, yīhuìr shuāi quántou, bùshí dàshēng jiàohǎn, yě shì shuìmián zhàng'ài de diǎnxíng zhèngzhuàng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

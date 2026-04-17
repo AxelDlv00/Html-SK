@@ -1,0 +1,1301 @@
+{
+  "leçon": 20,
+  "titre": "路上的风景",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "该加油了，去机场的路上有加油站吗？",
+          "traduction": "Il faut faire le plein, il y a une station-service sur le chemin de l'aéroport ?",
+          "pinyin": "Gāi jiāyóu le, qù jīchǎng de lùshàng yǒu jiāyóuzhàn ma?"
+        },
+        {
+          "personnage": "小张",
+          "texte": "我记得过了长江大桥往右一拐就有一个，大概有四五公里远。",
+          "traduction": "Je me souviens qu'après le pont du Yangtsé, en tournant à droite, il y en a une, à environ quatre ou cinq kilomètres.",
+          "pinyin": "Wǒ jìde guòle Chángjiāng Dàqiáo wǎng yòu yī guǎi jiù yǒu yī ge, dàgài yǒu sì-wǔ gōnglǐ yuǎn."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "好，那我就放心了，别开着开着没油了。你去北京的航班是几点的？时间来得及吗？",
+          "traduction": "D'accord, alors je suis rassuré, ne te retrouve pas sans essence en conduisant. À quelle heure est ton vol pour Pékin ? Est-ce que tu as le temps ?",
+          "pinyin": "Hǎo, nà wǒ jiù fàngxīn le, bié kāizhe kāizhe méi yóu le. Nǐ qù Běijīng de hángbān shì jǐ diǎn de? Shíjiān láidejí ma?"
+        },
+        {
+          "personnage": "小张",
+          "texte": "航班本来是十点的，后来机场网站上通知推迟了一个小时，所以九点半以前到就应该没问题。",
+          "traduction": "Le vol était initialement à dix heures, mais ensuite le site web de l'aéroport a annoncé qu'il était reporté d'une heure, donc arriver avant neuf heures et demie devrait être bon.",
+          "pinyin": "Hángbān běnlái shì shí diǎn de, hòulái jīchǎng wǎngzhàn shàng tōngzhī tuīchíle yī ge xiǎoshí, suǒyǐ jiǔ diǎn bàn yǐqián dào jiù yīnggāi méi wèntí."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "刚才我还有点儿担心来不及呢。一会儿加完油，往西走五百米就能上高速公路。走高速公路大约半个小时就到了。",
+          "traduction": "Tout à l'heure, j'étais encore un peu inquiet de ne pas avoir le temps. Dans un instant, après avoir fait le plein, en allant cinq cents mètres vers l'ouest, on pourra prendre l'autoroute. En prenant l'autoroute, on arrivera dans environ une demi-heure.",
+          "pinyin": "Gāngcái wǒ hái yǒudiǎnr dānxīn láibují ne. Yīhuìr jiā wán yóu, wǎng xī zǒu wǔbǎi mǐ jiù néng shàng gāosù gōnglù. Zǒu gāosù gōnglù dàyuē bàn ge xiǎoshí jiù dào le."
+        },
+        {
+          "personnage": "小张",
+          "texte": "一会儿我自己进去换登机牌，你就不用送我了，等我到了首都机场再给你发短信。",
+          "traduction": "Dans un instant, j'entrerai moi-même pour échanger ma carte d'embarquement, tu n'auras pas besoin de me raccompagner. Quand j'arriverai à l'aéroport de la capitale, je t'enverrai un message.",
+          "pinyin": "Yīhuìr wǒ zìjǐ jìnqu huàn dēngjīpài, nǐ jiù bùyòng sòng wǒ le, děng wǒ dào le Shǒudù Jīchǎng zài gěi nǐ fā duǎnxìn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "航班",
+          "traduction": "vol prévu",
+          "pinyin": "hángbān",
+          "nature": "n."
+        },
+        {
+          "mot": "推迟",
+          "traduction": "reporter, retarder",
+          "pinyin": "tuīchí",
+          "nature": "v."
+        },
+        {
+          "mot": "登机牌",
+          "traduction": "carte d'embarquement",
+          "pinyin": "dēngjīpài",
+          "nature": "n."
+        },
+        {
+          "mot": "首都",
+          "traduction": "capitale (d'un pays)",
+          "pinyin": "shǒudū",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "女儿下个星期就要放寒假了，到时候咱们带她去旅游，放松放松，怎么样？",
+          "traduction": "Ma fille aura ses vacances d'hiver la semaine prochaine. Le moment venu, nous l'emmènerons voyager pour se détendre, qu'en penses-tu ?",
+          "pinyin": "Nǚ'ér xià ge xīngqī jiù yào fàng hánjià le, dào shíhòu zánmen dài tā qù lǚyóu, fàngsōng fàngsōng, zěnmeyàng?"
+        },
+        {
+          "personnage": "丈夫",
+          "texte": "平时女儿那么多课，总是说想去旅行，但是没时间，怪可怜的。这次放假咱们带她去哪儿玩儿比较好呢？",
+          "traduction": "D'habitude, ma fille a tellement de cours, elle dit toujours qu'elle veut voyager, mais n'a pas le temps, c'est vraiment dommage. Où serait-il préférable de l'emmener cette fois pendant les vacances ?",
+          "pinyin": "Píngshí nǚ'ér nàme duō kè, zǒngshì shuō xiǎng qù lǚxíng, dànshì méi shíjiān, guài kělián de. Zhè cì fàngjià zánmen dài tā qù nǎr wánr bǐjiào hǎo ne?"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "去年我同事带她儿子去广西玩儿了一趟，听说很不错，我们就去广西吧。",
+          "traduction": "L'année dernière, ma collègue a emmené son fils en voyage au Guangxi, j'ai entendu dire que c'était très bien, allons au Guangxi.",
+          "pinyin": "Qùnián wǒ tóngshì dài tā érzi qù Guǎngxī wánr le yí tàng, tīngshuō hěn búcuò, wǒmen jiù qù Guǎngxī ba."
+        },
+        {
+          "personnage": "丈夫",
+          "texte": "好啊，那里的气候和北方很不同，即使是冬天，也非常暖和，还能吃到许多新鲜的水果。等女儿一回来我就告诉她这个好消息。",
+          "traduction": "Super, le climat là-bas est très différent du nord, même en hiver, il fait très doux, et on peut manger beaucoup de fruits frais. Dès que ma fille rentrera, je lui annoncerai cette bonne nouvelle.",
+          "pinyin": "Hǎo a, nàli de qìhòu hé běifāng hěn bù tóng, jíshǐ shì dōngtiān, yě fēicháng nuǎnhuo, hái néng chīdào xǔduō xīnxiān de shuǐguǒ. Děng nǚ'ér yī huílái wǒ jiù gàosu tā zhège hǎo xiāoxi."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "先别着急说。中午我们不是要去对面的饭店吃烤鸭，祝贺她考试成绩都合格吗？那时候再告诉她，不是更好？",
+          "traduction": "Ne te précipite pas pour le dire. Ce midi, nous n'allons pas au restaurant d'en face manger du canard laqué pour la féliciter de ses excellents résultats d'examen ? Ne serait-ce pas mieux de le lui dire à ce moment-là ?",
+          "pinyin": "Xiān bié zháojí shuō. Zhōngwǔ wǒmen bú shì yào qù duìmiàn de fàndiàn chī kǎoyā, zhùhè tā kǎoshì chéngjì dōu hégé ma? Nà shíhou zài gàosu tā, bú shì gèng hǎo?"
+        },
+        {
+          "personnage": "丈夫",
+          "texte": "好主意，到时她知道了肯定特别开心。",
+          "traduction": "Bonne idée, quand elle le saura, elle sera certainement très heureuse.",
+          "pinyin": "Hǎo zhǔyì, dào shí tā zhīdàole kěndìng tèbié kāixīn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "寒假",
+          "traduction": "vacances d'hiver",
+          "pinyin": "hánjià",
+          "nature": "n."
+        },
+        {
+          "mot": "放松",
+          "traduction": "se détendre",
+          "pinyin": "fàngsōng",
+          "nature": "v."
+        },
+        {
+          "mot": "怪",
+          "traduction": "assez, plutôt",
+          "pinyin": "guài",
+          "nature": "adv."
+        },
+        {
+          "mot": "可怜",
+          "traduction": "pitoyable, pauvre",
+          "pinyin": "kělián",
+          "nature": "adj."
+        },
+        {
+          "mot": "趟",
+          "traduction": "compteur (pour les voyages)",
+          "pinyin": "tàng",
+          "nature": "m."
+        },
+        {
+          "mot": "气候",
+          "traduction": "climat",
+          "pinyin": "qìhòu",
+          "nature": "n."
+        },
+        {
+          "mot": "即使",
+          "traduction": "même si, même si",
+          "pinyin": "jíshǐ",
+          "nature": "conj."
+        },
+        {
+          "mot": "暖和",
+          "traduction": "chaud, doux",
+          "pinyin": "nuǎnhuo",
+          "nature": "adj."
+        },
+        {
+          "mot": "着急",
+          "traduction": "s'inquiéter, se sentir anxieux",
+          "pinyin": "zháojí",
+          "nature": "v."
+        },
+        {
+          "mot": "祝贺",
+          "traduction": "féliciter",
+          "pinyin": "zhùhè",
+          "nature": "v."
+        },
+        {
+          "mot": "合格",
+          "traduction": "être qualifié, être aux normes",
+          "pinyin": "hégé",
+          "nature": "v."
+        },
+        {
+          "mot": "主意",
+          "traduction": "idée, plan",
+          "pinyin": "zhǔyì",
+          "nature": "n."
+        },
+        {
+          "mot": "肯定",
+          "traduction": "sûrement, certainement",
+          "pinyin": "kěndìng",
+          "nature": "adv."
+        },
+        {
+          "mot": "开心",
+          "traduction": "heureux, joyeux",
+          "pinyin": "kāixīn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "马克",
+          "texte": "这么多照片，都是你这次去丽江旅行时照的？那里的自然风景可真美！",
+          "traduction": "Tant de photos, toutes prises pendant ton voyage à Lijiang cette fois ? Les paysages naturels y sont vraiment magnifiques !",
+          "pinyin": "Zhème duō zhàopiàn, dōu shì nǐ zhè cì qù Lìjiāng lǚxíng shí zhào de? Nàli de zìrán fēngjǐng kě zhēn měi!"
+        },
+        {
+          "personnage": "安娜",
+          "texte": "是啊，小城四季的风景都很美，而且环境保护得也很好，因此每年都吸引着成千上万的游客去那儿旅游。",
+          "traduction": "Oui, les paysages de la petite ville sont beaux en toute saison, et la protection de l'environnement est également très bonne, c'est pourquoi chaque année des milliers et des milliers de touristes y sont attirés.",
+          "pinyin": "Shì a, xiǎo chéng sìjì de fēngjǐng dōu hěn měi, érqiě huánjìng bǎohù de yě hěn hǎo, yīncī měi nián dōu xīyǐnzhe chéngqiān-shàngwàn de yóukè qù nàr lǚyóu."
+        },
+        {
+          "personnage": "马克",
+          "texte": "这张照片上和你干杯的那个人是少数民族吗？她打扮得真漂亮。",
+          "traduction": "La personne sur cette photo qui trinque avec toi est une minorité ethnique ? Elle est vraiment bien habillée.",
+          "pinyin": "Zhè zhāng zhàopiàn shàng hé nǐ gānbēi de nàge rén shì shǎoshù mínzú ma? Tā dǎbàn de zhēn piàoliang."
+        },
+        {
+          "personnage": "安娜",
+          "texte": "她是我们的导游，不是少数民族。一路上她给我们讲了很多有趣的笑话。有一次我把存包的钥匙丢了，最后还是她帮我找到的。这张照片就是找到钥匙后，我们一起照的。",
+          "traduction": "C'est notre guide touristique, pas une minorité ethnique. Tout au long du chemin, elle nous a raconté beaucoup de blagues intéressantes. Une fois, j'ai perdu la clé de la consigne des sacs, et c'est finalement elle qui m'a aidée à la retrouver. Cette photo a été prise ensemble après avoir retrouvé la clé.",
+          "pinyin": "Tā shì wǒmen de dǎoyóu, bú shì shǎoshù mínzú. Yī lù shàng tā gěi wǒmen jiǎngle hěn duō yǒuqù de xiàohua. Yǒu yī cì wǒ bǎ cún bāo de yàoshi diū le, zuìhòu háishi tā bāng wǒ zhǎodào de. Zhè zhāng zhàopiàn jiù shì zhǎodào yàoshi hòu, wǒmen yīqǐ zhào de."
+        },
+        {
+          "personnage": "马克",
+          "texte": "明年我有机会也去那儿看看，到时把你的导游介绍给我吧。究竟哪个季节去丽江旅游比较好呢？",
+          "traduction": "L'année prochaine, si j'en ai l'occasion, j'irai aussi y faire un tour. À ce moment-là, présente-moi ta guide touristique. Quel est le meilleur moment pour voyager à Lijiang ?",
+          "pinyin": "Míngnián wǒ yǒu jīhuì yě qù nàr kànkàn, dào shí bǎ nǐ de dǎoyóu jièshào gěi wǒ ba. Jiūjìng nǎge jìjié qù Lìjiāng lǚyóu bǐjiào hǎo ne?"
+        },
+        {
+          "personnage": "安娜",
+          "texte": "那儿最美的季节是春天和秋天，不过那时候人比较多。稍微好一点儿的时间是每年12月到第二年3月。这段时间去丽江的话，无论交通还是吃、住都很便宜。",
+          "traduction": "Les plus belles saisons là-bas sont le printemps et l'automne, mais il y a plus de monde à ce moment-là. Un peu mieux serait de décembre à mars de l'année suivante. Si tu y vas à cette période, que ce soit le transport, la nourriture ou l'hébergement, tout est très bon marché.",
+          "pinyin": "Nàr zuì měi de jìjié shì chūntiān hé qiūtiān, bùguò nà shíhou rén bǐjiào duō. Shāowēi hǎo yī diǎnr de shíjiān shì měinián shí'èryuè dào dì-èr nián sānyuè. Zhè duàn shíjiān qù Lìjiāng de huà, wúlùn jiāotōng háishi chī, zhù dōu hěn piányi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "自然",
+          "traduction": "naturel, nature",
+          "pinyin": "zìrán",
+          "nature": "adj."
+        },
+        {
+          "mot": "风景",
+          "traduction": "paysage",
+          "pinyin": "fēngjǐng",
+          "nature": "n."
+        },
+        {
+          "mot": "环境",
+          "traduction": "environnement",
+          "pinyin": "huánjìng",
+          "nature": "n."
+        },
+        {
+          "mot": "保护",
+          "traduction": "protéger",
+          "pinyin": "bǎohù",
+          "nature": "v."
+        },
+        {
+          "mot": "吸引",
+          "traduction": "attirer",
+          "pinyin": "xīyǐn",
+          "nature": "v."
+        },
+        {
+          "mot": "成千上万",
+          "traduction": "des milliers et des milliers (de)",
+          "pinyin": "chéngqiān-shàngwàn",
+          "nature": "idm."
+        },
+        {
+          "mot": "游客",
+          "traduction": "touriste",
+          "pinyin": "yóukè",
+          "nature": "n."
+        },
+        {
+          "mot": "少数民族",
+          "traduction": "minorité ethnique",
+          "pinyin": "shǎoshù mínzú",
+          "nature": "n."
+        },
+        {
+          "mot": "打扮",
+          "traduction": "se parer, s'habiller",
+          "pinyin": "dǎbàn",
+          "nature": "v."
+        },
+        {
+          "mot": "导游",
+          "traduction": "guide touristique",
+          "pinyin": "dǎoyóu",
+          "nature": "n."
+        },
+        {
+          "mot": "讲",
+          "traduction": "raconter, expliquer",
+          "pinyin": "jiǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "笑话",
+          "traduction": "blague",
+          "pinyin": "xiàohua",
+          "nature": "n."
+        },
+        {
+          "mot": "存包",
+          "traduction": "déposer ses bagages",
+          "pinyin": "cúnbāo",
+          "nature": "v.o."
+        },
+        {
+          "mot": "钥匙",
+          "traduction": "clé",
+          "pinyin": "yàoshi",
+          "nature": "n."
+        },
+        {
+          "mot": "丢",
+          "traduction": "perdre, jeter",
+          "pinyin": "diū",
+          "nature": "v."
+        },
+        {
+          "mot": "究竟",
+          "traduction": "au juste, exactement (dans les questions)",
+          "pinyin": "jiūjìng",
+          "nature": "adv."
+        },
+        {
+          "mot": "季节",
+          "traduction": "saison",
+          "pinyin": "jìjié",
+          "nature": "n."
+        },
+        {
+          "mot": "交通",
+          "traduction": "circulation, transport",
+          "pinyin": "jiāotōng",
+          "nature": "n."
+        },
+        {
+          "mot": "便宜",
+          "traduction": "bon marché",
+          "pinyin": "piányi",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国南北距离约5500公里，因此南北气候有很大区别。",
+          "traduction": "La distance entre le nord et le sud de la Chine est d'environ 5500 kilomètres, c'est pourquoi le climat entre le nord et le sud est très différent.",
+          "pinyin": "Zhōngguó nánběi jùlí yuē wǔqiān wǔbǎi gōnglǐ, yīncǐ nánběi qìhòu yǒu hěn dà qūbié."
+        },
+        {
+          "personnage": null,
+          "texte": "每年三四月份的时候，如果从北方坐火车到南方去旅游，一路上你会发现，不同的地方有不同的风景：",
+          "traduction": "Chaque année, en mars-avril, si tu prends le train du nord pour aller voyager dans le sud, en chemin tu découvriras que différents endroits ont des paysages différents:",
+          "pinyin": "Měi nián sān-sì yuèfèn de shíhou, rúguǒ cóng běifāng zuò huǒchē dào nánfāng qù lǚyóu, yí lù shàng nǐ huì fāxiàn, bù tóng de dìfāng yǒu bù tóng de fēngjǐng:"
+        },
+        {
+          "personnage": null,
+          "texte": "窗外的树一棵一棵地变绿，北方也许还下着雪，南方却已经到处都是绿色了。",
+          "traduction": "Les arbres à l'extérieur de la fenêtre verdissent un par un, au nord il neige peut-être encore, mais au sud tout est déjà vert.",
+          "pinyin": "chuāngwài de shù yì kē yì kē de biàn lǜ, běifāng yěxǔ hái xiàzhe xuě, nánfāng què yǐjīng dàochù dōu shì lǜsè le."
+        },
+        {
+          "personnage": null,
+          "texte": "南方菜很有特点，特别是汤，味道鲜美，很多北方人都喜欢喝。",
+          "traduction": "Les plats du sud ont des caractéristiques très marquées, en particulier la soupe, dont le goût est délicieux, beaucoup de gens du nord aiment en boire.",
+          "pinyin": "Nánfāng cài hěn yǒu tèdiǎn, tèbié shì tāng, wèidào xiānměi, hěn duō běifāng rén dōu xǐhuan hē."
+        },
+        {
+          "personnage": null,
+          "texte": "另外，南方和北方的语言也有很大不同。",
+          "traduction": "De plus, les langues du sud et du nord sont aussi très différentes.",
+          "pinyin": "Lìngwài, nánfāng hé běifāng de yǔyán yě yǒu hěn dà bù tóng."
+        },
+        {
+          "personnage": null,
+          "texte": "比如你跟上海人对话时，会发现上海话听起来就像外语一样。",
+          "traduction": "Par exemple, lorsque tu discutes avec des Shanghaïens, tu découvriras que le shanghaïen sonne comme une langue étrangère.",
+          "pinyin": "Bǐrú nǐ gēn Shànghǎi rén duìhuà shí, huì fāxiàn Shànghǎi huà tīng qǐlái jiù xiàng wàiyǔ yíyàng."
+        },
+        {
+          "personnage": null,
+          "texte": "虽然上海人也会讲普通话，可是仔细听，还是有上海味儿。",
+          "traduction": "Bien que les Shanghaïens parlent aussi le mandarin, si tu écoutes attentivement, il y a toujours un accent shanghaïen.",
+          "pinyin": "Suīrán Shànghǎi rén yě huì jiǎng pǔtōnghuà, kěshi zǐxì tīng, háishi yǒu Shànghǎi wèir."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "距离",
+          "traduction": "distance",
+          "pinyin": "jùlí",
+          "nature": "n."
+        },
+        {
+          "mot": "区别",
+          "traduction": "différence",
+          "pinyin": "qūbié",
+          "nature": "n."
+        },
+        {
+          "mot": "发现",
+          "traduction": "découvrir",
+          "pinyin": "fāxiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "到处",
+          "traduction": "partout",
+          "pinyin": "dàochù",
+          "nature": "adv."
+        },
+        {
+          "mot": "特点",
+          "traduction": "caractéristique, particularité",
+          "pinyin": "tèdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "鲜美",
+          "traduction": "délicieux, savoureux",
+          "pinyin": "xiānměi",
+          "nature": "adj."
+        },
+        {
+          "mot": "另外",
+          "traduction": "de plus, en outre",
+          "pinyin": "lìngwài",
+          "nature": "conj./adv."
+        },
+        {
+          "mot": "上海话",
+          "traduction": "dialecte de Shanghai, shanghaïen",
+          "pinyin": "Shànghǎi huà",
+          "nature": "n."
+        },
+        {
+          "mot": "外语",
+          "traduction": "langue étrangère",
+          "pinyin": "wàiyǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "仔细",
+          "traduction": "attentif, minutieux",
+          "pinyin": "zǐxì",
+          "nature": "adj."
+        },
+        {
+          "mot": "味儿",
+          "traduction": "goût, saveur, accent",
+          "pinyin": "wèir",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "一个人有时间一定要去旅行，旅行不仅能丰富一个人的经历，而且是很好的减压方法。",
+          "traduction": "Quand une personne a le temps, elle doit absolument voyager. Voyager peut non seulement enrichir l'expérience d'une personne, mais c'est aussi une très bonne méthode de réduction du stress.",
+          "pinyin": "Yí ge rén yǒu shíjiān yīdìng yào qù lǚxíng, lǚxíng bùjǐn néng fēngfù yí ge rén de jīnglì, érqiě shì hěn hǎo de jiǎnyā fāngfǎ."
+        },
+        {
+          "personnage": null,
+          "texte": "但对我来说，最重要的是旅行能让我有机会尝到各地有名的小吃。",
+          "traduction": "Mais pour moi, le plus important est que le voyage me donne l'occasion de goûter des snacks célèbres de divers endroits.",
+          "pinyin": "Dàn duì wǒ lái shuō, zuì zhòngyào de shì lǚxíng néng ràng wǒ yǒu jīhuì chángdào gè dì yǒumíng de xiǎochī."
+        },
+        {
+          "personnage": null,
+          "texte": "放假的时候，我会收拾好行李，带上地图，买张火车票，向目的地出发。",
+          "traduction": "Pendant les vacances, je préparerai mes bagages, emporterai une carte, achèterai un billet de train et partirai vers ma destination.",
+          "pinyin": "Fàngjià de shíhou, wǒ huì shōushi hǎo xíngli, dài shàng dìtú, mǎi zhāng huǒchēpiào, xiàng mùdìdì chūfā."
+        },
+        {
+          "personnage": null,
+          "texte": "说起吃的东西，给我印象最深的是湖南菜。",
+          "traduction": "En parlant de nourriture, ce qui m'a le plus marqué, c'est la cuisine du Hunan.",
+          "pinyin": "Shuō qǐ chī de dōngxi, gěi wǒ yìnxiàng zuì shēn de shì Húnán cài."
+        },
+        {
+          "personnage": null,
+          "texte": "湖南菜的特点就是辣，与其他地方的辣不同，湖南菜的辣主要是咸辣、香辣和酸辣。",
+          "traduction": "La particularité de la cuisine du Hunan est qu'elle est épicée. Contrairement à l'épicé d'autres régions, l'épicé de la cuisine du Hunan est principalement salé-épicé, parfumé-épicé et aigre-épicé.",
+          "pinyin": "Húnán cài de tèdiǎn jiù shì là, yǔ qítā dìfāng de là bù tóng, Húnán cài de là zhǔyào shì xiánlà, xiānglà hé suānlà."
+        },
+        {
+          "personnage": null,
+          "texte": "虽然全国各地都有湖南饭馆儿，但最好还是直接去那里尝一尝。",
+          "traduction": "Bien qu'il y ait des restaurants du Hunan partout dans le pays, il est préférable d'y aller directement pour goûter.",
+          "pinyin": "Suīrán quánguó gè dì dōu yǒu Húnán fànguǎnr, dàn zuìhǎo háishi zhíjiē qù nàli cháng yī cháng."
+        },
+        {
+          "personnage": null,
+          "texte": "每次旅行结束后，我都会精神百倍地开始我的工作。",
+          "traduction": "Après chaque voyage, je reprends toujours mon travail avec une énergie décuplée.",
+          "pinyin": "Měi cì lǚxíng jiéshù hòu, wǒ dōu huì jīngshén bǎibèi de kāishǐ wǒ de gōngzuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "丰富",
+          "traduction": "enrichir",
+          "pinyin": "fēngfù",
+          "nature": "v."
+        },
+        {
+          "mot": "经历",
+          "traduction": "expérience",
+          "pinyin": "jīnglì",
+          "nature": "n."
+        },
+        {
+          "mot": "减压",
+          "traduction": "réduire le stress",
+          "pinyin": "jiǎnyā",
+          "nature": "v.o."
+        },
+        {
+          "mot": "行李",
+          "traduction": "bagages",
+          "pinyin": "xíngli",
+          "nature": "n."
+        },
+        {
+          "mot": "地图",
+          "traduction": "carte",
+          "pinyin": "dìtú",
+          "nature": "n."
+        },
+        {
+          "mot": "目的地",
+          "traduction": "destination",
+          "pinyin": "mùdìdì",
+          "nature": "n."
+        },
+        {
+          "mot": "印象",
+          "traduction": "impression",
+          "pinyin": "yìnxiàng",
+          "nature": "n."
+        },
+        {
+          "mot": "湖南菜",
+          "traduction": "cuisine du Hunan",
+          "pinyin": "Húnán cài",
+          "nature": "n."
+        },
+        {
+          "mot": "辣",
+          "traduction": "épicé",
+          "pinyin": "là",
+          "nature": "adj."
+        },
+        {
+          "mot": "咸",
+          "traduction": "salé",
+          "pinyin": "xián",
+          "nature": "adj."
+        },
+        {
+          "mot": "香",
+          "traduction": "parfumé, aromatique",
+          "pinyin": "xiāng",
+          "nature": "adj."
+        },
+        {
+          "mot": "酸",
+          "traduction": "aigre",
+          "pinyin": "suān",
+          "nature": "adj."
+        },
+        {
+          "mot": "全国各地",
+          "traduction": "partout dans le pays",
+          "pinyin": "quánguó gè dì",
+          "nature": "idm."
+        },
+        {
+          "mot": "饭馆儿",
+          "traduction": "restaurant",
+          "pinyin": "fànguǎnr",
+          "nature": "n."
+        },
+        {
+          "mot": "精神",
+          "traduction": "esprit, énergie",
+          "pinyin": "jīngshén",
+          "nature": "n."
+        },
+        {
+          "mot": "百倍",
+          "traduction": "cent fois, décuplé",
+          "pinyin": "bǎibèi",
+          "nature": "num."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure \"V+着+V+着\" utilise le même verbe, qui est souvent un verbe monosyllabique. Cette structure est souvent suivie d'un autre verbe, indiquant qu'une autre action apparaît pendant qu'une action est en cours.",
+      "sous_points": [
+        {
+          "structure": "V+着+V+着",
+          "description": "Indique qu'une action est interrompue ou suivie d'une autre action inattendue, le premier verbe est répété et souvent monosyllabique.",
+          "exemples": [
+            {
+              "texte": "好，那我就放心了，别开着开着没油了。",
+              "traduction": "D'accord, alors je suis rassuré, ne te retrouve pas sans essence en conduisant.",
+              "pinyin": "Hǎo, nà wǒ jiù fàngxīn le, bié kāizhe kāizhe méi yóu le."
+            },
+            {
+              "texte": "她讲着讲着自己就先笑了，而大家却不明白她到底为什么笑。",
+              "traduction": "Elle a commencé à rire avant même de finir de raconter, mais tout le monde ne comprenait pas pourquoi elle riait.",
+              "pinyin": "Tā jiǎngzhe jiǎngzhe zìjǐ jiù xiān xiàole, ér dàjiā què bù míngbai tā dàodǐ wèishénme xiào."
+            },
+            {
+              "texte": "晚上躺在草地上看星星的感觉非常棒，有时候躺着躺着就安静地睡着了。",
+              "traduction": "La sensation de s'allonger sur l'herbe le soir pour regarder les étoiles est fantastique, parfois on s'allonge et on s'endort tranquillement.",
+              "pinyin": "Wǎnshang tǎngzhe cǎodì shàng kàn xīngxing de gǎnjué fēicháng bàng, yǒushíhou tǎngzhe tǎngzhe jiù ānjìng de shuìzháo le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure \"一……就……\" peut indiquer deux événements se produisant l'un après l'autre immédiatement, ou exprimer une condition \"si... alors...\".",
+      "sous_points": [
+        {
+          "structure": "一……就…… (succession immédiate)",
+          "description": "Indique que deux événements se produisent immédiatement l'un après l'autre. Les sujets peuvent être identiques ou différents.",
+          "exemples": [
+            {
+              "texte": "100年前，塑料一出现就受到人们的普遍欢迎。",
+              "traduction": "Il y a 100 ans, dès que le plastique est apparu, il a été généralement bien accueilli par les gens.",
+              "pinyin": "Yī bǎi nián qián, sùliào yī chūxiàn jiù shòudào rénmen de pǔbiàn huānyíng."
+            },
+            {
+              "texte": "等女儿一回来我就告诉她这个好消息。",
+              "traduction": "Dès que ma fille rentrera, je lui annoncerai cette bonne nouvelle.",
+              "pinyin": "Děng nǚ'ér yī huílái wǒ jiù gàosu tā zhège hǎo xiāoxi."
+            }
+          ]
+        },
+        {
+          "structure": "一……就…… (conditionnel)",
+          "description": "Peut également signifier \"si... alors...\". Le terme après \"一\" indique la condition, et le terme après \"就\" indique la situation qui se produit sous cette condition. Les sujets peuvent être identiques ou différents.",
+          "exemples": [
+            {
+              "texte": "儿子小时候一说话就脸红，回答老师问题的时候声音也很小，我当时很为他担心。",
+              "traduction": "Quand mon fils était petit, dès qu'il parlait, il rougissait, et sa voix était très faible quand il répondait aux questions du professeur, je m'inquiétais beaucoup pour lui à l'époque.",
+              "pinyin": "Érzi xiǎoshíhou yī shuōhuà jiù liǎnhóng, huídá lǎoshī wèntí de shíhou shēngyīn yě hěn xiǎo, wǒ dāngshí hěn wèi tā dānxīn."
+            },
+            {
+              "texte": "父母必须让孩子从小就知道，不是所有的东西一哭就能得到。",
+              "traduction": "Les parents doivent faire savoir aux enfants dès leur plus jeune âge que toutes les choses ne peuvent pas être obtenues en pleurant.",
+              "pinyin": "Fùmǔ bìxū ràng háizi cóng xiǎo jiù zhīdào, bú shì suǒyǒu de dōngxi yī kū jiù néng dédào."
+            },
+            {
+              "texte": "妈妈一进房间，他就把手机装了起来。",
+              "traduction": "Dès que maman est entrée dans la pièce, il a rangé son téléphone portable.",
+              "pinyin": "Māmā yī jìn fángjiān, tā jiù bǎ shǒujī zhuāngle qǐlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe \"究竟\" est utilisé dans une phrase interrogative ou une phrase non interrogative contenant un mot interrogatif, pour indiquer une investigation, renforcer le ton interrogatif, et est principalement utilisé dans la langue écrite. Si le sujet est un pronom interrogatif, \"究竟\" ne peut être placé qu'avant le sujet.",
+      "sous_points": [
+        {
+          "structure": "究竟 + (pronom interrogatif) / (mot interrogatif)",
+          "description": "Utilisé pour renforcer une question ou une incertitude, souvent traduit par \"au juste\", \"exactement\".",
+          "exemples": [
+            {
+              "texte": "究竟哪个季节去丽江旅游比较好呢？",
+              "traduction": "Au juste, quelle est la meilleure saison pour voyager à Lijiang ?",
+              "pinyin": "Jiūjìng nǎge jìjié qù Lìjiāng lǚyóu bǐjiào hǎo ne?"
+            },
+            {
+              "texte": "随着科学技术的发展，很多问题已经得到解决。但有些问题我们仍然无法回答，例如，生命究竟从哪里来？",
+              "traduction": "Avec le développement de la science et de la technologie, de nombreux problèmes ont été résolus. Mais il y a des problèmes auxquels nous ne pouvons toujours pas répondre, par exemple, d'où vient exactement la vie ?",
+              "pinyin": "Suízhe kēxué jìshù de fāzhǎn, hěn duō wèntí yǐjīng dédào jiějué. Dàn yǒuxiē wèntí wǒmen réngrán wúfǎ huídá, lìrú, shēngmìng jiūjìng cóng nǎli lái?"
+            },
+            {
+              "texte": "学习时，不仅要知道答案是什么，还要弄清楚答案究竟是怎么得来的，只有这样，才能把问题真正弄懂。",
+              "traduction": "Lorsque l'on étudie, il ne faut pas seulement connaître la réponse, mais aussi comprendre comment la réponse a été obtenue. Ce n'est qu'ainsi que l'on pourra vraiment comprendre le problème.",
+              "pinyin": "Xuéxí shí, bùjǐn yào zhīdào dá'àn shì shénme, hái yào nòng qīngchu dá'àn jiūjìng shì zěnme délái de, zhǐyǒu zhèyàng, cái néng bǎ wèntí zhēnzhèng nòng dǒng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La comparaison entre \"究竟\" et \"到底\".",
+      "sous_points": [
+        {
+          "structure": "Similarités entre 究竟 et 到底",
+          "description": "Les deux peuvent être utilisés comme adverbes dans les phrases interrogatives ou les phrases avec un mot interrogatif pour indiquer une investigation et renforcer le ton interrogatif. Les deux peuvent être placés avant le sujet si le sujet est un pronom interrogatif.",
+          "exemples": [
+            {
+              "texte": "无论做什么事情，只有试过才知道究竟/到底能不能成功。",
+              "traduction": "Peu importe ce que l'on fait, ce n'est qu'en essayant que l'on saura si l'on peut réussir au juste/finalement.",
+              "pinyin": "Wúlùn zuò shénme shìqing, zhǐyǒu shìguo cái zhīdào jiūjìng/dàodǐ néng bù néng chénggōng."
+            },
+            {
+              "texte": "人的一生中，究竟什么是最重要的？",
+              "traduction": "Dans la vie d'une personne, qu'est-ce qui est le plus important au juste ?",
+              "pinyin": "Rén de yīshēng zhōng, jiūjìng shénme shì zuì zhòngyào de?"
+            }
+          ]
+        },
+        {
+          "structure": "Différences entre 究竟 et 到底",
+          "description": "\"到底\" peut être utilisé comme verbe, signifiant \"jusqu'à la fin, jusqu'au bout\", tandis que \"究竟\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "你耐心点儿！这个电影得看到底，才能知道那件事情的原因。",
+              "traduction": "Sois un peu patient ! Il faut regarder ce film jusqu'à la fin pour connaître la raison de cette affaire.",
+              "pinyin": "Nǐ nàixīn diǎnr! Zhège diànyǐng děi kàndàodǐ, cái néng zhīdào nà jiàn shìqing de yuányīn."
+            },
+            {
+              "texte": "我们已经做了这么多努力了，一定要把这个计划坚持到底，现在放弃太可惜了。",
+              "traduction": "Nous avons déjà fait tant d'efforts, nous devons absolument tenir ce plan jusqu'au bout, abandonner maintenant serait trop dommage.",
+              "pinyin": "Wǒmen yǐjīng zuòle zhème duō nǔlì le, yīdìng yào bǎ zhège jìhuà jiānchí dàodǐ, xiànzài fàngqì tài kěxī le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Le verbe \"起来\" peut être utilisé après un verbe comme complément de direction, indiquant un mouvement de bas en haut, ou étendu, indiquant le début et la continuation d'une action ou le commentaire du locuteur sur un certain aspect de quelqu'un ou quelque chose.",
+      "sous_points": [
+        {
+          "structure": "(V+)起来 (mouvement vers le haut)",
+          "description": "Indique un mouvement de bas en haut.",
+          "exemples": [
+            {
+              "texte": "你先把桌子上的东西拿起来，我擦完之后你再放下来。",
+              "traduction": "Tu prends d'abord les choses sur la table, et après que j'ai essuyé, tu les redescends.",
+              "pinyin": "Nǐ xiān bǎ zhuōzi shàng de dōngxi ná qǐlái, wǒ cā wán zhīhòu nǐ zài fàng xiàlái."
+            }
+          ]
+        },
+        {
+          "structure": "(V+)起来 (début et continuation)",
+          "description": "Indique le début et la continuation d'une action.",
+          "exemples": [
+            {
+              "texte": "邻居小王最近一定遇到了很多开心的事，你听，他又唱起来了。",
+              "traduction": "Le voisin Xiao Wang a certainement rencontré beaucoup de choses joyeuses récemment, écoute, il s'est remis à chanter.",
+              "pinyin": "Línjū xiǎo Wáng zuìjìn yīdìng yùdàole hěn duō kāixīn de shì, nǐ tīng, tā yòu chàng qǐlái le."
+            }
+          ]
+        },
+        {
+          "structure": "(V+)起来 (évaluation)",
+          "description": "Indique le commentaire du locuteur sur un certain aspect de quelqu'un ou quelque chose.",
+          "exemples": [
+            {
+              "texte": "比如你跟上海人对话时，会发现上海话听起来就像外语一样。",
+              "traduction": "Par exemple, lorsque tu discutes avec des Shanghaïens, tu découvriras que le shanghaïen sonne comme une langue étrangère.",
+              "pinyin": "Bǐrú nǐ gēn Shànghǎi rén duìhuà shí, huì fāxiàn Shànghǎi huà tīng qǐlái jiù xiàng wàiyǔ yíyàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "La structure \"V+起\" introduit l'objet qu'une action implique. Le verbe est généralement l'un des quelques verbes transitifs tels que 说 (parler), 谈 (discuter), 讲 (parler), 问 (demander), 提 (mentionner), 聊 (chatter), et 回忆 (se souvenir), etc. La structure est généralement suivie d'un nom.",
+      "sous_points": [
+        {
+          "structure": "V+起 + N",
+          "description": "Utilisé pour introduire un sujet de discussion ou une pensée.",
+          "exemples": [
+            {
+              "texte": "说起吃的东西，给我印象最深的是湖南菜。",
+              "traduction": "En parlant de nourriture, ce qui m'a le plus marqué, c'est la cuisine du Hunan.",
+              "pinyin": "Shuō qǐ chī de dōngxi, gěi wǒ yìnxiàng zuì shēn de shì Húnán cài."
+            },
+            {
+              "texte": "聊起那场网球比赛，他们俩就兴奋得停不下来了。",
+              "traduction": "En parlant de ce match de tennis, les deux étaient tellement excités qu'ils ne pouvaient plus s'arrêter.",
+              "pinyin": "Liáo qǐ nà chǎng wǎngqiú bǐsài, tāmen liǎ jiù xīngfèn de tíng bù xiàlái le."
+            },
+            {
+              "texte": "要是有人问起那件事，你就告诉他你还没接到通知，也不清楚怎么回事。",
+              "traduction": "Si quelqu'un pose la question à ce sujet, dis-lui que tu n'as pas encore reçu la notification et que tu ne sais pas ce qui s'est passé.",
+              "pinyin": "Yàoshi yǒu rén wèn qǐ nà jiàn shì, nǐ jiù gàosu tā nǐ hái méi jiēdào tōngzhī, yě bù qīngchu zěnme huí shì."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulaire_global": [
+    {
+      "mot": "收拾",
+      "traduction": "ranger, nettoyer",
+      "pinyin": "shōushi",
+      "nature": "v."
+    },
+    {
+      "mot": "加油站",
+      "traduction": "station-service",
+      "pinyin": "jiāyóuzhàn",
+      "nature": "n."
+    },
+    {
+      "mot": "小吃",
+      "traduction": "petite collation, snack",
+      "pinyin": "xiǎochī",
+      "nature": "n."
+    },
+    {
+      "mot": "高速公路",
+      "traduction": "autoroute",
+      "pinyin": "gāosù gōnglù",
+      "nature": "n."
+    },
+    {
+      "mot": "烤鸭",
+      "traduction": "canard laqué",
+      "pinyin": "kǎoyā",
+      "nature": "n."
+    },
+    {
+      "mot": "干杯",
+      "traduction": "trinquer, porter un toast",
+      "pinyin": "gānbēi",
+      "nature": "v.o."
+    },
+    {
+      "mot": "航班",
+      "traduction": "vol prévu",
+      "pinyin": "hángbān",
+      "nature": "n."
+    },
+    {
+      "mot": "推迟",
+      "traduction": "reporter, retarder",
+      "pinyin": "tuīchí",
+      "nature": "v."
+    },
+    {
+      "mot": "登机牌",
+      "traduction": "carte d'embarquement",
+      "pinyin": "dēngjīpài",
+      "nature": "n."
+    },
+    {
+      "mot": "首都",
+      "traduction": "capitale (d'un pays)",
+      "pinyin": "shǒudū",
+      "nature": "n."
+    },
+    {
+      "mot": "长江大桥",
+      "traduction": "Pont du Yangtsé (à Nanjing)",
+      "pinyin": "Chángjiāng Dàqiáo",
+      "nature": "n. propre"
+    },
+    {
+      "mot": "首都机场",
+      "traduction": "Aéroport International de Pékin Capital",
+      "pinyin": "Shǒudù Jīchǎng",
+      "nature": "n. propre"
+    },
+    {
+      "mot": "寒假",
+      "traduction": "vacances d'hiver",
+      "pinyin": "hánjià",
+      "nature": "n."
+    },
+    {
+      "mot": "放松",
+      "traduction": "se détendre",
+      "pinyin": "fàngsōng",
+      "nature": "v."
+    },
+    {
+      "mot": "怪",
+      "traduction": "assez, plutôt",
+      "pinyin": "guài",
+      "nature": "adv."
+    },
+    {
+      "mot": "可怜",
+      "traduction": "pitoyable, pauvre",
+      "pinyin": "kělián",
+      "nature": "adj."
+    },
+    {
+      "mot": "广西",
+      "traduction": "Région Autonome Zhuang du Guangxi",
+      "pinyin": "Guǎngxī",
+      "nature": "n. propre"
+    },
+    {
+      "mot": "趟",
+      "traduction": "compteur (pour les voyages)",
+      "pinyin": "tàng",
+      "nature": "m."
+    },
+    {
+      "mot": "气候",
+      "traduction": "climat",
+      "pinyin": "qìhòu",
+      "nature": "n."
+    },
+    {
+      "mot": "即使",
+      "traduction": "même si, même si",
+      "pinyin": "jíshǐ",
+      "nature": "conj."
+    },
+    {
+      "mot": "暖和",
+      "traduction": "chaud, doux",
+      "pinyin": "nuǎnhuo",
+      "nature": "adj."
+    },
+    {
+      "mot": "着急",
+      "traduction": "s'inquiéter, se sentir anxieux",
+      "pinyin": "zháojí",
+      "nature": "v."
+    },
+    {
+      "mot": "祝贺",
+      "traduction": "féliciter",
+      "pinyin": "zhùhè",
+      "nature": "v."
+    },
+    {
+      "mot": "合格",
+      "traduction": "être qualifié, être aux normes",
+      "pinyin": "hégé",
+      "nature": "v."
+    },
+    {
+      "mot": "主意",
+      "traduction": "idée, plan",
+      "pinyin": "zhǔyì",
+      "nature": "n."
+    },
+    {
+      "mot": "肯定",
+      "traduction": "sûrement, certainement",
+      "pinyin": "kěndìng",
+      "nature": "adv."
+    },
+    {
+      "mot": "开心",
+      "traduction": "heureux, joyeux",
+      "pinyin": "kāixīn",
+      "nature": "adj."
+    },
+    {
+      "mot": "丽江",
+      "traduction": "Lijiang (ville dans la province du Yunnan)",
+      "pinyin": "Lìjiāng",
+      "nature": "n. propre"
+    },
+    {
+      "mot": "自然",
+      "traduction": "naturel, nature",
+      "pinyin": "zìrán",
+      "nature": "adj."
+    },
+    {
+      "mot": "风景",
+      "traduction": "paysage",
+      "pinyin": "fēngjǐng",
+      "nature": "n."
+    },
+    {
+      "mot": "环境",
+      "traduction": "environnement",
+      "pinyin": "huánjìng",
+      "nature": "n."
+    },
+    {
+      "mot": "保护",
+      "traduction": "protéger",
+      "pinyin": "bǎohù",
+      "nature": "v."
+    },
+    {
+      "mot": "吸引",
+      "traduction": "attirer",
+      "pinyin": "xīyǐn",
+      "nature": "v."
+    },
+    {
+      "mot": "成千上万",
+      "traduction": "des milliers et des milliers (de)",
+      "pinyin": "chéngqiān-shàngwàn",
+      "nature": "idm."
+    },
+    {
+      "mot": "游客",
+      "traduction": "touriste",
+      "pinyin": "yóukè",
+      "nature": "n."
+    },
+    {
+      "mot": "少数民族",
+      "traduction": "minorité ethnique",
+      "pinyin": "shǎoshù mínzú",
+      "nature": "n."
+    },
+    {
+      "mot": "打扮",
+      "traduction": "se parer, s'habiller",
+      "pinyin": "dǎbàn",
+      "nature": "v."
+    },
+    {
+      "mot": "导游",
+      "traduction": "guide touristique",
+      "pinyin": "dǎoyóu",
+      "nature": "n."
+    },
+    {
+      "mot": "讲",
+      "traduction": "raconter, expliquer",
+      "pinyin": "jiǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "笑话",
+      "traduction": "blague",
+      "pinyin": "xiàohua",
+      "nature": "n."
+    },
+    {
+      "mot": "存包",
+      "traduction": "déposer ses bagages",
+      "pinyin": "cúnbāo",
+      "nature": "v.o."
+    },
+    {
+      "mot": "钥匙",
+      "traduction": "clé",
+      "pinyin": "yàoshi",
+      "nature": "n."
+    },
+    {
+      "mot": "丢",
+      "traduction": "perdre, jeter",
+      "pinyin": "diū",
+      "nature": "v."
+    },
+    {
+      "mot": "究竟",
+      "traduction": "au juste, exactement (dans les questions)",
+      "pinyin": "jiūjìng",
+      "nature": "adv."
+    },
+    {
+      "mot": "季节",
+      "traduction": "saison",
+      "pinyin": "jìjié",
+      "nature": "n."
+    },
+    {
+      "mot": "交通",
+      "traduction": "circulation, transport",
+      "pinyin": "jiāotōng",
+      "nature": "n."
+    },
+    {
+      "mot": "便宜",
+      "traduction": "bon marché",
+      "pinyin": "piányi",
+      "nature": "adj."
+    },
+    {
+      "mot": "到底",
+      "traduction": "finalement, jusqu'au bout",
+      "pinyin": "dàodǐ",
+      "nature": "adv./v."
+    },
+    {
+      "mot": "距离",
+      "traduction": "distance",
+      "pinyin": "jùlí",
+      "nature": "n."
+    },
+    {
+      "mot": "区别",
+      "traduction": "différence",
+      "pinyin": "qūbié",
+      "nature": "n."
+    },
+    {
+      "mot": "发现",
+      "traduction": "découvrir",
+      "pinyin": "fāxiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "到处",
+      "traduction": "partout",
+      "pinyin": "dàochù",
+      "nature": "adv."
+    },
+    {
+      "mot": "特点",
+      "traduction": "caractéristique, particularité",
+      "pinyin": "tèdiǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "鲜美",
+      "traduction": "délicieux, savoureux",
+      "pinyin": "xiānměi",
+      "nature": "adj."
+    },
+    {
+      "mot": "另外",
+      "traduction": "de plus, en outre",
+      "pinyin": "lìngwài",
+      "nature": "conj./adv."
+    },
+    {
+      "mot": "上海话",
+      "traduction": "dialecte de Shanghai, shanghaïen",
+      "pinyin": "Shànghǎi huà",
+      "nature": "n."
+    },
+    {
+      "mot": "外语",
+      "traduction": "langue étrangère",
+      "pinyin": "wàiyǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "仔细",
+      "traduction": "attentif, minutieux",
+      "pinyin": "zǐxì",
+      "nature": "adj."
+    },
+    {
+      "mot": "味儿",
+      "traduction": "goût, saveur, accent",
+      "pinyin": "wèir",
+      "nature": "n."
+    },
+    {
+      "mot": "丰富",
+      "traduction": "enrichir",
+      "pinyin": "fēngfù",
+      "nature": "v."
+    },
+    {
+      "mot": "经历",
+      "traduction": "expérience",
+      "pinyin": "jīnglì",
+      "nature": "n."
+    },
+    {
+      "mot": "减压",
+      "traduction": "réduire le stress",
+      "pinyin": "jiǎnyā",
+      "nature": "v.o."
+    },
+    {
+      "mot": "行李",
+      "traduction": "bagages",
+      "pinyin": "xíngli",
+      "nature": "n."
+    },
+    {
+      "mot": "地图",
+      "traduction": "carte",
+      "pinyin": "dìtú",
+      "nature": "n."
+    },
+    {
+      "mot": "目的地",
+      "traduction": "destination",
+      "pinyin": "mùdìdì",
+      "nature": "n."
+    },
+    {
+      "mot": "印象",
+      "traduction": "impression",
+      "pinyin": "yìnxiàng",
+      "nature": "n."
+    },
+    {
+      "mot": "湖南菜",
+      "traduction": "cuisine du Hunan",
+      "pinyin": "Húnán cài",
+      "nature": "n."
+    },
+    {
+      "mot": "辣",
+      "traduction": "épicé",
+      "pinyin": "là",
+      "nature": "adj."
+    },
+    {
+      "mot": "咸",
+      "traduction": "salé",
+      "pinyin": "xián",
+      "nature": "adj."
+    },
+    {
+      "mot": "香",
+      "traduction": "parfumé, aromatique",
+      "pinyin": "xiāng",
+      "nature": "adj."
+    },
+    {
+      "mot": "酸",
+      "traduction": "aigre",
+      "pinyin": "suān",
+      "nature": "adj."
+    },
+    {
+      "mot": "全国各地",
+      "traduction": "partout dans le pays",
+      "pinyin": "quánguó gè dì",
+      "nature": "idm."
+    },
+    {
+      "mot": "饭馆儿",
+      "traduction": "restaurant",
+      "pinyin": "fànguǎnr",
+      "nature": "n."
+    },
+    {
+      "mot": "精神",
+      "traduction": "esprit, énergie",
+      "pinyin": "jīngshén",
+      "nature": "n."
+    },
+    {
+      "mot": "百倍",
+      "traduction": "cent fois, décuplé",
+      "pinyin": "bǎibèi",
+      "nature": "num."
+    },
+    {
+      "mot": "网球",
+      "traduction": "tennis",
+      "pinyin": "wǎngqiú",
+      "nature": "n."
+    },
+    {
+      "mot": "比赛",
+      "traduction": "match, compétition",
+      "pinyin": "bǐsài",
+      "nature": "n."
+    },
+    {
+      "mot": "兴奋",
+      "traduction": "excité",
+      "pinyin": "xīngfèn",
+      "nature": "adj."
+    },
+    {
+      "mot": "通知",
+      "traduction": "notification, informer",
+      "pinyin": "tōngzhī",
+      "nature": "n./v."
+    }
+  ]
+}

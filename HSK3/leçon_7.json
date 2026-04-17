@@ -1,0 +1,411 @@
+{
+  "leçon": 7,
+  "titre": "我跟她都认识五年了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "那个漂亮的新同事是谁？",
+          "traduction": "Qui est cette nouvelle collègue ?",
+          "pinyin": "Tóngshì: Nà ge piàoliang de xīn tóngshì shì shéi?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "那是小丽。",
+          "traduction": "C'est Xiaoli.",
+          "pinyin": "Xiǎogāng: Nà shì Xiǎolì."
+        },
+        {
+          "personnage": "同事",
+          "texte": "她刚来北京吗？",
+          "traduction": "Elle vient juste d'arriver à Pékin ?",
+          "pinyin": "Tóngshì: Tā gāng lái Běijīng ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不，她在北京工作三年了。",
+          "traduction": "Non, elle travaille à Pékin depuis trois ans.",
+          "pinyin": "Xiǎogāng: Bù, tā zài Běijīng gōngzuò sān nián le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "以前她在哪儿工作？",
+          "traduction": "Où travaillait-elle avant ?",
+          "pinyin": "Tóngshì: Yǐqián tā zài nǎr gōngzuò?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "她在银行工作了两年以后来的我们公司。",
+          "traduction": "Elle est venue à notre entreprise après avoir travaillé deux ans à la banque.",
+          "pinyin": "Xiǎogāng: Tā zài yínháng gōngzuò le liǎng nián yǐhòu lái de wǒmen gōngsī."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "同事",
+          "traduction": "collègue",
+          "pinyin": "tóngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "以前",
+          "traduction": "avant, autrefois",
+          "pinyin": "yǐqián",
+          "nature": "n."
+        },
+        {
+          "mot": "银行",
+          "traduction": "banque",
+          "pinyin": "yínháng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "周末你跟小丽去哪儿玩儿了？",
+          "traduction": "Où es-tu allé t'amuser avec Xiaoli ce week-end ?",
+          "pinyin": "Tóngshì: Zhōumò nǐ gēn Xiǎolì qù nǎr wánr le?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我们去唱歌了。",
+          "traduction": "Nous sommes allés chanter.",
+          "pinyin": "Xiǎogāng: Wǒmen qù chàng gē le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "你们唱了多久？",
+          "traduction": "Combien de temps avez-vous chanté ?",
+          "pinyin": "Tóngshì: Nǐmen chàng le duō jiǔ?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我们唱了两个小时歌，晚上还去听音乐会了。",
+          "traduction": "Nous avons chanté pendant deux heures, et le soir nous sommes aussi allés à un concert.",
+          "pinyin": "Xiǎogāng: Wǒmen chàng le liǎng ge xiǎoshí gē, wǎnshang hái qù tīng yīnyuèhuì le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "你们都对音乐感兴趣吗？",
+          "traduction": "Êtes-vous tous les deux intéressés par la musique ?",
+          "pinyin": "Tóngshì: Nǐmen dōu duì yīnyuè gǎn xìngqù ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "她对音乐感兴趣，我对她更感兴趣。",
+          "traduction": "Elle est intéressée par la musique, et je suis encore plus intéressé par elle.",
+          "pinyin": "Xiǎogāng: Tā duì yīnyuè gǎn xìngqù, wǒ duì tā gèng gǎn xìngqù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "久",
+          "traduction": "longtemps",
+          "pinyin": "jiǔ",
+          "nature": "adj."
+        },
+        {
+          "mot": "感兴趣",
+          "traduction": "être intéressé par",
+          "pinyin": "gǎn xìngqù",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "我跟小丽下个月结婚，到时候欢迎你来。",
+          "traduction": "Xiaoli et moi nous marierons le mois prochain, tu seras le bienvenu à ce moment-là.",
+          "pinyin": "Xiǎogāng: Wǒ gēn Xiǎolì xià ge yuè jié hūn, dào shíhou huānyíng nǐ lái."
+        },
+        {
+          "personnage": "同事",
+          "texte": "什么？结婚？",
+          "traduction": "Quoi ? Se marier ?",
+          "pinyin": "Tóngshì: Shénme? Jié hūn?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "对啊，突然吗？",
+          "traduction": "Oui, c'est soudain, n'est-ce pas ?",
+          "pinyin": "Xiǎogāng: Duì a, túrán ma?"
+        },
+        {
+          "personnage": "同事",
+          "texte": "你们不是刚认识吗？",
+          "traduction": "Vous ne venez pas de vous rencontrer ?",
+          "pinyin": "Tóngshì: Nǐmen bú shì gāng rènshí ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我跟她都认识五年了。",
+          "traduction": "Ça fait déjà cinq ans que je la connais.",
+          "pinyin": "Xiǎogāng: Wǒ gēn tā dōu rènshí wǔ nián le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "你跟她结婚，那我怎么办啊？",
+          "traduction": "Toi, tu te maries avec elle, et moi, qu'est-ce que je vais faire ?",
+          "pinyin": "Tóngshì: Nǐ gēn tā jié hūn, nà wǒ zěnme bàn a?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "结婚",
+          "traduction": "se marier",
+          "pinyin": "jié hūn",
+          "nature": "v."
+        },
+        {
+          "mot": "欢迎",
+          "traduction": "bienvenue",
+          "pinyin": "huānyíng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "你看看手表，怎么迟到了？",
+          "traduction": "Regarde un peu ta montre, comment se fait-il que tu sois en retard ?",
+          "pinyin": "Xiǎolì: Nǐ kànkàn shǒubiǎo, zěnme chídào le?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "没迟到啊。",
+          "traduction": "Je ne suis pas en retard.",
+          "pinyin": "Xiǎogāng: Méi chídào a."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你不是说七点半来接我吗？你迟到了一刻钟。",
+          "traduction": "N'as-tu pas dit que tu viendrais me chercher à sept heures et demie ? Tu es en retard d'un quart d'heure.",
+          "pinyin": "Xiǎolì: Nǐ bú shì shuō qī diǎn bàn lái jiē wǒ ma? Nǐ chídào yí kè zhōng."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "现在不是七点半吗？",
+          "traduction": "N'est-ce pas sept heures et demie maintenant ?",
+          "pinyin": "Xiànzài bú shì qī diǎn bàn ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "已经差一刻八点了！我都在这儿坐了半个小时了。",
+          "traduction": "Il est déjà un quart moins huit ! Je suis assise ici depuis une demi-heure.",
+          "pinyin": "Xiǎolì: Yǐjīng chà yí kè bā diǎn le! Wǒ dōu zài zhèr zuò le bàn ge xiǎoshí le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不是我迟到了，是你的表快了一刻钟。",
+          "traduction": "Ce n'est pas moi qui suis en retard, c'est ta montre qui a un quart d'heure d'avance.",
+          "pinyin": "Xiǎogāng: Bú shì wǒ chídào le, shì nǐ de biǎo kuàile yí kè zhōng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "迟到",
+          "traduction": "être en retard",
+          "pinyin": "chídào",
+          "nature": "v."
+        },
+        {
+          "mot": "半",
+          "traduction": "moitié",
+          "pinyin": "bàn",
+          "nature": "num."
+        },
+        {
+          "mot": "接",
+          "traduction": "aller chercher (quelqu'un)",
+          "pinyin": "jiē",
+          "nature": "v."
+        },
+        {
+          "mot": "刻",
+          "traduction": "quart d'heure",
+          "pinyin": "kè",
+          "nature": "m."
+        },
+        {
+          "mot": "差",
+          "traduction": "manquer de, être à moins de",
+          "pinyin": "chà",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les compléments de durée (To Express a Period of Time). En chinois, la durée d'une action ou d'un état est généralement indiquée par un complément de durée, tel que “一刻钟” (un quart d'heure), “半个小时” (une demi-heure), “两天” (deux jours), ou “三个月” (trois mois).",
+      "sous_points": [
+        {
+          "structure": "S + V + 了 + Duration + O",
+          "description": "Cette structure indique la durée d'une action passée qui est terminée.",
+          "exemples": [
+            {
+              "texte": "她工作了三年。",
+              "traduction": "Elle a travaillé pendant trois ans.",
+              "pinyin": "Tā gōngzuò le sān nián."
+            },
+            {
+              "texte": "我们坐了一个小时公共汽车。",
+              "traduction": "Nous avons pris le bus pendant une heure.",
+              "pinyin": "Wǒmen zuò le yí ge xiǎoshí gōnggòng qìchē."
+            },
+            {
+              "texte": "你怎么迟到了一刻钟？",
+              "traduction": "Comment se fait-il que tu sois en retard d'un quart d'heure ?",
+              "pinyin": "Nǐ zěnme chídào le yí kè zhōng?"
+            },
+            {
+              "texte": "我们唱了两个小时歌。",
+              "traduction": "Nous avons chanté pendant deux heures.",
+              "pinyin": "Wǒmen chàng le liǎng ge xiǎoshí gē."
+            }
+          ]
+        },
+        {
+          "structure": "S + V + 了 + Duration + O + 了",
+          "description": "Cette structure indique la durée d'une action qui est toujours en cours. Par exemple, “看了一个小时书了” signifie que l'on a déjà lu pendant une heure et que l'on continue de lire.",
+          "exemples": [
+            {
+              "texte": "我学习了一年汉语了。",
+              "traduction": "J'étudie le chinois depuis un an (et je continue).",
+              "pinyin": "Wǒ xuéxí le yì nián Hànyǔ le."
+            },
+            {
+              "texte": "她看了半个小时电视了。",
+              "traduction": "Elle regarde la télévision depuis une demi-heure (et elle continue).",
+              "pinyin": "Tā kàn le bàn ge xiǎoshí diànshì le."
+            },
+            {
+              "texte": "他们游了二十分钟泳了。",
+              "traduction": "Ils nagent depuis vingt minutes (et ils continuent).",
+              "pinyin": "Tāmen yóu le èrshí fēnzhōng yǒng le."
+            },
+            {
+              "texte": "我都在这儿坐了半个小时了。",
+              "traduction": "Je suis assis ici depuis une demi-heure (et j'y suis toujours).",
+              "pinyin": "Wǒ dōu zài zhèr zuò le bàn ge xiǎoshí le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Pour exprimer un intérêt (To Express an Interest). En chinois, on utilise souvent “对……感兴趣” et “对……有兴趣”. Leurs formes négatives sont “对……不感兴趣” et “对……没（有）兴趣”. Les adverbes de degré doivent être placés avant “感兴趣” et “有兴趣”, par exemple “很感兴趣” (très intéressé) ou “非常有兴趣” (extrêmement intéressé).",
+      "sous_points": [
+        {
+          "structure": "对...感兴趣 / 对...有兴趣",
+          "description": "Utilisé pour exprimer un intérêt pour quelque chose ou quelqu'un. Les adverbes de degré peuvent être placés devant.",
+          "exemples": [
+            {
+              "texte": "你们都对音乐感兴趣吗？",
+              "traduction": "Êtes-vous tous intéressés par la musique ?",
+              "pinyin": "Nǐmen dōu duì yīnyuè gǎn xìngqù ma?"
+            },
+            {
+              "texte": "她对音乐感兴趣。",
+              "traduction": "Elle est intéressée par la musique.",
+              "pinyin": "Tā duì yīnyuè gǎn xìngqù."
+            },
+            {
+              "texte": "我对她更感兴趣。",
+              "traduction": "Je suis encore plus intéressé par elle.",
+              "pinyin": "Wǒ duì tā gèng gǎn xìngqù."
+            },
+            {
+              "texte": "他们对电影感兴趣。",
+              "traduction": "Ils sont intéressés par le cinéma.",
+              "pinyin": "Tāmen duì diànyǐng gǎn xìngqù."
+            },
+            {
+              "texte": "同学们对汉语有兴趣。",
+              "traduction": "Les camarades de classe sont intéressés par le chinois.",
+              "pinyin": "Tóngxuémen duì Hànyǔ yǒu xìngqù."
+            }
+          ]
+        },
+        {
+          "structure": "对...不感兴趣 / 对...没(有)兴趣",
+          "description": "Utilisé pour exprimer un manque d'intérêt pour quelque chose ou quelqu'un.",
+          "exemples": [
+            {
+              "texte": "我儿子对打篮球不感兴趣。",
+              "traduction": "Mon fils n'est pas intéressé par le basket-ball.",
+              "pinyin": "Wǒ érzi duì dǎ lánqiú bù gǎn xìngqù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Utilisation de “半”, “刻”, “差” pour exprimer l'heure. En chinois, pour exprimer l'heure, on utilise des mots comme “半” (moitié), “刻” (quart d'heure), et “差” (moins, manquer de) en combinaison avec les nombres et “点” (heure).",
+      "sous_points": [
+        {
+          "structure": "[Nombre]点半",
+          "description": "Utilisé pour exprimer l'heure et demie.",
+          "exemples": [
+            {
+              "texte": "一点半",
+              "traduction": "Une heure et demie",
+              "pinyin": "Yī diǎn bàn"
+            }
+          ]
+        },
+        {
+          "structure": "[Nombre]点一刻 / [Nombre]点三刻",
+          "description": "Utilisé pour exprimer l'heure et quart ou trois quarts. '一刻' signifie 15 minutes, '三刻' signifie 45 minutes.",
+          "exemples": [
+            {
+              "texte": "十二点一刻",
+              "traduction": "Douze heures et quart",
+              "pinyin": "Shí'èr diǎn yí kè"
+            },
+            {
+              "texte": "十二点三刻",
+              "traduction": "Douze heures trois quarts",
+              "pinyin": "Shí'èr diǎn sān kè"
+            }
+          ]
+        },
+        {
+          "structure": "差 + [Minutes] + (分) + [Nombre de l'heure suivante]点",
+          "description": "Utilisé pour exprimer l'heure 'moins X minutes'. On utilise '差' suivi du nombre de minutes (le caractère '分' est facultatif pour les minutes, '一刻' peut remplacer '十五分') et de l'heure suivante.",
+          "exemples": [
+            {
+              "texte": "差一刻一点",
+              "traduction": "Un quart moins une heure (douze heures quarante-cinq)",
+              "pinyin": "Chà yí kè yī diǎn"
+            },
+            {
+              "texte": "差五分十二点",
+              "traduction": "Cinq minutes moins douze heures (onze heures cinquante-cinq)",
+              "pinyin": "Chà wǔ fēn shí'èr diǎn"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

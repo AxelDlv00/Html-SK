@@ -1,0 +1,1439 @@
+{
+  "leçon": 18,
+  "titre": "科技与世界",
+  "textes": [
+    {
+      "texte_numero": "18-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "上次女儿问我飞机是怎么起飞和降落的，真不知道该怎么回答她，她现在总是有各种各样的“为什么”。",
+          "traduction": "La dernière fois, ma fille m'a demandé comment un avion décollait et atterrissait. Je ne savais vraiment pas comment lui répondre. Elle a toujours toutes sortes de \"pourquoi\" maintenant.",
+          "pinyin": "Shàng cì nǚ'ér wèn wǒ fēijī shì zěnme qǐfēi hé jiàngluò de, zhēn bù zhīdào gāi zěnme huídá tā, tā xiànzài zǒngshì yǒu gè zhǒng gè yàng de “wèi shénme”."
+        },
+        {
+          "personnage": "王静",
+          "texte": "孩子眼中的世界是美丽和奇特的。有一本书叫《新十万个为什么》，现在卖得非常火。书里的内容都是儿童想知道的科学知识，相信你女儿一定喜欢读。",
+          "traduction": "Le monde aux yeux des enfants est beau et particulier. Il y a un livre appelé \"Cent mille pourquoi (nouvelle édition)\", qui se vend très bien maintenant. Le contenu du livre est constitué de connaissances scientifiques que les enfants veulent connaître, je suis sûre que ta fille aimera le lire.",
+          "pinyin": "Háizi yǎnzhōng de shìjiè shì měilì hé qítè de. Yǒu yì běn shū jiào 《Xīn Shíwàn Ge Wèi Shénme》, xiànzài mài de fēicháng huǒ. Shū lǐ de nèiróng dōu shì értóng xiǎng zhīdào de kēxué zhīshì, xiāngxìn nǐ nǚ'ér yídìng xǐhuān dú."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "难道它和我们小时候看的《十万个为什么》不一样吗？作者是谁啊？",
+          "traduction": "Serait-ce différent de \"Cent mille pourquoi\" que nous lisions quand nous étions petits ? Qui est l'auteur ?",
+          "pinyin": "Nándào tā hé wǒmen xiǎoshíhou kàn de 《Shíwàn Ge Wèi Shénme》bù yíyàng ma? Zuòzhě shì shéi a?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "作者的名字我没记住。《新十万个为什么》的内容更新，介绍了各种科学知识，包括地球、动物、植物、交通、科学技术、社会和文化等很多方面。",
+          "traduction": "Je n'ai pas retenu le nom de l'auteur. Le contenu de \"Cent mille pourquoi (nouvelle édition)\" est plus récent, il introduit toutes sortes de connaissances scientifiques, y compris de nombreux aspects tels que la Terre, les animaux, les plantes, les transports, la science et la technologie, la société et la culture.",
+          "pinyin": "Zuòzhě de míngzì wǒ méi jìzhù. 《Xīn Shíwàn Ge Wèi Shénme》de nèiróng gèng xīn, jièshàole gè zhǒng kēxué zhīshì, bāokuò dìqiú, dòngwù, zhíwù, jiāotōng, kēxué jìshù, shèhuì hé wénhuà děng hěn duō fāngmiàn."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "太好了！不过她这么小，我不知道她是否能读懂。",
+          "traduction": "C'est super ! Mais elle est si jeune, je ne sais pas si elle pourra comprendre.",
+          "pinyin": "Tài hǎo le! Búguò tā zhème xiǎo, wǒ bù zhīdào tā shìfǒu néng dúdǒng."
+        },
+        {
+          "personnage": "王静",
+          "texte": "放心吧，这本书的语言简单易懂，一定能增长孩子的科学知识。",
+          "traduction": "Ne t'inquiète pas, le langage de ce livre est simple et facile à comprendre, il augmentera certainement les connaissances scientifiques des enfants.",
+          "pinyin": "Fàngxīn ba, zhè běn shū de yǔyán jiǎndān yìdǒng, yídìng néng zēngzhǎng háizi de kēxué zhīshì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "起飞",
+          "traduction": "décoller",
+          "pinyin": "qǐfēi",
+          "nature": "v."
+        },
+        {
+          "mot": "降落",
+          "traduction": "atterrir",
+          "pinyin": "jiàngluò",
+          "nature": "v."
+        },
+        {
+          "mot": "各种各样",
+          "traduction": "toutes sortes de",
+          "pinyin": "gè zhǒng gè yàng",
+          "nature": "expr."
+        },
+        {
+          "mot": "奇特",
+          "traduction": "particulier, étrange",
+          "pinyin": "qítè",
+          "nature": "adj."
+        },
+        {
+          "mot": "难道",
+          "traduction": "Est-ce que ... par hasard ? (question rhétorique)",
+          "pinyin": "nándào",
+          "nature": "adv."
+        },
+        {
+          "mot": "更新",
+          "traduction": "mettre à jour, renouveler",
+          "pinyin": "gēngxīn",
+          "nature": "v."
+        },
+        {
+          "mot": "技术",
+          "traduction": "technologie, technique",
+          "pinyin": "jìshù",
+          "nature": "n."
+        },
+        {
+          "mot": "方面",
+          "traduction": "aspect, côté",
+          "pinyin": "fāngmiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "是否",
+          "traduction": "si (oui ou non)",
+          "pinyin": "shìfǒu",
+          "nature": "adv."
+        },
+        {
+          "mot": "易懂",
+          "traduction": "facile à comprendre",
+          "pinyin": "yìdǒng",
+          "nature": "adj."
+        },
+        {
+          "mot": "增长",
+          "traduction": "augmenter, croître",
+          "pinyin": "zēngzhǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "孙月",
+          "traduction": "Sun Yue (nom propre)",
+          "pinyin": "Sūn Yuè",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "王静",
+          "traduction": "Wang Jing (nom propre)",
+          "pinyin": "Wáng Jìng",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "飞机",
+          "traduction": "avion",
+          "pinyin": "fēijī",
+          "nature": "n."
+        },
+        {
+          "mot": "儿童",
+          "traduction": "enfant",
+          "pinyin": "értóng",
+          "nature": "n."
+        },
+        {
+          "mot": "知识",
+          "traduction": "connaissance",
+          "pinyin": "zhīshi",
+          "nature": "n."
+        },
+        {
+          "mot": "社会",
+          "traduction": "société",
+          "pinyin": "shèhuì",
+          "nature": "n."
+        },
+        {
+          "mot": "文化",
+          "traduction": "culture",
+          "pinyin": "wénhuà",
+          "nature": "n."
+        },
+        {
+          "mot": "语言",
+          "traduction": "langue",
+          "pinyin": "yǔyán",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "18-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李老师",
+          "texte": "现在的大学生一遇到不明白的问题，可以马上在网上查找答案，几秒钟就把问题解决了，这比我们上学的时候方便多了。",
+          "traduction": "Les étudiants universitaires d'aujourd'hui, dès qu'ils rencontrent un problème qu'ils ne comprennent pas, peuvent immédiatement chercher la réponse en ligne, et le problème est résolu en quelques secondes. C'est beaucoup plus pratique que lorsque nous étions à l'école.",
+          "pinyin": "Xiànzài de dàxuéshēng yí yùdào bù míngbai de wèntí, kěyǐ mǎshàng zài wǎngshang cházhǎo dá'àn, jǐ miǎo zhōng jiù bǎ wèntí jiějué le, zhè bǐ wǒmen shàng xué de shíhou fāngbiàn duō le."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "现在的人们，尤其是大学生开始普遍使用电脑，他们的生活已经离不开电脑。据调查，70%的人遇到问题时，首先想到的就是上网找答案。",
+          "traduction": "De nos jours, les gens, en particulier les étudiants universitaires, commencent à utiliser largement les ordinateurs, leur vie ne peut plus se passer d'ordinateurs. Selon une enquête, 70% des gens, lorsqu'ils rencontrent un problème, pensent d'abord à chercher la réponse en ligne.",
+          "pinyin": "Xiànzài de rénmen, yóuqí shì dàxuéshēng kāishǐ pǔbiàn shǐyòng diànnǎo, tāmen de shēnghuó yǐjīng lí bu kāi diànnǎo. Jù diàochá, bǎi fēnzhī qīshí de rén yùdào wèntí shí, shǒuxiān xiǎngdào de jiù shì shàng wǎng zhǎo dá'àn."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "电脑和互联网技术的发展使学生们的学习方式发生了很多变化，不过天天对着电脑看，眼睛实在受不了。",
+          "traduction": "Le développement des ordinateurs et de la technologie internet a beaucoup changé les méthodes d'apprentissage des étudiants, mais regarder l'ordinateur tous les jours est vraiment insupportable pour les yeux.",
+          "pinyin": "Diànnǎo hé hùliánwǎng jìshù de fāzhǎn shǐ xuéshengmen de xuéxí fāngshì fāshēngle hěn duō biànhuà, búguò tiāntiān duìzhe diànnǎo kàn, yǎnjīng shízài shòubuliǎo."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "不仅是学习方式，而且连生活方式也发生了很大改变。现在越来越多的学生喜欢在网上写日记，他们说这样可以让朋友及时了解自己的生活。",
+          "traduction": "Non seulement les méthodes d'apprentissage, mais aussi le mode de vie ont subi de grands changements. De plus en plus d'étudiants aiment écrire des journaux en ligne maintenant, ils disent que cela permet à leurs amis de connaître leur vie en temps voulu.",
+          "pinyin": "Bùjīn shì xuéxí fāngshì, érqiě lián shēnghuó fāngshì yě fāshēngle hěn dà gǎibiàn. Xiànzài yuè lái yuè duō de xuésheng xǐhuán zài wǎngshang xiě rìjì, tāmen shuō zhèyàng kěyǐ ràng péngyou jíshí liǎojiě zìjǐ de shēnghuó."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "这个办法不错，既能方便大家的交流，还能节约用纸，保护环境。但是如果别人都能看到我的日记的话，多不安全啊！",
+          "traduction": "Cette méthode est bonne, elle facilite la communication de tous, et elle permet aussi d'économiser du papier et de protéger l'environnement. Mais si tout le monde pouvait voir mon journal, ce ne serait pas sûr !",
+          "pinyin": "Zhège bànfǎ búcuò, jì néng fāngbiàn dàjiā de jiāoliú, hái néng jiéyuē yòng zhǐ, bǎohù huánjìng. Dànshì rúguǒ biérén dōu néng kàndào wǒ de rìjì de huà, duō bù ānquán a!"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "放心吧，可以给网上的日记加密码，那样只有得到了允许，别人才能看到。",
+          "traduction": "Ne t'inquiète pas, tu peux ajouter un mot de passe au journal en ligne, ainsi seulement après avoir obtenu la permission, les autres pourront le voir.",
+          "pinyin": "Fàngxīn ba, kěyǐ gěi wǎngshang de rìjì jiā mìmǎ, nàyàng zhīyǒu dédáole yǔnxǔ, biérén cái néng kàndào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "大学生",
+          "traduction": "étudiant universitaire",
+          "pinyin": "dàxuéshēng",
+          "nature": "n."
+        },
+        {
+          "mot": "马上",
+          "traduction": "immédiatement",
+          "pinyin": "mǎshàng",
+          "nature": "adv."
+        },
+        {
+          "mot": "查找",
+          "traduction": "rechercher, consulter",
+          "pinyin": "cházhǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "解决",
+          "traduction": "résoudre",
+          "pinyin": "jiějué",
+          "nature": "v."
+        },
+        {
+          "mot": "尤其",
+          "traduction": "surtout, particulièrement",
+          "pinyin": "yóuqí",
+          "nature": "adv."
+        },
+        {
+          "mot": "普遍",
+          "traduction": "général, universel, généralement",
+          "pinyin": "pǔbiàn",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "离不开",
+          "traduction": "ne pas pouvoir se passer de",
+          "pinyin": "lí bu kāi",
+          "nature": "expr."
+        },
+        {
+          "mot": "首先",
+          "traduction": "d'abord, en premier lieu",
+          "pinyin": "shǒuxiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "方式",
+          "traduction": "méthode, manière",
+          "pinyin": "fāngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "受不了",
+          "traduction": "insupportable, ne pas pouvoir supporter",
+          "pinyin": "shòubuliǎo",
+          "nature": "expr."
+        },
+        {
+          "mot": "连",
+          "traduction": "même (renforce, souvent avec 也/都)",
+          "pinyin": "lián",
+          "nature": "adv."
+        },
+        {
+          "mot": "交流",
+          "traduction": "échanger, communication",
+          "pinyin": "jiāoliú",
+          "nature": "v./n."
+        },
+        {
+          "mot": "节约",
+          "traduction": "économiser",
+          "pinyin": "jiéyuē",
+          "nature": "v."
+        },
+        {
+          "mot": "纸",
+          "traduction": "papier",
+          "pinyin": "zhǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "安全",
+          "traduction": "sûr, en sécurité",
+          "pinyin": "ānquán",
+          "nature": "adj."
+        },
+        {
+          "mot": "密码",
+          "traduction": "mot de passe",
+          "pinyin": "mìmǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "允许",
+          "traduction": "permettre, autoriser",
+          "pinyin": "yǔnxǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "互联网",
+          "traduction": "Internet",
+          "pinyin": "hùliánwǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "电脑",
+          "traduction": "ordinateur",
+          "pinyin": "diànnǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "日记",
+          "traduction": "journal intime",
+          "pinyin": "rìjì",
+          "nature": "n."
+        },
+        {
+          "mot": "及时",
+          "traduction": "à temps, opportunément",
+          "pinyin": "jíshí",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": "18-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "我昨天晚上做了一个特别奇怪的梦，梦到自己正在一座桥上走，走着走着，突然开过来一辆车，非常危险，接着又梦见我跳到车上，跟警察一起抓住了一个坏人。",
+          "traduction": "Hier soir, j'ai fait un rêve très étrange. J'ai rêvé que j'étais en train de marcher sur un pont, et en marchant, tout à coup, une voiture est arrivée, c'était très dangereux. Ensuite, j'ai rêvé que je sautais sur la voiture et attrapais un méchant avec la police.",
+          "pinyin": "Wǒ zuótiān wǎnshang zuòle yí ge tèbié qíguài de mèng, mèngdào zìjǐ zhèngzài yí zuò qiáo shàng zǒu, zǒuzhe zǒuzhe, túrán kāi guòlái yí liàng chē, fēicháng wēixiǎn, jiēzhe yòu mèngjiàn wǒ tiàodào chē shàng, gēn jǐngchá yìqí zhuāzhùle yí ge huàirén."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "奇怪，你怎么总能记住自己做了什么梦？我好像从来没做过梦。",
+          "traduction": "Étrange, comment fais-tu toujours pour te souvenir de tes rêves ? Il me semble que je n'ai jamais rêvé.",
+          "pinyin": "Qíguài, nǐ zěnme zǒng néng jìzhù zìjǐ zuòle shénme mèng? Wǒ hǎoxiàng cónglái méi zuòguo mèng."
+        },
+        {
+          "personnage": "王静",
+          "texte": "每个人都会做梦，区别只是有多有少。有的人睡醒之后还记得梦里的事情，有的人却记不清楚了。你之所以觉得从来没做过梦，只不过是忘记了。",
+          "traduction": "Tout le monde rêve, la seule différence est la quantité. Certaines personnes se souviennent des choses de leurs rêves après s'être réveillées, d'autres non. Si tu as l'impression de n'avoir jamais rêvé, c'est juste que tu as oublié.",
+          "pinyin": "Měi ge rén dōu huì zuò mèng, qūbié zhǐshì yǒu duō yǒu shǎo. Yǒude rén shuì xǐng zhīhòu hái jìde mèng lǐ de shìqíng, yǒude rén què jì bu qīngchu le. Nǐ zhī suǒyǐ juéde cónglái méi zuòguo mèng, zhǐ bùguò shì wàngjì le."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "你说的有道理，我一般都是一觉睡到天亮。很多人认为做梦是上天要告诉他们将来会发生的一些事情，可能上天不想让我知道吧。",
+          "traduction": "Ce que tu dis est raisonnable. Je dors généralement d'un trait jusqu'à l'aube. Beaucoup de gens pensent que les rêves sont le ciel qui veut leur dire des choses qui arriveront dans le futur, peut-être que le ciel ne veut pas que je le sache.",
+          "pinyin": "Nǐ shuō de yǒu dàolǐ, wǒ yíbān dōu shì yí jiào shuìdào tiānliàng. Hěn duō rén rénwéi zuò mèng shì shàngtiān yào gàosu tāmen jiānglái huì fāshēng de yīxiē shìqíng, kěnéng shàngtiān bù xiǎng ràng wǒ zhīdào ba."
+        },
+        {
+          "personnage": "王静",
+          "texte": "一般晚上睡觉时，身体感觉到什么，人就容易梦到什么内容。记得有一次，我晚饭吃得太咸，那天晚上就梦见自己到处找商店买矿泉水。",
+          "traduction": "Généralement, quand on dort la nuit, ce que le corps ressent, on rêve facilement de ce contenu. Je me souviens d'une fois où j'avais mangé un dîner trop salé, et cette nuit-là, j'ai rêvé que je cherchais partout des magasins pour acheter de l'eau minérale.",
+          "pinyin": "Yíbān wǎnshang shuì jiào shí, shēntǐ gǎnjuédào shénme, rén jiù róngyì mèngdào shénme nèiróng. Jìde yǒu yí cì, wǒ wǎnfàn chī de tài xián, nà tiān wǎnshang jiù mèngjiàn zìjǐ dàochù zhǎo shāngdiàn mǎi kuàngquánshuǐ."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "很多人都试着对梦进行解释，有些人甚至专门写过这方面的书，可惜到现在仍然没有一个科学的说法。",
+          "traduction": "Beaucoup de gens ont essayé d'interpréter les rêves, certains ont même écrit des livres à ce sujet. Malheureusement, jusqu'à présent, il n'y a toujours pas d'explication scientifique.",
+          "pinyin": "Hěn duō rén dōu shìzhe duì mèng jìnxíng jiěshì, yǒuxiē rén shènzhì zhuānmén xiěguo zhè fāngmiàn de shū, kěxī dào xiànzài réngrán méiyǒu yí ge kēxué de shuōfǎ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "梦",
+          "traduction": "rêve",
+          "pinyin": "mèng",
+          "nature": "n."
+        },
+        {
+          "mot": "特别",
+          "traduction": "particulièrement",
+          "pinyin": "tèbié",
+          "nature": "adv."
+        },
+        {
+          "mot": "奇怪",
+          "traduction": "étrange, bizarre",
+          "pinyin": "qíguài",
+          "nature": "adj."
+        },
+        {
+          "mot": "桥",
+          "traduction": "pont",
+          "pinyin": "qiáo",
+          "nature": "n."
+        },
+        {
+          "mot": "突然",
+          "traduction": "soudainement",
+          "pinyin": "túrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "辆",
+          "traduction": "classificateur pour les véhicules",
+          "pinyin": "liàng",
+          "nature": "m.c."
+        },
+        {
+          "mot": "危险",
+          "traduction": "dangereux",
+          "pinyin": "wēixiǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "接着",
+          "traduction": "ensuite, immédiatement après",
+          "pinyin": "jiēzhe",
+          "nature": "adv."
+        },
+        {
+          "mot": "警察",
+          "traduction": "police, policier",
+          "pinyin": "jǐngchá",
+          "nature": "n."
+        },
+        {
+          "mot": "抓住",
+          "traduction": "attraper, saisir",
+          "pinyin": "zhuāzhù",
+          "nature": "v."
+        },
+        {
+          "mot": "坏人",
+          "traduction": "méchant, personne malhonnête",
+          "pinyin": "huàirén",
+          "nature": "n."
+        },
+        {
+          "mot": "记住",
+          "traduction": "se souvenir, retenir",
+          "pinyin": "jìzhù",
+          "nature": "v."
+        },
+        {
+          "mot": "好像",
+          "traduction": "il semble que, comme si",
+          "pinyin": "hǎoxiàng",
+          "nature": "adv."
+        },
+        {
+          "mot": "从来",
+          "traduction": "jamais (passé); toujours (passé)",
+          "pinyin": "cónglái",
+          "nature": "adv."
+        },
+        {
+          "mot": "区别",
+          "traduction": "différence",
+          "pinyin": "qūbié",
+          "nature": "n."
+        },
+        {
+          "mot": "只是",
+          "traduction": "juste, seulement",
+          "pinyin": "zhǐshì",
+          "nature": "adv."
+        },
+        {
+          "mot": "睡醒",
+          "traduction": "se réveiller",
+          "pinyin": "shuìxǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "之后",
+          "traduction": "après",
+          "pinyin": "zhīhòu",
+          "nature": "conj."
+        },
+        {
+          "mot": "记得",
+          "traduction": "se souvenir",
+          "pinyin": "jìde",
+          "nature": "v."
+        },
+        {
+          "mot": "事情",
+          "traduction": "chose, affaire",
+          "pinyin": "shìqing",
+          "nature": "n."
+        },
+        {
+          "mot": "却",
+          "traduction": "mais, cependant",
+          "pinyin": "què",
+          "nature": "adv."
+        },
+        {
+          "mot": "清楚",
+          "traduction": "clair, distinct",
+          "pinyin": "qīngchu",
+          "nature": "adj."
+        },
+        {
+          "mot": "之所以",
+          "traduction": "la raison pour laquelle",
+          "pinyin": "zhīsuǒyǐ",
+          "nature": "conj."
+        },
+        {
+          "mot": "忘记",
+          "traduction": "oublier",
+          "pinyin": "wàngjì",
+          "nature": "v."
+        },
+        {
+          "mot": "道理",
+          "traduction": "raison, sens, principe",
+          "pinyin": "dàolǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "一般",
+          "traduction": "généralement, en général",
+          "pinyin": "yībān",
+          "nature": "adv."
+        },
+        {
+          "mot": "天亮",
+          "traduction": "l'aube, le jour se lève",
+          "pinyin": "tiānliàng",
+          "nature": "v."
+        },
+        {
+          "mot": "认为",
+          "traduction": "penser, considérer",
+          "pinyin": "rènwéi",
+          "nature": "v."
+        },
+        {
+          "mot": "上天",
+          "traduction": "le ciel",
+          "pinyin": "shàngtiān",
+          "nature": "n."
+        },
+        {
+          "mot": "告诉",
+          "traduction": "dire, informer",
+          "pinyin": "gàosu",
+          "nature": "v."
+        },
+        {
+          "mot": "将来",
+          "traduction": "futur",
+          "pinyin": "jiānglái",
+          "nature": "n."
+        },
+        {
+          "mot": "发生",
+          "traduction": "se produire, arriver",
+          "pinyin": "fāshēng",
+          "nature": "v."
+        },
+        {
+          "mot": "可能",
+          "traduction": "peut-être",
+          "pinyin": "kěnéng",
+          "nature": "adv."
+        },
+        {
+          "mot": "让",
+          "traduction": "laisser, permettre",
+          "pinyin": "ràng",
+          "nature": "v."
+        },
+        {
+          "mot": "睡觉",
+          "traduction": "dormir",
+          "pinyin": "shuìjiào",
+          "nature": "v."
+        },
+        {
+          "mot": "身体",
+          "traduction": "corps, santé",
+          "pinyin": "shēntǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "感觉到",
+          "traduction": "sentir, ressentir",
+          "pinyin": "gǎnjuédào",
+          "nature": "v."
+        },
+        {
+          "mot": "容易",
+          "traduction": "facile",
+          "pinyin": "róngyì",
+          "nature": "adj."
+        },
+        {
+          "mot": "晚饭",
+          "traduction": "dîner",
+          "pinyin": "wǎnfàn",
+          "nature": "n."
+        },
+        {
+          "mot": "咸",
+          "traduction": "salé",
+          "pinyin": "xián",
+          "nature": "adj."
+        },
+        {
+          "mot": "到处",
+          "traduction": "partout",
+          "pinyin": "dàochù",
+          "nature": "adv."
+        },
+        {
+          "mot": "商店",
+          "traduction": "magasin",
+          "pinyin": "shāngdiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "矿泉水",
+          "traduction": "eau minérale",
+          "pinyin": "kuàngquánshuǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "试着",
+          "traduction": "essayer de",
+          "pinyin": "shìzhe",
+          "nature": "v."
+        },
+        {
+          "mot": "解释",
+          "traduction": "expliquer, explication",
+          "pinyin": "jiěshì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "进行",
+          "traduction": "procéder à, effectuer",
+          "pinyin": "jìnxíng",
+          "nature": "v."
+        },
+        {
+          "mot": "甚至",
+          "traduction": "même (souligne l'extrême)",
+          "pinyin": "shènzhì",
+          "nature": "adv."
+        },
+        {
+          "mot": "专门",
+          "traduction": "spécialisé, spécialement",
+          "pinyin": "zhuānmén",
+          "nature": "adv."
+        },
+        {
+          "mot": "可惜",
+          "traduction": "dommage, hélas",
+          "pinyin": "kěxī",
+          "nature": "adv."
+        },
+        {
+          "mot": "仍然",
+          "traduction": "toujours",
+          "pinyin": "réngrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "科学",
+          "traduction": "science, scientifique",
+          "pinyin": "kēxué",
+          "nature": "n./adj."
+        },
+        {
+          "mot": "说法",
+          "traduction": "façon de dire, explication",
+          "pinyin": "shuōfǎ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "18-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "现在手机不但价格降低了，而且作用也越来越大，打电话、发短信已经成了人们普遍使用的联系方法。除此以外，你还可以用它来听音乐、看电影、阅读、玩儿游戏、付款购物等，这大大方便了人们的生活。举一个例子，走路时，只要用手机地图查一下地址，马上就能知道怎么去那个地点。现在的手机更像是一部可以拿在手中的电脑，现代人的生活已经越来越离不开手机了。",
+          "traduction": "Maintenant, non seulement le prix des téléphones portables a baissé, mais leur rôle est aussi de plus en plus important. Appeler et envoyer des SMS sont devenus des méthodes de contact couramment utilisées par les gens. En outre, vous pouvez également l'utiliser pour écouter de la musique, regarder des films, lire, jouer à des jeux, payer des achats, etc., ce qui a grandement facilité la vie des gens. Pour prendre un exemple, lorsque vous marchez, il suffit de consulter une adresse sur une carte de téléphone portable pour savoir immédiatement comment vous rendre à cet endroit. Les téléphones portables d'aujourd'hui ressemblent plus à un ordinateur que l'on peut tenir en main. La vie des gens modernes est de plus en plus inséparable des téléphones portables.",
+          "pinyin": "Xiànzài shǒujī bú dàn jiàgé jiàngdī le, érqiě zuòyòng yě yuè lái yuè dà, dǎ diànhuà, fā duǎnxìn yǐjīng chéng le rénmen pǔbiàn shǐyòng de liánxì fāngfǎ. Chú cǐ yǐwài, nǐ hái kěyǐ yòng tā lái tīng yīnyuè, kàn diànyǐng, yuèdú, wánr yóuxì, fùkuǎn gòuwù děng, zhè dàdà fāngbiàn le rénmen de shēnghuó. Jǔ yí ge lìzi, zǒulù shí, zhǐyào yòng shǒujī dìtú chá yíxià dìzhǐ, mǎshàng jiù néng zhīdào zěnme qù nà ge dìdiǎn. Xiànzài de shǒujī gèng xiàng shì yí bù kěyǐ ná zài shǒuzhōng de diànnǎo, xiàndài rén de shēnghuó yǐjīng yuè lái yuè lí bu kāi shǒujī le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "手机",
+          "traduction": "téléphone portable",
+          "pinyin": "shǒujī",
+          "nature": "n."
+        },
+        {
+          "mot": "价格",
+          "traduction": "prix",
+          "pinyin": "jiàgé",
+          "nature": "n."
+        },
+        {
+          "mot": "降低",
+          "traduction": "baisser, réduire",
+          "pinyin": "jiàngdī",
+          "nature": "v."
+        },
+        {
+          "mot": "而且",
+          "traduction": "de plus, en outre",
+          "pinyin": "érqiě",
+          "nature": "conj."
+        },
+        {
+          "mot": "作用",
+          "traduction": "rôle, fonction",
+          "pinyin": "zuòyòng",
+          "nature": "n."
+        },
+        {
+          "mot": "越来越",
+          "traduction": "de plus en plus",
+          "pinyin": "yuè lái yuè",
+          "nature": "adv."
+        },
+        {
+          "mot": "打电话",
+          "traduction": "téléphoner",
+          "pinyin": "dǎ diànhuà",
+          "nature": "v."
+        },
+        {
+          "mot": "发短信",
+          "traduction": "envoyer un SMS",
+          "pinyin": "fā duǎnxìn",
+          "nature": "v."
+        },
+        {
+          "mot": "成了",
+          "traduction": "devenir",
+          "pinyin": "chéngle",
+          "nature": "v."
+        },
+        {
+          "mot": "联系",
+          "traduction": "contacter, contact",
+          "pinyin": "liánxì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "方法",
+          "traduction": "méthode, moyen",
+          "pinyin": "fāngfǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "除此以外",
+          "traduction": "en outre, en plus de cela",
+          "pinyin": "chú cǐ yǐwài",
+          "nature": "expr."
+        },
+        {
+          "mot": "音乐",
+          "traduction": "musique",
+          "pinyin": "yīnyuè",
+          "nature": "n."
+        },
+        {
+          "mot": "看电影",
+          "traduction": "regarder un film",
+          "pinyin": "kàn diànyǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "阅读",
+          "traduction": "lire, lecture",
+          "pinyin": "yuèdú",
+          "nature": "v./n."
+        },
+        {
+          "mot": "游戏",
+          "traduction": "jeu",
+          "pinyin": "yóuxì",
+          "nature": "n."
+        },
+        {
+          "mot": "付款",
+          "traduction": "payer",
+          "pinyin": "fùkuǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "购物",
+          "traduction": "faire du shopping",
+          "pinyin": "gòuwù",
+          "nature": "v."
+        },
+        {
+          "mot": "等",
+          "traduction": "et ainsi de suite, etc.",
+          "pinyin": "děng",
+          "nature": "part."
+        },
+        {
+          "mot": "大大",
+          "traduction": "grandement, considérablement",
+          "pinyin": "dàdà",
+          "nature": "adv."
+        },
+        {
+          "mot": "方便",
+          "traduction": "pratique",
+          "pinyin": "fāngbiàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "例子",
+          "traduction": "exemple",
+          "pinyin": "lìzi",
+          "nature": "n."
+        },
+        {
+          "mot": "走路",
+          "traduction": "marcher",
+          "pinyin": "zǒulù",
+          "nature": "v."
+        },
+        {
+          "mot": "只要",
+          "traduction": "tant que, à condition que",
+          "pinyin": "zhǐyào",
+          "nature": "conj."
+        },
+        {
+          "mot": "地图",
+          "traduction": "carte",
+          "pinyin": "dìtú",
+          "nature": "n."
+        },
+        {
+          "mot": "查",
+          "traduction": "vérifier, consulter",
+          "pinyin": "chá",
+          "nature": "v."
+        },
+        {
+          "mot": "地址",
+          "traduction": "adresse",
+          "pinyin": "dìzhǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "地点",
+          "traduction": "lieu, endroit",
+          "pinyin": "dìdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "部",
+          "traduction": "classificateur pour les films, livres, machines",
+          "pinyin": "bù",
+          "nature": "m.c."
+        },
+        {
+          "mot": "拿",
+          "traduction": "prendre, tenir",
+          "pinyin": "ná",
+          "nature": "v."
+        },
+        {
+          "mot": "现代",
+          "traduction": "moderne",
+          "pinyin": "xiàndài",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "18-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "21世纪，我们的生活发生了巨大变化。几千公里以外的国家，以前坐船需要几个月，现在乘坐飞机不过十几个小时。原来寄信需要好几天，现在连邮局都不用去，只要在家里上网发个电子邮件，用不了一分钟，远处的朋友就能收到，比写信封用的时间都短。以前外地的新闻要几天后才能知道，现在只要打开网站，任何信息都可以在第一时间获得。现代科学技术的发展让世界变得越来越小，所以现在人们都把地球叫作“地球村”。",
+          "traduction": "Au 21e siècle, notre vie a subi d'énormes changements. Pour les pays à des milliers de kilomètres, il fallait autrefois plusieurs mois pour y aller en bateau, maintenant il ne faut que dix heures et quelques en avion. Avant, il fallait plusieurs jours pour envoyer une lettre, maintenant on n'a même plus besoin d'aller à la poste. Il suffit d'envoyer un e-mail en ligne depuis chez soi, en moins d'une minute, et les amis éloignés le recevront, c'est plus rapide que le temps passé à écrire une enveloppe. Avant, il fallait attendre plusieurs jours pour connaître les nouvelles d'autres régions, maintenant il suffit d'ouvrir un site web, et n'importe quelle information peut être obtenue en temps réel. Le développement de la science et de la technologie modernes a rendu le monde de plus en plus petit, c'est pourquoi les gens appellent maintenant la Terre le \"village global\".",
+          "pinyin": "Èrshíyī shìjì, wǒmen de shēnghuó fāshēng le jùdà biànhuà. Jǐ qiān gōnglǐ yǐwài de guójiā, yǐqián zuò chuán xūyào jǐ ge yuè, xiànzài chéngzuò fēijī búguò shí jǐ ge xiǎoshí. Yuánlái jì xìn xūyào hǎo jǐ tiān, xiànzài lián yóujú dōu bú yòng qù, zhǐyào zài jiālǐ shàng wǎng fā ge diànzǐ yóujiàn, yòng bu liǎo yì fēnzhōng, yuǎnchù de péngyǒu jiù néng shōudào, bǐ xiě xìnfēng yòng de shíjiān dōu duǎn. Yǐqián wàidì de xīnwén yào jǐ tiān hòu cái néng zhīdào, xiànzài zhǐyào dǎkāi wǎngzhàn, rènhé xìnxī dōu kěyǐ zài dì yī shíjiān huòdé. Xiàndài kēxué jìshù de fāzhǎn ràng shìjiè biànde yuè lái yuè xiǎo, suǒyǐ xiànzài rénmen dōu bǎ dìqiú jiàozuo “dìqiúcūn”."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "世纪",
+          "traduction": "siècle",
+          "pinyin": "shìjì",
+          "nature": "n."
+        },
+        {
+          "mot": "巨大",
+          "traduction": "énorme, gigantesque",
+          "pinyin": "jùdà",
+          "nature": "adj."
+        },
+        {
+          "mot": "变化",
+          "traduction": "changement",
+          "pinyin": "biànhuà",
+          "nature": "n."
+        },
+        {
+          "mot": "公里",
+          "traduction": "kilomètre",
+          "pinyin": "gōnglǐ",
+          "nature": "m.c."
+        },
+        {
+          "mot": "以外",
+          "traduction": "au-delà de, en dehors de",
+          "pinyin": "yǐwài",
+          "nature": "prep."
+        },
+        {
+          "mot": "国家",
+          "traduction": "pays",
+          "pinyin": "guójiā",
+          "nature": "n."
+        },
+        {
+          "mot": "以前",
+          "traduction": "avant, auparavant",
+          "pinyin": "yǐqián",
+          "nature": "n."
+        },
+        {
+          "mot": "船",
+          "traduction": "bateau",
+          "pinyin": "chuán",
+          "nature": "n."
+        },
+        {
+          "mot": "需要",
+          "traduction": "avoir besoin de, falloir",
+          "pinyin": "xūyào",
+          "nature": "v."
+        },
+        {
+          "mot": "乘坐",
+          "traduction": "prendre (un moyen de transport)",
+          "pinyin": "chéngzuò",
+          "nature": "v."
+        },
+        {
+          "mot": "不过",
+          "traduction": "seulement, ne que",
+          "pinyin": "búguò",
+          "nature": "adv."
+        },
+        {
+          "mot": "小时",
+          "traduction": "heure",
+          "pinyin": "xiǎoshí",
+          "nature": "n."
+        },
+        {
+          "mot": "原来",
+          "traduction": "à l'origine, au début",
+          "pinyin": "yuánlái",
+          "nature": "adv."
+        },
+        {
+          "mot": "寄",
+          "traduction": "envoyer, expédier",
+          "pinyin": "jì",
+          "nature": "v."
+        },
+        {
+          "mot": "信",
+          "traduction": "lettre",
+          "pinyin": "xìn",
+          "nature": "n."
+        },
+        {
+          "mot": "邮局",
+          "traduction": "bureau de poste",
+          "pinyin": "yóujú",
+          "nature": "n."
+        },
+        {
+          "mot": "上网",
+          "traduction": "aller sur internet",
+          "pinyin": "shàng wǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "发",
+          "traduction": "envoyer",
+          "pinyin": "fā",
+          "nature": "v."
+        },
+        {
+          "mot": "电子邮件",
+          "traduction": "e-mail",
+          "pinyin": "diànzǐ yóujiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "分钟",
+          "traduction": "minute",
+          "pinyin": "fēnzhōng",
+          "nature": "n."
+        },
+        {
+          "mot": "远",
+          "traduction": "loin",
+          "pinyin": "yuǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "收到",
+          "traduction": "recevoir",
+          "pinyin": "shōudào",
+          "nature": "v."
+        },
+        {
+          "mot": "信封",
+          "traduction": "enveloppe",
+          "pinyin": "xìnfēng",
+          "nature": "n."
+        },
+        {
+          "mot": "短",
+          "traduction": "court",
+          "pinyin": "duǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "外地",
+          "traduction": "autre région, province",
+          "pinyin": "wàidì",
+          "nature": "n."
+        },
+        {
+          "mot": "新闻",
+          "traduction": "nouvelles, information",
+          "pinyin": "xīnwén",
+          "nature": "n."
+        },
+        {
+          "mot": "后",
+          "traduction": "après, derrière",
+          "pinyin": "hòu",
+          "nature": "n."
+        },
+        {
+          "mot": "打开",
+          "traduction": "ouvrir",
+          "pinyin": "dǎkāi",
+          "nature": "v."
+        },
+        {
+          "mot": "网站",
+          "traduction": "site web",
+          "pinyin": "wǎngzhàn",
+          "nature": "n."
+        },
+        {
+          "mot": "任何",
+          "traduction": "n'importe quel, tout",
+          "pinyin": "rènhé",
+          "nature": "adj."
+        },
+        {
+          "mot": "信息",
+          "traduction": "information",
+          "pinyin": "xìnxī",
+          "nature": "n."
+        },
+        {
+          "mot": "获得",
+          "traduction": "obtenir",
+          "pinyin": "huòdé",
+          "nature": "v."
+        },
+        {
+          "mot": "发展",
+          "traduction": "développer, développement",
+          "pinyin": "fāzhǎn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "变",
+          "traduction": "changer, devenir",
+          "pinyin": "biàn",
+          "nature": "v."
+        },
+        {
+          "mot": "地球",
+          "traduction": "Terre, globe",
+          "pinyin": "dìqiú",
+          "nature": "n."
+        },
+        {
+          "mot": "村",
+          "traduction": "village",
+          "pinyin": "cūn",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “是否” signifie “oui ou non”, généralement utilisé dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "是否",
+          "description": "Utilisé pour poser une question rhétorique ou indiquer une alternative 'oui ou non'.",
+          "exemples": [
+            {
+              "texte": "不过她这么小，这本书我不知道她是否能读懂。",
+              "traduction": "Mais elle est si jeune, je ne sais pas si elle pourra comprendre ce livre.",
+              "pinyin": "Búguò tā zhème xiǎo, zhè běn shū wǒ bù zhīdào tā shìfǒu néng dúdǒng."
+            },
+            {
+              "texte": "有人认为有“夫妻相”的夫妻家庭生活幸福，实际上，婚姻是否幸福跟这个没有关系。",
+              "traduction": "Certaines personnes pensent que les couples qui se ressemblent ont une vie de famille heureuse. En réalité, le fait qu'un mariage soit heureux ou non n'a rien à voir avec cela.",
+              "pinyin": "Yǒurén rènwéi yǒu “fūqī xiàng” de fūqī jiātíng shēnghuó xìngfú, shíjì shang, hūnyīn shìfǒu xìngfú gēn zhège méiyǒu guānxī."
+            },
+            {
+              "texte": "现在，如果要问人们选择职业时主要考虑的是什么，不少人会以收入多少作为标准。当然，也有人主要看自己是否喜欢这份工作。",
+              "traduction": "Aujourd'hui, si l'on demande aux gens ce qu'ils considèrent principalement lors du choix d'une carrière, beaucoup prendront le niveau de revenu comme critère. Bien sûr, il y a aussi des gens qui regardent principalement s'ils aiment ce travail.",
+              "pinyin": "Xiànzài, rúguǒ yào wèn rénmen xuǎnzé zhíyè shí zhǔyào kǎolǜ de shì shénme, bù shǎo rén huì yǐ shōurù duōshao zuòwéi biāozhǔn. Dāngrán, yě yǒurén zhǔyào kàn zìjǐ shìfǒu xǐhuān zhè fèn gōngzuò."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“受不了” signifie “ne pas pouvoir supporter” (une douleur, une souffrance, une pression, un malheur, une attitude, un caractère, etc.), généralement utilisé avant un nom ou un groupe nominal.",
+      "sous_points": [
+        {
+          "structure": "受不了 + Nom / Groupe nominal",
+          "description": "Exprime une incapacité à supporter quelque chose ou quelqu'un.",
+          "exemples": [
+            {
+              "personnage": "A",
+              "texte": "我们再去对面的商店看看吧。",
+              "traduction": "Allons voir le magasin d'en face.",
+              "pinyin": "Wǒmen zài qù duìmiàn de shāngdiàn kànkan ba."
+            },
+            {
+              "personnage": "B",
+              "texte": "我真的受不了你了，你到底还要进多久？",
+              "traduction": "Je n'en peux vraiment plus de toi, combien de temps vas-tu encore faire du shopping ?",
+              "pinyin": "Wǒ zhēnde shòubuliǎo nǐ le, nǐ dàodǐ hái yào jìn duōjiǔ?"
+            },
+            {
+              "personnage": null,
+              "texte": "不过天天对着电脑看，眼睛实在受不了。",
+              "traduction": "Mais regarder l'ordinateur tous les jours, les yeux ne peuvent vraiment pas le supporter.",
+              "pinyin": "Búguò tiāntiān duìzhe diànnǎo kàn, yǎnjīng shízài shòubuliǎo."
+            },
+            {
+              "personnage": "A",
+              "texte": "真受不了这样的老师！一个简单的动作让我们练二三十遍。",
+              "traduction": "Je ne supporte vraiment pas ce genre de professeur ! Il nous fait répéter un mouvement simple vingt ou trente fois.",
+              "pinyin": "Zhēn shòubuliǎo zhèyàng de lǎoshī! Yí ge jiǎndān de dòngzuò ràng wǒmen liàn èr sānshí biàn."
+            },
+            {
+              "personnage": "B",
+              "texte": "他对你们严格些好，这样可以让你们打好基础。",
+              "traduction": "C'est bien qu'il soit strict avec vous, cela vous permettra de poser de bonnes bases.",
+              "pinyin": "Tā duì nǐmen yángé xiē hǎo, zhèyàng kěyǐ ràng nǐmen dǎ hǎo jīchǔ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe “接着” signifie “immédiatement après (dans le temps)”, indiquant qu'une autre situation se produit juste après la situation précédente.",
+      "sous_points": [
+        {
+          "structure": "接着 + [Action]",
+          "description": "Indique une succession immédiate d'événements.",
+          "exemples": [
+            {
+              "texte": "这本书的内容非常有趣，你看完以后先不要还，我接着看。",
+              "traduction": "Le contenu de ce livre est très intéressant. Ne le rends pas après l'avoir lu, je continuerai à le lire.",
+              "pinyin": "Zhè běn shū de nèiróng fēicháng yǒuqù, nǐ kàn wán yǐhòu xiān bú yào huán, wǒ jiēzhe kàn."
+            },
+            {
+              "texte": "我昨天晚上做了一个特别奇怪的梦，梦到自己正在一座桥上走，走着走着，突然开过来一辆车，非常危险，接着又梦见我跳到车上，跟警察一起抓住了一个坏人。",
+              "traduction": "Hier soir, j'ai fait un rêve très étrange. J'ai rêvé que j'étais en train de marcher sur un pont, et en marchant, tout à coup, une voiture est arrivée, c'était très dangereux. Ensuite, j'ai rêvé que je sautais sur la voiture et attrapais un méchant avec la police.",
+              "pinyin": "Wǒ zuótiān wǎnshang zuòle yí ge tèbié qíguài de mèng, mèngdào zìjǐ zhèngzài yí zuò qiáo shàng zǒu, zǒuzhe zǒuzhe, túrán kāi guòlái yí liàng chē, fēicháng wēixiǎn, jiēzhe yòu mèngjiàn wǒ tiàodào chē shàng, gēn jǐngchá yìqí zhuāzhùle yí ge huàirén."
+            },
+            {
+              "texte": "妻子问：“老公，怎么不见你和老王打网球了呢？”丈夫说：“你愿意和一个赢了就得意，输了就不高兴的人打球吗？”“当然不愿意。我明白了，”妻子接着说，“老王也不愿意跟这样的人打。”",
+              "traduction": "La femme a demandé : « Chéri, comment se fait-il que tu ne joues plus au tennis avec Lao Wang ? » Le mari a dit : « Voudrais-tu jouer au ballon avec quelqu'un qui est arrogant quand il gagne et malheureux quand il perd ? » « Bien sûr que non. J'ai compris », a continué la femme, « Lao Wang ne veut pas non plus jouer avec ce genre de personne. »",
+              "pinyin": "Qīzi wèn: “Lǎogōng, zěnme bú jiàn nǐ hé Lǎo Wáng dǎ wǎngqiú le ne?” Zhàngfu shuō: “Nǐ yuànyì hé yí ge yíng le jiù déyì, shū le jiù bù gāoxìng de rén dǎqiú ma?” “Dāngrán bú yuànyì. Wǒ míngbai le,” qīzi jiēzhe shuō, “Lǎo Wáng yě bú yuànyì gēn zhèyàng de rén dǎ.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Comparaison entre “接着” et “然后”.",
+      "sous_points": [
+        {
+          "structure": "Similitude",
+          "description": "Les deux indiquent qu'une autre situation se produit après la situation précédente.",
+          "exemples": [
+            {
+              "texte": "他毕业后在老家工作了一年，接着/然后又考上了北京大学，读研究生。",
+              "traduction": "Après avoir obtenu son diplôme, il a travaillé un an dans sa ville natale, puis il a été admis à l'Université de Pékin pour des études de troisième cycle.",
+              "pinyin": "Tā bìyè hòu zài lǎojiā gōngzuò le yì nián, jiēzhe/ránhòu yòu kǎoshàng le Běijīng Dàxué, dú yánjiūshēng."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1 : Nature grammaticale et emphase temporelle",
+          "description": "Lorsque la signification est 'après', “接着” est un adverbe qui insiste sur une succession immédiate dans le temps ; tandis que “然后” est une conjonction, souvent utilisée dans la structure “先……然后（再）……” (d'abord..., puis...).",
+          "exemples": [
+            {
+              "texte": "大学毕业后，他接着又考上了研究生。",
+              "traduction": "Après l'obtention de son diplôme universitaire, il a ensuite été admis aux études supérieures.",
+              "pinyin": "Dàxué bìyè hòu, tā jiēzhe yòu kǎoshàng le yánjiūshēng."
+            },
+            {
+              "texte": "咱们先去吃晚饭，然后看电影，好不好？",
+              "traduction": "Allons d'abord dîner, puis regarder un film, d'accord ?",
+              "pinyin": "Zánmen xiān qù chī wǎnfàn, ránhòu kàn diànyǐng, hǎo bù hǎo?"
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2 : Sujet des événements",
+          "description": "Pour “接着”, les deux événements peuvent avoir le même sujet ou des sujets différents ; mais pour “然后”, ils partagent généralement le même sujet.",
+          "exemples": [
+            {
+              "texte": "他已经学了一年汉语了，明年还要接着学。",
+              "traduction": "Il a déjà étudié le chinois pendant un an, l'année prochaine il continuera à l'étudier.",
+              "pinyin": "Tā yǐjīng xué le yì nián Hànyǔ le, míngnián hái yào jiēzhe xué."
+            },
+            {
+              "texte": "这本书你看完了我接着看吧。",
+              "traduction": "Quand tu auras fini ce livre, je le lirai ensuite.",
+              "pinyin": "Zhè běn shū nǐ kàn wán le wǒ jiēzhe kàn ba."
+            },
+            {
+              "texte": "遇到不认识的词语，我会马上查词典，然后写在本子上。",
+              "traduction": "Si je rencontre un mot que je ne connais pas, je le cherche immédiatement dans le dictionnaire, puis je l'écris dans mon carnet.",
+              "pinyin": "Yùdào bú rènshi de cíyǔ, wǒ huì mǎshàng chá cídiǎn, ránhòu xiě zài běnzi shang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "“除此以外” signifie “en plus de cela”, “en outre”. Il est souvent utilisé dans le langage écrit pour introduire une information supplémentaire ou une exception, se référant à ce qui a été mentionné précédemment.",
+      "sous_points": [
+        {
+          "structure": "除此以外",
+          "description": "Utilisé pour indiquer 'en plus de cela' ou 'outre cela', généralement dans la langue écrite.",
+          "exemples": [
+            {
+              "texte": "他和弟弟同一天出生，兄弟俩长得很像，但除此以外几乎再找不到其他共同点。",
+              "traduction": "Lui et son jeune frère sont nés le même jour, les deux frères se ressemblent beaucoup, mais à part cela, on ne trouve presque pas d'autres points communs.",
+              "pinyin": "Tā hé dìdi tóngyī tiān chūshēng, xiōngdì liǎ zhǎng de hěn xiàng, dàn chú cǐ yǐwài jīhū zài zhǎo bu dào qítā gòngtóngdiǎn."
+            },
+            {
+              "texte": "北方人过年时爱吃饺子，是因为饺子味道鲜美，除此以外，还因为人们忙了一年，过年时全家人坐在一起包饺子，是很好的交流机会。",
+              "traduction": "Les habitants du Nord aiment manger des jiaozi pendant le Nouvel An chinois, c'est parce que les jiaozi sont délicieux. De plus, c'est aussi parce que les gens ont été occupés toute l'année, et qu'au Nouvel An, toute la famille s'assied ensemble pour faire des jiaozi, ce qui est une très bonne occasion d'échanger.",
+              "pinyin": "Běifāng rén guònián shí ài chī jiǎozi, shì yīnwèi jiǎozi wèidào xiānměi, chú cǐ yǐwài, hái yīnwèi rénmen máng le yì nián, guònián shí quánjiārén zuò zài yìqǐ bāo jiǎozi, shì hěn hǎo de jiāoliú jīhuì."
+            },
+            {
+              "texte": "打电话、发短信已经成了人们普遍使用的联系方法。除此以外，你还可以用它来听音乐、看电影、阅读、玩儿游戏、付款购物等，这大大方便了人们的生活。",
+              "traduction": "Appeler et envoyer des SMS sont devenus des méthodes de contact couramment utilisées par les gens. En outre, vous pouvez également l'utiliser pour écouter de la musique, regarder des films, lire, jouer à des jeux, payer des achats, etc., ce qui a grandement facilité la vie des gens.",
+              "pinyin": "Dǎ diànhuà, fā duǎnxìn yǐjīng chéngle rénmen pǔbiàn shǐyòng de liánxì fāngfǎ. Chú cǐ yǐwài, nǐ hái kěyǐ yòng tā lái tīng yīnyuè, kàn diànyǐng, yuèdú, wánr yóuxì, fùkuǎn gòuwù děng, zhè dàdà fāngbiànle rénmen de shēnghuó."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "La structure “把…叫作…” est utilisée pour nommer quelque chose ou quelqu'un. La partie après “叫作” est le nom donné à la partie désignée par “把”. “把” est généralement suivi d'un nom, d'un pronom ou d'un groupe nominal.",
+      "sous_points": [
+        {
+          "structure": "把 + N/P/NP + 叫作 + Nom",
+          "description": "Utilisé pour désigner quelque chose ou quelqu'un par un nom spécifique.",
+          "exemples": [
+            {
+              "texte": "现代科学技术的发展让世界变得越来越小，所以现在人们都把地球叫作“地球村”。",
+              "traduction": "Le développement de la science et de la technologie modernes a rendu le monde de plus en plus petit, c'est pourquoi les gens appellent maintenant la Terre le \"village global\".",
+              "pinyin": "Xiàndài kēxué jìshù de fāzhǎn ràng shìjiè biànde yuè lái yuè xiǎo, suǒyǐ xiànzài rénmen dōu bǎ dìqiú jiàozuo “dìqiúcūn”."
+            },
+            {
+              "texte": "黄河是中国第二大河，从中国西部流向东部，全长5464公里，人们把它叫作“母亲河”。",
+              "traduction": "Le Fleuve Jaune est le deuxième plus grand fleuve de Chine, il coule de l'ouest vers l'est de la Chine, avec une longueur totale de 5464 kilomètres. Les gens l'appellent la \"rivière mère\".",
+              "pinyin": "Huánghé shì Zhōngguó dì èr dà hé, cóng Zhōngguó xībù liú xiàng dōngbù, quáncháng wǔqiān sìbǎi liùshísì gōnglǐ, rénmen bǎ tā jiàozuo “mǔqīn hé”."
+            },
+            {
+              "texte": "中国人搬了新家后，一般都会邀请亲戚朋友到家里来吃顿饭，热闹一下。人们把这个习惯叫作“暖房”。",
+              "traduction": "Après avoir déménagé dans une nouvelle maison, les Chinois invitent généralement des parents et des amis à venir manger un repas pour mettre de l'ambiance. Les gens appellent cette coutume \"pendre la crémaillère\".",
+              "pinyin": "Zhōngguó rén bān le xīn jiā hòu, yìbān dōu huì yāoqǐng qīnqi péngyǒu dào jiālǐ lái chī dùn fàn, rènào yíxià. Rénmen bǎ zhège xíguàn jiàozuo “nuǎn fáng”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "Le verbe “上” est utilisé après un autre verbe comme complément de direction, indiquant que le but d'une action ou d'un comportement a été atteint, ou comme complément de possibilité, montrant si oui ou non le but d'une action ou d'un comportement peut être atteint.",
+      "sous_points": [
+        {
+          "structure": "V + 上",
+          "description": "Indique que le but d'une action a été atteint (趋向补语) ou si le but peut être atteint ou non (可能补语).",
+          "exemples": [
+            {
+              "texte": "看来今天吃不上羊肉饺子了。",
+              "traduction": "Il semble que nous ne pourrons pas manger de raviolis d'agneau aujourd'hui.",
+              "pinyin": "Kànlái jīntiān chī bu shàng yángròu jiǎozi le."
+            },
+            {
+              "texte": "现在堵车这么厉害，看来今天坐不上8点那趟去上海的飞机了。",
+              "traduction": "Il y a de si gros embouteillages maintenant, il semble que nous ne pourrons pas prendre l'avion de 8 heures pour Shanghai aujourd'hui.",
+              "pinyin": "Xiànzài dǔchē zhème lìhài, kànlái jīntiān zuò bu shàng bā diǎn nà tàng qù Shànghǎi de fēijī le."
+            },
+            {
+              "texte": "一听到哥哥考上了经济专业的博士，我们全家都特别高兴。",
+              "traduction": "Dès que nous avons appris que mon frère avait été admis au doctorat en économie, toute notre famille a été très heureuse.",
+              "pinyin": "Yí tīngdào gēge kǎoshàng le jīngjì zhuānyè de bóshì, wǒmen quánjiā dōu tèbié gāoxìng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 8,
+      "description_globale": "Le verbe “出来” peut être utilisé après un autre verbe comme complément de direction, indiquant qu'une certaine action ou un certain comportement fait passer l'état d'une chose de non-existante à existante, ou de cachée à évidente.",
+      "sous_points": [
+        {
+          "structure": "V + 出来",
+          "description": "Indique qu'une action fait apparaître quelque chose qui n'existait pas ou qui était caché.",
+          "exemples": [
+            {
+              "texte": "有的人心里有什么看法或意见，嘴上就会直接说出来。",
+              "traduction": "Certaines personnes, si elles ont des opinions ou des idées dans leur cœur, les exprimeront directement.",
+              "pinyin": "Yǒude rén xīnli yǒu shénme kànfǎ huò yìjiàn, zuǐ shang jiù huì zhíjiē shuō chūlái."
+            },
+            {
+              "texte": "你要的那篇文章我已经翻译出来了，你方便的时候就来取吧。",
+              "traduction": "L'article que tu voulais, je l'ai déjà traduit. Viens le chercher quand tu seras disponible.",
+              "pinyin": "Nǐ yào de nà piān wénzhāng wǒ yǐjīng fānyì chūlái le, nǐ fāngbiàn de shíhou jiù lái qǔ ba."
+            },
+            {
+              "texte": "刚才我在旁边看到你跳中国舞了，没看出来你跳得这么好！",
+              "traduction": "Tout à l'heure, je t'ai vu danser la danse chinoise à côté, je n'avais pas réalisé que tu dansais si bien !",
+              "pinyin": "Gāngcái wǒ zài pángbiān kàndào nǐ tiào Zhōngguó wǔ le, méi kàn chūlái nǐ tiào de zhème hǎo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 9,
+      "description_globale": "Comparaison entre “出来” et “起来”.",
+      "sous_points": [
+        {
+          "structure": "Différences générales",
+          "description": "Les deux sont des compléments de direction ou de possibilité, mais leur signification et leur utilisation sont différentes.",
+          "exemples": []
+        },
+        {
+          "structure": "Différence 1 : Direction de l'action",
+          "description": "“出来” indique un mouvement de l'intérieur vers l'extérieur ; “起来” indique un mouvement de bas en haut.",
+          "exemples": [
+            {
+              "texte": "我的日记本掉到沙发后面了，拿不出来了，你来帮我拍一下沙发吧。",
+              "traduction": "Mon journal est tombé derrière le canapé, je ne peux pas le récupérer, viens m'aider à taper sur le canapé.",
+              "pinyin": "Wǒ de rìjìběn diào dào shāfā hòumiàn le, ná bu chūlái le, nǐ lái bāng wǒ pāi yí xià shāfā ba."
+            },
+            {
+              "texte": "早上六点，他还睡着，电话突然响了，他连忙坐起来接电话。",
+              "traduction": "À six heures du matin, il dormait encore, le téléphone a soudainement sonné, il s'est dépêché de se lever pour répondre au téléphone.",
+              "pinyin": "Zǎoshang liù diǎn, tā hái shuìzhe, diànhuà túrán xiǎng le, tā liánmáng zuò qǐlái jiē diànhuà."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2 : État de la chose / Début et continuation de l'action",
+          "description": "“出来” peut s'étendre pour signifier qu'une action ou un comportement fait apparaître quelque chose qui n'existait pas ou qui était caché ; “起来” peut s'étendre pour signifier le début et la continuation d'une action.",
+          "exemples": [
+            {
+              "texte": "你能算出来这两个地方之间的距离是多少公里吗？",
+              "traduction": "Peux-tu calculer la distance en kilomètres entre ces deux endroits ?",
+              "pinyin": "Nǐ néng suàn chūlái zhè liǎng ge dìfāng zhī jiān de jùlí shì duōshao gōnglǐ ma?"
+            },
+            {
+              "texte": "尽管现在才4月，天气已经开始慢慢热起来。",
+              "traduction": "Bien que ce ne soit que le mois d'avril, le temps commence déjà à se réchauffer lentement.",
+              "pinyin": "Jǐnguǎn xiànzài cái sì yuè, tiānqì yǐjīng kāishǐ mànman rè qǐlái."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 3 : 想出来 vs 想起来",
+          "description": "“想出来” signifie que de nouvelles informations ont été produites après réflexion ; “想起来” signifie que des informations oubliées ont été retrouvées après s'être souvenu.",
+          "exemples": [
+            {
+              "texte": "有几个选择题，实在想不出来该选哪个，只好随便选一个。",
+              "traduction": "Il y a plusieurs questions à choix multiples, je ne pouvais vraiment pas trouver laquelle choisir, j'ai donc dû en choisir une au hasard.",
+              "pinyin": "Yǒu jǐ ge xuǎnzétí, shízài xiǎng bu chūlái gāi xuǎn nǎ ge, zhǐhǎo suíbiàn xuǎn yí ge."
+            },
+            {
+              "texte": "我想起来了，那个唱歌的男孩子是高老师的孙子。",
+              "traduction": "Je me suis souvenu, ce garçon qui chante est le petit-fils du professeur Gao.",
+              "pinyin": "Wǒ xiǎng qǐlái le, nà ge chànggē de nánháizi shì Gāo lǎoshī de sūnzi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

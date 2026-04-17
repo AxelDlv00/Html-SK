@@ -1,0 +1,424 @@
+{
+  "leçon": 19,
+  "titre": "你没看出来吗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "爸爸",
+          "texte": "女儿最近喜欢把头发放在耳朵后面，你知道为什么吗？",
+          "traduction": "Ces derniers temps, ma fille aime mettre ses cheveux derrière ses oreilles, sais-tu pourquoi ?",
+          "pinyin": "Nǚ'ér zuìjìn xǐhuan bǎ tóufa fàng zài ěrduo hòumiàn, nǐ zhīdào wèi shénme ma?"
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "这样可以使她的脸看上去漂亮一些。",
+          "traduction": "Comme ça, ça peut rendre son visage un peu plus joli.",
+          "pinyin": "Zhèyàng kěyǐ shǐ tā de liǎn kànshàngqu piàoliang yīxiē."
+        },
+        {
+          "personnage": "爸爸",
+          "texte": "我最近觉得她和以前不太一样了。",
+          "traduction": "Récemment, je trouve qu'elle n'est plus tout à fait comme avant.",
+          "pinyin": "Wǒ zuìjìn juéde tā hé yǐqián bú tài yíyàng le."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "女儿变化不小，她小时候喜欢短头发，像男孩子一样。",
+          "traduction": "Ma fille a beaucoup changé, quand elle était petite, elle aimait les cheveux courts, comme un garçon.",
+          "pinyin": "Nǚ'ér biànhuà bù xiǎo, tā xiǎoshíhou xǐhuan duǎn tóufa, xiàng nánháizi yíyàng."
+        },
+        {
+          "personnage": "爸爸",
+          "texte": "我也想起来了。她现在慢慢地开始像个女孩子了。",
+          "traduction": "Je m'en suis aussi souvenu. Maintenant, elle commence petit à petit à ressembler à une fille.",
+          "pinyin": "Wǒ yě xiǎng qǐlái le. Tā xiànzài mànmàn de kāishǐ xiàng ge nǚháizi le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "耳朵",
+          "traduction": "Oreille",
+          "pinyin": "ěrduo",
+          "nature": "n."
+        },
+        {
+          "mot": "脸",
+          "traduction": "Visage",
+          "pinyin": "liǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "短",
+          "traduction": "Court",
+          "pinyin": "duǎn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "上次我们参加骑马比赛的照片，我选了几张洗出来了。",
+          "traduction": "La dernière fois que nous avons participé au concours d'équitation, j'ai sélectionné quelques photos et les ai développées.",
+          "pinyin": "Shàng cì wǒmen cānjiā qímǎ bǐsài de zhàopiàn, wǒ xuǎn le jǐ zhāng xǐ chulái le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "快给我看看。骑得最快的这位是谁？",
+          "traduction": "Vite, montre-moi. Qui est cette personne qui a monté le plus vite ?",
+          "pinyin": "Kuài gěi wǒ kànkan. Qí de zuì kuài de zhè wèi shì shéi?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你没看出来吗？他是小刚啊。",
+          "traduction": "Tu ne l'as pas reconnu ? C'est Xiao Gang.",
+          "pinyin": "Nǐ méi kàn chulái ma? Tā shì Xiǎogāng a."
+        },
+        {
+          "personnage": "同事",
+          "texte": "怎么看上去跟现在不太一样？",
+          "traduction": "Comment se fait-il qu'il ait l'air différent de maintenant ?",
+          "pinyin": "Zěnme kànshàngqu gēn xiànzài bú tài yíyàng?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "他上班穿西服、衬衫，比赛的时候穿的是运动服。",
+          "traduction": "Il porte un costume et une chemise au travail, mais il portait un survêtement pendant le concours.",
+          "pinyin": "Tā shàngbān chuān xīfú, chènshān, bǐsài de shíhou chuān de shì yùndòngfú."
+        },
+        {
+          "personnage": "同事",
+          "texte": "他今天穿蓝西服，看上去像40多岁，还是穿运动服让他更年轻。",
+          "traduction": "Aujourd'hui, il porte un costume bleu et il a l'air d'avoir plus de 40 ans, c'est en portant un survêtement qu'il paraît plus jeune.",
+          "pinyin": "Tā jīntiān chuān lán xīfú, kànshàngqu xiàng sìshí duō suì, háishì chuān yùndòngfú ràng tā gèng niánqīng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "马",
+          "traduction": "Cheval",
+          "pinyin": "mǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "张",
+          "traduction": "Classificateur pour les objets plats comme le papier, les photos, etc.",
+          "pinyin": "zhāng",
+          "nature": "m."
+        },
+        {
+          "mot": "位",
+          "traduction": "Classificateur respectueux pour les personnes",
+          "pinyin": "wèi",
+          "nature": "m."
+        },
+        {
+          "mot": "蓝",
+          "traduction": "Bleu",
+          "pinyin": "lán",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "我们一年没见面了吧？",
+          "traduction": "Cela fait un an que nous ne nous sommes pas vus, n'est-ce pas ?",
+          "pinyin": "Wǒmen yì nián méi jiànmiàn le ba?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "听说你都有女儿了？她多大了？",
+          "traduction": "J'ai entendu dire que tu avais une fille ? Quel âge a-t-elle ?",
+          "pinyin": "Tīngshuō nǐ dōu yǒu nǚ'ér le? Tā duō dà le?"
+        },
+        {
+          "personnage": "朋友",
+          "texte": "她去年秋天出生的，刚过完一岁生日。",
+          "traduction": "Elle est née l'automne dernier, elle vient de fêter son premier anniversaire.",
+          "pinyin": "Tā qùnián qiūtiān chūshēng de, gāng guòwán yī suì shēngrì."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "她喜欢什么？我送给她。",
+          "traduction": "Qu'est-ce qu'elle aime ? Je vais le lui offrir.",
+          "pinyin": "Tā xǐhuan shénme? Wǒ sòng gěi tā."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "她就喜欢听她爸爸学鸟叫。哭的时候，只要他爸爸学小鸟叫，她马上就安静下来了。",
+          "traduction": "Elle aime juste entendre son père imiter le chant des oiseaux. Quand elle pleure, tant que son père imite le chant des petits oiseaux, elle se calme tout de suite.",
+          "pinyin": "Tā jiù xǐhuan tīng tā bàba xué niǎo jiào. Kū de shíhou, zhǐyào tā bàba xué xiǎo niǎo jiào, tā mǎshàng jiù ānjìng xiàlái le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "啊？这个礼物我没办法送。",
+          "traduction": "Ah ? Je n'ai aucun moyen d'offrir ce cadeau.",
+          "pinyin": "Á? Zhège lǐwù wǒ méi bànfǎ sòng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "秋（天）",
+          "traduction": "Automne",
+          "pinyin": "qiū (tiān)",
+          "nature": "n."
+        },
+        {
+          "mot": "过",
+          "traduction": "Passer, dépenser (du temps)",
+          "pinyin": "guò",
+          "nature": "v."
+        },
+        {
+          "mot": "鸟",
+          "traduction": "Oiseau",
+          "pinyin": "niǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "哭",
+          "traduction": "Pleurer",
+          "pinyin": "kū",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "这次旅游，我去了不少地方，每个地方都让我非常难忘。",
+          "traduction": "Pour ce voyage, je suis allé dans pas mal d'endroits, chaque endroit m'a rendu très inoubliable.",
+          "pinyin": "Zhè cì lǚyóu, wǒ qù le bù shǎo dìfāng, měi ge dìfāng dōu ràng wǒ fēicháng nánwàng."
+        },
+        {
+          "personnage": null,
+          "texte": "我先去看了黄河，黄河是中国有名的大河，我坐在船上，一边看一边照相。",
+          "traduction": "Je suis d'abord allé voir le Fleuve Jaune, le Fleuve Jaune est un grand fleuve célèbre de Chine, j'étais assis sur le bateau, regardant et prenant des photos en même temps.",
+          "pinyin": "Wǒ xiān qù kàn le Huáng Hé, Huáng Hé shì Zhōngguó yǒumíng de dà hé, wǒ zuò zài chuán shàng, yībiān kàn yībiān zhàoxiàng."
+        },
+        {
+          "personnage": null,
+          "texte": "一路上经过了很多地方，每个地方都不一样。",
+          "traduction": "En chemin, nous sommes passés par de nombreux endroits, et chaque endroit était différent.",
+          "pinyin": "Yī lù shàng jīngguò le hěn duō dìfāng, měi ge dìfāng dōu bù yíyàng."
+        },
+        {
+          "personnage": null,
+          "texte": "我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
+          "traduction": "Je veux vite envoyer les photos à tout le monde, pour que mes amis soient aussi heureux.",
+          "pinyin": "Wǒ xiǎng kuài diǎnr bǎ zhàopiàn fā gěi dàjiā, jiào péngyoumen yě gāoxìng gāoxìng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "黄河",
+          "traduction": "Fleuve Jaune (le deuxième plus long fleuve de Chine)",
+          "pinyin": "Huáng Hé",
+          "nature": "n."
+        },
+        {
+          "mot": "船",
+          "traduction": "Bateau, navire",
+          "pinyin": "chuán",
+          "nature": "n."
+        },
+        {
+          "mot": "经过",
+          "traduction": "Passer par, traverser",
+          "pinyin": "jīngguò",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, un complément de direction peut être utilisé après un verbe ou un adjectif pour exprimer différentes significations.",
+      "sous_points": [
+        {
+          "structure": "Verbe + 出来 (pour l'émergence)",
+          "description": "Exprime qu'une chose passe de l'inexistence à l'existence, ou qu'une nouvelle chose est produite.",
+          "exemples": [
+            {
+              "texte": "这个字你能写出来吗？",
+              "traduction": "Peux-tu écrire ce caractère ?",
+              "pinyin": "Zhège zì nǐ néng xiě chulái ma?"
+            },
+            {
+              "texte": "朋友想出来一个学汉语的好办法。",
+              "traduction": "Un ami a trouvé une bonne méthode pour apprendre le chinois.",
+              "pinyin": "Péngyou xiǎng chulái yí ge xué Hànyǔ de hǎo bànfǎ."
+            },
+            {
+              "texte": "你画得真快，一会儿就画出来了。",
+              "traduction": "Tu dessines vraiment vite, tu l'as dessiné en un instant.",
+              "pinyin": "Nǐ huà de zhēn kuài, yīhuìr jiù huà chulái le."
+            },
+            {
+              "texte": "照片我选了几张洗出来了。",
+              "traduction": "J'ai sélectionné quelques photos et les ai développées.",
+              "pinyin": "Zhàopiàn wǒ xuǎn le jǐ zhāng xǐ chulái le."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + 出来 (pour la reconnaissance/distinction)",
+          "description": "Exprime la capacité à discerner, identifier, ou révéler quelque chose qui était implicite ou caché.",
+          "exemples": [
+            {
+              "texte": "你听出来了吗？这是谁的声音？",
+              "traduction": "As-tu reconnu ? C'est la voix de qui ?",
+              "pinyin": "Nǐ tīng chulái le ma? Zhè shì shéi de shēngyīn?"
+            },
+            {
+              "texte": "我看出来了，这是二年级的那个女孩子。",
+              "traduction": "Je l'ai distinguée, c'est la fille de deuxième année.",
+              "pinyin": "Wǒ kàn chulái le, zhè shì èr niánjí de nà ge nǚháizi."
+            },
+            {
+              "texte": "我喝不出来这两杯咖啡有什么不一样。",
+              "traduction": "Je ne peux pas distinguer ce qui est différent entre ces deux tasses de café.",
+              "pinyin": "Wǒ hē bu chulái zhè liǎng bēi kāfēi yǒu shénme bù yíyàng."
+            },
+            {
+              "texte": "你没看出来吗？他是小刚啊。",
+              "traduction": "Tu ne l'as pas reconnu ? C'est Xiao Gang.",
+              "pinyin": "Nǐ méi kàn chulái ma? Tā shì Xiǎogāng a."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe/Adjectif + 下来",
+          "description": "Indique un changement d'état, par exemple du mouvement à l'immobilité, de fort à faible, de rapide à lent.",
+          "exemples": [
+            {
+              "texte": "前边的车越开越慢，停下来了。",
+              "traduction": "La voiture de devant roulait de plus en plus lentement et s'est arrêtée.",
+              "pinyin": "Qiánbian de chē yuè kāi yuè màn, tíng xiàlái le."
+            },
+            {
+              "texte": "天黑下来了，孩子们要回家了。",
+              "traduction": "Le ciel est devenu sombre, les enfants doivent rentrer à la maison.",
+              "pinyin": "Tiān hēi xiàlái le, háizimen yào huí jiā le."
+            },
+            {
+              "texte": "我真希望时间能慢下来，不要过得那么快。",
+              "traduction": "J'espère vraiment que le temps pourrait ralentir et ne pas passer si vite.",
+              "pinyin": "Wǒ zhēn xīwàng shíjiān néng màn xiàlái, búyào guò de nàme kuài."
+            },
+            {
+              "texte": "只要他爸爸学小鸟叫，她马上就安静下来了。",
+              "traduction": "Tant que son père imite le chant des petits oiseaux, elle se calme tout de suite.",
+              "pinyin": "Zhǐyào tā bàba xué xiǎo niǎo jiào, tā mǎshàng jiù ānjìng xiàlái le."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + 起来 (pour le rappel)",
+          "description": "Indique que l'acte de se souvenir ou de se rappeler a abouti.",
+          "exemples": [
+            {
+              "texte": "你记起来我是谁了吗？",
+              "traduction": "T'es-tu souvenu de qui je suis ?",
+              "pinyin": "Nǐ jì qǐlái wǒ shì shéi le ma?"
+            },
+            {
+              "texte": "你能想起来那是什么时候的事吗？",
+              "traduction": "Peux-tu te souvenir de quand c'était ?",
+              "pinyin": "Nǐ néng xiǎng qǐlái nà shì shénme shíhou de shì ma?"
+            },
+            {
+              "texte": "对不起，我想不起来你的名字了。",
+              "traduction": "Désolé, je ne me souviens plus de ton nom.",
+              "pinyin": "Duìbuqǐ, wǒ xiǎng bu qǐlái nǐ de míngzi le."
+            },
+            {
+              "texte": "我想起来了，她小时候像个男孩子。",
+              "traduction": "Je me suis souvenu, quand elle était petite, elle ressemblait à un garçon.",
+              "pinyin": "Wǒ xiǎng qǐlái le, tā xiǎoshíhou xiàng ge nánháizi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“看上去” et “看起来” sont similaires. Les deux sont utilisés pour faire une estimation ou une évaluation de quelqu'un ou de quelque chose, dans un certain aspect, en observant.",
+      "sous_points": [
+        {
+          "structure": "(sujet) + 看上去/看起来 + (adj./phrase)",
+          "description": "Utilisé pour exprimer une impression visuelle ou un jugement basé sur l'apparence.",
+          "exemples": [
+            {
+              "texte": "把头发放在耳朵后边，可以使脸看上去漂亮一些。",
+              "traduction": "Mettre les cheveux derrière les oreilles peut rendre le visage un peu plus joli.",
+              "pinyin": "Bǎ tóufa fàng zài ěrduo hòubian, kěyǐ shǐ liǎn kànshàngqu piàoliang yīxiē."
+            },
+            {
+              "texte": "他今天穿蓝西服，看上去像40多岁。",
+              "traduction": "Aujourd'hui, il porte un costume bleu et il a l'air d'avoir plus de 40 ans.",
+              "pinyin": "Tā jīntiān chuān lán xīfú, kànshàngqu xiàng sìshí duō suì."
+            },
+            {
+              "texte": "这是你做的饭吗？看起来很好吃。",
+              "traduction": "C'est toi qui as fait ce plat ? Ça a l'air délicieux.",
+              "pinyin": "Zhè shì nǐ zuò de fàn ma? Kànqǐlái hěn hǎochī."
+            },
+            {
+              "texte": "他今天一句话也没说，看起来有点儿不高兴。",
+              "traduction": "Il n'a pas dit un mot aujourd'hui, il a l'air un peu malheureux.",
+              "pinyin": "Tā jīntiān yí jù huà yě méi shuō, kànqǐlái yǒudiǎnr bù gāoxìng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Les mots chinois “使”, “叫” et “让” peuvent tous être suivis d'un élément pivot pour signifier 'causer'. Les trois ont fondamentalement le même sens, '使' est généralement utilisé dans le langage écrit, tandis que '叫' est généralement utilisé dans le langage parlé.",
+      "sous_points": [
+        {
+          "structure": "Sujet + 使/叫/让 + Objet + Verbe/Adjectif",
+          "description": "Indique qu'une action ou une condition provoque un résultat ou un état chez quelqu'un ou quelque chose d'autre.",
+          "exemples": [
+            {
+              "texte": "读书使我快乐。",
+              "traduction": "Lire me rend heureux.",
+              "pinyin": "Dúshū shǐ wǒ kuàilè."
+            },
+            {
+              "texte": "考试让我很紧张。",
+              "traduction": "L'examen me rend très nerveux.",
+              "pinyin": "Kǎoshì ràng wǒ hěn jǐnzhāng."
+            },
+            {
+              "texte": "穿运动服让他更年轻。",
+              "traduction": "Porter un survêtement le rend plus jeune.",
+              "pinyin": "Chuān yùndòngfú ràng tā gèng niánqīng."
+            },
+            {
+              "texte": "我想快点儿把照片发给大家，叫朋友们也高兴高兴。",
+              "traduction": "Je veux vite envoyer les photos à tout le monde, pour que mes amis soient aussi heureux.",
+              "pinyin": "Wǒ xiǎng kuài diǎnr bǎ zhàopiàn fā gěi dàjiā, jiào péngyoumen yě gāoxìng gāoxìng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

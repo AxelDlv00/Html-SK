@@ -1,0 +1,295 @@
+{
+  "leçon": 3,
+  "titre": "你叫什么名字",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你叫什么名字?",
+          "traduction": "Comment t'appelles-tu ?",
+          "pinyin": "Nǐ jiào shénme míngzi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我叫李月。",
+          "traduction": "Je m'appelle Li Yue.",
+          "pinyin": "Wǒ jiào Lǐ Yuè."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "叫",
+          "traduction": "appeler, s'appeler",
+          "pinyin": "jiào",
+          "nature": "v."
+        },
+        {
+          "mot": "什么",
+          "traduction": "quoi, quel",
+          "pinyin": "shénme",
+          "nature": "pron."
+        },
+        {
+          "mot": "名字",
+          "traduction": "nom",
+          "pinyin": "míngzi",
+          "nature": "n."
+        },
+        {
+          "mot": "我",
+          "traduction": "je, moi",
+          "pinyin": "wǒ",
+          "nature": "pron."
+        },
+        {
+          "mot": "李月",
+          "traduction": "Li Yue (nom de personne)",
+          "pinyin": "Lǐ Yuè",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你是老师吗？",
+          "traduction": "Es-tu professeur ?",
+          "pinyin": "Nǐ shì lǎoshī ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不是老师，我是学生。",
+          "traduction": "Non, je ne suis pas professeur, je suis étudiant.",
+          "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "是",
+          "traduction": "être",
+          "pinyin": "shì",
+          "nature": "v."
+        },
+        {
+          "mot": "老师",
+          "traduction": "professeur",
+          "pinyin": "lǎoshī",
+          "nature": "n."
+        },
+        {
+          "mot": "吗",
+          "traduction": "(particule interrogative)",
+          "pinyin": "ma",
+          "nature": "part."
+        },
+        {
+          "mot": "学生",
+          "traduction": "étudiant",
+          "pinyin": "xuésheng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你是中国人吗？",
+          "traduction": "Es-tu Chinois(e) ?",
+          "pinyin": "Nǐ shì Zhōngguó rén ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不是中国人，我是美国人。",
+          "traduction": "Non, je ne suis pas Chinois, je suis Américain.",
+          "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì Měiguó rén."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "人",
+          "traduction": "humain, personne",
+          "pinyin": "rén",
+          "nature": "n."
+        },
+        {
+          "mot": "中国",
+          "traduction": "Chine",
+          "pinyin": "Zhōngguó",
+          "nature": "n."
+        },
+        {
+          "mot": "美国",
+          "traduction": "États-Unis d'Amérique",
+          "pinyin": "Měiguó",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'interrogatif “什么”",
+      "sous_points": [
+        {
+          "structure": "Utilisation de 什么",
+          "description": "L'interrogatif “什么” exprime une question et peut être utilisé directement comme objet dans une phrase interrogative, ou avec un élément nominal qui le suit pour former l'objet. Par exemple :",
+          "exemples": [
+            {
+              "texte": "你叫什么名字？",
+              "traduction": "Comment t'appelles-tu ?",
+              "pinyin": "Nǐ jiào shénme míngzi?"
+            },
+            {
+              "texte": "这是什么？",
+              "traduction": "Qu'est-ce que c'est ?",
+              "pinyin": "Zhè shì shénme?"
+            },
+            {
+              "texte": "这是什么书？",
+              "traduction": "Quel livre est-ce ?",
+              "pinyin": "Zhè shì shénme shū?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La phrase avec “是”",
+      "sous_points": [
+        {
+          "structure": "Construction et Négation",
+          "description": "Une phrase avec “是” est une phrase déclarative construite avec “是”, utilisée pour indiquer ce qu'une personne ou une chose est ou à quoi elle appartient. Sa forme négative est construite en ajoutant l'adverbe négatif “不” devant “是”. Par exemple :",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Les phrases interrogatives avec “吗”",
+      "sous_points": [
+        {
+          "structure": "Utilisation de 吗",
+          "description": "La particule interrogative “吗” indique un ton interrogatif. Quand “吗” est ajoutée à la fin d'une phrase déclarative, la phrase déclarative se transforme en question. Par exemple :",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Différenciation de prononciation : initiales j, q, x et z, c, s",
+      "sous_points": [
+        {
+          "structure": "Prononciation de j, q, x",
+          "description": "j, q et x sont des sons palataux. Lors de la prononciation de j et q, la surface de la langue doit toucher le palais dur. j n'expulse pas de fort flux d'air, tandis que q en expulse un. Lors de la prononciation de x, la surface de la langue s'approche du palais dur sans le toucher, en laissant toujours un interstice.",
+          "exemples": []
+        },
+        {
+          "structure": "Prononciation de z, c, s",
+          "description": "z, c et s sont des sons dentaux (舌尖前音). Lors de la prononciation de z et c, la partie avant de la pointe de la langue touche la surface interne des dents supérieures puis s'en sépare immédiatement, formant une fente. z est prononcé sans flux d'air fort, tandis que c est accompagné d'un flux d'air évident. Lors de la prononciation de s, la partie avant de la pointe de la langue reste éloignée de la surface interne des dents supérieures tout au long, laissant une fente pour que le flux d'air passe.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Différenciation de prononciation : rimes i, u, ü",
+      "sous_points": [
+        {
+          "structure": "Prononciation de i et ü",
+          "description": "Les rimes i et ü partagent la même position d'articulation, mais sont prononcées avec des formes de lèvres différentes. Lors de la prononciation de i, les lèvres sont détendues et plates ; lors de la prononciation de ü, les lèvres doivent être arrondies. Pour pratiquer, vous pouvez prononcer i d'abord, maintenir la position d'articulation, puis arrondir vos lèvres pour prononcer ü.",
+          "exemples": []
+        },
+        {
+          "structure": "Prononciation de u et ü",
+          "description": "Les deux rimes u et ü sont prononcées avec les lèvres arrondies. Cependant, lors de la prononciation de ü, la langue est en position avant, la pointe de la langue appuyant sur la surface interne des dents inférieures ; lors de la prononciation de u, la langue est en position arrière, la pointe de la langue ne touche pas la surface interne des dents inférieures, et la langue doit être maintenue en arrière pour prononcer correctement le son.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Changement de ton de '不 (bù)'",
+      "sous_points": [
+        {
+          "structure": "Devant les syllabes de 1er, 2e ou 3e ton",
+          "description": "Quand '不' est suivi d'une syllabe au premier, deuxième ou troisième ton, son ton ne change pas (il reste au quatrième ton).",
+          "exemples": [
+            {
+              "texte": "不吃",
+              "traduction": "ne pas manger",
+              "pinyin": "bù chī"
+            },
+            {
+              "texte": "不行",
+              "traduction": "pas OK",
+              "pinyin": "bù xíng"
+            },
+            {
+              "texte": "不好",
+              "traduction": "pas bon",
+              "pinyin": "bù hǎo"
+            },
+            {
+              "texte": "不喝",
+              "traduction": "ne pas boire",
+              "pinyin": "bù hē"
+            },
+            {
+              "texte": "不能",
+              "traduction": "ne pas pouvoir",
+              "pinyin": "bù néng"
+            },
+            {
+              "texte": "不想",
+              "traduction": "ne pas vouloir",
+              "pinyin": "bù xiǎng"
+            }
+          ]
+        },
+        {
+          "structure": "Devant les syllabes de 4e ton",
+          "description": "Quand '不' est suivi d'une syllabe au quatrième ton, il change en deuxième ton (bú).",
+          "exemples": [
+            {
+              "texte": "不会",
+              "traduction": "ne pas savoir faire",
+              "pinyin": "bú huì"
+            },
+            {
+              "texte": "不是",
+              "traduction": "ne pas être",
+              "pinyin": "bú shì"
+            },
+            {
+              "texte": "不看",
+              "traduction": "ne pas regarder",
+              "pinyin": "bú kàn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "Règles du Pinyin (2) : ü et rimes commençant par ü avec j, q, x",
+      "sous_points": [
+        {
+          "structure": "Règles d'écriture de ü avec j, q, x, l, n",
+          "description": "Quand ü ou une rime commençant par ü suit j, q ou x, les deux points au-dessus de ü doivent être omis, par exemple, ju, qu, xu. Cependant, si l'initiale est l ou n, la forme reste lü et nü respectivement.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

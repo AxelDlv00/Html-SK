@@ -1,0 +1,385 @@
+{
+  "leçon": 6,
+  "titre": "当好职场插班生",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "这天是我到这家公司上任的第一天，我的职位是咨询师。早就听说这里老手多、新手少，不少资深员工在公司创立之初就开始在这里工作了。",
+          "traduction": "Ce jour-là, c'était mon premier jour de prise de fonction dans cette entreprise, mon poste était celui de consultant. J'avais déjà entendu dire qu'il y avait beaucoup d'anciens et peu de nouveaux ici, et que de nombreux employés expérimentés travaillaient ici depuis le début de la création de l'entreprise.",
+          "pinyin": "Zhè tiān shì wǒ dào zhè jiā gōngsī shàngrèn de dì yī tiān, wǒ de zhíwèi shì zīxúnshī. Zǎo jiù tīngshuō zhèlǐ lǎoshǒu duō, xīnshǒu shǎo, bù shǎo zīshēn yuángōng zài gōngsī chuànglì zhī chū jiù kāishǐ zài zhèlǐ gōngzuò le."
+        },
+        {
+          "personnage": null,
+          "texte": "清早上班，和新同事一一认识后，我以为一天的工作就此开始，没想到赵姐工作的第一件事是忙着泡茶和咖啡，给张哥端一碗，给孙姐送一杯……我想这单位风气真好，明天这事我来做。正想着，赵姐已经坐在那儿开始自己享受，唯独剩下我和我的搭档——与我同一天就职的小林。顿时小林的脸色变了，我也有被边缘化的感觉，不过我还是向小林使了个眼色。屋子里鸦雀无声，第一天就这样开始了。",
+          "traduction": "Le matin, en arrivant au travail, après avoir fait connaissance avec mes nouveaux collègues un par un, je pensais que la journée de travail allait commencer. À ma surprise, la première chose que Sœur Zhao a faite a été de s'occuper de préparer du thé et du café, en servant un bol à Frère Zhang, et une tasse à Sœur Sun... Je me suis dit que l'ambiance de cette entreprise était vraiment bonne, et que je ferais ça demain. Pendant que j'y pensais, Sœur Zhao s'était déjà assise et commençait à se servir elle-même, ne laissant que moi et mon partenaire — Xiao Lin, qui avait pris ses fonctions le même jour que moi. Immédiatement, le visage de Xiao Lin a changé, et j'ai eu le sentiment d'être marginalisée, mais j'ai quand même fait un clin d'œil à Xiao Lin. Le silence régnait dans la pièce, et le premier jour avait commencé ainsi.",
+          "pinyin": "Qīngzǎo shàngbān, hé xīn tóngshì yī yī rènshi hòu, wǒ yǐwéi yī tiān de gōngzuò jiù cǐ kāishǐ, méi xiǎngdào Zhào jiě gōngzuò de dì yī jiàn shì shì máng zhe pào chá hé kāfēi, gěi Zhāng gē duān yī wǎn, gěi Sūn jiě sòng yī bēi… Wǒ xiǎng zhè dānwèi fēngqì zhēn hǎo, míngtiān zhè shì wǒ lái zuò. Zhèng xiǎng zhe, Zhào jiě yǐjīng zuò zài nà'r kāishǐ zìjǐ xiǎngshòu, wéidú shèng xià wǒ hé wǒ de dādàng — yǔ wǒ tóng yī tiān jiùzhí de Xiǎo Lín. Dùnshí Xiǎo Lín de liǎnsè biàn le, wǒ yě yǒu bèi biānyuánhuà de gǎnjué, búguò wǒ háishi xiàng Xiǎo Lín shǐ le ge yǎnsè. Wūzi lǐ yāquèwúshēng, dì yī tiān jiù zhèyàng kāishǐ le."
+        },
+        {
+          "personnage": null,
+          "texte": "我和小林的业务很难做，件件都让人头痛，有时候还完不成指标，可别人的工作很快就完了，几乎成天聊天儿、上网、吹牛，还有人溜出去逛街。我和小林虽然是新来的，可我们之前在别的公司也是好手呀。",
+          "traduction": "Le travail de Xiao Lin et moi était très difficile, chaque tâche nous donnait mal à la tête, et parfois nous ne pouvions même pas atteindre les objectifs. Pourtant, le travail des autres était vite terminé ; ils passaient presque toute la journée à bavarder, à surfer sur Internet, à se vanter, et certains partaient même faire du shopping en douce. Bien que Xiao Lin et moi soyons les nouveaux, nous étions aussi de bons éléments dans d'autres entreprises auparavant.",
+          "pinyin": "Wǒ hé Xiǎo Lín de yèwù hěn nán zuò, jiàn jiàn dōu ràng rén tóutòng, yǒu shíhou hái wánchéng bù liǎo zhībiāo, kě biérén de gōngzuò hěn kuài jiù wán le, jīhū chéngtiān liáotiān'r, shàngwǎng, chuīniú, hái yǒu rén liū chūqù guàngjiē. Wǒ hé Xiǎo Lín suīrán shì xīn lái de, kě wǒmen zhīqián zài bié de gōngsī yě shì hǎoshǒu ya."
+        },
+        {
+          "personnage": null,
+          "texte": "后来我发现，领导分配业务时，总是让资深员工先挑，他们挑剩下的才是我和小林的。我们的工作从难度上讲，和他们根本就不是一个等级。小林要去找领导讨公道：“哼，太不像话了，明明是在欺负人，大不了辞职。”我也觉得不像话，可静下来，也觉得没什么不好，应该说这反而是我们可以展示自己才干的好机会。",
+          "traduction": "Plus tard, j'ai découvert que lorsque les dirigeants distribuaient les tâches, ils laissaient toujours les employés expérimentés choisir en premier, et ce qui restait était pour Xiao Lin et moi. Notre travail, en termes de difficulté, n'était absolument pas du même niveau que le leur. Xiao Lin voulait aller voir le chef pour demander justice : « Hmph, c'est vraiment inacceptable, ils nous intimident clairement, au pire je démissionne. » Je trouvais aussi cela inacceptable, mais après m'être calmée, j'ai aussi pensé que ce n'était pas si mal, on devrait même dire que c'était une bonne occasion pour nous de montrer nos talents.",
+          "pinyin": "Hòulái wǒ fāxiàn, lǐngdǎo fēnpèi yèwù shí, zǒng shì ràng zīshēn yuángōng xiān tiāo, tāmen tiāo shèng xià de cái shì wǒ hé Xiǎo Lín de. Wǒmen de gōngzuò cóng nándù shàng jiǎng, hé tāmen gēnběn jiù bù shì yī gè děngjí. Xiǎo Lín yào qù zhǎo lǐngdǎo tǎo gōngdào: “Hng, tài búxiànghuà le, míngmíng shì zài qīfu rén, dàbùliǎo cízhí.” Wǒ yě juéde búxiànghuà, kě jìng xiàlái, yě juéde méishénme bù hǎo, yīnggāi shuō zhè fǎn'ér shì wǒmen kěyǐ zhǎnshì zìjǐ cáigàn de hǎo jīhuì."
+        },
+        {
+          "personnage": null,
+          "texte": "我和小林决定不和他们计较，全力以赴投入工作，不怠慢、不敷衍每一位客户，想方设法做好每一单业务，多忙都不凑合。",
+          "traduction": "Xiao Lin et moi avons décidé de ne pas nous quereller avec eux, de nous consacrer pleinement au travail, de ne pas négliger ni bâcler chaque client, de trouver tous les moyens pour bien faire chaque affaire, et de ne jamais faire les choses à moitié, quelle que soit notre charge de travail.",
+          "pinyin": "Wǒ hé Xiǎo Lín juédìng bù hé tāmen jìjiào, quánlìyǐfù tóurù gōngzuò, bù dàimàn, bù fūyǎn měi yī wèi kèhù, xiǎngfāngshèfǎ zuò hǎo měi yī dān yèwù, duō máng dōu bù còuhe."
+        },
+        {
+          "personnage": null,
+          "texte": "忙碌中，时光过得飞快，我们的业务能力得到了飞跃式的提高，点名找我们的客户越来越多。有时领导会说，服务对象对张哥不满意，活儿你们接手吧；客户投诉赵姐了，你们处理一下吧。我们每天都充满激情地工作，享受着工作的快乐。年度考核，我和小林的敬业精神、兢兢业业的工作态度受到了表扬，经济上也得到了丰厚的回报。当初对我们不友好的资深前辈们也变得热情起来。再后来，公司来了新人，领导让我带他们，我把工作经验和技巧传授给他们，毫无保留。",
+          "traduction": "Au milieu de l'agitation, le temps passait vite. Nos compétences professionnelles se sont améliorées à pas de géant, et de plus en plus de clients nous demandaient spécifiquement. Parfois, le responsable disait : « Le client n'est pas satisfait de Frère Zhang, prenez le relais ; le client s'est plaint de Sœur Zhao, occupez-vous-en. » Nous travaillions chaque jour avec passion, appréciant la joie de notre travail. Lors de l'évaluation annuelle, l'esprit de dévouement et l'attitude diligente de Xiao Lin et moi ont été loués, et nous avons également obtenu de généreuses récompenses financières. Les anciens qui n'étaient pas amicaux au début sont devenus plus chaleureux. Plus tard encore, de nouveaux employés sont arrivés dans l'entreprise, et le responsable m'a demandé de les encadrer ; je leur ai transmis mon expérience et mes techniques de travail sans aucune réserve.",
+          "pinyin": "Mánglù zhōng, shíguāng guò de fēikuài, wǒmen de yèwù nénglì dédào le fēiyuè shì de tígāo, diǎnmíng zhǎo wǒmen de kèhù yuè lái yuè duō. Yǒu shí lǐngdǎo huì shuō, fúwù duìxiàng duì Zhāng gē bù mǎnyì, huó'r nǐmen jiēshǒu ba; kèhù tóusù Zhào jiě le, nǐmen chǔlǐ yī xià ba. Wǒmen měi tiān dōu chōngmǎn jīqíng de gōngzuò, xiǎngshòu zhe gōngzuò de kuàilè. Niándù kǎohé, wǒ hé Xiǎo Lín de jìngyè jīngshén, jīngjīngyèyè de gōngzuò tàidù shòudào le biǎoyáng, jīngjì shàng yě dédào le fēnghòu de huíbào. Dāngchū duì wǒmen bù yǒuhǎo de zīshēn qiánbèi men yě biàn de rèqíng qǐlái. Zài hòulái, gōngsī lái le xīnrén, lǐngdǎo ràng wǒ dài tāmen, wǒ bǎ gōngzuò jīngyàn hé jìqiǎo chuánshòu gěi tāmen, háowú bǎoliú."
+        },
+        {
+          "personnage": null,
+          "texte": "其实，进入新单位，作为一个职场插班生，这个过程，正是展示你人格魅力的时候，遇到困难，也是你施展才能的时机。",
+          "traduction": "En fait, en entrant dans une nouvelle entreprise, en tant qu'étudiant transféré au travail, ce processus est précisément le moment de montrer votre charisme personnel, et rencontrer des difficultés est aussi l'occasion de déployer vos talents.",
+          "pinyin": "Qíshí, jìnrù xīn dānwèi, zuòwéi yī gè zhíchǎng chābānshēng, zhè ge guòchéng, zhèng shì zhǎnshì nǐ réngé mèilì de shíhou, yùdào kùnnán, yě shì nǐ shīzhǎn cáinéng de shíjí."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "上任",
+          "traduction": "prendre ses fonctions",
+          "pinyin": "shàngrèn",
+          "nature": "v."
+        },
+        {
+          "mot": "职位",
+          "traduction": "poste, position",
+          "pinyin": "zhíwèi",
+          "nature": "n."
+        },
+        {
+          "mot": "资深",
+          "traduction": "expérimenté, chevronné",
+          "pinyin": "zīshēn",
+          "nature": "adj."
+        },
+        {
+          "mot": "创立",
+          "traduction": "fonder, établir",
+          "pinyin": "chuànglì",
+          "nature": "v."
+        },
+        {
+          "mot": "泡",
+          "traduction": "infuser, faire (thé, café, etc.)",
+          "pinyin": "pào",
+          "nature": "v."
+        },
+        {
+          "mot": "风气",
+          "traduction": "ambiance générale, atmosphère",
+          "pinyin": "fēngqì",
+          "nature": "n."
+        },
+        {
+          "mot": "唯独",
+          "traduction": "seulement, seul",
+          "pinyin": "wéidú",
+          "nature": "adv."
+        },
+        {
+          "mot": "搭档",
+          "traduction": "partenaire",
+          "pinyin": "dādàng",
+          "nature": "n."
+        },
+        {
+          "mot": "就职",
+          "traduction": "assumer ses fonctions",
+          "pinyin": "jiùzhí",
+          "nature": "v."
+        },
+        {
+          "mot": "边缘",
+          "traduction": "bord, marge",
+          "pinyin": "biānyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "眼色",
+          "traduction": "clin d'œil significatif",
+          "pinyin": "yǎnsè",
+          "nature": "n."
+        },
+        {
+          "mot": "指标",
+          "traduction": "objectif, norme, indice",
+          "pinyin": "zhǐbiāo",
+          "nature": "n."
+        },
+        {
+          "mot": "成天",
+          "traduction": "toute la journée, tout le temps",
+          "pinyin": "chéngtiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "吹牛",
+          "traduction": "se vanter, fanfaronner",
+          "pinyin": "chuīniú",
+          "nature": "v."
+        },
+        {
+          "mot": "溜",
+          "traduction": "s'esquiver, filer en douce",
+          "pinyin": "liū",
+          "nature": "v."
+        },
+        {
+          "mot": "等级",
+          "traduction": "niveau, rang",
+          "pinyin": "děngjí",
+          "nature": "n."
+        },
+        {
+          "mot": "公道",
+          "traduction": "justice, équité",
+          "pinyin": "gōngdao",
+          "nature": "n."
+        },
+        {
+          "mot": "哼",
+          "traduction": "reniflement, grognement",
+          "pinyin": "hng",
+          "nature": "int."
+        },
+        {
+          "mot": "不像话",
+          "traduction": "déraisonnable, absurde",
+          "pinyin": "búxiànghuà",
+          "nature": "adj."
+        },
+        {
+          "mot": "明明",
+          "traduction": "évidemment, manifestement",
+          "pinyin": "míngmíng",
+          "nature": "adv."
+        },
+        {
+          "mot": "欺负",
+          "traduction": "intimider, malmener",
+          "pinyin": "qīfu",
+          "nature": "v."
+        },
+        {
+          "mot": "大不了",
+          "traduction": "au pire",
+          "pinyin": "dàbùliǎo",
+          "nature": "adv."
+        },
+        {
+          "mot": "展示",
+          "traduction": "montrer, exposer",
+          "pinyin": "zhǎnshì",
+          "nature": "v."
+        },
+        {
+          "mot": "才干",
+          "traduction": "talent, capacité",
+          "pinyin": "cáigàn",
+          "nature": "n."
+        },
+        {
+          "mot": "计较",
+          "traduction": "se soucier de, chipoter",
+          "pinyin": "jìjiào",
+          "nature": "v."
+        },
+        {
+          "mot": "全力以赴",
+          "traduction": "faire de son mieux, se donner à fond",
+          "pinyin": "quánlìyǐfù",
+          "nature": "idm."
+        },
+        {
+          "mot": "怠慢",
+          "traduction": "négliger, traiter froidement",
+          "pinyin": "dàimàn",
+          "nature": "v."
+        },
+        {
+          "mot": "敷衍",
+          "traduction": "bâcler, faire les choses à moitié",
+          "pinyin": "fūyǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "想方设法",
+          "traduction": "trouver tous les moyens possibles",
+          "pinyin": "xiǎngfāngshèfǎ",
+          "nature": "idm."
+        },
+        {
+          "mot": "凑合",
+          "traduction": "se débrouiller, faire avec",
+          "pinyin": "còuhe",
+          "nature": "v."
+        },
+        {
+          "mot": "飞跃",
+          "traduction": "bond, saut (qualitatif)",
+          "pinyin": "fēiyuè",
+          "nature": "n."
+        },
+        {
+          "mot": "点名",
+          "traduction": "appeler par son nom",
+          "pinyin": "diǎnmíng",
+          "nature": "v."
+        },
+        {
+          "mot": "投诉",
+          "traduction": "se plaindre, porter plainte",
+          "pinyin": "tóusù",
+          "nature": "v."
+        },
+        {
+          "mot": "兢兢业业",
+          "traduction": "consciencieux et diligent",
+          "pinyin": "jīngjīngyèyè",
+          "nature": "idm."
+        },
+        {
+          "mot": "表扬",
+          "traduction": "louer, faire l'éloge",
+          "pinyin": "biǎoyáng",
+          "nature": "v."
+        },
+        {
+          "mot": "丰厚",
+          "traduction": "généreux, abondant",
+          "pinyin": "fēnghòu",
+          "nature": "adj."
+        },
+        {
+          "mot": "回报",
+          "traduction": "retour, récompense",
+          "pinyin": "huíbào",
+          "nature": "n."
+        },
+        {
+          "mot": "传授",
+          "traduction": "enseigner, transmettre",
+          "pinyin": "chuánshòu",
+          "nature": "v."
+        },
+        {
+          "mot": "毫无保留",
+          "traduction": "sans aucune réserve",
+          "pinyin": "háowú bǎoliú",
+          "nature": "idm."
+        },
+        {
+          "mot": "人格魅力",
+          "traduction": "charisme personnel",
+          "pinyin": "réngé mèilì",
+          "nature": "n."
+        },
+        {
+          "mot": "施展",
+          "traduction": "déployer, montrer (talents)",
+          "pinyin": "shīzhǎn",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“唯独”，副词，意思是“只是、单单”。上文多有与之对比的内容。",
+      "sous_points": [
+        {
+          "structure": "唯独",
+          "description": "Adverbe, signifie 'seulement', 'uniquement'. Il est souvent précédé d'un contenu qui contraste avec lui.",
+          "exemples": [
+            {
+              "texte": "那次旅行大家都去了，唯独你没有去成。",
+              "traduction": "Tout le monde est allé à ce voyage, seul toi n'as pas pu y aller.",
+              "pinyin": "Nà cì lǚxíng dàjiā dōu qù le, wéidú nǐ méiyǒu qù chéng."
+            },
+            {
+              "texte": "中国的传统节日都是喜气洋洋的，唯独清明节，庄严而伤感。",
+              "traduction": "Les fêtes traditionnelles chinoises sont toutes joyeuses et animées, seul le festival de Qingming est solennel et mélancolique.",
+              "pinyin": "Zhōngguó de chuántǒng jiérì dōu shì xǐqìyángyáng de, wéidú Qīngmíngjié, zhuāngyán ér shānggǎn."
+            },
+            {
+              "texte": "正想着，赵姐已经坐在那儿开始自己享受，唯独剩下我和我的搭档——与我同一天就职的小林。",
+              "traduction": "Pendant que j'y pensais, Sœur Zhao s'était déjà assise et commençait à se servir elle-même, ne laissant que moi et mon partenaire — Xiao Lin, qui avait pris ses fonctions le même jour que moi.",
+              "pinyin": "Zhèng xiǎng zhe, Zhào jiě yǐjīng zuò zài nà'r kāishǐ zìjǐ xiǎngshòu, wéidú shèng xià wǒ hé wǒ de dādàng — yǔ wǒ tóng yī tiān jiùzhí de Xiǎo Lín."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“明明”，副词，表示很明显，情况就是这样。用“明明”的小句前或后常有反问或表示转折的小句。多用于口语。",
+      "sous_points": [
+        {
+          "structure": "明明",
+          "description": "Adverbe, indique que la situation est très évidente. Une clause contenant '明明' est souvent précédée ou suivie d'une question rhétorique ou d'une clause exprimant un revirement. Principalement utilisé dans la langue parlée.",
+          "exemples": [
+            {
+              "texte": "你唱的明明是流行歌曲，哪里是京剧啊？",
+              "traduction": "Ce que tu chantes est clairement une chanson pop, où est l'opéra de Pékin ?",
+              "pinyin": "Nǐ chàng de míngmíng shì liúxíng gēqǔ, nǎlǐ shì Jīngjù a?"
+            },
+            {
+              "texte": "明明是你把书弄丢了，还说不知道，真不像话！",
+              "traduction": "C'est toi qui as clairement perdu le livre, et tu dis encore ne pas savoir, c'est vraiment inacceptable !",
+              "pinyin": "Míngmíng shì nǐ bǎ shū nòng diū le, hái shuō bù zhīdào, zhēn búxiànghuà!"
+            },
+            {
+              "texte": "哼，太不像话了，明明是在欺负人。",
+              "traduction": "Hmph, c'est vraiment inacceptable, ils nous intimident clairement.",
+              "pinyin": "Hng, tài búxiànghuà le, míngmíng shì zài qīfu rén."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“大不了”，副词，意思是“最坏也不过”。表示虽然出现了困难，但最终是可以解决的。用于口语。",
+      "sous_points": [
+        {
+          "structure": "大不了",
+          "description": "Adverbe, signifie 'au pire', 'au maximum'. Indique que même si une difficulté survient, elle peut finalement être résolue. Utilisé dans la langue parlée.",
+          "exemples": [
+            {
+              "texte": "小林要去找领导讨公道：“哼，太不像话了，明明是在欺负人，大不了辞职。”",
+              "traduction": "Xiao Lin voulait aller voir le chef pour demander justice : « Hmph, c'est vraiment inacceptable, ils nous intimident clairement, au pire je démissionne. »",
+              "pinyin": "Xiǎo Lín yào qù zhǎo lǐngdǎo tǎo gōngdào: “Hng, tài búxiànghuà le, míngmíng shì zài qīfu rén, dàbùliǎo cízhí.”"
+            },
+            {
+              "texte": "失败了不要紧，大不了从头再来。",
+              "traduction": "Ce n'est pas grave d'échouer, au pire on recommence à zéro.",
+              "pinyin": "Shībài le búyàojǐn, dàbùliǎo cóng tóu zài lái."
+            },
+            {
+              "texte": "别难过了，不就是衣服丢了吗，大不了再买一件。",
+              "traduction": "Ne sois pas triste, tu n'as fait que perdre des vêtements, au pire tu en achèteras d'autres.",
+              "pinyin": "Bié nánguò le, bú jiù shì yīfu diū le ma, dàbùliǎo zài mǎi yī jiàn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

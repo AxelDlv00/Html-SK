@@ -1,0 +1,462 @@
+{
+  "leçon": 2,
+  "titre": "他什么时候回来",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "休息一下吧。",
+          "traduction": "Reposons-nous un peu.",
+          "pinyin": "Xiǎolì: Xiūxí yíxià ba."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "怎么了？",
+          "traduction": "Qu'est-ce qu'il y a ?",
+          "pinyin": "Xiǎogāng: Zěnme le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我现在腿也疼，脚也疼。",
+          "traduction": "Maintenant, j'ai mal aux jambes et mal aux pieds.",
+          "pinyin": "Xiǎolì: Wǒ xiànzài tuǐ yě téng, jiǎo yě téng."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "好，那边树多，我们过去坐一下吧。",
+          "traduction": "D'accord, il y a beaucoup d'arbres là-bas, allons nous asseoir un moment.",
+          "pinyin": "Xiǎogāng: Hǎo, nàbiān shù duō, wǒmen guòqu zuò yíxià ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "上来的时候我怎么没觉得这么累？",
+          "traduction": "Quand je suis montée, pourquoi ne me sentais-je pas si fatiguée ?",
+          "pinyin": "Xiǎolì: Shànglái de shíhou wǒ zěnme méi juéde zhème lèi?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "上山容易下山难，你不知道？",
+          "traduction": "Monter une montagne est facile, descendre est difficile, tu ne savais pas ?",
+          "pinyin": "Xiǎogāng: Shàng shān róngyì xià shān nán, nǐ bù zhīdào?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "腿",
+          "traduction": "jambe",
+          "pinyin": "tuǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "疼",
+          "traduction": "avoir mal, douloureux",
+          "pinyin": "téng",
+          "nature": "adj."
+        },
+        {
+          "mot": "脚",
+          "traduction": "pied",
+          "pinyin": "jiǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "树",
+          "traduction": "arbre",
+          "pinyin": "shù",
+          "nature": "n."
+        },
+        {
+          "mot": "容易",
+          "traduction": "facile",
+          "pinyin": "róngyì",
+          "nature": "adj."
+        },
+        {
+          "mot": "难",
+          "traduction": "difficile",
+          "pinyin": "nán",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "喂，你好，请问周明在吗？",
+          "traduction": "Allô, bonjour, puis-je demander si Zhou Ming est là ?",
+          "pinyin": "Zhōu tàitai: Wèi, nǐ hǎo, qǐngwèn Zhōu Míng zài ma?"
+        },
+        {
+          "personnage": "秘书",
+          "texte": "周经理出去了，不在办公室。",
+          "traduction": "Le manager Zhou est sorti, il n'est pas au bureau.",
+          "pinyin": "Mìshū: Zhōu jīnglǐ chūqu le, bú zài bàngōngshì."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "他去哪儿了？什么时候回来？",
+          "traduction": "Où est-il allé ? Quand reviendra-t-il ?",
+          "pinyin": "Zhōu tàitai: Tā qù nǎr le? Shénme shíhou huílái?"
+        },
+        {
+          "personnage": "秘书",
+          "texte": "他出去办事了，下午回来。",
+          "traduction": "Il est sorti pour faire des affaires, il reviendra cet après-midi.",
+          "pinyin": "Mìshū: Tā chūqu bàn shì le, xiàwǔ huílái."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "回来了就让他给我打个电话。",
+          "traduction": "Dès qu'il sera de retour, dis-lui de m'appeler.",
+          "pinyin": "Zhōu tàitai: Huílái le jiù ràng tā gěi wǒ dǎ ge diànhua."
+        },
+        {
+          "personnage": "秘书",
+          "texte": "好的，他到了办公室我就告诉他。",
+          "traduction": "D'accord, je le lui dirai dès qu'il arrivera au bureau.",
+          "pinyin": "Mìshū: Hǎo de, tā dàole bàngōngshì wǒ jiù gàosu tā."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "太太",
+          "traduction": "Madame, épouse",
+          "pinyin": "tàitai",
+          "nature": "n."
+        },
+        {
+          "mot": "秘书",
+          "traduction": "secrétaire",
+          "pinyin": "mìshū",
+          "nature": "n."
+        },
+        {
+          "mot": "经理",
+          "traduction": "manager, directeur",
+          "pinyin": "jīnglǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "办公室",
+          "traduction": "bureau (pièce)",
+          "pinyin": "bàngōngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "周",
+          "traduction": "Zhou (nom de famille)",
+          "pinyin": "Zhōu",
+          "nature": "pn."
+        },
+        {
+          "mot": "周明",
+          "traduction": "Zhou Ming (nom de personne)",
+          "pinyin": "Zhōu Míng",
+          "nature": "pn."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "雨下得真大。你怎么回去？我送你吧。",
+          "traduction": "La pluie tombe vraiment fort. Comment vas-tu rentrer ? Je vais te raccompagner.",
+          "pinyin": "Xiǎogāng: Yǔ xià de zhēn dà. Nǐ zěnme huíqu? Wǒ sòng nǐ ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "没事，我出去叫辆出租车就行了。",
+          "traduction": "Pas de problème, je vais juste sortir et appeler un taxi.",
+          "pinyin": "Xiǎolì: Méi shì, wǒ chūqu jiào liàng chūzūchē jiù xíng le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "那你等等，我上楼去给你拿把伞。",
+          "traduction": "Alors attends un peu, je monte à l'étage te chercher un parapluie.",
+          "pinyin": "Xiǎogāng: Nà nǐ děngdēng, wǒ shàng lóu qù gěi nǐ ná bǎ sǎn."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好的。我跟你一起上去吧。",
+          "traduction": "D'accord. Je monte avec toi.",
+          "pinyin": "Xiǎolì: Hǎo de. Wǒ gēn nǐ yìqǐ shàngqu ba."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你在这儿等吧，我拿了伞就下来。",
+          "traduction": "Attends ici, je descends dès que j'ai le parapluie.",
+          "pinyin": "Xiǎogāng: Nǐ zài zhèr děng ba, wǒ nále sǎn jiù xiàlái."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "辆",
+          "traduction": "classificateur pour les véhicules",
+          "pinyin": "liàng",
+          "nature": "m."
+        },
+        {
+          "mot": "楼",
+          "traduction": "bâtiment, étage",
+          "pinyin": "lóu",
+          "nature": "n."
+        },
+        {
+          "mot": "拿",
+          "traduction": "prendre, apporter, chercher",
+          "pinyin": "ná",
+          "nature": "v."
+        },
+        {
+          "mot": "把",
+          "traduction": "classificateur pour les objets avec une poignée",
+          "pinyin": "bǎ",
+          "nature": "m."
+        },
+        {
+          "mot": "伞",
+          "traduction": "parapluie",
+          "pinyin": "sǎn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "你看，我这么胖，怎么办呢？",
+          "traduction": "Regarde, je suis si grosse, que faire ?",
+          "pinyin": "Zhōu tàitai: Nǐ kàn, wǒ zhème pàng, zěnme bàn ne?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "你每天晚上吃了饭就睡觉，也不出去走走，能不胖吗？",
+          "traduction": "Tous les soirs, tu manges et tu vas dormir, tu ne sors même pas te promener, comment ne pas prendre de poids ?",
+          "pinyin": "Zhōu Míng: Nǐ měi tiān wǎnshàng chīle fàn jiù shuì jiào, yě bù chūqu zǒuzou, néng bú pàng ma?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "其实我每天都运动。",
+          "traduction": "En fait, je fais du sport tous les jours.",
+          "pinyin": "Zhōu tàitai: Qíshí wǒ měi tiān dōu yùndòng."
+        },
+        {
+          "personnage": "周明",
+          "texte": "但是你一点儿也没瘦！你做什么运动了？",
+          "traduction": "Mais tu n'as pas du tout minci ! Quel sport as-tu fait ?",
+          "pinyin": "Zhōu Míng: Dànshì nǐ yìdiǎnr yě méi shòu! Nǐ zuò shénme yùndòng le?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "做饭啊。",
+          "traduction": "Faire la cuisine, voyons !",
+          "pinyin": "Zhōu tàitai: Zuò fàn a."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "胖",
+          "traduction": "gros, gras",
+          "pinyin": "pàng",
+          "nature": "adj."
+        },
+        {
+          "mot": "其实",
+          "traduction": "en fait, en réalité",
+          "pinyin": "qíshí",
+          "nature": "adv."
+        },
+        {
+          "mot": "瘦",
+          "traduction": "mince, maigre",
+          "pinyin": "shòu",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, « V + 来/去 » indique la direction d'une action, avec « 来 » indiquant la direction vers le locuteur et « 去 » la direction s'éloignant du locuteur. Les verbes les plus fréquemment utilisés incluent « 上 », « 下 », « 进 », « 出 », « 回 », « 过 » et « 起 », ainsi que certains verbes que nous avons appris, tels que « 买 », « 带 » et « 搬 ».",
+      "sous_points": [
+        {
+          "structure": "V + 来/去",
+          "description": "Indique la direction d'une action, « 来 » indique la direction vers le locuteur et « 去 » la direction s'éloignant du locuteur.",
+          "exemples": [
+            {
+              "texte": "我们在楼上等你呢，你上来吧。",
+              "traduction": "Nous t'attendons à l'étage, monte !",
+              "pinyin": "Wǒmen zài lóushàng děng nǐ ne, nǐ shànglái ba."
+            },
+            {
+              "texte": "谁在外边？你出去看看吧。",
+              "traduction": "Qui est dehors ? Sors voir !",
+              "pinyin": "Shéi zài wàibian? Nǐ chūqu kànkan ba."
+            },
+            {
+              "texte": "汉语书你带来了吗？",
+              "traduction": "As-tu apporté le livre de chinois ?",
+              "pinyin": "Hànyǔ shū nǐ dàilái le ma?"
+            },
+            {
+              "texte": "那边树多，我们过去坐一下吧。",
+              "traduction": "Il y a beaucoup d'arbres là-bas, allons nous asseoir un moment.",
+              "pinyin": "Nàbiān shù duō, wǒmen guòqu zuò yíxià ba."
+            }
+          ]
+        },
+        {
+          "structure": "V + 地点名词 + 来/去",
+          "description": "Si l'objet est un nom de lieu, il doit précéder « 来/去 ».",
+          "exemples": [
+            {
+              "texte": "小狗下楼来吃东西。",
+              "traduction": "Le petit chien descend pour manger.",
+              "pinyin": "Xiǎogǒu xià lóu lái chī dōngxi."
+            },
+            {
+              "texte": "老师进教室来上课。",
+              "traduction": "Le professeur entre dans la salle de classe pour enseigner.",
+              "pinyin": "Lǎoshī jìn jiàoshì lái shàngkè."
+            },
+            {
+              "texte": "朋友回家去了。",
+              "traduction": "L'ami est rentré chez lui.",
+              "pinyin": "Péngyou huí jiā qù le."
+            },
+            {
+              "texte": "我上楼去。",
+              "traduction": "Je monte à l'étage.",
+              "pinyin": "Wǒ shàng lóu qù."
+            }
+          ]
+        },
+        {
+          "structure": "V + (事物名词) + 来/去 + (事物名词)",
+          "description": "Si l'objet est un nom de chose, il peut être placé avant ou après « 来/去 ».",
+          "exemples": [
+            {
+              "texte": "明天要带作业来。",
+              "traduction": "Demain, il faut apporter les devoirs.",
+              "pinyin": "Míngtiān yào dài zuòyè lái."
+            },
+            {
+              "texte": "帮我买来点儿面包。",
+              "traduction": "Aide-moi à acheter du pain.",
+              "pinyin": "Bāng wǒ mǎi lái diǎnr miànbāo."
+            },
+            {
+              "texte": "你搬这把椅子去吧。",
+              "traduction": "Emmène cette chaise.",
+              "pinyin": "Nǐ bān zhè bǎ yǐzi qù ba."
+            },
+            {
+              "texte": "这次旅游，我想带去这本书。",
+              "traduction": "Pour ce voyage, je veux emporter ce livre.",
+              "pinyin": "Zhè cì lǚyóu, wǒ xiǎng dài qù zhè běn shū."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "En chinois, « V₁了……就V₂…… » peut être utilisé pour indiquer deux actions qui se succèdent, la deuxième suivant immédiatement la première.",
+      "sous_points": [
+        {
+          "structure": "V₁了……就V₂……",
+          "description": "Indique deux actions qui se succèdent, la deuxième suivant immédiatement la première.",
+          "exemples": [
+            {
+              "texte": "我下了课就吃饭。",
+              "traduction": "Je mange dès que le cours est terminé.",
+              "pinyin": "Wǒ xià le kè jiù chī fàn."
+            },
+            {
+              "texte": "妈妈起了床就做早饭。",
+              "traduction": "Maman fait le petit-déjeuner dès qu'elle se lève.",
+              "pinyin": "Māma qǐ le chuáng jiù zuò zǎofàn."
+            },
+            {
+              "texte": "小刚拿了伞就下来。",
+              "traduction": "Xiaogang descend dès qu'il a pris le parapluie.",
+              "pinyin": "Xiǎogāng ná le sǎn jiù xiàlái."
+            },
+            {
+              "texte": "你每天晚上吃了饭就睡觉。",
+              "traduction": "Tous les soirs, tu dors dès que tu as mangé.",
+              "pinyin": "Nǐ měi tiān wǎnshàng chī le fàn jiù shuì jiào."
+            }
+          ]
+        },
+        {
+          "structure": "[S₁] V₁了……[S₂]就V₂……",
+          "description": "Dans une phrase avec deux sujets, le deuxième sujet doit être placé juste avant « 就 ».",
+          "exemples": [
+            {
+              "texte": "你下了课我们就去书店。",
+              "traduction": "Dès que tu auras fini le cours, nous irons à la librairie.",
+              "pinyin": "Nǐ xià le kè wǒmen jiù qù shūdiàn."
+            },
+            {
+              "texte": "老师进了教室我们就对他说“生日快乐”。",
+              "traduction": "Dès que le professeur est entré dans la salle de classe, nous lui avons dit « Joyeux anniversaire ».",
+              "pinyin": "Lǎoshī jìn le jiàoshì wǒmen jiù duì tā shuō “shēngrì kuàilè”."
+            },
+            {
+              "texte": "爸爸回来了我们就吃饭。",
+              "traduction": "Dès que papa sera revenu, nous mangerons.",
+              "pinyin": "Bàba huílái le wǒmen jiù chī fàn."
+            },
+            {
+              "texte": "他到了办公室我就告诉他。",
+              "traduction": "Dès qu'il arrivera au bureau, je le lui dirai.",
+              "pinyin": "Tā dào le bàngōngshì wǒ jiù gàosu tā."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 能……吗 » est utilisé dans une question rhétorique en chinois, avec sa forme affirmative signifiant le négatif et la forme négative signifiant le positif.",
+      "sous_points": [
+        {
+          "structure": "能 + V + 吗？",
+          "description": "Si la forme dans « 能……吗 » est affirmative, elle exprime un sens négatif.",
+          "exemples": [
+            {
+              "texte": "A: 为什么我的汉语学得不好？B: 你不做作业，也不练习，能学好吗？",
+              "traduction": "A: Pourquoi mon chinois n'est-il pas bon ? B: Tu ne fais pas tes devoirs et tu ne pratiques pas, comment pourrais-tu bien l'apprendre ? (Tu ne peux pas bien l'apprendre)",
+              "pinyin": "A: Wèishénme wǒ de Hànyǔ xué de bù hǎo? B: Nǐ bú zuò zuòyè, yě bù liànxí, néng xué hǎo ma?"
+            }
+          ]
+        },
+        {
+          "structure": "能 + 不 + V + 吗？",
+          "description": "Si la forme est négative, elle exprime un sens positif.",
+          "exemples": [
+            {
+              "texte": "A: 你看我这么胖，怎么办呢？B: 你每天晚上吃了饭就睡觉，也不出去走走，能不胖吗？",
+              "traduction": "A: Regarde, je suis si grosse, que faire ? B: Tous les soirs, tu manges et tu vas dormir, tu ne sors même pas te promener, comment ne pas prendre de poids ? (Tu vas prendre du poids)",
+              "pinyin": "A: Nǐ kàn wǒ zhème pàng, zěnme bàn ne? B: Nǐ měi tiān wǎnshàng chī le fàn jiù shuì jiào, yě bù chūqu zǒuzou, néng bú pàng ma?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

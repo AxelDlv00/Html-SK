@@ -1,0 +1,894 @@
+{
+  "leçon": 10,
+  "titre": "争论的奇迹",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "1872年的一天，在美国加利福尼亚州的一个酒店里，斯坦福与科恩围绕“马奔跑时蹄子是否着地”进行了辩论。",
+          "traduction": "Un jour de 1872, dans un hôtel en Californie, aux États-Unis, Stanford et Cohen ont débattu pour savoir si les sabots d'un cheval touchaient le sol lorsqu'il galope.",
+          "pinyin": "Yībāqīèr nián de yī tiān, zài Měiguó Jiālìfúníyà zhōu de yī gè jiǔdiàn lǐ, Sītǎnfú yǔ Kē'ēn wéirào “mǎ bēnpǎo shí tízi shìfǒu zhuódì” jìnxíng le biànlùn."
+        },
+        {
+          "personnage": null,
+          "texte": "斯坦福认为，马奔跑得那么快，在跳起时四蹄应该都是不落地的；",
+          "traduction": "Stanford pensait que les chevaux courent si vite que lors d'un saut, leurs quatre sabots ne devraient pas toucher le sol ;",
+          "pinyin": "Sītǎnfú rènwéi, mǎ bēnpǎo dé nàme kuài, zài tiàoqǐ shí sìtí yīnggāi dōu shì bù luòdì de;"
+        },
+        {
+          "personnage": null,
+          "texte": "而科恩认为，马要是四蹄都不着地，那不是成了青蛙啦？",
+          "traduction": "tandis que Cohen pensait que si un cheval ne touchait pas le sol avec ses quatre sabots, ne deviendrait-il pas une grenouille ?",
+          "pinyin": "ér Kē'ēn rènwéi, mǎ yàoshi sìtí dōu bù zhuódì, nà bù shì chéng le qīngwā la?"
+        },
+        {
+          "personnage": null,
+          "texte": "应该是始终有一蹄着地。两人各执一词，争论得脸红脖子粗，谁也说服不了谁。于是他们就请英国摄影师麦布里奇来判断，可麦布里奇也弄不清楚。不过摄影师毕竟是摄影师，主意还是有的。他们一起来到一个操场，在一条跑道的一边等距离放上24个照相机，照相机对准跑道；在跑道另一边打24个洞，分别插进24根木棍，木棍上系着细线，细线穿过跑道，接上相机快门。",
+          "traduction": "Il devrait toujours y avoir un sabot qui touche le sol. Les deux se sont disputés avec acharnement, le visage tout rouge, et personne ne pouvait convaincre l'autre. Alors ils ont invité le photographe britannique Muybridge à juger, mais Muybridge n'arrivait pas non plus à savoir. Cependant, après tout, un photographe reste un photographe, et il avait bien une idée. Ils sont allés ensemble sur un terrain de sport, ont placé 24 appareils photo à équidistance le long d'un côté d'une piste, les appareils pointant vers la piste ; de l'autre côté de la piste, ils ont creusé 24 trous, y ont inséré 24 bâtons de bois, attaché des fils fins aux bâtons, fait passer les fils à travers la piste et les ont connectés aux déclencheurs des appareils photo.",
+          "pinyin": "Yīnggāi shì shǐzhōng yǒu yī tí zhuódì. Liǎng rén gè zhí yī cí, zhēnglùn dé liǎnhóng bózi cū, shuí yě shuōfú bù liǎo shuí. Yúshì tāmen jiù qǐng Yīngguó shèyǐngshī Màibùlǐqí lái pànduàn, kě Màibùlǐqí yě nòng bù qīngchu. Bùguò shèyǐngshī bìjìng shì shèyǐngshī, zhǔyì háishì yǒu de. Tāmen yīqǐ lái dào yī gè cāochǎng, zài yī tiáo pǎodào de yī biān děngjùlí fàng shàng èrshísì gè zhàoxiàngjī, zhàoxiàngjī duìzhǔn pǎodào; zài pǎodào lìng yī biān dǎ èrshísì gè dòng, fēnbié chājìn èrshísì gēn mùgùn, mùgùn shàng jìzhe xìxiàn, xìxiàn chuānguò pǎodào, jiē shàng xiàngjī kuàimén."
+        },
+        {
+          "personnage": null,
+          "texte": "一切都准备好了，麦布里奇让一匹马从跑道的一头飞奔到另一头，马一边跑，一边按顺序撞断拦路的24根细线，相机连续拍下了24张相片，相邻两张相片的差距都很小。相片显示：马奔跑时始终有一蹄着地，科恩赢了。",
+          "traduction": "Tout était prêt. Muybridge a fait galoper un cheval d'un bout à l'autre de la piste. Tandis que le cheval courait, il a successivement cassé les 24 fils qui barraient son chemin. L'appareil photo a pris 24 clichés en continu, et la différence entre deux photos adjacentes était très faible. Les photos ont montré que le cheval avait toujours un sabot au sol lorsqu'il galopait, Cohen avait gagné.",
+          "pinyin": "Yīqiè dōu zhǔnbèi hǎo le, Màibùlǐqí ràng yī pǐ mǎ cóng pǎodào de yī tóu fēibēn dào lìng yī tóu, mǎ yī biān pǎo, yī biān àn shùnxù zhuàngduàn lánlù de èrshísì gēn xìxiàn, xiàngjī liánxù pāi xià le èrshísì zhāng xiàngpiàn, xiānglín liǎng zhāng xiàngpiàn de chājù dōu hěn xiǎo. Xiàngpiàn xiǎnshì: mǎ bēnpǎo shí shǐzhōng yǒu yī tí zhuódì, Kē'ēn yíng le."
+        },
+        {
+          "personnage": null,
+          "texte": "事后，有人无意识地快速拉动那一长串相片，“奇迹”出现了：各张相片中静止的马连成了一匹运动的马，相片“活”了。这就是电影最早的样子。",
+          "traduction": "Après coup, quelqu'un a rapidement et inconsciemment fait défiler cette longue série de photos, et un \"miracle\" est apparu : les chevaux immobiles de chaque photo se sont transformés en un cheval en mouvement, les photos ont \"pris vie\". C'est ainsi qu'est né le cinéma.",
+          "pinyin": "Shìhòu, yǒurén wúyìshí de kuàisù lādòng nà yī chángchuàn xiàngpiàn, “qíjì” chūxiàn le: gè zhāng xiàngpiàn zhōng jìngzhǐ de mǎ liánchéng le yī pǐ yùndòng de mǎ, xiàngpiàn “huó” le. Zhè jiù shì diànyǐng zuìzǎo de yàngzi."
+        },
+        {
+          "personnage": null,
+          "texte": "经过艰苦的试验，电影拍摄技术逐渐改进、成熟。1895年12月28日，法国人卢米埃尔兄弟在巴黎第一次向公众播放了短片《火车到站》，这一天后来成为电影产生的纪念日，兄弟俩也成为历史上最早的电影导演。",
+          "traduction": "Après des essais ardus, la technologie de tournage de films s'est progressivement améliorée et a mûri. Le 28 décembre 1895, les frères Lumière, français, ont diffusé pour la première fois en public à Paris le court-métrage \"L'arrivée d'un train en gare\". Ce jour est ensuite devenu l'anniversaire de la naissance du cinéma, et les deux frères sont également devenus les premiers réalisateurs de films de l'histoire.",
+          "pinyin": "Jīngguò jiānkǔ de shìyàn, diànyǐng pāishè jìshù zhújiàn gǎijìn, chéngshú. Yībājiǔwǔ nián shí'èr yuè èrshíbā rì, Fǎguórén Lúmǐ'āi'ěr xiōngdì zài Bālí dì yī cì xiàng gōngzhòng bōfàng le duǎnpiàn 《Huǒchē Dàozhàn》, zhè yī tiān hòulái chéngwéi diànyǐng chǎnshēng de jìniànrì, xiōngdì liǎ yě chéngwéi lìshǐ shàng zuìzǎo de diànyǐng dǎoyǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "留心生活的每一瞬间，并为之争论，适时请求帮助、认真研究，或许重大发现就在你的眼前。",
+          "traduction": "Faites attention à chaque instant de la vie, et débattez-en, demandez de l'aide au moment opportun, étudiez attentivement, peut-être qu'une découverte majeure se trouve juste devant vos yeux.",
+          "pinyin": "Liúxīn shēnghuó de měi yī shùnjiān, bìng wèi zhī zhēnglùn, shìshí qǐngqiú bāngzhù, rènzhēn yánjiū, huòxǔ zhòngdà fāxiàn jiù zài nǐ de yǎnqián."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "争论",
+          "traduction": "se disputer, débattre",
+          "pinyin": "zhēnglùn",
+          "nature": "v."
+        },
+        {
+          "mot": "奇迹",
+          "traduction": "miracle, merveille",
+          "pinyin": "qíjì",
+          "nature": "n."
+        },
+        {
+          "mot": "围绕",
+          "traduction": "être centré autour de, entourer",
+          "pinyin": "wéirào",
+          "nature": "v."
+        },
+        {
+          "mot": "奔跑",
+          "traduction": "courir, galoper",
+          "pinyin": "bēnpǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "蹄（子）",
+          "traduction": "sabot",
+          "pinyin": "tí (zi)",
+          "nature": "n."
+        },
+        {
+          "mot": "辩论",
+          "traduction": "débattre, discuter",
+          "pinyin": "biànlùn",
+          "nature": "v."
+        },
+        {
+          "mot": "青蛙",
+          "traduction": "grenouille",
+          "pinyin": "qīngwā",
+          "nature": "n."
+        },
+        {
+          "mot": "酒店",
+          "traduction": "hôtel",
+          "pinyin": "jiǔdiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "着地",
+          "traduction": "toucher le sol, atterrir",
+          "pinyin": "zhuódì",
+          "nature": "v."
+        },
+        {
+          "mot": "落地",
+          "traduction": "atterrir, tomber au sol",
+          "pinyin": "luòdì",
+          "nature": "v."
+        },
+        {
+          "mot": "要是",
+          "traduction": "si, dans le cas où",
+          "pinyin": "yàoshi",
+          "nature": "conj."
+        },
+        {
+          "mot": "始终",
+          "traduction": "du début à la fin, tout le temps",
+          "pinyin": "shǐzhōng",
+          "nature": "adv."
+        },
+        {
+          "mot": "各执一词",
+          "traduction": "chacun maintient son point de vue",
+          "pinyin": "gè zhí yī cí",
+          "nature": "idm."
+        },
+        {
+          "mot": "脸红脖子粗",
+          "traduction": "rougir de colère, se disputer avec acharnement",
+          "pinyin": "liǎnhóng bózi cū",
+          "nature": "idm."
+        },
+        {
+          "mot": "说服",
+          "traduction": "persuader, convaincre",
+          "pinyin": "shuōfú",
+          "nature": "v."
+        },
+        {
+          "mot": "麦布里奇",
+          "traduction": "Eadweard Muybridge",
+          "pinyin": "Màibùlǐqí",
+          "nature": "n."
+        },
+        {
+          "mot": "判断",
+          "traduction": "juger; jugement",
+          "pinyin": "pànduàn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "弄不清楚",
+          "traduction": "ne pas arriver à comprendre/savoir clairement",
+          "pinyin": "nòng bù qīngchu",
+          "nature": "expr."
+        },
+        {
+          "mot": "毕竟",
+          "traduction": "après tout, en fin de compte",
+          "pinyin": "bìjìng",
+          "nature": "adv."
+        },
+        {
+          "mot": "主意",
+          "traduction": "idée",
+          "pinyin": "zhǔyì",
+          "nature": "n."
+        },
+        {
+          "mot": "操场",
+          "traduction": "terrain de sport, cour de récréation",
+          "pinyin": "cāochǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "跑道",
+          "traduction": "piste (de course)",
+          "pinyin": "pǎodào",
+          "nature": "n."
+        },
+        {
+          "mot": "等距离",
+          "traduction": "à égale distance, équidistant",
+          "pinyin": "děngjùlí",
+          "nature": "adv./adj."
+        },
+        {
+          "mot": "对准",
+          "traduction": "viser, pointer vers",
+          "pinyin": "duìzhǔn",
+          "nature": "v."
+        },
+        {
+          "mot": "插进",
+          "traduction": "insérer, planter dans",
+          "pinyin": "chājìn",
+          "nature": "v."
+        },
+        {
+          "mot": "木棍",
+          "traduction": "bâton en bois",
+          "pinyin": "mùgùn",
+          "nature": "n."
+        },
+        {
+          "mot": "系着",
+          "traduction": "attacher",
+          "pinyin": "jìzhe",
+          "nature": "v."
+        },
+        {
+          "mot": "细线",
+          "traduction": "fil fin",
+          "pinyin": "xìxiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "穿过",
+          "traduction": "traverser, passer à travers",
+          "pinyin": "chuānguò",
+          "nature": "v."
+        },
+        {
+          "mot": "快门",
+          "traduction": "déclencheur (appareil photo)",
+          "pinyin": "kuàimén",
+          "nature": "n."
+        },
+        {
+          "mot": "按顺序",
+          "traduction": "dans l'ordre, successivement",
+          "pinyin": "àn shùnxù",
+          "nature": "adv."
+        },
+        {
+          "mot": "撞断",
+          "traduction": "casser en heurtant",
+          "pinyin": "zhuàngduàn",
+          "nature": "v."
+        },
+        {
+          "mot": "拦路",
+          "traduction": "barrer le chemin, bloquer la route",
+          "pinyin": "lánlù",
+          "nature": "v."
+        },
+        {
+          "mot": "连续",
+          "traduction": "en continu, consécutif",
+          "pinyin": "liánxù",
+          "nature": "adv./adj."
+        },
+        {
+          "mot": "拍下",
+          "traduction": "prendre (une photo), filmer",
+          "pinyin": "pāixià",
+          "nature": "v."
+        },
+        {
+          "mot": "相邻",
+          "traduction": "adjacent, voisin",
+          "pinyin": "xiānglín",
+          "nature": "adj."
+        },
+        {
+          "mot": "差距",
+          "traduction": "écart, différence",
+          "pinyin": "chājù",
+          "nature": "n."
+        },
+        {
+          "mot": "显示",
+          "traduction": "montrer, afficher",
+          "pinyin": "xiǎnshì",
+          "nature": "v."
+        },
+        {
+          "mot": "赢",
+          "traduction": "gagner",
+          "pinyin": "yíng",
+          "nature": "v."
+        },
+        {
+          "mot": "事后",
+          "traduction": "après coup, après l'événement",
+          "pinyin": "shìhòu",
+          "nature": "n."
+        },
+        {
+          "mot": "无意识地",
+          "traduction": "inconsciemment",
+          "pinyin": "wúyìshí de",
+          "nature": "adv."
+        },
+        {
+          "mot": "拉动",
+          "traduction": "tirer, faire glisser",
+          "pinyin": "lādòng",
+          "nature": "v."
+        },
+        {
+          "mot": "长串",
+          "traduction": "longue série/chaîne",
+          "pinyin": "chángchuàn",
+          "nature": "n."
+        },
+        {
+          "mot": "静止",
+          "traduction": "immobile, statique",
+          "pinyin": "jìngzhǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "连成",
+          "traduction": "former une chaîne, connecter pour former",
+          "pinyin": "liánchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "运动",
+          "traduction": "mouvement; faire du sport",
+          "pinyin": "yùndòng",
+          "nature": "n./v."
+        },
+        {
+          "mot": "活",
+          "traduction": "prendre vie; vivant, actif",
+          "pinyin": "huó",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "艰苦",
+          "traduction": "ardu, difficile, dur",
+          "pinyin": "jiānkǔ",
+          "nature": "adj."
+        },
+        {
+          "mot": "试验",
+          "traduction": "essai, test; faire un essai",
+          "pinyin": "shìyàn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "逐渐",
+          "traduction": "progressivement",
+          "pinyin": "zhújiàn",
+          "nature": "adv."
+        },
+        {
+          "mot": "改进",
+          "traduction": "améliorer, amender",
+          "pinyin": "gǎijìn",
+          "nature": "v."
+        },
+        {
+          "mot": "成熟",
+          "traduction": "mûrir; mûr",
+          "pinyin": "chéngshú",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "卢米埃尔",
+          "traduction": "Lumière, nom de famille français",
+          "pinyin": "Lúmǐ'āi'ěr",
+          "nature": "n."
+        },
+        {
+          "mot": "兄弟",
+          "traduction": "frère",
+          "pinyin": "xiōngdì",
+          "nature": "n."
+        },
+        {
+          "mot": "播放",
+          "traduction": "diffuser, lire (musique ou vidéo)",
+          "pinyin": "bōfàng",
+          "nature": "v."
+        },
+        {
+          "mot": "纪念",
+          "traduction": "commémorer",
+          "pinyin": "jìniàn",
+          "nature": "v."
+        },
+        {
+          "mot": "导演",
+          "traduction": "réalisateur (d'un spectacle ou film); réaliser",
+          "pinyin": "dǎoyǎn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "瞬间",
+          "traduction": "un court instant",
+          "pinyin": "shùnjiān",
+          "nature": "n."
+        },
+        {
+          "mot": "请求",
+          "traduction": "demander, solliciter; demande",
+          "pinyin": "qǐngqiú",
+          "nature": "v./n."
+        },
+        {
+          "mot": "或许",
+          "traduction": "peut-être, possiblement",
+          "pinyin": "huòxǔ",
+          "nature": "adv."
+        },
+        {
+          "mot": "重大",
+          "traduction": "grand, significatif",
+          "pinyin": "zhòngdà",
+          "nature": "adj."
+        },
+        {
+          "mot": "捕",
+          "traduction": "attraper, capturer",
+          "pinyin": "bǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "拍",
+          "traduction": "prendre une photo, taper, applaudir",
+          "pinyin": "pāi",
+          "nature": "v."
+        },
+        {
+          "mot": "终于",
+          "traduction": "finalement, enfin",
+          "pinyin": "zhōngyú",
+          "nature": "adv."
+        },
+        {
+          "mot": "手头",
+          "traduction": "à portée de main, actuel",
+          "pinyin": "shǒutóu",
+          "nature": "n./adv."
+        },
+        {
+          "mot": "数",
+          "traduction": "compter; nombre, quelques, plusieurs",
+          "pinyin": "shǔ/shù",
+          "nature": "v./num."
+        },
+        {
+          "mot": "山水画",
+          "traduction": "peinture de paysage",
+          "pinyin": "shānshuǐhuà",
+          "nature": "n."
+        },
+        {
+          "mot": "闹钟",
+          "traduction": "réveil (horloge)",
+          "pinyin": "nàozhōng",
+          "nature": "n."
+        },
+        {
+          "mot": "铃声",
+          "traduction": "sonnerie, son de cloche",
+          "pinyin": "língshēng",
+          "nature": "n."
+        },
+        {
+          "mot": "职场",
+          "traduction": "lieu de travail, carrière",
+          "pinyin": "zhíchǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "幸福感",
+          "traduction": "sentiment de bonheur",
+          "pinyin": "xìngfúgǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "幼儿园",
+          "traduction": "école maternelle, jardin d'enfants",
+          "pinyin": "yòu'éryuán",
+          "nature": "n."
+        },
+        {
+          "mot": "醉酒者",
+          "traduction": "personne ivre",
+          "pinyin": "zuìjiǔzhě",
+          "nature": "n."
+        },
+        {
+          "mot": "害虫",
+          "traduction": "insecte nuisible, parasite",
+          "pinyin": "hàichóng",
+          "nature": "n."
+        },
+        {
+          "mot": "体重",
+          "traduction": "poids corporel",
+          "pinyin": "tǐzhòng",
+          "nature": "n."
+        },
+        {
+          "mot": "收入",
+          "traduction": "revenu",
+          "pinyin": "shōurù",
+          "nature": "n."
+        },
+        {
+          "mot": "标准",
+          "traduction": "critère, standard",
+          "pinyin": "biāozhǔn",
+          "nature": "n."
+        },
+        {
+          "mot": "大概",
+          "traduction": "approximativement, environ",
+          "pinyin": "dàgài",
+          "nature": "adv."
+        },
+        {
+          "mot": "有名气",
+          "traduction": "célèbre, réputé",
+          "pinyin": "yǒumíngqì",
+          "nature": "adj."
+        },
+        {
+          "mot": "颐和园",
+          "traduction": "Palais d'Été (à Pékin)",
+          "pinyin": "Yíhéyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "雷阵雨",
+          "traduction": "orage, averse orageuse",
+          "pinyin": "léizhènyǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "高血压",
+          "traduction": "hypertension",
+          "pinyin": "gāoxuèyā",
+          "nature": "n."
+        },
+        {
+          "mot": "失眠",
+          "traduction": "insomnie",
+          "pinyin": "shīmián",
+          "nature": "n."
+        },
+        {
+          "mot": "导致",
+          "traduction": "entraîner, provoquer",
+          "pinyin": "dǎozhì",
+          "nature": "v."
+        },
+        {
+          "mot": "继续",
+          "traduction": "continuer",
+          "pinyin": "jìxù",
+          "nature": "v."
+        },
+        {
+          "mot": "享受",
+          "traduction": "profiter de, jouir de",
+          "pinyin": "xiǎngshòu",
+          "nature": "v."
+        },
+        {
+          "mot": "过渡",
+          "traduction": "transition",
+          "pinyin": "guòdù",
+          "nature": "v./n."
+        },
+        {
+          "mot": "必要",
+          "traduction": "nécessaire",
+          "pinyin": "bìyào",
+          "nature": "adj./n."
+        },
+        {
+          "mot": "规律",
+          "traduction": "règle, loi; régulier",
+          "pinyin": "guīlǜ",
+          "nature": "n./adj."
+        },
+        {
+          "mot": "情绪",
+          "traduction": "humeur, émotion",
+          "pinyin": "qíngxù",
+          "nature": "n."
+        },
+        {
+          "mot": "精神",
+          "traduction": "esprit, énergie",
+          "pinyin": "jīngshén",
+          "nature": "n."
+        },
+        {
+          "mot": "愿望",
+          "traduction": "souhait, désir",
+          "pinyin": "yuànwàng",
+          "nature": "n."
+        },
+        {
+          "mot": "危害",
+          "traduction": "nuire à; danger, dommage",
+          "pinyin": "wēihài",
+          "nature": "v./n."
+        },
+        {
+          "mot": "伤害",
+          "traduction": "blesser, nuire à; blessure, dommage",
+          "pinyin": "shānghài",
+          "nature": "v./n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “毕竟” (bìjìng) signifie « après tout » ou « en fin de compte ». Il introduit une conclusion finale ou met en évidence l'aspect le plus important ou le plus correct d'une situation.",
+      "sous_points": [
+        {
+          "structure": "毕竟 + [phrase]",
+          "description": "Utilisé pour exprimer une conclusion inévitable ou pour souligner une vérité fondamentale, souvent après une discussion ou une observation.",
+          "exemples": [
+            {
+              "texte": "虽然我们遇到了很多困难，但毕竟完成了任务。",
+              "traduction": "Bien que nous ayons rencontré beaucoup de difficultés, nous avons finalement accompli la tâche.",
+              "pinyin": "Suīrán wǒmen yùdào le hěn duō kùnnan, dàn bìjìng wánchéng le rènwu."
+            },
+            {
+              "texte": "不过摄影师毕竟是摄影师，主意还是有的。",
+              "traduction": "Cependant, après tout, un photographe reste un photographe, et il avait bien une idée.",
+              "pinyin": "Bùguò shèyǐngshī bìjìng shì shèyǐngshī, zhǔyì háishì yǒu de."
+            }
+          ]
+        },
+        {
+          "structure": "[phrase] + 毕竟 + [explication]",
+          "description": "Utilisé pour indiquer la partie la plus importante ou correcte, souvent en relation avec une conclusion ou une réalité inéluctable.",
+          "exemples": [
+            {
+              "texte": "生活中总有无法解决的问题，毕竟不是所有的对错都能讲清楚，甚至可能根本就没有真正的对与错。",
+              "traduction": "Il y a toujours des problèmes insolubles dans la vie, après tout, toutes les bonnes ou mauvaises choses ne peuvent pas être expliquées clairement, et il peut même ne pas y avoir de vrai bien ou de mal.",
+              "pinyin": "Shēnghuó zhōng zǒng yǒu wúfǎ jiějué de wèntí, bìjìng bù shì suǒyǒu de duì cuò dōu néng jiǎng qīngchu, shènzhì kěnéng gēnběn jiù méiyǒu zhēnzhèng de duì yǔ cuò."
+            },
+            {
+              "texte": "他不高兴是正常的，毕竟没有人能在摔得头破血流的时候，还高兴得起来。",
+              "traduction": "Il est normal qu'il soit malheureux, après tout, personne ne peut être heureux quand il s'est blessé la tête au point de saigner.",
+              "pinyin": "Tā bù gāoxìng shì zhèngcháng de, bìjìng méiyǒu rén néng zài shuāi dé tóupòxuèliú de shíhou, hái gāoxìng de qǐlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe “逐渐” (zhújiàn) indique un changement progressif, où le degré ou la quantité augmente ou diminue petit à petit.",
+      "sous_points": [
+        {
+          "structure": "逐渐 + [verbe/adjectif]",
+          "description": "Exprime une progression lente et continue d'une action, d'un état ou d'une quantité.",
+          "exemples": [
+            {
+              "texte": "食物越来越少，老人不得不逐渐限制猴子的食量。",
+              "traduction": "La nourriture se faisait de plus en plus rare, et le vieil homme dut progressivement limiter la ration alimentaire du singe.",
+              "pinyin": "Shíwù yuè lái yuè shǎo, lǎorén bùdébù zhújiàn xiànzhì hóuzi de shíliàng."
+            },
+            {
+              "texte": "这项运动首先在亚太地区流行，并逐渐受到世界各地人们的欢迎。",
+              "traduction": "Ce sport est d'abord devenu populaire dans la région Asie-Pacifique, puis a progressivement gagné en popularité auprès des gens du monde entier.",
+              "pinyin": "Zhè xiàng yùndòng shǒuxiān zài Yàtài dìqū liúxíng, bìng zhújiàn shòudào shìjiè gèdì rénmen de huānyíng."
+            },
+            {
+              "texte": "经过艰苦的试验，电影拍摄技术逐渐改进、成熟。",
+              "traduction": "Après des essais ardus, la technologie de tournage de films s'est progressivement améliorée et a mûri.",
+              "pinyin": "Jīngguò jiānkǔ de shìyàn, diànyǐng pāishè jìshù zhújiàn gǎijìn, chéngshú."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe “或许” (huòxǔ) signifie \"peut-être\" ou \"il est possible que\", exprimant une possibilité ou une incertitude.",
+      "sous_points": [
+        {
+          "structure": "或许 + [phrase]",
+          "description": "S'utilise pour introduire une supposition ou une possibilité.",
+          "exemples": [
+            {
+              "texte": "虽然以前她不支持你，但或许这次会有变化。",
+              "traduction": "Bien qu'elle ne t'ait pas soutenu auparavant, il y aura peut-être un changement cette fois-ci.",
+              "pinyin": "Suīrán yǐqián tā bù zhīchí nǐ, dàn huòxǔ zhè cì huì yǒu biànhuà."
+            },
+            {
+              "texte": "或许正是因为这一点一滴的努力，你就会走在别人的前面。",
+              "traduction": "C'est peut-être précisément grâce à ces efforts minimes que tu devanceras les autres.",
+              "pinyin": "Huòxǔ zhèng shì yī diǎn yī dī de nǔlì, nǐ jiù huì zǒu zài biérén de qiánmiàn."
+            },
+            {
+              "texte": "留心生活的每一瞬间，并为之争论，适时请求帮助、认真研究，或许重大发现就在你的眼前。",
+              "traduction": "Faites attention à chaque instant de la vie, et débattez-en, demandez de l'aide au moment opportun, étudiez attentivement, peut-être qu'une découverte majeure se trouve juste devant vos yeux.",
+              "pinyin": "Liúxīn shēnghuó de měi yī shùnjiān, bìng wèi zhī zhēnglùn, shìshí qǐngqiú bāngzhù, rènzhēn yánjiū, huòxǔ zhòngdà fāxiàn jiù zài nǐ de yǎnqián."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La structure “动词+得/不+过来” (dòngcí + de/bù + guòlái) exprime la capacité (ou le manque de capacité) à faire quelque chose, et est généralement utilisée sous forme négative.",
+      "sous_points": [
+        {
+          "structure": "[动词]+得过来",
+          "description": "Exprime la capacité de faire ou de gérer quelque chose (souvent dans une question rhétorique ou une affirmation de capacité).",
+          "exemples": [
+            {
+              "texte": "天上的星星那么多，谁数得过来呀？",
+              "traduction": "Il y a tellement d'étoiles dans le ciel, qui pourrait les compter ?",
+              "pinyin": "Tiānshàng de xīngxīng nàme duō, shuí shǔ de guòlái ya?"
+            }
+          ]
+        },
+        {
+          "structure": "[动词]+不过来",
+          "description": "Exprime le manque de capacité à faire ou à gérer quelque chose, souvent en raison d'une surcharge de travail ou de ressources.",
+          "exemples": [
+            {
+              "texte": "最近手头的工作太多了，我都忙不过来了。",
+              "traduction": "Récemment, j'ai eu trop de travail à portée de main, je n'arrive plus à tout gérer.",
+              "pinyin": "Zuìjìn shǒutóu de gōngzuò tài duō le, wǒ dōu máng bu guòlái le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "“所” (suǒ) est une particule avec plusieurs usages, notamment devant un verbe pour désigner une chose ou une action, ou comme classificateur.",
+      "sous_points": [
+        {
+          "structure": "[Nom] + 所 + [Verbe]",
+          "description": "Utilisé pour désigner ce qui est fait par le nom, souvent dans des structures comme \"le/la/les... que...\" ou \"ce qui est... par...\". Il est couramment placé devant le verbe dans une structure sujet-prédicat, agissant comme un déterminant ou un sujet.",
+          "exemples": [
+            {
+              "texte": "山水画所表现的是人与自然的关系。",
+              "traduction": "Ce que les peintures de paysages expriment, c'est la relation entre l'homme et la nature.",
+              "pinyin": "Shānshuǐhuà suǒ biǎoxiàn de shì rén yǔ zìrán de guānxì."
+            },
+            {
+              "texte": "人们对自然醒与被闹钟铃声叫醒所产生的反应是很不相同的。",
+              "traduction": "Les réactions que les gens ont face au réveil naturel et au réveil par le son d'une sonnette de réveil sont très différentes.",
+              "pinyin": "Rénmen duì zìrán xǐng yǔ bèi nàozhōng língshēng jiàoxǐng suǒ chǎnshēng de fǎnyìng shì hěn bù xiāngtóng de."
+            }
+          ]
+        },
+        {
+          "structure": "有/无 + 所 + 动词",
+          "description": "Dans cette structure idiomatique, “所” et le verbe suivant forment une locution verbale agissant comme complément de “有” (avoir) ou “无” (ne pas avoir), indiquant la présence ou l'absence de la capacité ou de l'objet de l'action du verbe.",
+          "exemples": [
+            {
+              "texte": "调查显示，随着年龄的增大，女性的职场幸福感有所提高。",
+              "traduction": "L'enquête montre qu'avec l'augmentation de l'âge, le sentiment de bonheur professionnel des femmes a quelque peu augmenté.",
+              "pinyin": "Diàochá xiǎnshì, suízhe niánlíng de zēngdà, nǚxìng de zhíchǎng xìngfúgǎn yǒu suǒ tígāo."
+            },
+            {
+              "texte": "我和李阳是无所不谈的好朋友。",
+              "traduction": "Li Yang et moi sommes de bons amis qui ne se cachent rien (litt. \"il n'y a rien que nous ne parlions pas\").",
+              "pinyin": "Wǒ hé Lǐ Yáng shì wú suǒ bù tán de hǎo péngyǒu."
+            }
+          ]
+        },
+        {
+          "structure": "一 + 所 + [Nom (institution/résidence)]",
+          "description": "“所” (suǒ) peut également être utilisé comme classificateur pour des résidences, des institutions ou des bâtiments.",
+          "exemples": [
+            {
+              "texte": "来自北京一所大学的学生做了关于这个问题的实验。",
+              "traduction": "Des étudiants d'une université de Pékin ont mené une expérience sur cette question.",
+              "pinyin": "Láizì Běijīng yī suǒ dàxué de xuéshēng zuò le guānyú zhège wèntí de shíyàn."
+            },
+            {
+              "texte": "学校附近就有一所幼儿园，你可以把孩子送到那儿去。",
+              "traduction": "Il y a une école maternelle près de l'école, tu peux y emmener ton enfant.",
+              "pinyin": "Xuéxiào fùjìn jiù yǒu yī suǒ yòu'éryuán, nǐ kěyǐ bǎ háizi sòng dào nà'er qù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "“相当” (xiāngdāng) peut être un verbe signifiant \"équivalent à\" ou \"comparable à\", ou un adverbe exprimant un degré élevé, signifiant \"assez\" ou \"considérablement\".",
+      "sous_points": [
+        {
+          "structure": "[X] + 相当 + [Y]",
+          "description": "Comme verbe, indique que deux aspects (quantité, conditions, situation, etc.) sont similaires ou équivalents.",
+          "exemples": [
+            {
+              "texte": "这些能力最多为正常状态的 65%，与醉酒者相当。",
+              "traduction": "Ces capacités n'atteignent au maximum que 65% de l'état normal, ce qui est comparable à celui d'une personne ivre.",
+              "pinyin": "Zhèxiē nénglì zuìduō wèi zhèngcháng zhuàngtài de liùshíwǔ bǎi fēn zhī, yǔ zuìjiǔzhě xiāngdāng."
+            },
+            {
+              "texte": "这种鸟一天所食的害虫相当于自己的体重。",
+              "traduction": "Les parasites que cet oiseau mange en une journée équivalent à son propre poids.",
+              "pinyin": "Zhè zhǒng niǎo yī tiān suǒ shí de hàichóng xiāngdāngyú zìjǐ de tǐzhòng."
+            }
+          ]
+        },
+        {
+          "structure": "相当 + [adjectif/verbe]",
+          "description": "Comme adverbe, exprime un degré élevé, signifiant \"assez\", \"considérablement\", \"plutôt\".",
+          "exemples": [
+            {
+              "texte": "菜的味道好极了，服务也挺周到，我相当满意。",
+              "traduction": "Le goût des plats est excellent, le service est très attentionné, je suis assez satisfait.",
+              "pinyin": "Cài de wèidào hǎo jí le, fúwù yě tǐng zhōudào, wǒ xiāngdāng mǎnyì."
+            },
+            {
+              "texte": "如果要问人们选择职业时主要考虑的是什么，有相当一部分人会以收入多少作为标准。",
+              "traduction": "Si l'on demande aux gens ce qu'ils considèrent principalement lors du choix d'une carrière, une part considérable de personnes prendra le revenu comme critère.",
+              "pinyin": "Rúguǒ yào wèn rénmen xuǎnzé zhīyè shí zhǔyào kǎolǜ de shì shénme, yǒu xiāngdāng yī bùfèn rén huì yǐ shōurù duōshǎo zuòwéi biāozhǔn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "“数” (shǔ / shù) peut être un verbe signifiant \"compter\", une particule pour exprimer le superlatif, ou un numéral signifiant \"plusieurs\" dans la langue écrite.",
+      "sous_points": [
+        {
+          "structure": "数 (shǔ) + [Objet]",
+          "description": "Comme verbe, “数” (shǔ) indique l'action de compter des éléments ou de les énumérer un par un.",
+          "exemples": [
+            {
+              "texte": "我大概数了一下，车上有32个学生。",
+              "traduction": "J'ai compté approximativement, il y a 32 étudiants dans la voiture.",
+              "pinyin": "Wǒ dàgài shǔ le yī xià, chē shàng yǒu sānshí'èr gè xuéshēng."
+            },
+            {
+              "texte": "先生，这是找您的钱，58块6，您数数。",
+              "traduction": "Monsieur, voici votre monnaie, 58 yuans 6, comptez-la.",
+              "pinyin": "Xiānshēng, zhè shì zhǎo nín de qián, wǔshíbā kuài liù, nín shǔ shǔ."
+            }
+          ]
+        },
+        {
+          "structure": "数…(最)…",
+          "description": "Cette structure (ou \"(最)…的(要/就)数…\") est utilisée pour exprimer le superlatif, indiquant \"le plus... est...\" ou \"le plus... parmi... est...\".",
+          "exemples": [
+            {
+              "texte": "我觉得北京最美、最有名气的公园要数颐和园了。",
+              "traduction": "Je trouve que le plus beau et le plus célèbre parc de Pékin est le Palais d'Été (Yiheyuan).",
+              "pinyin": "Wǒ juédé Běijīng zuì měi, zuì yǒumíngqì de gōngyuán yào shǔ Yíhéyuán le."
+            },
+            {
+              "texte": "要说我们班跑得最快的，那就数李阳了。",
+              "traduction": "Si l'on parle de la personne qui court le plus vite dans notre classe, c'est Li Yang.",
+              "pinyin": "Yào shuō wǒmen bān pǎo dé zuì kuài de, nà jiù shǔ Lǐ Yáng le."
+            }
+          ]
+        },
+        {
+          "structure": "数 (shù) + [Classificateur] + [Nom]",
+          "description": "Comme numéral, “数” (shù) est utilisé dans la langue écrite pour signifier \"quelques\" ou \"plusieurs\".",
+          "exemples": [
+            {
+              "texte": "这里夏季的雷阵雨一般可持续数小时或者更久的时间。",
+              "traduction": "Les orages d'été ici peuvent généralement durer plusieurs heures ou plus longtemps.",
+              "pinyin": "Zhèlǐ xiàjì de léizhènyǔ yī bān kě chíxù shù xiǎoshí huòzhě gèng jiǔ de shíjiān."
+            },
+            {
+              "texte": "这种状态如果持续数天、数周、数月，将导致高血压、失眠和一些精神问题等。",
+              "traduction": "Si cet état persiste pendant plusieurs jours, semaines ou mois, cela entraînera de l'hypertension, de l'insomnie et d'autres problèmes mentaux.",
+              "pinyin": "Zhè zhǒng zhuàngtài rúguǒ chíxù shù tiān, shù zhōu, shù yuè, jiāng dǎozhì gāoxuèyā, shīmián hé yīxiē jīngshén wèntí děng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+{
+  "leçon": 3,
+  "titre": "经理对我印象不错",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "这是什么时候的照片？你真年轻！",
+          "traduction": "C'est une photo de quand ? Tu étais si jeune !",
+          "pinyin": "Zhè shì shénme shíhou de zhàopiàn? Nǐ zhēn niánqīng!"
+        },
+        {
+          "personnage": "王静",
+          "texte": "这是上大学时的照片。一看到这张照片，我就想起过去那段快乐的日子，好像重新回到了校园。",
+          "traduction": "C'est une photo de l'époque où j'étais à l'université. Dès que je vois cette photo, je repense à ces jours heureux du passé, comme si je revenais au campus.",
+          "pinyin": "Zhè shì shàng dàxué shí de zhàopiàn. Yī kàndào zhè zhāng zhàopiàn, wǒ jiù xiǎngqǐ guòqù nà duàn kuàilè de rìzi, hǎoxiàng chóngxīn huídàole xiàoyuán."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "旁边这个人一定是你的好朋友吧？你们现在还联系吗？",
+          "traduction": "La personne à côté doit être ta bonne amie, n'est-ce pas ? Vous êtes toujours en contact maintenant ?",
+          "pinyin": "Pángbiān zhège rén yídìng shì nǐ de hǎo péngyou ba? Nǐmen xiànzài hái liánxì ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "当然了，尽管已经毕业这么多年，我们还是经常联系的，每次都有说不完的话。",
+          "traduction": "Bien sûr, même si nous avons obtenu notre diplôme il y a tant d'années, nous restons souvent en contact, chaque fois nous avons des choses infinies à nous dire.",
+          "pinyin": "Dāngrán le, jǐnguǎn yǐjīng bìyè zhème duō nián, wǒmen háishì jīngcháng liánxì de, měi cì dōu yǒu shuō bu wán de huà."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "真羡慕你！我上大学时最好的朋友去了南方工作，我们俩已经好久没联系了。我一会儿就给她打个电话。",
+          "traduction": "Je t'envie vraiment ! Ma meilleure amie de l'université est partie travailler dans le Sud, et nous n'avons pas eu de contact depuis longtemps. Je vais l'appeler tout de suite.",
+          "pinyin": "Zhēn xiànmù nǐ! Wǒ shàng dàxué shí zuì hǎo de péngyou qùle nánfāng gōngzuò, wǒmen liǎ yǐjīng hǎojiǔ méi liánxì le. Wǒ yíhuìr jiù gěi tā dǎ ge diànhua."
+        },
+        {
+          "personnage": "王静",
+          "texte": "对。要知道，能有一个真正的朋友，有一段真正的友谊，是多么不容易！",
+          "traduction": "C'est vrai. Il faut savoir qu'avoir un véritable ami et une véritable amitié n'est vraiment pas facile !",
+          "pinyin": "Duì. Yào zhīdào, néng yǒu yí ge zhēnzhèng de péngyou, yǒu yí duàn zhēnzhèng de yǒuyì, shì duōme bù róngyì!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "好像",
+          "traduction": "comme si",
+          "pinyin": "hǎoxiàng",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "重新",
+          "traduction": "de nouveau, encore une fois",
+          "pinyin": "chóngxīn",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "尽管",
+          "traduction": "bien que",
+          "pinyin": "jǐnguǎn",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "真正",
+          "traduction": "vrai, véritable",
+          "pinyin": "zhēnzhèng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "友谊",
+          "traduction": "amitié",
+          "pinyin": "yǒuyì",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "人的一生可以什么也没有，但不能没有朋友，而且必须要有自己真正的朋友。什么是真正的朋友？不同的人会有不同的理解。有些人觉得朋友就是能和自己一起快乐的人；有些人觉得朋友应该像镜子，能帮自己看到缺点。而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助；当你无聊或者难过的时候，真正的朋友会陪在你身边，想办法让你感到幸福。",
+          "traduction": "La vie d'une personne peut n'avoir rien, mais elle ne peut pas ne pas avoir d'amis, et elle doit avoir de vrais amis. Qu'est-ce qu'un vrai ami ? Des personnes différentes auront des compréhensions différentes. Certaines personnes pensent qu'un ami est quelqu'un qui peut être heureux avec soi ; certaines personnes pensent qu'un ami devrait être comme un miroir, capable de vous aider à voir vos défauts. Et ma compréhension est la suivante : quand tu rencontres des difficultés, un vrai ami se manifestera et t'aidera à temps ; quand tu t'ennuies ou que tu es triste, un vrai ami restera à tes côtés et trouvera un moyen de te rendre heureux.",
+          "pinyin": "Rén de yìshēng kěyǐ shénme yě méiyǒu, dàn bù néng méiyǒu péngyou, érqiě bìxū yào yǒu zìjǐ zhēnzhèng de péngyou. Shénme shì zhēnzhèng de péngyou? Bù tóng de rén huì yǒu bù tóng de lǐjiě. Yǒuxiē rén juéde péngyou jiù shì néng hé zìjǐ yìqǐ kuàilè de rén; yǒuxiē rén juéde péngyou yīnggāi xiàng jìngzi, néng bāng zìjǐ kàndào quēdiǎn. Ér wǒ de lǐjiě shì: Dāng nǐ yùdào kùnnan de shíhou, zhēnzhèng de péngyou huì zhàn chūlái, jíshí gěi nǐ bāngzhù; dāng nǐ wúliáo huòzhě nánguò de shíhou, zhēnzhèng de péngyou huì péi zài nǐ shēnbiān, xiǎng bànfǎ ràng nǐ gǎndào xìngfù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "一生",
+          "traduction": "toute une vie",
+          "pinyin": "yīshēng",
+          "nature": "nom"
+        },
+        {
+          "mot": "理解",
+          "traduction": "compréhension, comprendre",
+          "pinyin": "lǐjiě",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "镜子",
+          "traduction": "miroir",
+          "pinyin": "jìngzi",
+          "nature": "nom"
+        },
+        {
+          "mot": "缺点",
+          "traduction": "défaut",
+          "pinyin": "quēdiǎn",
+          "nature": "nom"
+        },
+        {
+          "mot": "困难",
+          "traduction": "difficulté, difficile",
+          "pinyin": "kùnnan",
+          "nature": "nom/adjectif"
+        },
+        {
+          "mot": "站出来",
+          "traduction": "se manifester, s'avancer",
+          "pinyin": "zhàn chūlái",
+          "nature": "verbe"
+        },
+        {
+          "mot": "及时",
+          "traduction": "à temps",
+          "pinyin": "jíshí",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "帮助",
+          "traduction": "aide, aider",
+          "pinyin": "bāngzhù",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "无聊",
+          "traduction": "ennuyeux, s'ennuyer",
+          "pinyin": "wúliáo",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "难过",
+          "traduction": "triste, être triste",
+          "pinyin": "nánguò",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "陪",
+          "traduction": "accompagner",
+          "pinyin": "péi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "幸福",
+          "traduction": "bonheur, heureux",
+          "pinyin": "xìngfú",
+          "nature": "nom/adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小夏",
+          "texte": "你上午的面试怎么样？",
+          "traduction": "Comment s'est passée ton interview de ce matin ?",
+          "pinyin": "Nǐ shàngwǔ de miànshì zěnmeyàng?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "还可以，他们问的问题都挺容易的，就是我有点儿紧张。",
+          "traduction": "Ça va, les questions qu'ils ont posées étaient toutes plutôt faciles, c'est juste que j'étais un peu nerveuse.",
+          "pinyin": "Hái kěyǐ, tāmen wèn de wèntí dōu tǐng róngyì de, jiù shì wǒ yǒudiǎnr jǐnzhāng."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "面试的时候，一定要对自己有信心，要相信自己的能力。",
+          "traduction": "Pendant l'entretien, il faut absolument avoir confiance en soi, et croire en ses propres capacités.",
+          "pinyin": "Miànshì de shíhou, yídìng yào duì zìjǐ yǒu xìnxīn, yào xiāngxìn zìjǐ de nénglì."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "你说的对！3月15号上午8点在学校体育馆还有一个招聘会，你去吗？",
+          "traduction": "Tu as raison ! Le 15 mars à 8 heures du matin, il y aura aussi un salon de l'emploi au gymnase de l'école, tu y vas ?",
+          "pinyin": "Nǐ shuō de duì! Sānyuè shíwǔ hào shàngwǔ bā diǎn zài xuéxiào tǐyùguǎn hái yǒu yí ge zhāopìnhuì, nǐ qù ma?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "我还没决定呢。",
+          "traduction": "Je n'ai pas encore décidé.",
+          "pinyin": "Wǒ hái méi juédìng ne."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "听说这次招聘会提供的工作机会很多，我们一起去看看吧。",
+          "traduction": "J'ai entendu dire que cette foire à l'emploi offre beaucoup d'opportunités de travail, allons-y ensemble pour jeter un coup d'œil.",
+          "pinyin": "Tīngshuō zhè cì zhāopìnhuì tígōng de gōngzuò jīhuì hěn duō, wǒmen yìqǐ qù kànkàn ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "挺",
+          "traduction": "plutôt, assez",
+          "pinyin": "tǐng",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "紧张",
+          "traduction": "nerveux",
+          "pinyin": "jǐnzhāng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "信心",
+          "traduction": "confiance",
+          "pinyin": "xìnxīn",
+          "nature": "nom"
+        },
+        {
+          "mot": "能力",
+          "traduction": "capacité, compétence",
+          "pinyin": "nénglì",
+          "nature": "nom"
+        },
+        {
+          "mot": "招聘",
+          "traduction": "recruter",
+          "pinyin": "zhāopìn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "提供",
+          "traduction": "fournir",
+          "pinyin": "tígōng",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "马经理",
+          "texte": "小林，这次招聘不是小李负责吗？",
+          "traduction": "Xiao Lin, ce n'est pas Xiao Li qui est en charge de ce recrutement ?",
+          "pinyin": "Xiǎo Lín, zhè cì zhāopìn bú shì Xiǎo Lǐ fùzé ma?"
+        },
+        {
+          "personnage": "小林",
+          "texte": "本来是小李负责的，但是他突然生病住院了，所以就交给我来做了。",
+          "traduction": "C'était Xiao Li qui devait s'en occuper à l'origine, mais il est tombé malade et a été hospitalisé, alors on me l'a confié.",
+          "pinyin": "Běnlái shì Xiǎo Lǐ fùzé de, dànshì tā tūrán shēngbìng zhùyuàn le, suǒyǐ jiù jiāogěi wǒ lái zuò le."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "哦，这次应聘的人多吗？",
+          "traduction": "Oh, y a-t-il beaucoup de candidats cette fois ?",
+          "pinyin": "Ó, zhè cì yìngpìn de rén duō ma?"
+        },
+        {
+          "personnage": "小林",
+          "texte": "经理，这次来应聘的一共有15人。经过笔试和面试，有两个不错。这是他们的材料，您看看。",
+          "traduction": "Directeur, il y a un total de 15 candidats cette fois. Après l'examen écrit et l'entretien, deux sont bons. Voici leurs documents, veuillez les consulter.",
+          "pinyin": "Jīnglǐ, zhè cì lái yìngpìn de yígòng yǒu shíwǔ rén. Jīngguò bǐshì hé miànshì, yǒu liǎng ge bùcuò. Zhè shì tāmen de cáiliào, nín kànkàn."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "这两个人的能力都比较符合我们的要求。你通知他们下周一上午九点来我办公室吧。",
+          "traduction": "Les capacités de ces deux personnes correspondent assez bien à nos exigences. Veuillez les informer de venir à mon bureau lundi prochain à neuf heures du matin.",
+          "pinyin": "Zhè liǎng ge rén de nénglì dōu bǐjiào fúhé wǒmen de yāoqiú. Nǐ tōngzhī tāmen xià zhōuyī shàngwǔ jiǔ diǎn lái wǒ bàngōngshì ba."
+        },
+        {
+          "personnage": "小林",
+          "texte": "好的，那我马上跟他们联系。",
+          "traduction": "D'accord, alors je les contacterai immédiatement.",
+          "pinyin": "Hǎo de, nà wǒ mǎshàng gēn tāmen liánxì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "负责",
+          "traduction": "être responsable de",
+          "pinyin": "fùzé",
+          "nature": "verbe"
+        },
+        {
+          "mot": "本来",
+          "traduction": "à l'origine, au début",
+          "pinyin": "běnlái",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "应聘",
+          "traduction": "postuler à un emploi",
+          "pinyin": "yìngpìn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "材料",
+          "traduction": "données, documents, matériel",
+          "pinyin": "cáiliào",
+          "nature": "nom"
+        },
+        {
+          "mot": "符合",
+          "traduction": "correspondre à, être conforme à",
+          "pinyin": "fúhé",
+          "nature": "verbe"
+        },
+        {
+          "mot": "通知",
+          "traduction": "informer, notifier",
+          "pinyin": "tōngzhī",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "王静，好久不见了！大学毕业后就没联系了，你现在在哪儿工作呢？",
+          "traduction": "Wang Jing, ça fait longtemps ! Nous n'avons pas eu de contact depuis l'obtention de notre diplôme universitaire, où travailles-tu maintenant ?",
+          "pinyin": "Wáng Jìng, hǎojiǔ bú jiàn le! Dàxué bìyè hòu jiù méi liánxì le, nǐ xiànzài zài nǎr gōngzuò ne?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我一毕业就去上海当律师了。",
+          "traduction": "Dès que j'ai obtenu mon diplôme, je suis allée à Shanghai pour devenir avocate.",
+          "pinyin": "Wǒ yí bìyè jiù qù Shànghǎi dàng lǜshī le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "你对现在的工作一定非常满意吧？",
+          "traduction": "Tu dois être très satisfaite de ton travail actuel, n'est-ce pas ?",
+          "pinyin": "Nǐ duì xiànzài de gōngzuò yídìng fēicháng mǎnyì ba?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我很喜欢现在的工作，因为我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。",
+          "traduction": "J'aime beaucoup mon travail actuel, parce que ce que j'ai étudié est le droit, et mes collègues m'apprécient tous beaucoup. De plus, le revenu n'est pas mal non plus.",
+          "pinyin": "Wǒ hěn xǐhuan xiànzài de gōngzuò, yīnwèi wǒ xué de jiù shì fǎlǜ zhuānyè, érqiě tóngshìmen dōu hěn xǐhuan wǒ. Lìngwài, shōurù yě búcuò."
+        },
+        {
+          "personnage": "小林",
+          "texte": "星期天咱们同学聚会，你能来参加吗？",
+          "traduction": "Dimanche, il y a une réunion d'anciens élèves, peux-tu venir ?",
+          "pinyin": "Xīngqítian zánmen tóngxué jùhuì, nǐ néng lái cānjiā ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "能来。虽然这次来北京，时间安排得很紧张，但我一定借这次机会去跟大家见见面。",
+          "traduction": "Je peux venir. Bien que le temps soit très serré pour ce voyage à Pékin, je profiterai de cette occasion pour rencontrer tout le monde.",
+          "pinyin": "Néng lái. Suīrán zhè cì lái Běijīng, shíjiān ānpái de hěn jǐnzhāng, dàn wǒ yídìng jiè zhè cì jīhuì qù gēn dàjiā jiànjian miàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "律师",
+          "traduction": "avocat",
+          "pinyin": "lǜshī",
+          "nature": "nom"
+        },
+        {
+          "mot": "专业",
+          "traduction": "spécialité, majeure",
+          "pinyin": "zhuānyè",
+          "nature": "nom"
+        },
+        {
+          "mot": "另外",
+          "traduction": "en plus, de plus",
+          "pinyin": "lìngwài",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "收入",
+          "traduction": "revenu",
+          "pinyin": "shōurù",
+          "nature": "nom"
+        },
+        {
+          "mot": "咱们",
+          "traduction": "nous (inclusif)",
+          "pinyin": "zánmen",
+          "nature": "pronom"
+        },
+        {
+          "mot": "安排",
+          "traduction": "organiser, arranger",
+          "pinyin": "ānpái",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "面试的时候，经理对我印象不错，还通知我明天就可以上班了。真没想到，找工作这么顺利。你想知道面试需要注意什么吗？首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。其次，应聘时不要紧张。回答问题时，说得不要太快，声音也不要太小，要相信自己有能力做好。当然，最重要的是回答问题要诚实。",
+          "traduction": "Pendant l'entretien, le manager a eu une bonne impression de moi, et il m'a même informée que je pouvais commencer à travailler dès demain. Je n'aurais jamais imaginé que trouver un emploi serait si facile. Tu veux savoir ce à quoi il faut faire attention lors d'un entretien ? Premièrement, il faut porter des vêtements formels, cela laissera une bonne impression sur l'intervieweur, lui faisant penser que tu es une personne sérieuse. Deuxièmement, ne sois pas nerveux pendant l'entretien. Quand tu réponds aux questions, ne parle pas trop vite, et ne parle pas trop doucement, il faut croire en tes capacités à bien faire. Bien sûr, le plus important est de répondre aux questions honnêtement.",
+          "pinyin": "Miànshì de shíhou, jīnglǐ duì wǒ yìnxiàng búcuò, hái tōngzhī wǒ míngtiān jiù kěyǐ shàngbān le. Zhēn méi xiǎngdào, zhǎo gōngzuò zhème shùnlì. Nǐ xiǎng zhīdào miànshì xūyào zhùyì shénme ma? Shǒuxiàn, yào chuān zhèngshì de yīfu, zhè huì gěi miànshìzhě liúxià yí ge hǎo de yìnxiàng, ràng tā juéde nǐ shì yí ge rènzhēn de rén. Qícì, yìngpìn shí bú yào jǐnzhāng. Huídá wèntí shí, shuō de bú yào tài kuài, shēngyīn yě bú yào tài xiǎo, yào xiāngxìn zìjǐ yǒu nénglì zuòhǎo. Dāngrán, zuì zhòngyào de shì huídá wèntí yào chéngshí."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "首先",
+          "traduction": "premièrement, d'abord",
+          "pinyin": "shǒuxiàn",
+          "nature": "pronom"
+        },
+        {
+          "mot": "正式",
+          "traduction": "formel",
+          "pinyin": "zhèngshì",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "留",
+          "traduction": "laisser",
+          "pinyin": "liú",
+          "nature": "verbe"
+        },
+        {
+          "mot": "其次",
+          "traduction": "deuxièmement, ensuite",
+          "pinyin": "qícì",
+          "nature": "pronom"
+        },
+        {
+          "mot": "诚实",
+          "traduction": "honnête",
+          "pinyin": "chéngshí",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "第一印象就是在第一次见面时给别人留下的印象。虽然第一印象不总是对的，但如果想改变却很困难。你给别人的第一印象会影响他们以后对你的感觉和判断。所以，给第一次见面的同事留下好的印象，以后的工作可能会更顺利；给第一次见面的顾客留下好的印象，你可能会卖出更多的东西。但是，如果第一次见面给别人留下像不准时这样的坏印象，那么以后就很难让别人相信你。所以不管是上课、上班，还是与别人约会，准时都非常重要。",
+          "traduction": "La première impression est l'impression que l'on donne aux autres lors de la première rencontre. Bien que la première impression ne soit pas toujours juste, il est très difficile de la changer. La première impression que tu laisses aux autres influencera leurs sentiments et leurs jugements à ton égard par la suite. Par conséquent, laisser une bonne impression aux collègues lors de la première rencontre peut rendre le travail futur plus fluide ; laisser une bonne impression aux clients lors de la première rencontre peut te permettre de vendre plus de choses. Mais, si lors de la première rencontre, tu laisses une mauvaise impression comme le fait de ne pas être ponctuel, alors il sera très difficile de faire confiance aux autres par la suite. C'est pourquoi, que ce soit pour les cours, le travail ou un rendez-vous, la ponctualité est très importante.",
+          "pinyin": "Dì yī yìnxiàng jiù shì zài dì yī cì jiànmiàn shí gěi biérén liúxià de yìnxiàng. Suīrán dì yī yìnxiàng bù zǒng shì duì de, dàn rúguǒ xiǎng gǎibiàn què hěn kùnnán. Nǐ gěi biérén de dì yī yìnxiàng huì yǐngxiǎng tāmen yǐhòu duì nǐ de gǎnjué hé pànduàn. Suǒyǐ, gěi dì yī cì jiànmiàn de tóngshì liúxià hǎo de yìnxiàng, yǐhòu de gōngzuò kěnéng huì gèng shùnlì; gěi dì yī cì jiànmiàn de gùkè liúxià hǎo de yìnxiàng, nǐ kěnéng huì màichū gèng duō de dōngxī. Dànshì, rúguǒ dì yī cì jiànmiàn gěi biérén liúxià xiàng bù zhǔnshí zhèyàng de huài yìnxiàng, nàme yǐhòu jiù hěn nán ràng biérén xiāngxìn nǐ. Suǒyǐ bùguǎn shì shàngkè, shàngbān, háishì yǔ biérén yuēhuì, zhǔnshí dōu fēicháng zhòngyào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "改变",
+          "traduction": "changer",
+          "pinyin": "gǎibiàn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "感觉",
+          "traduction": "sentiment, sentir",
+          "pinyin": "gǎnjué",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "判断",
+          "traduction": "juger, décider",
+          "pinyin": "pànduàn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "顾客",
+          "traduction": "client",
+          "pinyin": "gùkè",
+          "nature": "nom"
+        },
+        {
+          "mot": "准时",
+          "traduction": "ponctuel, à l'heure",
+          "pinyin": "zhǔnshí",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "不管",
+          "traduction": "peu importe (ce que, comment, etc.)",
+          "pinyin": "bùguǎn",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "与",
+          "traduction": "avec",
+          "pinyin": "yǔ",
+          "nature": "préposition"
+        },
+        {
+          "mot": "约会",
+          "traduction": "rencontre, rendez-vous",
+          "pinyin": "yuēhuì",
+          "nature": "verbe/nom"
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe \"正好\" (zhènghǎo) peut être utilisé comme adjectif pour signifier \"juste ce qu'il faut\", indiquant qu'une certaine condition (en termes de temps, position, taille, quantité ou degré, etc.) est remplie (c'est-à-dire ni trop tôt ni trop tard, ni avant ni après, ni trop grand ni trop petit, ni trop ou pas assez, ni trop haut ni trop bas, etc.). \"正好\" peut également être utilisé comme adverbe pour signifier \"c'est le bon moment ou la bonne occasion pour faire quelque chose\".",
+      "sous_points": [
+        {
+          "structure": "正好 (en tant qu'adjectif)",
+          "description": "Indique que quelque chose est \"juste comme il faut\", \"exactement ce qu'il faut\" (taille, quantité, moment, etc.).",
+          "exemples": [
+            {
+              "texte": "苹果八块五，西瓜十一块五，正好二十块。",
+              "traduction": "Les pommes coûtent 8,5 yuans, les pastèques 11,5 yuans, ça fait juste 20 yuans.",
+              "pinyin": "Píngguǒ bā kuài wǔ, xīguā shíyī kuài wǔ, zhènghǎo èr shí kuài."
+            },
+            {
+              "texte": "你来得正好，我的钱包不见了，借我点儿钱吧。",
+              "traduction": "Tu tombes à pic, mon portefeuille a disparu, prête-moi un peu d'argent.",
+              "pinyin": "Nǐ lái de zhènghǎo, wǒ de qiánbāo bú jiàn le, jiè wǒ diǎnr qián ba."
+            }
+          ]
+        },
+        {
+          "structure": "正好 (en tant qu'adverbe)",
+          "description": "Indique que c'est le moment ou l'occasion idéale pour faire quelque chose.",
+          "exemples": [
+            {
+              "texte": "我们下午要去踢足球，正好一起去吧。",
+              "traduction": "Nous allons jouer au football cet après-midi, c'est l'occasion d'y aller ensemble.",
+              "pinyin": "Wǒmen xiàwǔ yào qù tī zúqiú, zhènghǎo yìqǐ qù ba."
+            },
+            {
+              "texte": "我妹妹出生那天，正好下雪，所以爸爸妈妈叫她“小雪”。",
+              "traduction": "Le jour de la naissance de ma sœur, il a neigé, c'est pourquoi papa et maman l'ont appelée “Xiaoxue”.",
+              "pinyin": "Wǒ mèimei chūshēng nà tiān, zhènghǎo xià xuě, suǒyǐ bàba māma jiào tā “Xiǎoxuě”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot \"差不多\" (chàbuduō) peut être utilisé comme adjectif pour signifier \"approximatif\" et \"sans grande différence\". \"差不多\" peut également être utilisé comme adverbe pour indiquer une proximité en termes de degré, d'étendue, de temps, de distance ou de quantité, etc.",
+      "sous_points": [
+        {
+          "structure": "差不多 (en tant qu'adjectif)",
+          "description": "Indique une similarité, une absence de grande différence.",
+          "exemples": [
+            {
+              "texte": "这两个电子词典看上去差不多，左边这个怎么这么贵？",
+              "traduction": "Ces deux dictionnaires électroniques se ressemblent à peu près, comment se fait-il que celui de gauche soit si cher ?",
+              "pinyin": "Zhè liǎng ge diànzǐ cídiǎn kàn shàngqù chàbuduō, zuǒbiān zhège zěnme zhème guì?"
+            },
+            {
+              "texte": "他们俩是在国外旅游的时候认识的，性格差不多，所以很快就成了好朋友。",
+              "traduction": "Ils se sont rencontrés en voyage à l'étranger, leurs personnalités sont assez similaires, ils sont donc vite devenus de bons amis.",
+              "pinyin": "Tāmen liǎ shì zài guówài lǚyóu de shíhou rènshi de, xìnggé chàbuduō, suǒyǐ hěn kuài jiù chéng le hǎo péngyou."
+            }
+          ]
+        },
+        {
+          "structure": "差不多 (en tant qu'adverbe)",
+          "description": "Indique que quelque chose est presque, à peu près, en termes de degré, étendue, temps, distance ou quantité.",
+          "exemples": [
+            {
+              "texte": "A: 班里同学你联系得怎么样了？来多少人？ B: 差不多一半儿吧。",
+              "traduction": "A: Comment as-tu contacté les camarades de classe ? Combien de personnes viennent ? B: À peu près la moitié.",
+              "pinyin": "A: Bān lǐ tóngxué nǐ liánxì de zěnmeyàng le? Lái duōshao rén? B: Chàbuduō yíbànr ba."
+            },
+            {
+              "texte": "女儿上中学后，个子长得特别快，现在都快一米七了，差不多跟我一样高了。",
+              "traduction": "Après que ma fille soit entrée au collège, elle a grandi très vite, elle mesure maintenant presque un mètre soixante-dix, à peu près aussi grande que moi.",
+              "pinyin": "Nǚér shàng zhōngxué hòu, gèzi zhǎng de tèbié kuài, xiànzài dōu kuài yī mǐ qī le, chàbuduō gēn wǒ yíyàng gāo le."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison : 差不多 (chàbuduō) vs 几乎 (jīhū)",
+          "description": "Les deux sont des adverbes, indiquant une grande proximité ou similarité, et peuvent servir de modificateurs adverbiaux.",
+          "exemples": [
+            {
+              "texte": "他汉语说得很好，差不多/几乎跟中国人一样。",
+              "traduction": "Son chinois est très bon, presque comme celui d'un Chinois.",
+              "pinyin": "Tā Hànyǔ shuō de hěn hǎo, chàbuduō/jīhū gēn Zhōngguó rén yíyàng."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1 : Utilisation avec les adjectifs monosyllabiques",
+          "description": "\"差不多\" peut être utilisé directement devant un adjectif monosyllabique ; \"几乎\" doit être suivi d'autres mots avant ou après l'adjectif.",
+          "exemples": [
+            {
+              "texte": "他们俩差不多高。",
+              "traduction": "Ils sont presque de la même taille.",
+              "pinyin": "Tāmen liǎ chàbuduō gāo."
+            },
+            {
+              "texte": "他们俩几乎一样高。",
+              "traduction": "Ils sont presque aussi grands.",
+              "pinyin": "Tāmen liǎ jīhū yíyàng gāo."
+            },
+            {
+              "texte": "他比我几乎高了一头。",
+              "traduction": "Il est presque une tête plus grand que moi.",
+              "pinyin": "Tā bǐ wǒ jīhū gāo le yì tóu."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2 : Utilisation avec les numéraux-classificateurs",
+          "description": "\"差不多\" peut précéder un composé numéral-classificateur pour indiquer une quantité approchante ; \"几乎\" n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "李老师差不多六十岁了。",
+              "traduction": "Le professeur Li a presque soixante ans.",
+              "pinyin": "Lǐ lǎoshī chàbuduō liù shí suì le."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 3 : Utilisation comme adjectif",
+          "description": "\"差不多\" peut être un adjectif et servir de prédicat, indiquant une grande similarité et peu de différence ; \"几乎\" n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "姐妹俩性格差不多。",
+              "traduction": "Les deux sœurs ont des caractères similaires.",
+              "pinyin": "Jiěmèi liǎ xìnggé chàbuduō."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 4 : Événements indésirables presque réalisés",
+          "description": "\"几乎\" peut indiquer que quelque chose d'indésirable a failli se produire mais ne s'est finalement pas réalisé ; \"差不多\" n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "这件事我几乎忘了告诉你了。",
+              "traduction": "J'ai presque oublié de te parler de cette affaire.",
+              "pinyin": "Zhè jiàn shì wǒ jīhū wàng le gàosu nǐ le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La conjonction \"尽管\" est généralement utilisée dans la première proposition d'une phrase complexe pour énoncer un fait, la deuxième proposition présentant un résultat qui ne se produirait pas dans des circonstances normales. Elle est souvent associée à des mots indiquant une transition tels que \"但是, 可是, 却, 还是\".",
+      "sous_points": [
+        {
+          "structure": "尽管……，(但是/可是/却/还是)……",
+          "description": "Exprime une concession, qu'elle soit hypothétique ou factuelle, souvent suivie d'un résultat inattendu.",
+          "exemples": [
+            {
+              "texte": "尽管已经毕业这么多年，我们还是经常联系的。",
+              "traduction": "Bien que cela fasse tant d'années que nous avons obtenu notre diplôme, nous restons toujours souvent en contact.",
+              "pinyin": "Jǐnguǎn yǐjīng bìyè zhème duō nián, wǒmen háishì jīngcháng liánxì de."
+            },
+            {
+              "texte": "男朋友送给我的这份礼物尽管不贵，但却让我非常感动。",
+              "traduction": "Bien que ce cadeau que mon petit ami m'a offert ne soit pas cher, il m'a beaucoup ému.",
+              "pinyin": "Nánpéngyou sòng gěi wǒ de zhè fèn lǐwù jǐnguǎn bú guì, dàn què ràng wǒ fēicháng gǎndòng."
+            },
+            {
+              "texte": "叔叔最大的爱好就是打篮球，大学时他还多次参加校篮球比赛。尽管现在工作很忙，可到了周末他还是会跟朋友去打球。",
+              "traduction": "Le plus grand hobby de mon oncle est le basketball, il a même participé plusieurs fois aux compétitions de basketball de l'université. Bien que son travail soit très occupé maintenant, il va toujours jouer au ballon avec des amis le week-end.",
+              "pinyin": "Shūshu zuì dà de àihào jiù shì dǎ lánqiú, dàxué shí tā hái duō cì cānjiā xiào lánqiú bǐsài. Jǐnguǎn xiànzài gōngzuò hěn máng, kě dào le zhōumò tā háishì huì gēn péngyou qù dǎ qiú."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'adverbe \"却\" (què), utilisé après le sujet et avant le verbe, indique une transition de sens avec un ton plus doux.",
+      "sous_points": [
+        {
+          "structure": "Sujet + 却 + Verbe/Adjectif",
+          "description": "Exprime une tournure inattendue ou un contraste léger.",
+          "exemples": [
+            {
+              "texte": "有人觉得有房子和汽车就是幸福，有人却认为找到真正的爱情才是幸福。",
+              "traduction": "Certaines personnes pensent qu'avoir une maison et une voiture, c'est le bonheur, mais d'autres pensent que trouver le véritable amour est le bonheur.",
+              "pinyin": "Yǒurén juéde yǒu fángzi hé qìchē jiù shì xìngfú, yǒurén què rènwéi zhǎodào zhēnzhèng de àiqíng cái shì xìngfú."
+            },
+            {
+              "texte": "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。",
+              "traduction": "Bien qu'une personne de mauvaise humeur ne soit pas forcément détestable, il lui est cependant difficile de se faire des amis.",
+              "pinyin": "Yí ge píqi bù hǎo de rén suīrán bù yídìng ràng rén tǎoyàn, dànshì què hěn nán gēn rén jiāo péngyou."
+            },
+            {
+              "texte": "现在很多人虽然住在同一个楼里，但是却从来没说过话。",
+              "traduction": "Maintenant, beaucoup de gens vivent dans le même immeuble, mais ils ne se sont jamais parlé.",
+              "pinyin": "Xiànzài hěn duō rén suīrán zhù zài tóng yí ge lóu lǐ, dànshì què cónglái méi shuō guò huà."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La conjonction \"而\" (ér) peut être utilisée dans une phrase complexe pour relier deux propositions, indiquant une relation de coordination (parallèle) ou d'opposition (adversative).",
+      "sous_points": [
+        {
+          "structure": "而 (relation parallèle)",
+          "description": "Connecte deux clauses coordonnées, indiquant une relation de juxtaposition ou de complémentarité.",
+          "exemples": [
+            {
+              "texte": "“明”字，左边的“日”意思是太阳，而右边的“月”意思是月亮。",
+              "traduction": "Pour le caractère \"明\", le \"日\" à gauche signifie soleil, tandis que le \"月\" à droite signifie lune.",
+              "pinyin": "“Míng” zì, zuǒbiān de “rì” yìsi shì tàiyáng, ér yòubiān de “yuè” yìsi shì yuèliàng."
+            },
+            {
+              "texte": "结婚前，我们都要清楚自己想要的是什么，而不要被别人对幸福的看法影响。",
+              "traduction": "Avant de nous marier, nous devons tous savoir clairement ce que nous voulons, et ne pas être influencés par l'opinion des autres sur le bonheur.",
+              "pinyin": "Jiéhūn qián, wǒmen dōu yào qīngchu zìjǐ xiǎng yào de shì shénme, ér bú yào bèi biéren duì xìngfú de kànfǎ yǐngxiǎng."
+            }
+          ]
+        },
+        {
+          "structure": "而 (relation de transition/opposition)",
+          "description": "Connecte deux clauses, indiquant une relation d'opposition ou de contraste.",
+          "exemples": [
+            {
+              "texte": "在工作中遇到了问题，男人回到家不喜欢跟妻子说，而女人喜欢跟丈夫说。",
+              "traduction": "Quand ils rencontrent des problèmes au travail, les hommes n'aiment pas en parler à leur femme en rentrant à la maison, tandis que les femmes aiment en parler à leur mari.",
+              "pinyin": "Zài gōngzuò zhōng yùdào le wèntí, nánrén huídào jiā bù xǐhuan gēn qīzi shuō, ér nǚrén xǐhuan gēn zhàngfu shuō."
+            },
+            {
+              "texte": "有些人觉得朋友就是能和自己一起快乐的人，而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助。",
+              "traduction": "Certaines personnes pensent qu'un ami est quelqu'un qui peut être heureux avec soi, tandis que ma compréhension est la suivante : quand tu rencontres des difficultés, un vrai ami se manifestera et t'aidera à temps.",
+              "pinyin": "Yǒuxiē rén juéde péngyou jiù shì néng hé zìjǐ yìqǐ kuàilè de rén, ér wǒ de lǐjiě shì: Dāng nǐ yùdào kùnnan de shíhou, zhēnzhèng de péngyou huì zhàn chūlái, jíshí gěi nǐ bāngzhù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "L'expansion des mots avec le caractère \"系\" (xì) : 联系 (liánxì), 关系 (guānxì), 没关系 (méi guānxi).",
+      "sous_points": [
+        {
+          "structure": "联系 (liánxì)",
+          "description": "Signifie \"contacter, contact\".",
+          "exemples": [
+            {
+              "texte": "A: 喂，喂，你在哪儿呢？怎么听不清楚你说话？ B: 我现在在火车站，人太多了，过会儿我再跟你联系吧。",
+              "traduction": "A: Allô, allô, où es-tu ? Je n'arrive pas à t'entendre clairement. B: Je suis à la gare, il y a trop de monde, je te recontacterai plus tard.",
+              "pinyin": "A: Wèi, wèi, nǐ zài nǎr ne? Zěnme tīng bù qīngchu nǐ shuōhuà? B: Wǒ xiànzài zài huǒchēzhàn, rén tài duō le, guòhuìr wǒ zài gēn nǐ liánxì ba."
+            }
+          ]
+        },
+        {
+          "structure": "关系 (guānxì)",
+          "description": "Signifie \"relation, rapport\".",
+          "exemples": [
+            {
+              "texte": "A: 你和她关系那么好，能帮我介绍一下吗？ B: 没问题，下次我们学校开舞台时我叫你来。",
+              "traduction": "A: Tu as une si bonne relation avec elle, peux-tu me la présenter ? B: Pas de problème, la prochaine fois que notre école organisera une scène, je t'appellerai pour venir.",
+              "pinyin": "A: Nǐ hé tā guānxì nàme hǎo, néng bāng wǒ jièshào yíxià ma? B: Méi wèntí, xiàcì wǒmen xuéxiào kāi wǔtái shí wǒ jiào nǐ lái."
+            }
+          ]
+        },
+        {
+          "structure": "没关系 (méi guānxi)",
+          "description": "Signifie \"peu importe, ce n'est rien, pas de problème\".",
+          "exemples": [
+            {
+              "texte": "A: 你怎么了？是不是太累了？ B: 我可能有点儿发烧，没关系，休息一下就好了。",
+              "traduction": "A: Qu'est-ce qui t'arrive ? Es-tu trop fatigué ? B: J'ai peut-être un peu de fièvre, ce n'est rien, un peu de repos et ça ira.",
+              "pinyin": "A: Nǐ zěnme le? Shì bu shì tài lèi le? B: Wǒ kěnéng yǒudiǎnr fāshāo, méi guānxi, xiūxi yíxià jiù hǎo le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "L'adverbe \"挺\" (tǐng) signifie \"plutôt, assez\", similaire à \"很\". Il est souvent utilisé dans la structure \"挺……的\".",
+      "sous_points": [
+        {
+          "structure": "挺……的 (tǐng...de)",
+          "description": "Exprime un degré élevé, similaire à \"很\".",
+          "exemples": [
+            {
+              "texte": "他们问的问题都挺容易的。",
+              "traduction": "Les questions qu'ils ont posées étaient toutes plutôt faciles.",
+              "pinyin": "Tāmen wèn de wèntí dōu tǐng róngyì de."
+            },
+            {
+              "texte": "这家店的东西挺好的，我经常来这儿买东西。",
+              "traduction": "Les choses de ce magasin sont plutôt bonnes, je viens souvent ici pour acheter des choses.",
+              "pinyin": "Zhè jiā diàn de dōngxi tǐng hǎo de, wǒ jīngcháng lái zhèr mǎi dōngxī."
+            },
+            {
+              "texte": "我挺喜欢这个地方的，周围环境比以前住的地方安静很多。",
+              "traduction": "J'aime beaucoup cet endroit, l'environnement est beaucoup plus calme que l'endroit où je vivais avant.",
+              "pinyin": "Wǒ tǐng xǐhuan zhège dìfang de, zhōuwéi huánjìng bǐ yǐqián zhù de dìfang ānjìng hěn duō."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 8,
+      "description_globale": "L'adverbe \"本来\" (běnlái) indique ce qui devrait être ainsi par logique ou par les circonstances. Il peut aussi signifier \"à l'origine, au début\".",
+      "sous_points": [
+        {
+          "structure": "本来 (en tant qu'adverbe, indiquant \"devrait être ainsi\")",
+          "description": "Indique que quelque chose devrait être ainsi selon la logique ou les circonstances.",
+          "exemples": [
+            {
+              "texte": "这件事本来应该听他的。",
+              "traduction": "Cette affaire aurait dû être écoutée de lui (il aurait fallu l'écouter pour cette affaire).",
+              "pinyin": "Zhè jiàn shì běnlái yīnggāi tīng tā de."
+            }
+          ]
+        },
+        {
+          "structure": "本来 (en tant qu'adverbe, indiquant \"à l'origine\")",
+          "description": "Indique quelque chose qui était \"à l'origine\" ou \"au début\".",
+          "exemples": [
+            {
+              "texte": "我本来不会开车，但现在开得特别好。",
+              "traduction": "À l'origine, je ne savais pas conduire, mais maintenant je conduis très bien.",
+              "pinyin": "Wǒ běnlái bú huì kāichē, dàn xiànzài kāi de tèbié hǎo."
+            },
+            {
+              "texte": "（这次招聘）本来是小李负责的。",
+              "traduction": "(Ce recrutement) était à l'origine sous la responsabilité de Xiao Li.",
+              "pinyin": "(Zhè cì zhāopìn) běnlái shì Xiǎo Lǐ fùzé de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 9,
+      "description_globale": "La conjonction \"另外\" (lìngwài) peut signifier \"en plus\" ou \"de plus\". Elle peut également être utilisée comme pronom pour indiquer \"une autre\" ou \"les autres\", et comme adverbe signifiant \"au-delà de ce qui a été mentionné\".",
+      "sous_points": [
+        {
+          "structure": "另外 (+的) + Num-M (+N) ou 另外 + 的 (+N) (en tant que pronom)",
+          "description": "Indique \"une autre\", \"les autres\" personnes ou choses en dehors de celles mentionnées.",
+          "exemples": [
+            {
+              "texte": "前面车有点儿多，我们走另外一条路，不会迟到的。",
+              "traduction": "Il y a un peu trop de voitures devant, nous prendrons un autre chemin, nous ne serons pas en retard.",
+              "pinyin": "Qiánmiàn chē yǒudiǎnr duō, wǒmen zǒu lìngwài yì tiáo lù, bú huì chídào de."
+            },
+            {
+              "texte": "这件衣服有点儿大，你试试另外的那件吧。",
+              "traduction": "Ce vêtement est un peu grand, essaie l'autre.",
+              "pinyin": "Zhè jiàn yīfu yǒudiǎnr dà, nǐ shìshi lìngwài nà jiàn ba."
+            }
+          ]
+        },
+        {
+          "structure": "另外 (en tant qu'adverbe)",
+          "description": "Indique \"en plus\", \"de plus\", en dehors du cadre mentionné, souvent utilisé avec 还, 再, 又.",
+          "exemples": [
+            {
+              "texte": "除了她说的，我另外又补充了几条意见。",
+              "traduction": "En plus de ce qu'elle a dit, j'ai ajouté quelques suggestions.",
+              "pinyin": "Chúle tā shuō de, wǒ lìngwài yòu bǔchōng le jǐ tiáo yìjiàn."
+            },
+            {
+              "texte": "家里的空调坏了，咱们另外再买一个吧。",
+              "traduction": "La climatisation de la maison est cassée, achetons-en une autre.",
+              "pinyin": "Jiālǐ de kōngtiáo huài le, zánmen lìngwài zài mǎi yí ge ba."
+            }
+          ]
+        },
+        {
+          "structure": "另外 (en tant que conjonction)",
+          "description": "Signifie \"de plus\", \"en outre\", connectant des clauses ou des phrases.",
+          "exemples": [
+            {
+              "texte": "我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。",
+              "traduction": "Ce que j'ai étudié est le droit, et mes collègues m'apprécient tous beaucoup. De plus, le revenu n'est pas mal non plus.",
+              "pinyin": "Wǒ xué de jiù shì fǎlǜ zhuānyè, érqiě tóngshìmen dōu hěn xǐhuan wǒ. Lìngwài, shōurù yě búcuò."
+            },
+            {
+              "texte": "现在上网买东西很方便，卖家可以把你买的东西送到你办公室或者家里。另外，还比较便宜。",
+              "traduction": "Acheter des choses en ligne est très pratique maintenant, les vendeurs peuvent livrer vos achats à votre bureau ou à votre domicile. De plus, c'est aussi relativement moins cher.",
+              "pinyin": "Xiànzài shàngwǎng mǎi dōngxi hěn fāngbiàn, màijiā kěyǐ bǎ nǐ mǎi de dōngxi sòng dào nǐ bàngōngshì huòzhě jiālǐ. Lìngwài, hái bǐjiào piányi."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison : 另外 (lìngwài) vs 另 (lìng)",
+          "description": "Les deux peuvent être utilisés comme pronoms ou adverbes, mais avec des différences structurelles et sémantiques. En tant que pronoms désignant 'une autre personne ou chose en dehors du cadre mentionné', `另外` utilise les structures `另外（+的）+数量（+名词）` ou `另外+的（+名词）` (où '的' est facultatif dans le premier cas), tandis que `另` utilise `另+数量（+名词）` sans '的'. En tant qu'adverbes désignant 'au-delà de ce qui a été mentionné', `另` modifie souvent un verbe monosyllabique, ce que `另外` ne fait pas spécifiquement. De plus, `另外` peut être utilisé comme conjonction, contrairement à `另`.",
+          "exemples": [
+            {
+              "texte": "他一边说谢谢，一边从手里拿出另外/另一本书。",
+              "traduction": "Il a dit merci tout en sortant un autre livre de sa main.",
+              "pinyin": "Tā yìbiān shuō xièxie, yìbiān cóng shǒulǐ ná chū lìngwài/lìng yì běn shū."
+            },
+            {
+              "texte": "我今天晚上另外/另有安排，我们明天再一起吃饭吧。",
+              "traduction": "J'ai d'autres projets ce soir, dînons ensemble demain.",
+              "pinyin": "Wǒ jīntiān wǎnshang lìngwài/lìng yǒu ānpái, wǒmen míngtiān zài yìqǐ chīfàn ba."
+            },
+            {
+              "texte": "刚才马克把车借走了，你骑另外/另一辆吧。",
+              "traduction": "Mark a emprunté la voiture tout à l'heure, prends l'autre.",
+              "pinyin": "Gāngcái Mǎkè bǎ chē jiè zǒu le, nǐ qí lìngwài/lìng yì liàng ba."
+            },
+            {
+              "texte": "刚才马克把车借走了，你骑另外的一辆吧。",
+              "traduction": "Mark a emprunté la voiture tout à l'heure, prends l'autre (véhicule).",
+              "pinyin": "Gāngcái Mǎkè bǎ chē jiè zǒu le, nǐ qí lìngwài de yì liàng ba."
+            },
+            {
+              "texte": "刚才马克把车借走了，你骑另外的车吧。",
+              "traduction": "Mark a emprunté la voiture tout à l'heure, prends une autre voiture.",
+              "pinyin": "Gāngcái Mǎkè bǎ chē jiè zǒu le, nǐ qí lìngwài de chē ba."
+            },
+            {
+              "texte": "最近小雨太忙了，没时间帮你，你还是另外/另找别人吧。",
+              "traduction": "Xiaoyu est trop occupée récemment, elle n'a pas le temps de t'aider, tu devrais trouver quelqu'un d'autre.",
+              "pinyin": "Zuìjìn Xiǎoyǔ tài máng le, méi shíjiān bāng nǐ, nǐ háishì lìngwài/lìng zhǎo biérén ba."
+            },
+            {
+              "texte": "他这次来参加会议、不但帮我们解决了现在的问题，还另外提供了不少新的材料。",
+              "traduction": "Cette fois-ci, il est venu à la réunion et non seulement il nous a aidés à résoudre les problèmes actuels, mais il a également fourni de nombreux nouveaux documents.",
+              "pinyin": "Tā zhè cì lái cānjiā huìyì, búdàn bāng wǒmen jiějué le xiànzài de wèntí, hái lìngwài tígōng le bù shǎo xīn de cáiliào."
+            },
+            {
+              "texte": "冬季应该注意多吃水果。另外，还要记得多喝水。",
+              "traduction": "En hiver, il faut veiller à manger plus de fruits. De plus, il faut aussi se rappeler de boire beaucoup d'eau.",
+              "pinyin": "Dōngjì yīnggāi zhùyì duō chī shuǐguǒ. Lìngwài, hái yào jìde duō hē shuǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 10,
+      "description_globale": "Les pronoms “首先” (shǒuxiàn) et “其次” (qícì) sont souvent utilisés ensemble dans le langage écrit pour énumérer des éléments dans un certain ordre. “首先” peut aussi être utilisé comme adverbe pour signifier “avant tout, le plus tôt possible”.",
+      "sous_points": [
+        {
+          "structure": "首先……其次…… (en tant que pronoms)",
+          "description": "Utilisé en coordination, indique la séquence des éléments énumérés.",
+          "exemples": [
+            {
+              "texte": "不管做什么事情，首先应该明白你为什么要做，其次要知道怎么做。",
+              "traduction": "Quoi que tu fasses, tu dois d'abord comprendre pourquoi tu le fais, puis savoir comment le faire.",
+              "pinyin": "Bùguǎn zuò shénme shìqing, shǒuxiàn yīnggāi míngbai nǐ wèishénme yào zuò, qícì yào zhīdào zěnme zuò."
+            },
+            {
+              "texte": "首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。其次，应聘时不要紧张。",
+              "traduction": "Premièrement, il faut porter des vêtements formels, cela laissera une bonne impression sur l'intervieweur, lui faisant penser que tu es une personne sérieuse. Deuxièmement, ne sois pas nerveux pendant l'entretien.",
+              "pinyin": "Shǒuxiàn, yào chuān zhèngshì de yīfu, zhè huì gěi miànshìzhě liúxià yí ge hǎo de yìnxiàng, ràng tā juéde nǐ shì yí ge rènzhēn de rén. Qícì, yìngpìn shí bú yào jǐnzhāng."
+            }
+          ]
+        },
+        {
+          "structure": "首先 (en tant qu'adverbe)",
+          "description": "Signifie “avant tout, le plus tôt possible”.",
+          "exemples": [
+            {
+              "texte": "不管以后做什么工作，你首先应该有一个好身体。",
+              "traduction": "Quel que soit le travail que tu feras à l'avenir, tu dois d'abord avoir une bonne santé.",
+              "pinyin": "Bùguǎn yǐhòu zuò shénme gōngzuò, nǐ shǒuxiàn yīnggāi yǒu yí ge hǎo shēntǐ."
+            },
+            {
+              "texte": "很多人遇到不明白的地方，首先想到的是上网查一查。",
+              "traduction": "Beaucoup de gens, lorsqu'ils rencontrent quelque chose qu'ils ne comprennent pas, pensent d'abord à chercher sur Internet.",
+              "pinyin": "Hěn duō rén yùdào bù míngbai de dìfang, shǒuxiàn xiǎngdào de shì shàngwǎng chá yì chá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 11,
+      "description_globale": "La conjonction \"不管\" (bùguǎn) indique que la conclusion ou le résultat ne change pas, quelles que soient les circonstances supposées. Elle est souvent utilisée avec des pronoms interrogatifs tels que “什么”, “怎么”, “谁”, “哪儿”, “多(么)”, et également avec “还是” ou des phrases affirmatives-négatives. La deuxième proposition est souvent suivie de mots comme “都” ou d'autres mots similaires.",
+      "sous_points": [
+        {
+          "structure": "不管……，都……",
+          "description": "Exprime qu'une conclusion ou un résultat reste inchangé dans toutes les conditions hypothétiques.",
+          "exemples": [
+            {
+              "texte": "山本不管做什么事都非常认真。",
+              "traduction": "Yamamoto est très sérieux quelle que soit l'affaire qu'il entreprend.",
+              "pinyin": "Shānběn bùguǎn zuò shénme shì dōu fēicháng rènzhēn."
+            },
+            {
+              "texte": "不管是上课、上班，还是与别人约会，准时都非常重要。",
+              "traduction": "Que ce soit pour les cours, le travail ou un rendez-vous, la ponctualité est très importante.",
+              "pinyin": "Bùguǎn shì shàngkè, shàngbān, háishì yǔ biérén yuēhuì, zhǔnshí dōu fēicháng zhòngyào."
+            },
+            {
+              "texte": "不管忙不忙，他每天都要锻炼一个小时身体。",
+              "traduction": "Qu'il soit occupé ou non, il fait de l'exercice pendant une heure chaque jour.",
+              "pinyin": "Bùguǎn máng bu máng, tā měitiān dōu yào duànliàn yí ge xiǎoshí shēntǐ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "leçon": 6,
+  "titre": "除夕的由来",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "在中国，人们把农历十二月三十日这一年中的最后一天叫作除夕，这一天，全家人会一起吃年夜饭，守岁。但是，人们为什么要把年三十叫作除夕呢？",
+          "traduction": "En Chine, les gens appellent le trentième jour du douzième mois lunaire, le dernier jour de l'année, le réveillon du Nouvel An chinois (Chuxi). Ce jour-là, toute la famille mange ensemble le dîner du réveillon et veille jusqu'au matin. Mais pourquoi les gens appellent-ils le réveillon le \"Chuxi\" ?",
+          "pinyin": "Zài Zhōngguó, rénmen bǎ nónglì shí'èryuè sānshí rì zhè yī nián zhōng de zuìhòu yī tiān jiào zuò chúxī, zhè yī tiān, quánjiārén huì yīqǐ chī niányèfàn, shǒusuì. Dànshì, rénmen wèishéme yào bǎ niánsānshí jiào zuò chúxī ne?"
+        },
+        {
+          "personnage": null,
+          "texte": "传说在很久以前，有个叫作“夕”的怪物，经常出来伤害百姓，百姓对其恨之入骨，但是又十分无奈。当时有个英雄叫作七郎，他英俊高大、力大无比。七郎还有一条狗，这条狗非常勇敢，无论咬住什么都不会松口。",
+          "traduction": "Selon la légende, il y a très longtemps, il y avait un monstre nommé \"Xi\" qui sortait souvent pour blesser les gens. Les gens le haïssent profondément, mais étaient aussi très impuissants. À cette époque, il y avait un héros nommé Qilang, il était beau, grand et d'une force incomparable. Qilang avait aussi un chien, ce chien était très courageux, il ne lâchait jamais ce qu'il avait mordu.",
+          "pinyin": "Chuánshuō zài hěn jiǔ yǐqián, yǒu gè jiào zuò “Xī” de guàiwù, jīngcháng chūlái shānghài bǎixìng, bǎixìng duì qí hèn zhī rù gǔ, dànshì yòu shífēn wúnài. Dāngshí yǒu gè yīngxióng jiào zuò Qīláng, tā yīngjùn gāodà, lì dà wúbǐ. Qīláng hái yǒu yī tiáo gǒu, zhè tiáo gǒu fēicháng yǒnggǎn, wúlùn yǎozhù shénme dōu bù huì sōngkǒu."
+        },
+        {
+          "personnage": null,
+          "texte": "一天，七郎从外边回来，看到邻居家女孩的外公坐在路边哭，于是上前询问，一问才知道，原来天真可爱的女孩被“夕”吃掉了。七郎暗暗下定决心一定要杀死“夕”，替百姓除掉这个制造灾害的东西。于是七郎带着他的狗出发了，他到处打听“夕”的消息，但是一直找不到它。",
+          "traduction": "Un jour, Qilang revint de l'extérieur et vit le grand-père d'une fille de voisin assis au bord de la route en pleurs. Il s'avança pour s'enquérir, et ce n'est qu'après avoir demandé qu'il sut que la petite fille innocente et adorable avait été mangée par \"Xi\". Qilang prit secrètement la ferme décision de tuer \"Xi\" et de débarrasser le peuple de cette chose qui causait des désastres. Alors Qilang partit avec son chien, il s'informa partout sur les nouvelles de \"Xi\", mais ne le trouva jamais.",
+          "pinyin": "Yī tiān, Qīláng cóng wàibiān huílái, kàndào línjū jiā nǚhái de wàigōng zuò zài lùbiān kū, yúshì shàngqián xúnwèn, yī wèn cái zhīdào, yuánlái tiānzhēn kě'ài de nǚhái bèi “Xī” chī diào le. Qīláng àn'àn xiàdìng juéxīn yīdìng yào shāsǐ “Xī”, tì bǎixìng chúdiào zhège zhìzào zāihài de dōngxī. Yúshì Qīláng dàizhe tā de gǒu chūfā le, tā dàochù dǎting “Xī” de xiāoxī, dànshì yīzhí zhǎobudào tā."
+        },
+        {
+          "personnage": null,
+          "texte": "这样过了差不多一年，这天正好是大年三十，七郎来到了一个热闹的城镇。这一年来，七郎虽然没有找到“夕”，但是了解到了很多关于“夕”的情况；它一般在太阳落山后出来害人，到天亮前又会逃得连影子都找不着了；此外，它还特别害怕声响。于是七郎告诉这里的百姓，“夕”说不定晚上要出来伤害大家，让大家今晚熬夜等着，一见到“夕”就赶紧敲打东西，大家一起把“夕”杀掉。",
+          "traduction": "Presque un an s'était écoulé ainsi. Ce jour-là était précisément le grand réveillon du Nouvel An, et Qilang arriva dans une ville animée. Au cours de cette année, bien que Qilang n'ait pas trouvé \"Xi\", il avait appris beaucoup de choses sur \"Xi\" ; il sortait généralement pour nuire aux gens après le coucher du soleil et s'échappait avant l'aube, sans même laisser d'ombre ; de plus, il avait particulièrement peur du bruit. Alors Qilang dit aux habitants d'ici que \"Xi\" pourrait sortir le soir pour les blesser, et leur demanda de veiller cette nuit-là, et dès qu'ils verraient \"Xi\", de frapper immédiatement des objets, pour que tout le monde tue \"Xi\" ensemble.",
+          "pinyin": "Zhèyàng guò le chàbuduō yī nián, zhè tiān zhènghǎo shì dàniánsānshí, Qīláng láidào le yī gè rènào de chéngzhèn. Zhè yī nián lái, Qīláng suīrán méiyǒu zhǎodào “Xī”, dànshì liǎojiě dào le hěnduō guānyú “Xī” de qíngkuàng; tā yībān zài tàiyáng luòshān hòu chūlái hàirén, dào tiānliàng qián yòu huì táo de lián yǐngzi dōu zhǎobuzháo le; cǐwài, tā hái tèbié hàipà shēngxiǎng. Yúshì Qīláng gàosu zhèlǐ de bǎixìng, “Xī” shuōbudǐng wǎnshàng yào chūlái shānghài dàjiā, ràng dàjiā jīnwǎn áoyè děngzhe, yī jiàndào “Xī” jiù gǎnjǐn qiāodǎ dōngxī, dàjiā yīqǐ bǎ “Xī” shādiào."
+        },
+        {
+          "personnage": null,
+          "texte": "太阳很快落山了，到了晚上，“夕”果然出来了。它想吃一户人家的姑娘，被这家人发现了，于是他们立刻敲响了家中的锅和盆子，跟着整个镇子都响了起来。“夕”吓得什么似的，急忙往外逃。七郎的狗追上了“夕”，并死死地咬住了它。七郎跪上前去，一箭射死了“夕”。",
+          "traduction": "Le soleil se coucha rapidement, et le soir, \"Xi\" apparut comme prévu. Il voulait manger la fille d'une famille, mais fut découvert par cette famille. Ils frappèrent immédiatement les casseroles et les bassines de leur maison, et tout le village se mit à résonner. \"Xi\" fut terrifié, et s'enfuit à la hâte. Le chien de Qilang rattrapa \"Xi\" et le mordit fermement. Qilang s'agenouilla et tua \"Xi\" d'une flèche.",
+          "pinyin": "Tàiyáng hěn kuài luòshān le, dào le wǎnshàng, “Xī” guǒrán chūlái le. Tā xiǎng chī yī hù rénjiā de gūniang, bèi zhè jiārén fāxiàn le, yúshì tāmen lìkè qiāoxiǎng le jiāzhōng de guō hé pénzi, gēnzhe zhěnggè zhènzi dōu xiǎng le qǐlái. “Xī” xià de shénme shìde, jí máng wǎng wài táo. Qīláng de gǒu zhuī shàng le “Xī”, bìng sǐsǐ de yǎozhù le tā. Qīláng guì shàngqián qù, yī jiàn shèsǐ le “Xī”."
+        },
+        {
+          "personnage": null,
+          "texte": "除掉“夕”以后，百姓纷纷对七郎表达谢意。由于这一天很有意义，于是人们就在每年的年三十这天晚上，仍然像那天一样整晚不睡觉，敲打出响声。就这样一代代传下来，形成了除夕夜守岁、放鞭炮的风俗。",
+          "traduction": "Après avoir éliminé \"Xi\", les habitants exprimèrent unanimement leur gratitude à Qilang. Parce que ce jour était très significatif, les gens, chaque année le soir du réveillon du Nouvel An, restaient éveillés toute la nuit comme ce jour-là, faisant du bruit en frappant des objets. C'est ainsi que, de génération en génération, se sont formées les coutumes de veiller le soir du réveillon du Nouvel An et de tirer des pétards.",
+          "pinyin": "Chúdiào “Xī” yǐhòu, bǎixìng fēnfēn duì Qīláng biǎodá xièyì. Yóuyú zhè yī tiān hěn yǒu yìyì, yúshì rénmen jiù zài měi nián de niánsānshí zhè tiān wǎnshàng, réngrán xiàng nà tiān yīyàng zhěng wǎn bù shuìjiào, qiāodǎ chū xiǎngshēng. Jiù zhèyàng yī dàidài chuán xiàlái, xíngchéng le chúxīyè shǒusuì, fàng biānpào de fēngsú."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "除夕",
+      "traduction": "réveillon du Nouvel An lunaire/Fête du Printemps",
+      "pinyin": "chúxī",
+      "nature": "n."
+    },
+    {
+      "mot": "由来",
+      "traduction": "origine, source",
+      "pinyin": "yóulái",
+      "nature": "n."
+    },
+    {
+      "mot": "农历",
+      "traduction": "calendrier lunaire",
+      "pinyin": "nónglì",
+      "nature": "n."
+    },
+    {
+      "mot": "守岁",
+      "traduction": "veiller tard ou toute la nuit le soir du Nouvel An",
+      "pinyin": "shǒusuì",
+      "nature": "v."
+    },
+    {
+      "mot": "怪物",
+      "traduction": "monstre",
+      "pinyin": "guàiwù",
+      "nature": "n."
+    },
+    {
+      "mot": "伤害",
+      "traduction": "blesser, nuire",
+      "pinyin": "shānghài",
+      "nature": "v."
+    },
+    {
+      "mot": "恨",
+      "traduction": "haïr",
+      "pinyin": "hèn",
+      "nature": "v."
+    },
+    {
+      "mot": "骨（头）",
+      "traduction": "os",
+      "pinyin": "gǔ (tou)",
+      "nature": "n."
+    },
+    {
+      "mot": "无奈",
+      "traduction": "ne pas avoir le choix, être impuissant",
+      "pinyin": "wúnài",
+      "nature": "v."
+    },
+    {
+      "mot": "英雄",
+      "traduction": "héros",
+      "pinyin": "yīngxióng",
+      "nature": "n."
+    },
+    {
+      "mot": "英俊",
+      "traduction": "beau, élégant",
+      "pinyin": "yīngjùn",
+      "nature": "adj."
+    },
+    {
+      "mot": "咬",
+      "traduction": "mordre",
+      "pinyin": "yǎo",
+      "nature": "v."
+    },
+    {
+      "mot": "外公",
+      "traduction": "grand-père maternel",
+      "pinyin": "wàigōng",
+      "nature": "n."
+    },
+    {
+      "mot": "询问",
+      "traduction": "demander, s'informer",
+      "pinyin": "xúnwèn",
+      "nature": "v."
+    },
+    {
+      "mot": "天真",
+      "traduction": "naïf, innocent",
+      "pinyin": "tiānzhēn",
+      "nature": "adj."
+    },
+    {
+      "mot": "杀",
+      "traduction": "tuer",
+      "pinyin": "shā",
+      "nature": "v."
+    },
+    {
+      "mot": "替",
+      "traduction": "pour, au nom de (prep.); remplacer (v.)",
+      "pinyin": "tì",
+      "nature": "v./prep."
+    },
+    {
+      "mot": "除",
+      "traduction": "se débarrasser de, enlever",
+      "pinyin": "chú",
+      "nature": "v."
+    },
+    {
+      "mot": "制造",
+      "traduction": "fabriquer, produire",
+      "pinyin": "zhìzào",
+      "nature": "v."
+    },
+    {
+      "mot": "灾害",
+      "traduction": "catastrophe, calamité",
+      "pinyin": "zāihài",
+      "nature": "n."
+    },
+    {
+      "mot": "逃",
+      "traduction": "s'échapper, fuir",
+      "pinyin": "táo",
+      "nature": "v."
+    },
+    {
+      "mot": "影子",
+      "traduction": "ombre",
+      "pinyin": "yǐngzi",
+      "nature": "n."
+    },
+    {
+      "mot": "此外",
+      "traduction": "en outre, de plus",
+      "pinyin": "cǐwài",
+      "nature": "conj."
+    },
+    {
+      "mot": "说不定",
+      "traduction": "peut-être, possiblement, il est probable que...",
+      "pinyin": "shuōbudǐng",
+      "nature": "adv."
+    },
+    {
+      "mot": "熬夜",
+      "traduction": "veiller tard",
+      "pinyin": "áo yè",
+      "nature": "v."
+    },
+    {
+      "mot": "赶紧",
+      "traduction": "immédiatement, sans tarder",
+      "pinyin": "gǎnjǐn",
+      "nature": "adv."
+    },
+    {
+      "mot": "果然",
+      "traduction": "comme prévu, vraiment",
+      "pinyin": "guǒrán",
+      "nature": "adv."
+    },
+    {
+      "mot": "姑娘",
+      "traduction": "fille, jeune femme",
+      "pinyin": "gūniang",
+      "nature": "n."
+    },
+    {
+      "mot": "锅",
+      "traduction": "marmite, casserole",
+      "pinyin": "guō",
+      "nature": "n."
+    },
+    {
+      "mot": "盆(子)",
+      "traduction": "bassine, cuvette",
+      "pinyin": "pén(zi)",
+      "nature": "n."
+    },
+    {
+      "mot": "整个",
+      "traduction": "entier, tout",
+      "pinyin": "zhěnggè",
+      "nature": "adj."
+    },
+    {
+      "mot": "吓",
+      "traduction": "effrayer, faire peur",
+      "pinyin": "xià",
+      "nature": "v."
+    },
+    {
+      "mot": "似的",
+      "traduction": "(indiquant la similarité) comme, tel que",
+      "pinyin": "shìde",
+      "nature": "part."
+    },
+    {
+      "mot": "追",
+      "traduction": "chasser, poursuivre",
+      "pinyin": "zhuī",
+      "nature": "v."
+    },
+    {
+      "mot": "箭",
+      "traduction": "flèche",
+      "pinyin": "jiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "射(击)",
+      "traduction": "tirer, décocher (un tir)",
+      "pinyin": "shè (jī)",
+      "nature": "v."
+    },
+    {
+      "mot": "夕",
+      "traduction": "Xi (nom d'un monstre)",
+      "pinyin": "Xī",
+      "nature": "n."
+    },
+    {
+      "mot": "七郎",
+      "traduction": "Qilang (nom de personne)",
+      "pinyin": "Qīláng",
+      "nature": "n."
+    },
+    {
+      "mot": "纷纷",
+      "traduction": "nombreux et désordonné; l'un après l'autre; successivement",
+      "pinyin": "fēnfēn",
+      "nature": "adj./adv."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot `替` (tì) peut être un verbe ou une préposition.",
+      "sous_points": [
+        {
+          "structure": "替 (verbe)",
+          "description": "En tant que verbe, `替` signifie \"remplacer, prendre la place de\".",
+          "exemples": [
+            {
+              "texte": "见了外公，你替我向他问好。",
+              "traduction": "Quand tu verras grand-père maternel, dis-lui bonjour de ma part.",
+              "pinyin": "Jiàn le wàigōng, nǐ tì wǒ xiàng tā wènhǎo."
+            },
+            {
+              "texte": "刘老师今天有点儿事来不了，你能替替他吗？",
+              "traduction": "Le professeur Liu a quelque chose aujourd'hui et ne peut pas venir, peux-tu le remplacer ?",
+              "pinyin": "Liú lǎoshī jīntiān yǒudiǎnr shì láibuliǎo, nǐ néng tì tì tā ma?"
+            }
+          ]
+        },
+        {
+          "structure": "替 (préposition)",
+          "description": "En tant que préposition, `替` signifie \"pour, au nom de, en faveur de\".",
+          "exemples": [
+            {
+              "texte": "七郎暗暗下定决心一定要杀死“夕”，替百姓除掉这个制造灾害的东西。",
+              "traduction": "Qilang prit secrètement la ferme décision de tuer \"Xi\" et de débarrasser le peuple de cette chose qui causait des désastres.",
+              "pinyin": "Qīláng àn'àn xiàdìng juéxīn yīdìng yào shāsǐ “Xī”, tì bǎixìng chúdiào zhège zhìzào zāihài de dōngxī."
+            },
+            {
+              "texte": "李阳要去留学了，我们都替他高兴。",
+              "traduction": "Li Yang va étudier à l'étranger, nous sommes tous heureux pour lui.",
+              "pinyin": "Lǐ Yáng yào qù liúxué le, wǒmen dōu tì tā gāoxìng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot `说不定` (shuōbudǐng) peut être utilisé comme un prédicat (pour signifier l'incertitude) ou un adverbe (pour indiquer une forte probabilité).",
+      "sous_points": [
+        {
+          "structure": "说不定 (comme prédicat verbal)",
+          "description": "Utilisé comme prédicat, il signifie 'ne peut pas être dit clairement/certain'.",
+          "exemples": [
+            {
+              "texte": "这事儿经理已经同意了，只是出发的时间还说不定。",
+              "traduction": "Le directeur a déjà donné son accord pour cette affaire, mais l'heure de départ est encore incertaine.",
+              "pinyin": "Zhè shìr jīnglǐ yǐjīng tóngyì le, zhǐshì chūfā de shíjiān hái shuōbudǐng."
+            },
+            {
+              "texte": "咱俩到底谁赢谁输还真说不定呢。",
+              "traduction": "Il est vraiment difficile de dire qui de nous deux va gagner ou perdre.",
+              "pinyin": "Zán liǎ dàodǐ shuí yíng shuí shū hái zhēn shuōbudǐng ne."
+            }
+          ]
+        },
+        {
+          "structure": "说不定 (comme adverbe)",
+          "description": "Utilisé comme adverbe, il exprime une estimation, suggérant une forte probabilité ('peut-être, possiblement').",
+          "exemples": [
+            {
+              "texte": "周末他起得晚，这会儿说不定还在睡觉呢。",
+              "traduction": "Le week-end, il se lève tard, donc il est probable qu'il dorme encore à cette heure-ci.",
+              "pinyin": "Zhōumò tā qǐ de wǎn, zhè huìr shuōbudǐng hái zài shuìjiào ne."
+            },
+            {
+              "texte": "别随随便便就说放弃，说不定下次就成功了。",
+              "traduction": "Ne dis pas d'abandonner si facilement, tu pourrais réussir la prochaine fois.",
+              "pinyin": "Bié suísuíbiànbiàn jiù shuō fàngqì, shuōbudǐng xiàcì jiù chénggōng le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La particule `似的` (shìde) est utilisée pour indiquer une similarité, apparaissant souvent dans les structures `像/跟/好像……似的` ou `……得+什么似的`.",
+      "sous_points": [
+        {
+          "structure": "像/跟/好像……似的",
+          "description": "Cette structure indique une similitude avec une chose ou une situation donnée, souvent utilisée dans le langage écrit.",
+          "exemples": [
+            {
+              "texte": "消息一出来，访问情况的电话雪片似的纷纷打来。",
+              "traduction": "Dès que la nouvelle est sortie, les appels téléphoniques pour s'informer sur la situation sont arrivés les uns après les autres comme des flocons de neige.",
+              "pinyin": "Xiāoxī yī chūlái, fǎngwèn qíngkuàng de diànhuà xuěpiàn shìde fēnfēn dǎ lái."
+            },
+            {
+              "texte": "我不敢相信这是真的，好像做梦似的。",
+              "traduction": "Je n'ose pas croire que c'est vrai, c'est comme un rêve.",
+              "pinyin": "Wǒ bù gǎn xiāngxìn zhè shì zhēn de, hǎoxiàng zuòmèng shìde."
+            }
+          ]
+        },
+        {
+          "structure": "……得+什么似的",
+          "description": "Dans cette structure, `什么似的` remplace l'état émotionnel désiré, exprimant un ton exagéré.",
+          "exemples": [
+            {
+              "texte": "刘方背着重重的电脑包挤地铁，下班回到家累得什么似的。",
+              "traduction": "Liu Fang a porté un lourd sac d'ordinateur et a pris le métro bondé; en rentrant du travail, il était extrêmement fatigué.",
+              "pinyin": "Liú Fāng bèi zhe zhòngzhòng de diànnǎo bāo jǐ dìtiě, xiàbān huí dào jiā lèi de shénme shìde."
+            },
+            {
+              "texte": "“夕”吓得什么似的，急忙往外逃。",
+              "traduction": "Le monstre \"Xi\" était terrifié et s'est enfui précipitamment.",
+              "pinyin": "“Xī” xià de shénme shìde, jí máng wǎng wài táo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le mot `纷纷` (fēnfēn) peut être utilisé comme un adjectif ou un adverbe.",
+      "sous_points": [
+        {
+          "structure": "(Verbe/Adjectif) + 纷纷 (Adjectif)",
+          "description": "En tant qu'adjectif, `纷纷` décrit des choses (comme des commentaires, des objets qui tombent) comme étant nombreuses et désordonnées.",
+          "exemples": [
+            {
+              "texte": "秋风刮起，落叶纷纷。",
+              "traduction": "Le vent d'automne souffle, et les feuilles tombent en abondance.",
+              "pinyin": "Qiūfēng guā qǐ, luòyè fēnfēn."
+            },
+            {
+              "texte": "他救起了妻子，孩子却被大水冲走了。事后，人们议论纷纷。",
+              "traduction": "Il a sauvé sa femme, mais l'enfant a été emporté par la grande inondation. Après coup, les gens ont commenté abondamment et de manière désordonnée.",
+              "pinyin": "Tā jiù qǐ le qīzi, háizi què bèi dàshuǐ chōng zǒu le. Shìhòu, rénmen yìlùn fēnfēn."
+            }
+          ]
+        },
+        {
+          "structure": "纷纷 + Verbe (Adverbe)",
+          "description": "En tant qu'adverbe, `纷纷` est suivi d'un verbe et indique que de nombreuses personnes ou choses font quelque chose les unes après les autres, ou successivement.",
+          "exemples": [
+            {
+              "texte": "除掉“夕”以后，百姓纷纷对七郎表达谢意。",
+              "traduction": "Après avoir éliminé \"Xi\", les habitants ont exprimé leur gratitude à Qilang les uns après les autres.",
+              "pinyin": "Chúdiào “Xī” yǐhòu, bǎixìng fēnfēn duì Qīláng biǎodá xièyì."
+            },
+            {
+              "texte": "要下雨了，路上的人纷纷往家里跑。",
+              "traduction": "Il va pleuvoir, les gens sur la route se précipitent chez eux les uns après les autres.",
+              "pinyin": "Yào xiàyǔ le, lùshang de rén fēnfēn wǎng jiālǐ pǎo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

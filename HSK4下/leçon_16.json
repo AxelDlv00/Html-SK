@@ -1,0 +1,1105 @@
+{
+  "leçon": 16,
+  "titre": "生活可以更美好",
+  "textes": [
+    {
+      "texte_numero": "16-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小雨",
+          "texte": "你马上就要硕士毕业了吧? 将来有什么打算?",
+          "traduction": "Tu vas bientôt obtenir ton master, n'est-ce pas ? Quels sont tes projets d'avenir ?",
+          "pinyin": "Nǐ mǎshàng jiù yào shuòshì bìyè le ba? Jiānglái yǒu shénme dǎsuàn?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "我想出国读博士，一直在准备办签证需要的材料。",
+          "traduction": "Je veux partir à l'étranger pour faire un doctorat, je suis en train de préparer les documents nécessaires pour le visa.",
+          "pinyin": "Wǒ xiǎng chū guó dú bóshì, yīzhí zài zhǔnbèi bàn qiānzhèng xūyào de cáiliào."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "现在材料准备得怎么样了?",
+          "traduction": "Comment avance la préparation des documents maintenant ?",
+          "pinyin": "Xiànzài cáiliào zhǔnbèi de zěnmeyàng le?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "成绩证明和护照已经准备好了，另外，还跟国外的大学取得了联系，填写了报名表格。",
+          "traduction": "L'attestation de notes et le passeport sont déjà prêts. De plus, j'ai pris contact avec des universités à l'étranger et j'ai rempli le formulaire d'inscription.",
+          "pinyin": "Chéngjì zhèngmíng hé hùzhào yǐjīng zhǔnbèihǎo le, lìngwài, hái gēn guówài de dàxué qǔdéle liánxì, tiánxiěle bàomíng biāogé."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "还应该有国外大学给你的邀请信吧? 他们把邀请信传真给你了吗?",
+          "traduction": "Il devrait aussi y avoir une lettre d'invitation de l'université étrangère, n'est-ce pas ? Ils te l'ont faxée ?",
+          "pinyin": "Hái yīnggāi yǒu guówài dàxué gěi nǐ de yāoqīngxìn ba? Tāmen bǎ yāoqīngxìn chuánzhēn gěi nǐ le ma?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "没有啊，下个星期我就要去使馆办签证了，这可怎么办?",
+          "traduction": "Non, je dois aller à l'ambassade la semaine prochaine pour demander le visa, que dois-je faire ?",
+          "pinyin": "Méiyǒu a, xià ge xīngqī wǒ jiù yào qù shǐguǎn bàn qiānzhèng le, zhè kě zěnme bàn?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "这可是个大问题，我也不太清楚。我帮你查一下学校的电话号码，你打电话问一下吧。",
+          "traduction": "C'est un gros problème, je ne suis pas non plus très clair là-dessus. Je vais t'aider à chercher le numéro de téléphone de l'école, tu peux appeler pour demander.",
+          "pinyin": "Zhè kě shì ge dà wèntí, wǒ yě bú tài qīngchu. Wǒ bāng nǐ chá yíxià xuéxiào de diànhuà hàomǎ, nǐ dǎ diànhuà wèn yíxià ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "硕士",
+          "traduction": "master",
+          "pinyin": "shuòshì",
+          "nature": "n."
+        },
+        {
+          "mot": "毕业",
+          "traduction": "obtenir un diplôme",
+          "pinyin": "bìyè",
+          "nature": "v."
+        },
+        {
+          "mot": "博士",
+          "traduction": "doctorat",
+          "pinyin": "bóshì",
+          "nature": "n."
+        },
+        {
+          "mot": "签证",
+          "traduction": "visa",
+          "pinyin": "qiānzhèng",
+          "nature": "n."
+        },
+        {
+          "mot": "材料",
+          "traduction": "document, matériel",
+          "pinyin": "cáiliào",
+          "nature": "n."
+        },
+        {
+          "mot": "成绩",
+          "traduction": "note, résultat",
+          "pinyin": "chéngjì",
+          "nature": "n."
+        },
+        {
+          "mot": "联系",
+          "traduction": "contacter, contact",
+          "pinyin": "liánxì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "填写",
+          "traduction": "remplir (un formulaire)",
+          "pinyin": "tiánxiě",
+          "nature": "v."
+        },
+        {
+          "mot": "报名",
+          "traduction": "s'inscrire",
+          "pinyin": "bàomíng",
+          "nature": "v."
+        },
+        {
+          "mot": "表格",
+          "traduction": "formulaire, tableau",
+          "pinyin": "biǎogé",
+          "nature": "n."
+        },
+        {
+          "mot": "邀请信",
+          "traduction": "lettre d'invitation",
+          "pinyin": "yāoqīngxìn",
+          "nature": "n."
+        },
+        {
+          "mot": "传真",
+          "traduction": "fax, envoyer par fax",
+          "pinyin": "chuánzhēn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "使馆",
+          "traduction": "ambassade",
+          "pinyin": "shǐguǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "办",
+          "traduction": "gérer, s'occuper de",
+          "pinyin": "bàn",
+          "nature": "v."
+        },
+        {
+          "mot": "将来",
+          "traduction": "futur, à l'avenir",
+          "pinyin": "jiānglái",
+          "nature": "n."
+        },
+        {
+          "mot": "打算",
+          "traduction": "projet, prévoir",
+          "pinyin": "dǎsuàn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "另外",
+          "traduction": "en plus, par ailleurs",
+          "pinyin": "lìngwài",
+          "nature": "conj."
+        },
+        {
+          "mot": "取得",
+          "traduction": "obtenir",
+          "pinyin": "qǔdé",
+          "nature": "v."
+        },
+        {
+          "mot": "清楚",
+          "pinyin": "qīngchu",
+          "traduction": "clair, comprendre",
+          "nature": "adj./v."
+        },
+        {
+          "mot": "电话号码",
+          "traduction": "numéro de téléphone",
+          "pinyin": "diànhuà hàomǎ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "16-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李进",
+          "texte": "谢谢您带我参观您的公司。在参观过程中我很激动，有个问题一直想问您。",
+          "traduction": "Merci de m'avoir fait visiter votre entreprise. Pendant la visite, j'étais très ému, il y a une question que j'ai toujours voulu vous poser.",
+          "pinyin": "Xièxie nín dài wǒ cānguān nín de gōngsī. Zài cānguān guòchéng zhōng wǒ hěn jīdòng, yǒu ge wèntí yīzhí xiǎng wèn nín."
+        },
+        {
+          "personnage": "王老板",
+          "texte": "好啊！小伙子，咱们一边吃西瓜，一边聊。",
+          "traduction": "D'accord ! Jeune homme, mangeons de la pastèque et discutons en même temps.",
+          "pinyin": "Hǎo a! Xiǎohuǒzi, zánmen yìbiān chī xīguā, yìbiān liáo."
+        },
+        {
+          "personnage": "李进",
+          "texte": "您从大学毕业开始工作，到现在才十年时间，怎么给公司赚了这么多钱？这让我非常吃惊。我想向您学习一下成功的经验。",
+          "traduction": "Vous avez commencé à travailler après avoir obtenu votre diplôme universitaire, et seulement dix ans se sont écoulés jusqu'à présent. Comment avez-vous gagné tant d'argent pour l'entreprise ? Cela me surprend beaucoup. Je voudrais apprendre de votre expérience réussie.",
+          "pinyin": "Nín cóng dàxué bìyè kāishǐ gōngzuò, dào xiànzài cái shí nián shíjiān, zěnme gěi gōngsī zhuànle zhème duō qián? Zhè ràng wǒ fēicháng chījīng. Wǒ xiǎng xiàng nín xuéxí yíxià chénggōng de jīngyàn."
+        },
+        {
+          "personnage": "王老板",
+          "texte": "这个问题以前一个记者也问过我。做生意时虽然会遇到各种压力和困难，但是大家的机会都是相同的。你看，这里有三块大小不同的西瓜，我们用西瓜的大小代表钱的多少，要是我们一起开始吃，你会先选哪块？",
+          "traduction": "Un journaliste m'avait déjà posé cette question auparavant. Lorsque l'on fait des affaires, même si l'on rencontre diverses pressions et difficultés, les opportunités pour tous sont les mêmes. Regarde, il y a trois morceaux de pastèque de tailles différentes ici. Nous utilisons la taille de la pastèque pour représenter la quantité d'argent. Si nous commencions à manger ensemble, lequel choisirais-tu en premier ?",
+          "pinyin": "Zhège wèntí yǐqián yí ge jìzhě yě wènguo wǒ. Zuò shēngyì shí suīrán huì yùdào gè zhǒng yālì hé kùnnán, dànshì dàjiā de jīhuì dōu shì xiāngtóng de. Nǐ kàn, zhèlǐ yǒu sān kuài dàxiǎo bù tóng de xīguā, wǒmen yòng xīguā de dàxiǎo dàibiǎo qián de duōshǎo, yàoshi wǒmen yīqǐ kāishǐ chī, nǐ huì xiān xuǎn nǎ kuài?"
+        },
+        {
+          "personnage": "李进",
+          "texte": "我肯定先吃最大的一块了，难道您会先吃小的，放弃吃大块的机会吗？",
+          "traduction": "Je mangerais certainement le plus grand morceau en premier. Auriez-vous mangé le plus petit en premier, en abandonnant l'occasion de manger le plus grand morceau ?",
+          "pinyin": "Wǒ kěndìng xiān chī zuì dà de yí kuài le, nándào nín huì xiān chī xiǎo de, fàngqì chī dà kuài de jīhuì ma?"
+        },
+        {
+          "personnage": "王老板",
+          "texte": "我会先吃最小的一块，因为在你没吃完最大的那块时，我还有时间再多吃一块，最后一定比你吃的西瓜多。听完我的回答，恐怕你已经知道我的答案了吧。",
+          "traduction": "Je mangerais d'abord le plus petit morceau, car pendant que tu n'as pas encore fini le plus grand, j'aurai encore le temps d'en manger un de plus, et au final, je mangerai plus de pastèque que toi. Après avoir entendu ma réponse, je suppose que tu connais déjà ma réponse, n'est-ce pas ?",
+          "pinyin": "Wǒ huì xiān chī zuì xiǎo de yí kuài, yīnwèi zài nǐ méi chīwán zuì dà de nà kuài shí, wǒ hái yǒu shíjiān zài duō chī yí kuài, zuìhòu yīdìng bǐ nǐ chī de xīguā duō. Tīngwán wǒ de huídá, kǒngpà nǐ yǐjīng zhīdào wǒ de dá'àn le ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "参观",
+          "traduction": "visiter",
+          "pinyin": "cānguān",
+          "nature": "v."
+        },
+        {
+          "mot": "激动",
+          "traduction": "ému, excité",
+          "pinyin": "jīdòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "老板",
+          "traduction": "patron",
+          "pinyin": "lǎobǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "小伙子",
+          "traduction": "jeune homme",
+          "pinyin": "xiǎohuǒzi",
+          "nature": "n."
+        },
+        {
+          "mot": "咱们",
+          "traduction": "nous (inclusif)",
+          "pinyin": "zánmen",
+          "nature": "pronom"
+        },
+        {
+          "mot": "西瓜",
+          "traduction": "pastèque",
+          "pinyin": "xīguā",
+          "nature": "n."
+        },
+        {
+          "mot": "赚",
+          "traduction": "gagner de l'argent",
+          "pinyin": "zhuàn",
+          "nature": "v."
+        },
+        {
+          "mot": "吃惊",
+          "traduction": "être surpris",
+          "pinyin": "chījīng",
+          "nature": "v.o."
+        },
+        {
+          "mot": "经验",
+          "traduction": "expérience",
+          "pinyin": "jīngyàn",
+          "nature": "n."
+        },
+        {
+          "mot": "记者",
+          "traduction": "journaliste",
+          "pinyin": "jìzhě",
+          "nature": "n."
+        },
+        {
+          "mot": "生意",
+          "traduction": "affaires, commerce",
+          "pinyin": "shēngyì",
+          "nature": "n."
+        },
+        {
+          "mot": "相同",
+          "traduction": "identique, pareil",
+          "pinyin": "xiāngtóng",
+          "nature": "adj."
+        },
+        {
+          "mot": "代表",
+          "traduction": "représenter, représentant",
+          "pinyin": "dàibiǎo",
+          "nature": "v./n."
+        },
+        {
+          "mot": "块",
+          "traduction": "morceau (classificateur)",
+          "pinyin": "kuài",
+          "nature": "cl."
+        },
+        {
+          "mot": "难道",
+          "traduction": "est-ce que... (rhétorique)",
+          "pinyin": "nándào",
+          "nature": "adv."
+        },
+        {
+          "mot": "放弃",
+          "traduction": "abandonner",
+          "pinyin": "fàngqì",
+          "nature": "v."
+        },
+        {
+          "mot": "恐怕",
+          "traduction": "craindre, je crains que",
+          "pinyin": "kǒngpà",
+          "nature": "v./adv."
+        },
+        {
+          "mot": "答案",
+          "traduction": "réponse",
+          "pinyin": "dá'àn",
+          "nature": "n."
+        },
+        {
+          "mot": "过程",
+          "traduction": "processus, cours",
+          "pinyin": "guòchéng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "16-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "今年放假我又回不了家了，这次我父母又要失望了。你有什么计划？",
+          "traduction": "Cette année, pour les vacances, je ne pourrai pas rentrer à la maison de nouveau. Cette fois, mes parents vont encore être déçus. Tu as des projets ?",
+          "pinyin": "Jīnnián fàng jià wǒ yòu huí bu liǎo jiā le, zhè cì wǒ fùmǔ yòu yào shīwàng le. Nǐ yǒu shénme jìhuà?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "我计划去郊区住一个月。你不是已经买好火车票了吗？你到底怎么打算的呀？",
+          "traduction": "J'ai prévu d'aller vivre un mois en banlieue. Tu n'avais pas déjà acheté ton billet de train ? Qu'est-ce que tu comptes faire au final ?",
+          "pinyin": "Wǒ jìhuà qù jiāoqū zhù yí ge yuè. Nǐ bù shì yǐjīng mǎihǎo huǒchēpiào le ma? Nǐ dàodǐ zěnme dǎsuàn de ya?"
+        },
+        {
+          "personnage": "小林",
+          "texte": "昨天一个外地的好朋友打电话说要来旅游，让我当导游，我实在不好意思拒绝。",
+          "traduction": "Hier, un bon ami de l'extérieur de la ville a appelé pour dire qu'il voulait voyager et m'a demandé de lui servir de guide. Je n'ose vraiment pas refuser.",
+          "pinyin": "Zuótiān yí ge wàidì de hǎo péngyou dǎ diànhuà shuō yào lái lǚyóu, ràng wǒ dāng dǎoyóu, wǒ shízài bù hǎo yìsi jùjué."
+        },
+        {
+          "personnage": "小李",
+          "texte": "其实拒绝并不表示不愿意帮忙。遇到解决不了的问题或者无法完成的任务时，拒绝正好说明你对朋友负责。这也是对你父母负责的态度。",
+          "traduction": "En fait, refuser ne signifie pas que l'on ne veut pas aider. Lorsque tu rencontres un problème insoluble ou une tâche irréalisable, refuser montre justement que tu es responsable envers ton ami. C'est aussi une attitude responsable envers tes parents.",
+          "pinyin": "Qíshí jùjué bìng bù biǎoshì bù yuànyì bāng máng. Yùdào jiějué bu liǎo de wèntí huòzhě wúfǎ wánchéng de rènwu shí, jùjué zhènghǎo shuōmíng nǐ duì péngyou fùzé. Zhè yě shì duì nǐ fùmǔ fùzé de tàidù."
+        },
+        {
+          "personnage": "小林",
+          "texte": "既然别人找我帮忙，说明他真的很需要我的帮助。我担心要是说“不”的话，会让他误会和伤心。",
+          "traduction": "Puisque quelqu'un me demande de l'aide, cela signifie qu'il a vraiment besoin de mon aide. Je crains que si je dis \"non\", cela ne le fasse mal comprendre et le rende triste.",
+          "pinyin": "Jìrán biérén zhǎo wǒ bāng máng, shuōmíng tā zhēn de hěn xūyào wǒ de bāngzhù. Wǒ dānxīn yàoshi shuō “bù” dehuà, huì ràng tā wùhuì hé shāngxīn."
+        },
+        {
+          "personnage": "小李",
+          "texte": "别担心！如果你用一个既合适又礼貌的方法告诉朋友，他一定会原谅你的。",
+          "traduction": "Ne t'inquiète pas ! Si tu utilises une méthode à la fois appropriée et polie pour le dire à ton ami, il te pardonnera certainement.",
+          "pinyin": "Bié dānxīn! Rúguǒ nǐ yòng yí ge jì héshì yòu lǐmào de fāngfǎ gàosu péngyou, tā yīdìng huì yuánliàng nǐ de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "失望",
+          "traduction": "déçu, décevoir",
+          "pinyin": "shīwàng",
+          "nature": "adj./v."
+        },
+        {
+          "mot": "计划",
+          "traduction": "plan, planifier",
+          "pinyin": "jìhuà",
+          "nature": "n./v."
+        },
+        {
+          "mot": "郊区",
+          "traduction": "banlieue",
+          "pinyin": "jiāoqū",
+          "nature": "n."
+        },
+        {
+          "mot": "到底",
+          "traduction": "au final, après tout",
+          "pinyin": "dàodǐ",
+          "nature": "adv."
+        },
+        {
+          "mot": "外地",
+          "traduction": "autre ville, autre région",
+          "pinyin": "wàidì",
+          "nature": "n."
+        },
+        {
+          "mot": "导游",
+          "traduction": "guide touristique",
+          "pinyin": "dǎoyóu",
+          "nature": "n."
+        },
+        {
+          "mot": "拒绝",
+          "traduction": "refuser",
+          "pinyin": "jùjué",
+          "nature": "v."
+        },
+        {
+          "mot": "并且",
+          "traduction": "et de plus, en outre",
+          "pinyin": "bìngqiě",
+          "nature": "conj."
+        },
+        {
+          "mot": "负责",
+          "traduction": "être responsable de",
+          "pinyin": "fùzé",
+          "nature": "v."
+        },
+        {
+          "mot": "态度",
+          "traduction": "attitude",
+          "pinyin": "tàidù",
+          "nature": "n."
+        },
+        {
+          "mot": "既然",
+          "traduction": "puisque",
+          "pinyin": "jìrán",
+          "nature": "conj."
+        },
+        {
+          "mot": "误会",
+          "traduction": "malentendu, mal comprendre",
+          "pinyin": "wùhuì",
+          "nature": "n./v."
+        },
+        {
+          "mot": "伤心",
+          "traduction": "triste, chagriné",
+          "pinyin": "shāngxīn",
+          "nature": "adj."
+        },
+        {
+          "mot": "礼貌",
+          "traduction": "poli, politesse",
+          "pinyin": "lǐmào",
+          "nature": "adj./n."
+        },
+        {
+          "mot": "原谅",
+          "traduction": "pardonner",
+          "pinyin": "yuánliàng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "16-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "有些同学经常把“明天”和“将来”挂在嘴边，常说作业明天再完成，下次考试一定好好儿复习，等等。这种态度会浪费时间，不但会让你到最后什么事情都做不成，而且还得不到别人的同情。所以不要把什么事情都推到“明天”，一切从现在做起。就拿学汉语来说吧，首先要注意课前预习，找出第二天要学习的重点；其次，上课时要认真听，不能马虎；最后，课后要记得复习。只要这样，汉语就能越学越好，越说越自信。",
+          "traduction": "Certains camarades de classe ont souvent les mots \"demain\" et \"avenir\" à la bouche, disant souvent que les devoirs seront terminés demain, qu'ils réviseront bien pour le prochain examen, etc. Cette attitude fera perdre du temps, non seulement elle t'empêchera de réaliser quoi que ce soit à la fin, mais en plus tu ne recevras pas la sympathie des autres. C'est pourquoi il ne faut pas repousser les choses à \"demain\", tout doit commencer dès maintenant. Prenez l'apprentissage du chinois par exemple : tout d'abord, il faut faire attention à la préparation avant le cours, trouver les points clés à étudier le lendemain ; ensuite, pendant le cours, il faut écouter attentivement et ne pas être négligent ; enfin, après le cours, il faut se souvenir de réviser. Seulement ainsi, le chinois s'améliorera de plus en plus, et tu parleras avec de plus en plus de confiance.",
+          "pinyin": "Yǒuxiē tóngxué jīngcháng bǎ “míngtiān” hé “jiānglái” guà zài zuǐ biān, cháng shuō zuòyè míngtiān zài wánchéng, xià cì kǎoshì yīdìng hǎohǎor fúxí, děngděng. Zhè zhǒng tàidù huì làngfèi shíjiān, búdàn huì ràng nǐ dào zuìhòu shénme shíqíng dōu zuò bu chéng, érqiě hái dé bu dào biérén de tóngqíng. Suǒyǐ bú yào bǎ shénme shíqíng dōu tuī dào “míngtiān”, yīqiè cóng xiànzài zuòqǐ. Jiù ná xué Hànyǔ lái shuō ba, shǒuxiān yào zhùyì kè qián yùxí, zhǎochū dì-èr tiān yào xuéxí de zhòngdiǎn; qícì, shàng kè shí yào rènzhēn tīng, bù néng mǎhu; zuìhòu, kè hòu yào jìde fúxí. Zhǐyào zhèyàng, Hànyǔ jiù néng yuè xué yuè hǎo, yuè shuō yuè zìxìn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "挂在嘴边",
+          "traduction": "avoir toujours à la bouche",
+          "pinyin": "guà zài zuǐbiān",
+          "nature": "expr."
+        },
+        {
+          "mot": "浪费",
+          "traduction": "gaspiller",
+          "pinyin": "làngfèi",
+          "nature": "v."
+        },
+        {
+          "mot": "不但…而且…",
+          "traduction": "non seulement… mais aussi…",
+          "pinyin": "búdàn… érqiě…",
+          "nature": "conj."
+        },
+        {
+          "mot": "同情",
+          "traduction": "sympathie, compatir",
+          "pinyin": "tóngqíng",
+          "nature": "n./v."
+        },
+        {
+          "mot": "推",
+          "traduction": "repousser, pousser",
+          "pinyin": "tuī",
+          "nature": "v."
+        },
+        {
+          "mot": "一切",
+          "traduction": "tout",
+          "pinyin": "yīqiè",
+          "nature": "pronom"
+        },
+        {
+          "mot": "首先",
+          "traduction": "d'abord",
+          "pinyin": "shǒuxiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "预习",
+          "traduction": "préparer (une leçon)",
+          "pinyin": "yùxí",
+          "nature": "v."
+        },
+        {
+          "mot": "找出",
+          "traduction": "trouver, débusquer",
+          "pinyin": "zhǎochū",
+          "nature": "v."
+        },
+        {
+          "mot": "重点",
+          "traduction": "point clé",
+          "pinyin": "zhòngdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "其次",
+          "traduction": "ensuite",
+          "pinyin": "qícì",
+          "nature": "adv."
+        },
+        {
+          "mot": "马虎",
+          "traduction": "négligent",
+          "pinyin": "mǎhu",
+          "nature": "adj."
+        },
+        {
+          "mot": "复习",
+          "traduction": "réviser",
+          "pinyin": "fùxí",
+          "nature": "v."
+        },
+        {
+          "mot": "自信",
+          "traduction": "confiant",
+          "pinyin": "zìxìn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "16-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "当你认为自己在哪方面很优秀时，千万要冷静，不要骄傲。因为这个世界很大，“天外有天，人外有人”，很可能有人在这方面比你更厉害。你现在是第一，并不表示你永远都是第一。就像比赛一样，没有人会永远输，也没有人会一直赢。我们知道的越多，就会发现自己不懂的也越多。我们应该重视平时的积累，多向周围的人学习。如果你敢诚实地说出自己对哪方面不了解，并不说明自己比别人差，相反，这样做更能得到别人的尊重。",
+          "traduction": "Lorsque tu penses être très bon dans un certain domaine, il faut absolument rester calme et ne pas être arrogant. Car le monde est vaste, \"il y a un ciel au-delà du ciel, il y a des gens au-delà des gens\" (il y a toujours meilleur que soi), il est très probable que quelqu'un soit plus fort que toi dans ce domaine. Si tu es premier maintenant, cela ne signifie pas que le seras toujours. C'est comme une compétition, personne ne perdra toujours et personne ne gagnera toujours. Plus nous en savons, plus nous découvrons que nous ne savons pas. Nous devrions attacher de l'importance à l'accumulation habituelle, et apprendre davantage des gens autour de nous. Si tu oses dire honnêtement que tu ne comprends pas quelque chose, cela ne signifie pas que tu es moins bon que les autres, au contraire, cela te permettra de gagner davantage le respect des autres.",
+          "pinyin": "Dāng nǐ rènwéi zìjǐ zài nǎ fāngmiàn hěn yōuxiù shí, qiānwàn yào lěngjìng, bùyào jiāo'ào. Yīnwèi zhège shìjiè hěn dà, “tiān wài yǒu tiān, rén wài yǒu rén”, hěn kěnéng yǒu rén zài zhè fāngmiàn bǐ nǐ gèng lìhài. Nǐ xiànzài shì dì-yī, bìng bù biǎoshì nǐ yǒngyuán dōu shì dì-yī. Jiù xiàng bǐsài yíyàng, méiyǒu rén huì yǒngyuán shū, yě méiyǒu rén huì yīzhí yíng. Wǒmen zhīdào de yuè duō, jiù huì fāxiàn zìjǐ bù dǒng de yě yuè duō. Wǒmen yīnggāi zhòngshì píngshí de jīlěi, duō xiàng zhōuwéi de rén xuéxí. Rúguǒ nǐ gǎn chéngshí de shuō chū zìjǐ duì nǎ fāngmiàn bù liǎojiě, bìng bù shuōmíng zìjǐ bǐ biérén chà, xiàngfǎn, zhèyàng zuò gèng néng dédào biérén de zūnzhòng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "优秀",
+          "traduction": "excellent",
+          "pinyin": "yōuxiù",
+          "nature": "adj."
+        },
+        {
+          "mot": "冷静",
+          "traduction": "calme",
+          "pinyin": "lěngjìng",
+          "nature": "adj."
+        },
+        {
+          "mot": "骄傲",
+          "traduction": "fier, arrogant",
+          "pinyin": "jiāo'ào",
+          "nature": "adj./v."
+        },
+        {
+          "mot": "天外有天，人外有人",
+          "traduction": "il y a toujours meilleur que soi",
+          "pinyin": "tiān wài yǒu tiān, rén wài yǒu rén",
+          "nature": "expr."
+        },
+        {
+          "mot": "厉害",
+          "traduction": "fort, redoutable",
+          "pinyin": "lìhài",
+          "nature": "adj."
+        },
+        {
+          "mot": "表示",
+          "traduction": "exprimer, signifier",
+          "pinyin": "biǎoshì",
+          "nature": "v."
+        },
+        {
+          "mot": "永远",
+          "traduction": "toujours, éternellement",
+          "pinyin": "yǒngyuǎn",
+          "nature": "adv."
+        },
+        {
+          "mot": "输",
+          "traduction": "perdre",
+          "pinyin": "shū",
+          "nature": "v."
+        },
+        {
+          "mot": "赢",
+          "traduction": "gagner",
+          "pinyin": "yíng",
+          "nature": "v."
+        },
+        {
+          "mot": "积累",
+          "traduction": "accumuler, accumulation",
+          "pinyin": "jīlěi",
+          "nature": "v./n."
+        },
+        {
+          "mot": "周围",
+          "traduction": "environs, autour",
+          "pinyin": "zhōuwéi",
+          "nature": "n."
+        },
+        {
+          "mot": "诚实",
+          "traduction": "honnête",
+          "pinyin": "chéngshí",
+          "nature": "adj."
+        },
+        {
+          "mot": "差",
+          "traduction": "mauvais, inférieur",
+          "pinyin": "chà",
+          "nature": "adj."
+        },
+        {
+          "mot": "相反",
+          "traduction": "au contraire, opposé",
+          "pinyin": "xiàngfǎn",
+          "nature": "conj./adj."
+        },
+        {
+          "mot": "尊重",
+          "traduction": "respecter, respect",
+          "pinyin": "zūnzhòng",
+          "nature": "v./n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "16-6",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "李白（701—762），是中国唐朝时期著名的诗人。他小时候对学习很不感兴趣，经常跑到外面玩儿。一天，李白在河边发现一位老婆婆竟然在磨一根铁棒子。李白觉得很好奇，就走过去问老婆婆在干什么。原来老婆婆的孙女要学绣花，她要给孙女做一根绣花针。他听完以后，像大部分孩子一样哈哈大笑，因为他认为把铁棒子磨成绣花针太浪费时间了，等老婆婆磨好了，她孙女可能也变成老婆婆了。可是，老婆婆自信地告诉他：“只要功夫深，铁杵磨成针。”听完老婆婆的回答，李白突然明白了一个道理：无论做什么事情，只要坚持就可能成功。从此，李白就开始努力学习、积累知识，最终成为一名伟大的诗人。看完这个故事，你知道努力和坚持对成功有多么重要了吧？",
+          "traduction": "Li Bai (701-762) était un célèbre poète de la dynastie Tang de Chine. Quand il était jeune, Li Bai n'était pas du tout intéressé par les études et il allait souvent jouer dehors. Un jour, Li Bai vit une vieille femme au bord de la rivière qui était étonnamment en train d'aiguiser un pilon de fer. Li Bai était très curieux, alors il s'approcha pour demander à la vieille femme ce qu'elle faisait. Il s'est avéré que la petite-fille de la vieille femme voulait apprendre la broderie, et elle voulait lui fabriquer une aiguille à broder. Après avoir entendu cela, il a éclaté de rire comme la plupart des enfants, car il pensait que transformer un pilon de fer en aiguille à broder était une perte de temps, et que quand la vieille femme aurait fini d'aiguiser, sa petite-fille serait peut-être elle aussi devenue une vieille femme. Mais la vieille femme lui dit avec confiance : \"Tant que l'effort est profond, un pilon de fer peut être affûté en aiguille.\" Après avoir entendu la réponse de la vieille femme, Li Bai comprit soudain un principe : peu importe ce que l'on fait, tant que l'on persévère, on peut réussir. À partir de ce moment-là, Li Bai commença à étudier avec diligence, à accumuler des connaissances, et devint finalement un grand poète. Après avoir lu cette histoire, tu dois savoir à quel point l'effort et la persévérance sont importants pour le succès, n'est-ce pas ?",
+          "pinyin": "Lǐ Bái (qī líng yī — qī liù èr), shì Zhōngguó Tángcháo shíqī zhùmíng de shīrén. Tā xiǎoshíhou duì xuéxí hěn bù gǎnxìngqù, jīngcháng pǎodào wàimiàn wánr. Yì tiān, Lǐ Bái zài hé biān fāxiàn yí wèi lǎopópo jìngrán zài mó yì gēn tiě bàngzi. Lǐ Bái juéde hěn hàoqí, jiù zǒu guòqù wèn lǎopópo zài gàn shénme. Yuánlái lǎopópo de sūnnǚ yào xué xiùhuā, tā yào gěi sūnnǚ zuò yì gēn xiùhuāzhēn. Tā tīngwán yǐhòu, xiàng dà bùfen háizi yíyàng hāhā dà xiào, yīnwèi tā rènwéi bǎ tiě bàngzi mó chéng xiùhuāzhēn tài làngfèi shíjiān le, děng lǎopópo mó hǎo le, tā sūnnǚ kěnéng yě biànchéng lǎopópo le. Kěshì, lǎopópo zìxìn de gàosu tā: “Zhǐyào gōngfu shēn, tiěchǔ mó chéng zhēn.” Tīngwán lǎopópo de huídá, Lǐ Bái tūrán míngbái le yí ge dàolǐ: Wúlùn zuò shénme shìqíng, zhǐyào jiānchí jiù kěnéng chénggōng. Cóngcǐ, Lǐ Bái jiù kāishǐ nǔlì xuéxí, jīlěi zhīshi, zuìzhōng chéngwéi yì míng wěidà de shīrén. Kànwán zhège gùshi, nǐ zhīdào nǔlì hé jiānchí duì chénggōng yǒu duōme zhòngyào le ba?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "严重",
+          "traduction": "grave, sérieux",
+          "pinyin": "yánzhòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "重视",
+          "traduction": "attacher de l'importance à",
+          "pinyin": "zhòngshì",
+          "nature": "v."
+        },
+        {
+          "mot": "诗人",
+          "traduction": "poète",
+          "pinyin": "shīrén",
+          "nature": "n."
+        },
+        {
+          "mot": "感兴趣",
+          "traduction": "être intéressé par",
+          "pinyin": "gǎnxìngqù",
+          "nature": "v.o."
+        },
+        {
+          "mot": "老婆婆",
+          "traduction": "vieille femme",
+          "pinyin": "lǎopópo",
+          "nature": "n."
+        },
+        {
+          "mot": "竟然",
+          "traduction": "de manière inattendue, étonnamment",
+          "pinyin": "jìngrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "磨",
+          "traduction": "moudre, polir, frotter",
+          "pinyin": "mó",
+          "nature": "v."
+        },
+        {
+          "mot": "棒子",
+          "traduction": "bâton, massue, épi",
+          "pinyin": "bàngzi",
+          "nature": "n."
+        },
+        {
+          "mot": "杵",
+          "traduction": "pilon",
+          "pinyin": "chǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "好奇",
+          "traduction": "curieux",
+          "pinyin": "hàoqí",
+          "nature": "adj."
+        },
+        {
+          "mot": "绣花",
+          "traduction": "broder",
+          "pinyin": "xiùhuā",
+          "nature": "v."
+        },
+        {
+          "mot": "针",
+          "traduction": "aiguille",
+          "pinyin": "zhēn",
+          "nature": "n."
+        },
+        {
+          "mot": "功夫",
+          "traduction": "effort, compétence, kung-fu",
+          "pinyin": "gōngfu",
+          "nature": "n."
+        },
+        {
+          "mot": "铁杵磨成针",
+          "traduction": "à force de persévérance, on finit par réussir (lit. un pilon de fer peut être affûté en aiguille)",
+          "pinyin": "tiěchǔ mó chéng zhēn",
+          "nature": "expr."
+        },
+        {
+          "mot": "明白",
+          "traduction": "comprendre",
+          "pinyin": "míngbái",
+          "nature": "v."
+        },
+        {
+          "mot": "道理",
+          "traduction": "principe, raison, bon sens",
+          "pinyin": "dàolǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "坚持",
+          "traduction": "persévérer, insister",
+          "pinyin": "jiānchí",
+          "nature": "v."
+        },
+        {
+          "mot": "知识",
+          "traduction": "connaissance",
+          "pinyin": "zhīshi",
+          "nature": "n."
+        },
+        {
+          "mot": "最终",
+          "traduction": "finalement, en fin de compte",
+          "pinyin": "zuìzhōng",
+          "nature": "adv."
+        },
+        {
+          "mot": "伟大",
+          "traduction": "grand, grandiose",
+          "pinyin": "wěidà",
+          "nature": "adj."
+        },
+        {
+          "mot": "重要",
+          "traduction": "important",
+          "pinyin": "zhòngyào",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “可” (kě) pour l'emphase.",
+      "sous_points": [
+        {
+          "structure": "可 (adverbe)",
+          "description": "L'adverbe “可” est utilisé pour l'emphase. Il peut aussi être utilisé dans une question rhétorique pour renforcer le ton.",
+          "exemples": [
+            {
+              "texte": "这可是个大问题，我也不太清楚。",
+              "traduction": "C'est vraiment un gros problème, je ne suis pas non plus très clair là-dessus.",
+              "pinyin": "Zhè kě shì ge dà wèntí, wǒ yě bú tài qīngchu."
+            },
+            {
+              "texte": "下个星期就要去使馆办签证了，这可怎么办？",
+              "traduction": "Je dois aller à l'ambassade la semaine prochaine pour demander le visa, que faire (vraiment) ?",
+              "pinyin": "Xià ge xīngqī jiù yào qù shǐguǎn bàn qiānzhèng le, zhè kě zěnme bàn?"
+            },
+            {
+              "texte": "我办了一张那个理发店的会员卡，理发可节约了不少钱。",
+              "traduction": "J'ai fait une carte de membre pour ce salon de coiffure, la coupe de cheveux a vraiment permis d'économiser pas mal d'argent.",
+              "pinyin": "Wǒ bànle yì zhāng nàge lǐfàdiàn de huìyuánkǎ, lǐfà kě jiéyuē le bù shǎo qián."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot “恐怕” (kǒngpà) : différents usages (verbe et adverbe).",
+      "sous_points": [
+        {
+          "structure": "恐怕 (verbe)",
+          "description": "Le verbe “恐怕” signifie “craindre” ou “avoir peur”.",
+          "exemples": [
+            {
+              "texte": "我的工作经验还比较少，那份工作我恐怕完成不了。",
+              "traduction": "Mon expérience professionnelle est encore relativement faible, je crains de ne pas pouvoir accomplir ce travail.",
+              "pinyin": "Wǒ de gōngzuò jīngyàn hái bǐjiào shǎo, nà fèn gōngzuò wǒ kǒngpà wánchéng bu liǎo."
+            },
+            {
+              "texte": "这几个动作我恐怕做得不标准，所以比赛前要多多练习。",
+              "traduction": "Je crains de ne pas faire ces mouvements de manière standard, donc je dois m'entraîner davantage avant le match.",
+              "pinyin": "Zhè jǐ ge dòngzuò wǒ kǒngpà zuò de bù biāozhǔn, suǒyǐ bǐsài qián yào duōduō liànxí."
+            }
+          ]
+        },
+        {
+          "structure": "恐怕 (adverbe, estimation avec inquiétude)",
+          "description": "L'adverbe “恐怕” exprime une estimation accompagnée d'une légère inquiétude.",
+          "exemples": [
+            {
+              "texte": "这个会议室的座位恐怕不够，还是换到旁边那个大的吧。",
+              "traduction": "Il se peut qu'il n'y ait pas assez de places dans cette salle de réunion, il vaut mieux changer pour la grande à côté.",
+              "pinyin": "Zhège huìyìshì de zuòwèi kǒngpà bù gòu, háishi huàn dào pángbiān nàge dà de ba."
+            },
+            {
+              "texte": "有些事情如果你一定要找一个正确答案，恐怕会让简单的生活变得复杂。",
+              "traduction": "Si tu dois absolument trouver une réponse correcte à certaines choses, cela risque de rendre une vie simple compliquée.",
+              "pinyin": "Yǒuxiē shìqíng rúguǒ nǐ yīdìng yào zhǎo yí ge zhèngquè dá'àn, kǒngpà huì ràng jiǎndān de shēnghuó biànde fùzá."
+            }
+          ]
+        },
+        {
+          "structure": "恐怕 (adverbe, estimation/conjecture)",
+          "description": "L'adverbe “恐怕” indique une estimation ou une conjecture, signifiant “probablement, peut-être”.",
+          "exemples": [
+            {
+              "texte": "听完我的回答，恐怕你已经知道我的答案了吧。",
+              "traduction": "Après avoir entendu ma réponse, tu connais probablement déjà ma réponse, n'est-ce pas ?",
+              "pinyin": "Tīngwán wǒ de huídá, kǒngpà nǐ yǐjīng zhīdào wǒ de dá'àn le ba."
+            },
+            {
+              "texte": "京剧演出7点就开始了，现在恐怕已经结束了。",
+              "traduction": "La représentation d'opéra de Pékin a commencé à 7 heures, maintenant elle est probablement déjà terminée.",
+              "pinyin": "Jīngjù yǎnchū qī diǎn jiù kāishǐ le, xiànzài kǒngpà yǐjīng jiéshù le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Comparaison de 恐怕 (kǒngpà) et 怕 (pà)",
+      "sous_points": [
+        {
+          "structure": "Similitude 1: Les deux sont des verbes signifiant 'craindre'",
+          "description": "Les deux peuvent être utilisés comme verbes, signifiant 'craindre' ou 'avoir peur'.",
+          "exemples": [
+            {
+              "texte": "从这儿坐地铁到那儿至少得五十分钟，马克恐怕/怕来不及了。",
+              "traduction": "De là, il faut au moins cinquante minutes en métro pour y aller, Marc craint/a peur de ne pas arriver à temps.",
+              "pinyin": "Cóng zhèr zuò dìtiě dào nàr zhìshǎo děi wǔshí fēnzhōng, Mǎkè kǒngpà/pà láibují le."
+            }
+          ]
+        },
+        {
+          "structure": "Similitude 2: Les deux sont des adverbes d'estimation avec une nuance d'inquiétude",
+          "description": "Les deux peuvent être utilisés comme adverbes indiquant une estimation, souvent avec une nuance d'inquiétude.",
+          "exemples": [
+            {
+              "texte": "如果说一对夫妻缺少或者没有共同语言，那问题恐怕/怕就大了。",
+              "traduction": "Si un couple manque ou n'a pas de langage commun, alors le problème risque/craint d'être grand.",
+              "pinyin": "Rúguǒ shuō yí duì fūqī quēshǎo huòzhě méiyǒu gòngtóng yǔyán, nà wèntí kǒngpà/pà jiù dà le."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1: Position par rapport au verbe/nom (quand utilisés comme verbes)",
+          "description": "Quand ils sont utilisés comme verbes (sens de 'craindre'), '恐怕' ne peut être utilisé que devant un verbe, pas devant un nom. '怕' peut être utilisé devant un verbe ou un nom.",
+          "exemples": [
+            {
+              "texte": "我恐怕/怕忘了这件事，所以把这件事记在本子上。",
+              "traduction": "Je crains/ai peur d'avoir oublié cette chose, alors je l'ai notée sur mon carnet.",
+              "pinyin": "Wǒ kǒngpà/pà wàngle zhè jiàn shì, suǒyǐ bǎ zhè jiàn shì jì zài běnzi shang."
+            },
+            {
+              "texte": "我怕你忘了这件事，所以打电话提醒你一下你。",
+              "traduction": "J'ai peur que tu aies oublié cette chose, alors je t'ai appelé pour te le rappeler.",
+              "pinyin": "Wǒ pà nǐ wàngle zhè jiàn shì, suǒyǐ dǎ diànhuà tíxǐng nǐ yíxià nǐ."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2: Position par rapport au sujet (quand utilisés comme adverbes)",
+          "description": "Quand ils sont utilisés comme adverbes, '恐怕' peut être utilisé avant ou après le sujet, tandis que '怕' est uniquement utilisé après le sujet.",
+          "exemples": [
+            {
+              "texte": "刚才听广播说明天可能会下大雨，恐怕足球比赛不能举行了。",
+              "traduction": "Je viens d'entendre à la radio qu'il pourrait pleuvoir fortement demain, je crains que le match de football ne puisse avoir lieu.",
+              "pinyin": "Gāngcái tīng guǎngbō shuō míngtiān kěnéng huì xià dàyǔ, kǒngpà zúqiú bǐsài bù néng jǔxíng le."
+            },
+            {
+              "texte": "刚才听广播说明天可能会下大雨，足球比赛恐怕/怕不能举行了。",
+              "traduction": "Je viens d'entendre à la radio qu'il pourrait pleuvoir fortement demain, le match de football craint/a peur de ne pas pouvoir avoir lieu.",
+              "pinyin": "Gāngcái tīng guǎngbō shuō míngtiān kěnéng huì xià dàyǔ, zúqiú bǐsài kǒngpà/pà bù néng jǔxíng le."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 3: '怕' peut prendre un objet",
+          "description": "Quand '怕' est un verbe, il peut prendre un objet, signifiant 'avoir peur de (quelqu'un, quelque chose ou une situation spécifique)'. '恐怕' n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "找工作关键还是看能力，有能力的人不怕找不到好工作。",
+              "traduction": "Pour trouver un emploi, l'essentiel est la compétence. Les personnes compétentes n'ont pas peur de ne pas trouver un bon emploi.",
+              "pinyin": "Zhǎo gōngzuò guānjiàn háishi kàn nénglì, yǒu nénglì de rén bù pà zhǎo bu dào hǎo gōngzuò."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 4: '恐怕' comme estimation/conjecture",
+          "description": "Quand '恐怕' est un adverbe, il peut aussi exprimer une estimation ou une conjecture, et peut généralement être remplacé par '也许' ou '大概'. '怕' n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "好久没见过他了，他离开这里恐怕有二十天了。",
+              "traduction": "Je ne l'ai pas vu depuis longtemps, il est probablement parti d'ici depuis vingt jours.",
+              "pinyin": "Hǎojiǔ méi jiànguo tā le, tā líkāi zhèlǐ kǒngpà yǒu èrshí tiān le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'adverbe et le verbe “到底” (dàodǐ).",
+      "sous_points": [
+        {
+          "structure": "到底 (verbe)",
+          "description": "Le verbe “到底” signifie “jusqu'à la fin, jusqu'au bout”.",
+          "exemples": [
+            {
+              "texte": "今天我一定陪你逛街逛到底，保证让你买到合适的衣服。",
+              "traduction": "Aujourd'hui, je t'accompagnerai sûrement faire du shopping jusqu'au bout, je te garantis que tu trouveras des vêtements qui te conviennent.",
+              "pinyin": "Jīntiān wǒ yīdìng péi nǐ guàngjiē guàng dào dǐ, bǎozhèng ràng nǐ mǎi dào héshì de yīfu."
+            },
+            {
+              "texte": "要是你觉得情人节只送巧克力还不够浪漫，那就再带她看《将爱情进行到底》这个爱情电影吧。",
+              "traduction": "Si tu penses qu'offrir seulement du chocolat pour la Saint-Valentin n'est pas assez romantique, alors emmène-la voir le film d'amour 《Mener l'amour jusqu'au bout》.",
+              "pinyin": "Yàoshi nǐ juéde qíngrénjié zhǐ sòng qiǎokèlì hái bú gòu làngmàn, nà jiù zài dài tā kàn 《Jiāng Àiqíng Jìnxíng Dàodǐ》 zhège àiqíng diànyǐng ba."
+            }
+          ]
+        },
+        {
+          "structure": "到底 (adverbe dans les questions)",
+          "description": "L'adverbe “到底” est utilisé dans les phrases interrogatives ou les phrases non interrogatives avec un pronom interrogatif pour approfondir l'interrogation. Il ne peut pas être utilisé dans les questions fermées avec “吗”.",
+          "exemples": [
+            {
+              "texte": "你不是已经买好火车票了吗？你到底怎么打算的呀？",
+              "traduction": "Tu n'avais pas déjà acheté ton billet de train ? Qu'est-ce que tu comptes faire au final ?",
+              "pinyin": "Nǐ bú shì yǐjīng mǎihǎo huǒchēpiào le ma? Nǐ dàodǐ zěnme dǎsuàn de ya?"
+            },
+            {
+              "texte": "我给他打了好几次电话了，可是一直没人接，也不知道他到底是怎么回事。",
+              "traduction": "Je l'ai appelé plusieurs fois, mais personne n'a jamais répondu, et je ne sais pas du tout ce qui lui arrive.",
+              "pinyin": "Wǒ gěi tā dǎle hǎo jǐ cì diànhuà le, kěshì yīzhí méi rén jiē, yě bù zhīdào tā dàodǐ shì zěnme huí shì."
+            }
+          ]
+        },
+        {
+          "structure": "到底 (adverbe avec pronom interrogatif sujet)",
+          "description": "Lorsque “到底” est utilisé dans une phrase interrogative ou une phrase non interrogative avec un pronom interrogatif, si le sujet est un pronom interrogatif, “到底” doit être placé avant le sujet.",
+          "exemples": [
+            {
+              "texte": "到底谁去参加比赛，大家还没决定。",
+              "traduction": "Qui va finalement participer au match, tout le monde n'a pas encore décidé.",
+              "pinyin": "Dàodǐ shéi qù cānjiā bǐsài, dàjiā hái méi juédìng."
+            },
+            {
+              "texte": "每个人都希望自己健康，那么到底什么是健康呢？不同的人有不同的理解。",
+              "traduction": "Chacun espère être en bonne santé, alors qu'est-ce que la santé au final ? Différentes personnes ont différentes compréhensions.",
+              "pinyin": "Měi ge rén dōu xīwàng zìjǐ jiànkāng, nàme dàodǐ shénme shì jiànkāng ne? Bù tóng de rén yǒu bù tóng de lǐjiě."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La structure “拿……来说” pour introduire un exemple.",
+      "sous_points": [
+        {
+          "structure": "拿……来说",
+          "description": "Dans la structure “拿……来说”, “拿” est une préposition utilisée pour introduire un sujet ou une situation à illustrer.",
+          "exemples": [
+            {
+              "texte": "这次招聘很多人符合公司的要求，拿他来说，他不仅专业符合职业要求，而且还有工作经验。",
+              "traduction": "De nombreuses personnes correspondent aux exigences de l'entreprise pour ce recrutement. Prenez-le par exemple, non seulement sa spécialité correspond aux exigences professionnelles, mais il a aussi de l'expérience professionnelle.",
+              "pinyin": "Zhè cì zhāopìn hěn duō rén fúhé gōngsī de yāoqiú, ná tā lái shuō, tā bùjǐn zhuānyè fúhé zhíyè yāoqiú, érqiě hái yǒu gōngzuò jīngyàn."
+            },
+            {
+              "texte": "如果一个汉字中有“氵”这个部分，说明这个字的意思很可能和水有关系，拿“河、流、洗、汁”这几个字来说，它们都跟水有关。",
+              "traduction": "Si un caractère chinois contient la partie “氵” (radical de l'eau), cela signifie que le sens de ce caractère est très probablement lié à l'eau. Prenez les caractères “河, 流, 洗, 汁” par exemple, ils sont tous liés à l'eau.",
+              "pinyin": "Rúguǒ yí ge Hànzì zhōng yǒu “shuǐ” zhège bùfen, shuōmíng zhège zì de yìsi hěn kěnéng hé shuǐ yǒu guānxì, ná “hé, liú, xǐ, zhī” zhè jǐ ge zì lái shuō, tāmen dōu gēn shuǐ yǒu guān."
+            },
+            {
+              "texte": "所以不要把什么事情都推到“明天”，一切从现在做起。就拿学汉语来说吧，首先要注意课前预习，找出第二天要学习的重点……",
+              "traduction": "C'est pourquoi il ne faut pas repousser les choses à “demain”, tout doit commencer dès maintenant. Prenez l'apprentissage du chinois par exemple : tout d'abord, il faut faire attention à la préparation avant le cours, trouver les points clés à étudier le lendemain...",
+              "pinyin": "Suǒyǐ bú yào bǎ shénme shíqíng dōu tuī dào “míngtiān”, yīqiè cóng xiànzài zuòqǐ. Jiù ná xué Hànyǔ lái shuō ba, shǒuxiān yào zhùyì kè qián yùxí, zhǎochū dì-èr tiān yào xuéxí de zhòngdiǎn..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Le verbe modal “敢” (gǎn).",
+      "sous_points": [
+        {
+          "structure": "敢 (verbe modal)",
+          "description": "Le verbe modal “敢” est utilisé avant un verbe, indiquant la confiance à faire quelque chose ou le courage de faire quelque chose.",
+          "exemples": [
+            {
+              "texte": "我们应该把那些敢说真话的人当成“镜子”，这样才能及时发现自己的缺点。",
+              "traduction": "Nous devrions considérer ceux qui osent dire la vérité comme des “miroirs”, c'est ainsi que nous pourrons découvrir nos propres défauts à temps.",
+              "pinyin": "Wǒmen yīnggāi bǎ nàxiē gǎn shuō zhēnhuà de rén dàngchéng “jìngzi”, zhèyàng cáinéng jíshí fāxiàn zìjǐ de quēdiǎn."
+            },
+            {
+              "texte": "小时候我总喜欢躺在床上看书，结果眼睛越来越不好，所以从那儿以后我就不敢再躺着看书了。",
+              "traduction": "Quand j'étais enfant, j'aimais toujours lire au lit, et mes yeux sont devenus de plus en plus mauvais. Donc, depuis ce moment-là, je n'ose plus lire en étant allongé.",
+              "pinyin": "Xiǎoshíhou wǒ zǒng xǐhuan tǎng zài chuáng shang kàn shū, jiéguǒ yǎnjīng yuè lái yuè bù hǎo, suǒyǐ cóng nàr yǐhòu wǒ jiù bù gǎn zài tǎngzhe kàn shū le."
+            },
+            {
+              "texte": "如果你敢诚实地说出自己对哪方面不了解，并不说明自己比别人差，相反，这样做更能得到别人的尊重。",
+              "traduction": "Si tu oses dire honnêtement que tu ne comprends pas quelque chose, cela ne signifie pas que tu es moins bon que les autres, au contraire, cela te permettra de gagner davantage le respect des autres.",
+              "pinyin": "Rúguǒ nǐ gǎn chéngshí de shuō chū zìjǐ duì nǎ fāngmiàn bù liǎojiě, bìng bù shuōmíng zìjǐ bǐ biérén chà, xiàngfǎn, zhèyàng zuò gèng néng dédào biérén de zūnzhòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "La structure “无论……都……” (wúlùn...dōu...)",
+      "sous_points": [
+        {
+          "structure": "无论……都……",
+          "description": "La structure “无论……都……” (wúlùn...dōu...) signifie \"peu importe..., quoi qu'il en soit..., toujours...\". Elle est utilisée pour indiquer que le résultat ou la conclusion sera le même, quelle que soit la condition préalable ou la situation. Elle peut être suivie d'un pronom interrogatif (qui, quoi, où, etc.) ou d'un choix de mots.",
+          "exemples": [
+            {
+              "texte": "无论做什么事情，只要坚持就可能成功。",
+              "traduction": "Peu importe ce que l'on fait, tant que l'on persévère, on peut réussir.",
+              "pinyin": "Wúlùn zuò shénme shìqíng, zhǐyào jiānchí jiù kěnéng chénggōng."
+            },
+            {
+              "texte": "无论他做什么决定，父母都会支持他。",
+              "traduction": "Peu importe la décision qu'il prend, ses parents le soutiendront.",
+              "pinyin": "Wúlùn tā zuò shénme juédìng, fùmǔ dōu huì zhīchí tā."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

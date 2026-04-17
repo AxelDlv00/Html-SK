@@ -1,0 +1,252 @@
+{
+    "leçon": 2,
+    "titre": "生活中的礼物 / Presents in your life",
+    "textes": [
+        {
+            "texte_numero": 1,
+            "type": "dialogue",
+            "lignes": [
+                {
+                    "personnage": "李老师",
+                    "texte": "这种巧克力味道不错，你在哪儿买的？",
+                    "traduction": "Ce chocolat a bon goût, où l'as-tu acheté ?",
+                    "pinyin": "zhè zhǒng qiāokèlì wèidào bùcuò nǐ zài nǎr mǎi de?"
+                },
+                {
+                    "personnage": "高老师",
+                    "texte": "不是我买的，是我女儿给我从国外带回来的礼物。",
+                    "traduction": "Ce n'est pas moi qui l'ai acheté, c'est un cadeau que ma fille m'a ramené de l'étranger.",
+                    "pinyin": "bùshì wǒ mǎi de shì wǒ nǚ'ér gěi wǒ cóng guówài dài huílái de lǐwù."
+                },
+                {
+                    "personnage": "李老师",
+                    "texte": "很多人出国后常常会买外国的巧克力，回来送给亲戚朋友。",
+                    "traduction": "Beaucoup de gens achètent souvent du chocolat étranger après être allés à l'étranger, et le ramènent pour l'offrir à leurs proches et amis.",
+                    "pinyin": "hěn duō rén chūguó hòu chángcháng huì mǎi wàiguó de qiǎokèlì huílái sòng gěi qīnqi péngyǒu."
+                },
+                {
+                    "personnage": "高老师",
+                    "texte": "是啊，因为很多人都爱吃巧克力，尤其是女性。",
+                    "traduction": "Oui, car beaucoup de gens aiment le chocolat, surtout les femmes.",
+                    "pinyin": "shì a yīnwèi hěn duō rén dōu ài chī qiǎokèlì yóuqí shì nǚxìng."
+                },
+                {
+                    "personnage": "李老师",
+                    "texte": "这是为什么呢？",
+                    "traduction": "Pourquoi est-ce ?",
+                    "pinyin": "zhè shì wèishénme ne?"
+                },
+                {
+                    "personnage": "高老师",
+                    "texte": "巧克力大多是甜的，而很多女性都喜欢吃甜的。而且，听说伤心难过的时候吃块儿巧克力，还能使人的心情变得愉快。",
+                    "traduction": "Le chocolat est souvent sucré, et beaucoup de femmes aiment manger sucré. De plus, on dit que manger un morceau de chocolat quand on est triste ou contrarié peut rendre les gens plus joyeux.",
+                    "pinyin": "qiāokèlì dàduō shì tián de ér hěn duō nǚxìng dōu xǐhuān chī tián de. érqiě tīngshuō shāngxīn nánguò de shíhòu chī kuàr qiǎokèlì hái néng shǐ rén de xīnqíng biàn dé yúkuài."
+                }
+            ],
+            "vocabulaire": []
+        },
+        {
+            "texte_numero": 2,
+            "type": "dialogue",
+            "lignes": [
+                {
+                    "personnage": "小夏",
+                    "texte": "这里的景色真美，空气也好。",
+                    "traduction": "Le paysage ici est magnifique, l'air est bon aussi.",
+                    "pinyin": "zhèlǐ de jǐngsè zhēn měi kōngqì yě hǎo."
+                },
+                {
+                    "personnage": "马克",
+                    "texte": "怎么样，心情好些了吗？",
+                    "traduction": "Comment ça va, tu te sens mieux ?",
+                    "pinyin": "zěnme yàng xīnqíng hǎo xiē le ma?"
+                },
+                {
+                    "personnage": "小夏",
+                    "texte": "好多了，上次足球比赛后，好久都没这么放松了。",
+                    "traduction": "Beaucoup mieux, depuis le dernier match de football, je ne m'étais pas autant détendue.",
+                    "pinyin": "hǎo duō le shàng cì zúqiú bǐsài hòu hǎojiǔ dōu méi zhème fàngsōng le."
+                },
+                {
+                    "personnage": "马克",
+                    "texte": "你不要有压力，好好儿准备下次比赛就好了。",
+                    "traduction": "Ne te mets pas la pression, prépare-toi bien pour le prochain match, ça ira.",
+                    "pinyin": "nǐ bùyào yǒu yālì hǎohāor zhǔnbèi xià cì bǐsài jiù hǎo le."
+                },
+                {
+                    "personnage": "小夏",
+                    "texte": "这段时间我总是一个人坐在房间里回忆那次比赛。如果我们能再努力一点儿，就一定会多进一个球。",
+                    "traduction": "Ces derniers temps, je passe mon temps seule dans ma chambre à me remémorer ce match. Si nous avions pu faire un peu plus d'efforts, nous aurions certainement marqué un but de plus.",
+                    "pinyin": "zhè duàn shíjiān wǒ zǒng shì yīgè rén zuò zài fángjiān lǐ huíyì nà cì bǐsài rúguǒ wǒmen néng zài nǔlì yīdiǎnr jiù yīdìng huì duō jìn yīgè qiú."
+                },
+                {
+                    "personnage": "马克",
+                    "texte": "事情已经发生了，过去的就让它成为过去吧。只要这次你好好儿准备，一定能把比赛踢好。",
+                    "traduction": "Les choses sont arrivées, laisse le passé derrière toi. Tant que tu te prépares bien cette fois, tu réussiras certainement le match.",
+                    "pinyin": "shìqíng yǐjīng fāshēng le guòqù de jiù ràng tā chéngwéi guòqù ba. zhǐyào zhè cì nǐ hǎohāor zhǔnbèi yīdìng néng bǎ bǐsài tī hǎo."
+                }
+            ],
+            "vocabulaire": []
+        }
+    ],
+    "points_de_grammaire": [
+        {
+            "point": 1,
+            "description_globale": "即使……也…… / Even if... still... / Même si... quand même...",
+            "sous_points": [
+                {
+                    "structure": "即使 + Clause 1 + (也/都) + Clause 2",
+                    "description": "Indique que la Clause 2 se réalisera indépendamment de la Clause 1, exprimant une concession ou une situation hypothétique.",
+                    "exemples": [
+                        {
+                            "texte": "即使明天下大雨，我们也会按时出发。",
+                            "traduction": "Même s'il pleut beaucoup demain, nous partirons à l'heure.",
+                            "pinyin": "jíshǐ míngtiān xià dà yǔ wǒmen yě huì àn shí chūfā."
+                        },
+                        {
+                            "texte": "你穿得那么少，会感冒的。",
+                            "traduction": "Tu es habillé si légèrement, tu vas attraper froid.",
+                            "pinyin": "nǐ chuān dé nàme shǎo huì gǎnmào de."
+                        },
+                        {
+                            "texte": "你一定要跟他结婚吗？",
+                            "traduction": "Il faut absolument que tu l'épouses ?",
+                            "pinyin": "nǐ yīdìng yào gēn tā jiéhūn ma?"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "point": 2,
+            "description_globale": "(在)……上 / On / Dans...",
+            "sous_points": [
+                {
+                    "structure": "(在) + Nom + 上",
+                    "description": "Indique une surface, un domaine ou un aspect spécifique.",
+                    "exemples": [
+                        {
+                            "texte": "今天的作业是复习生词，明天课上听写。",
+                            "traduction": "Les devoirs d'aujourd'hui sont de réviser le vocabulaire, demain il y aura une dictée en classe.",
+                            "pinyin": "jīntiān de zuòyè shì fùxí shēngcí míngtiān kè shàng tīngxiě."
+                        },
+                        {
+                            "texte": "来北方好几年了吧？你觉得北方和南方在饮食上有什么不同？",
+                            "traduction": "Ça fait quelques années que tu es venu dans le nord, n'est-ce pas ? Selon toi, quelles sont les différences entre le nord et le sud en matière de nourriture ?",
+                            "pinyin": "lái běifāng hǎo jǐ nián le ba nǐ juéde běifāng hé nánfāng zài yǐnshí shàng yǒu shénme bùtóng?"
+                        },
+                        {
+                            "texte": "两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。",
+                            "traduction": "Pour que deux personnes vivent ensemble, il faut non seulement un amour romantique, mais aussi une attraction mutuelle au niveau de la personnalité.",
+                            "pinyin": "liǎng gè rén gòngtóng shēnghuó bùjǐn xūyào làngmàn de àiqíng gèng xūyào xìnggé shàng hùxiāng xīyǐn."
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "vocabulaire": [
+        {
+            "mot": "大使馆",
+            "traduction": "ambassade",
+            "pinyin": "dūshǐguān",
+            "nature": "n"
+        },
+        {
+            "mot": "生命",
+            "traduction": "vie",
+            "pinyin": "shēngmìng",
+            "nature": "n"
+        },
+        {
+            "mot": "师傅",
+            "traduction": "maître (pour chauffeurs, artisans)",
+            "pinyin": "shīfu",
+            "nature": "n"
+        },
+        {
+            "mot": "巧克力",
+            "traduction": "chocolat",
+            "pinyin": "qiāokèlì",
+            "nature": "n"
+        },
+        {
+            "mot": "景色",
+            "traduction": "paysage, vue",
+            "pinyin": "jǐngsè",
+            "nature": "n"
+        },
+        {
+            "mot": "堵车",
+            "traduction": "embouteillage",
+            "pinyin": "dǔchē",
+            "nature": "v"
+        },
+        {
+            "mot": "亲戚",
+            "traduction": "parent, proche",
+            "pinyin": "qīnqi",
+            "nature": "n"
+        },
+        {
+            "mot": "伤心",
+            "traduction": "triste, chagriné",
+            "pinyin": "shāng xīn",
+            "nature": "adj"
+        },
+        {
+            "mot": "使",
+            "traduction": "faire, rendre, causer",
+            "pinyin": "shǐ",
+            "nature": "v"
+        },
+        {
+            "mot": "心情",
+            "traduction": "humeur, moral",
+            "pinyin": "xīnqíng",
+            "nature": "n"
+        },
+        {
+            "mot": "愉快",
+            "traduction": "joyeux, heureux",
+            "pinyin": "yúkuài",
+            "nature": "adj"
+        },
+        {
+            "mot": "放松",
+            "traduction": "se détendre",
+            "pinyin": "fàng sōng",
+            "nature": "v"
+        },
+        {
+            "mot": "压力",
+            "traduction": "pression, stress",
+            "pinyin": "yālì",
+            "nature": "n"
+        },
+        {
+            "mot": "回忆",
+            "traduction": "se remémorer, se souvenir",
+            "pinyin": "huíyì",
+            "nature": "v"
+        },
+        {
+            "mot": "发生",
+            "traduction": "se produire, arriver",
+            "pinyin": "fāshēng",
+            "nature": "v"
+        },
+        {
+            "mot": "成为",
+            "traduction": "devenir",
+            "pinyin": "chéngwéi",
+            "nature": "v"
+        },
+        {
+            "mot": "只要",
+            "traduction": "pourvu que, tant que",
+            "pinyin": "zhǐyào",
+            "nature": "conj"
+        }
+    ]
+}

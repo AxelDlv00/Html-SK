@@ -1,0 +1,835 @@
+{
+  "leçon": 37,
+  "titre": "警察的故事",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "女警官李真是公认的“指纹破译专家”。",
+          "traduction": "L'officière de police Li Zhen est une « experte reconnue en décryptage d'empreintes digitales ».",
+          "pinyin": "Nǚ jǐngguān Lǐ Zhēn shì gōngrèn de “zhǐwén pòyì zhuānjiā”"
+        },
+        {
+          "personnage": null,
+          "texte": "一次，某酒店一位正在化妆的女士被残忍地杀害在室内，现场没有烟头，没有纸屑，也没有抢劫等犯罪痕迹，侦破工作一时陷入停顿，一位曾在楼道内徘徊的男子有嫌疑，却苦于找不到证据。",
+          "traduction": "Un jour, dans un hôtel, une dame qui se maquillait a été brutalement assassinée à l'intérieur de sa chambre. Il n'y avait pas de mégots de cigarettes sur les lieux, pas de miettes de papier, ni de traces de crimes comme un vol. Le travail d'enquête a été temporairement suspendu. Un homme qui avait rôdé dans le couloir était suspect, mais il était difficile de trouver des preuves.",
+          "pinyin": "Yī cì, mǒu jiǔdiàn yī wèi zhèngzài huàzhuāng de nǚshì bèi cánrěn de shāhài zài shìnèi, xiànchǎng méiyǒu yāntóu, méiyǒu zhǐxiè, yě méiyǒu qiǎngjié děng fànzuì hénjì, zhēnpò gōngzuò yī shí xiànrù tíngdùn, yī wèi céng zài lóudào nèi páihuái de nánzǐ yǒu xiányí, què kǔyú zhǎobudào zhèngjù"
+        },
+        {
+          "personnage": null,
+          "texte": "经过反复多次的现场勘查，窗台上一枚残缺的指纹成了唯一的线索，李真经过几个昼夜反复细致的比对，最终得出结论，抓住了歹徒。",
+          "traduction": "Après de multiples inspections minutieuses de la scène, une empreinte digitale incomplète sur le rebord de la fenêtre est devenue la seule piste. Li Zhen, après plusieurs jours et nuits de comparaisons répétées et détaillées, a finalement tiré une conclusion et a appréhendé le criminel.",
+          "pinyin": "Jīngguò fǎnfù duō cì de xiànchǎng kānchá, chuāngtái shàng yī méi cánquē de zhǐwén chéng le wéiyī de xiànsuǒ, Lǐ Zhēn jīngguò jǐ ge zhòuyè fǎnfù xìzhì de bǐduì, zuìzhōng déchū jiélùn, zhuāzhù le dāitú"
+        },
+        {
+          "personnage": null,
+          "texte": "另一次，某地发生多起入室抢劫案，附近居民恶惧感大增。",
+          "traduction": "Une autre fois, plusieurs cambriolages ont eu lieu dans une certaine région, et le sentiment de peur des résidents voisins a considérablement augmenté.",
+          "pinyin": "Lìng yī cì, mǒu dì fāshēng duō qǐ rùshì qiǎngjié àn, fùjìn jūmín èjùgǎn dà zēng"
+        },
+        {
+          "personnage": null,
+          "texte": "其中两起案件提取到了犯罪嫌疑人的指纹，一枚是在玻璃上，而且指纹严重变形；另一枚是在铜制的框架上，指纹只残留有指尖部位。",
+          "traduction": "Dans deux de ces affaires, les empreintes digitales du suspect ont été prélevées : l'une était sur du verre, et l'empreinte était gravement déformée ; l'autre était sur un cadre en cuivre, et l'empreinte ne contenait que la partie du bout du doigt.",
+          "pinyin": "Qízhōng liǎng qǐ ànjiàn tíqǔ dào le fànzuì xiányírén de zhǐwén, yī méi shì zài bōli shàng, érqiě zhǐwén yánzhòng biànxíng; lìng yī méi shì zài tóngzhì de kuàngjià shàng, zhǐwén zhǐ cánliú yǒu zhǐjiān bùwèi"
+        },
+        {
+          "personnage": null,
+          "texte": "李真天天盯着指纹看，开始怎么也理不出头绪，两枚指纹都是残缺变形的，可以把两枚指纹结合起来分析吗？",
+          "traduction": "Li Zhen fixait les empreintes digitales tous les jours, au début, elle ne parvenait pas à y voir clair. Les deux empreintes étaient incomplètes et déformées, pouvait-elle les combiner pour les analyser ?",
+          "pinyin": "Lǐ Zhēn tiāntiān dīngzhe zhǐwén kàn, kāishǐ zěnme yě lǐ bu chū tóuxù, liǎng méi zhǐwén dōu shì cánquē biànxíng de, kěyǐ bǎ liǎng méi zhǐwén jiéhé qǐlái fēnxī ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "经过努力，李真发现因刑事犯罪被关押，一年前刑满放出监狱的王某的指纹与现场指纹具有共同特点，王某作案嫌疑很大。",
+          "traduction": "Après des efforts, Li Zhen a découvert que les empreintes digitales d'un certain Wang, qui avait été emprisonné pour des crimes et libéré de prison un an auparavant, présentaient des caractéristiques communes avec les empreintes digitales de la scène. La suspicion que Wang ait commis le crime était très forte.",
+          "pinyin": "Jīngguò nǔlì, Lǐ Zhēn fāxiàn yīn xíngshì fànzuì bèi guānyā, yī nián qián xíngmǎn fàngchū jiānyù de Wáng Mǒu de zhǐwén yǔ xiànchǎng zhǐwén jùyǒu gòngtóng tèdiǎn, Wáng Mǒu zuò'àn xiányí hěn dà"
+        },
+        {
+          "personnage": null,
+          "texte": "为了慎重起见，她又将其他现场遗留的指尖部位指纹与王某的指纹反复比较，最终认定该系列抢劫案为王某所为。",
+          "traduction": "Par précaution, elle a de nouveau comparé à plusieurs reprises les empreintes digitales des bouts de doigts laissées sur d'autres scènes avec celles de Wang, et a finalement déterminé que cette série de vols avait été commise par Wang.",
+          "pinyin": "Wèile shènzhòng qǐjiàn, tā yòu jiāng qítā xiànchǎng yíliú de zhǐjiān bùwèi zhǐwén yǔ Wáng Mǒu de zhǐwén fǎnfù bǐjiào, zuìzhōng rèndìng gāi xìliè qiǎngjié àn wèi Wáng Mǒu suǒwéi"
+        },
+        {
+          "personnage": null,
+          "texte": "李真说，指纹认定工作繁重、枯燥，不能有半点麻痹和失误，是一项考验耐心的工作。",
+          "traduction": "Li Zhen a déclaré que le travail d'identification des empreintes digitales est lourd et monotone, qu'il ne doit y avoir aucune négligence ni erreur, et que c'est un travail qui met la patience à l'épreuve.",
+          "pinyin": "Lǐ Zhēn shuō, zhǐwén rèndìng gōngzuò fánzhòng, kūzào, bù néng yǒu bàndiǎn mábì hé shīwù, shì yī xiàng kǎoyàn nàixīn de gōngzuò"
+        },
+        {
+          "personnage": null,
+          "texte": "十余年间，李真身心投入到痕迹检验和指纹管理工作中，查获了不少犯罪分子，使罪犯得到了应得的制裁。",
+          "traduction": "Au cours de plus de dix ans, Li Zhen s'est entièrement consacrée au travail d'inspection des traces et de gestion des empreintes digitales, a découvert de nombreux criminels et a fait en sorte que les coupables reçoivent la punition qu'ils méritaient.",
+          "pinyin": "Shíyú nián jiān, Lǐ Zhēn shēnxīn tóurù dào hénjì jiǎnyàn hé zhǐwén guǎnlǐ gōngzuò zhōng, cháhuò le bù shǎo fànzuì fènzǐ, shǐ zuìfàn dédào le yìngdé de zhìcái"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "公安局接到情报，有人要在某地进行毒品交易，志强立刻带领手下实地走访调查，很快了解到：几天前，的确有一伙人运来大批毒品。",
+          "traduction": "Le bureau de la sécurité publique a reçu des informations selon lesquelles quelqu'un allait effectuer une transaction de drogue dans un certain endroit. Zhiqiang a immédiatement dirigé ses subordonnés pour une enquête sur le terrain et a rapidement appris que, quelques jours auparavant, un groupe de personnes avait effectivement transporté une grande quantité de drogue.",
+          "pinyin": "Gōng'ānjú jiēdào qíngbào, yǒurén yào zài mǒu dì jìnxíng dúpǐn jiāoyì, Zhìqiáng lìkè dàilǐng shǒuxià shídì zǒufǎng diàochá, hěn kuài liǎojiě dào: jǐ tiān qián, díquè yǒu yī huǒ rén yùn lái dàpī dúpǐn"
+        },
+        {
+          "personnage": null,
+          "texte": "因各处防守严密，毒贩把东西藏在了桃花乡附近的大山里，准备参与交易的人也住在附近。",
+          "traduction": "Comme la défense était stricte partout, les trafiquants de drogue avaient caché les marchandises dans la grande montagne près du village de Taohua, et les personnes préparées à participer à la transaction vivaient également à proximité.",
+          "pinyin": "Yīn gè chù fángshǒu yánmì, dúfàn bǎ dōngxi cáng zài le Táohuā xiāng fùjìn de dàshān lǐ, zhǔnbèi cānyù jiāoyì de rén yě zhù zài fùjìn"
+        },
+        {
+          "personnage": null,
+          "texte": "志强感到毒贩十分狡猾，为了做到万无一失，他确定了“化装行动、引蛇出洞、主动出击”的破案思路。",
+          "traduction": "Zhiqiang a senti que les trafiquants de drogue étaient très rusés. Afin d'assurer un succès infaillible, il a déterminé la stratégie d'enquête suivante : \"action déguisée, faire sortir le serpent de son trou, attaquer de manière proactive\".",
+          "pinyin": "Zhìqiáng gǎndào dúfàn shífēn jiǎohuá, wèile zuòdào wànwúyīshī, tā quèdìng le “huàzhuāng xíngdòng, yǐn shé chū dòng, zhǔdòng chūjí” de pò'àn sīlù"
+        },
+        {
+          "personnage": null,
+          "texte": "志强假扮成购买毒品的毒贩，与对方接上了头。",
+          "traduction": "Zhiqiang s'est déguisé en trafiquant de drogue achetant de la drogue et a pris contact avec l'autre partie.",
+          "pinyin": "Zhìqiáng jiǎbàn chéng gòumǎi dúpǐn de dúfàn, yǔ duìfāng jiē shàng le tóu"
+        },
+        {
+          "personnage": null,
+          "texte": "对方提出在山里进行交易，志强认为山里地形复杂，提出在山下交易。",
+          "traduction": "L'autre partie a proposé d'effectuer la transaction dans la montagne. Zhiqiang, estimant que le terrain en montagne était complexe, a suggéré de faire la transaction au pied de la montagne.",
+          "pinyin": "Duìfāng tíchū zài shān lǐ jìnxíng jiāoyì, Zhìqiáng rènwéi shān lǐ dìxíng fùzá, tíchū zài shān xià jiāoyì"
+        },
+        {
+          "personnage": null,
+          "texte": "信息传过去，对方却保持了沉默。",
+          "traduction": "L'information a été transmise, mais l'autre partie est restée silencieuse.",
+          "pinyin": "Xìnxī chuán guòqù, duìfāng què bǎochí le chénmò"
+        },
+        {
+          "personnage": null,
+          "texte": "时间一天天过去，志强心中十分焦急，但他清楚，必须沉着冷静，他决定暂且拖一拖这帮毒贩。",
+          "traduction": "Les jours passaient, Zhiqiang était très inquiet, mais il savait qu'il devait rester calme et posé. Il a décidé de temporiser avec ces trafiquants de drogue.",
+          "pinyin": "Shíjiān yī tiāntiān guòqù, Zhìqiáng xīn zhōng shífēn jiāojí, dàn tā qīngchu, bìxū chénzhuó lěngjìng, tā juédìng zànqiě tuō yī tuō zhè bāng dúfàn"
+        },
+        {
+          "personnage": null,
+          "texte": "他放出风说，自己在外地还有事，没货就算了。",
+          "traduction": "Il a laissé entendre qu'il avait d'autres affaires ailleurs et que s'il n'y avait pas de marchandises, tant pis.",
+          "pinyin": "Tā fàngchū fēng shuō, zìjǐ zài wàidì hái yǒushì, méi huò jiù suànle"
+        },
+        {
+          "personnage": null,
+          "texte": "听到这话，对方急了，提出要不就在镇子附近交易。",
+          "traduction": "En entendant cela, l'autre partie s'est inquiétée et a proposé de faire la transaction près de la ville.",
+          "pinyin": "Tīng dào zhè huà, duìfāng jí le, tíchū yàobù jiù zài zhènzi fùjìn jiāoyì"
+        },
+        {
+          "personnage": null,
+          "texte": "大清早，志强和全队民警出发了。",
+          "traduction": "Tôt le matin, Zhiqiang et toute l'équipe de policiers sont partis.",
+          "pinyin": "Dà qīngzǎo, Zhìqiáng hé quán duì mínjǐng chūfā le"
+        },
+        {
+          "personnage": null,
+          "texte": "到了交货地点，志强开始部署兵力。",
+          "traduction": "Arrivé au lieu de livraison, Zhiqiang a commencé à déployer ses forces.",
+          "pinyin": "Dào le jiāohuò dìdiǎn, Zhìqiáng kāishǐ bùshǔ bīnglì"
+        },
+        {
+          "personnage": null,
+          "texte": "他让一个同事在车里隐蔽好，一个随他下车，其他同事埋伏在附近。",
+          "traduction": "Il a fait en sorte qu'un collègue se cache bien dans la voiture, un autre est descendu avec lui, et les autres collègues se sont embusqués à proximité.",
+          "pinyin": "Tā ràng yī gè tóngshì zài chē lǐ yǐnbì hǎo, yī gè suí tā xiàchē, qítā tóngshì máifú zài fùjìn"
+        },
+        {
+          "personnage": null,
+          "texte": "刚刚布置妥当，一辆农用车和一辆摩托车朝自己缓缓驶来。",
+          "traduction": "Dès que tout fut arrangé, un véhicule agricole et une moto se sont lentement approchés de lui.",
+          "pinyin": "Gānggāng bùzhì tuǒdàng, yī liàng nóngyòngchē hé yī liàng mótuōchē cháo zìjǐ huǎnhuǎn shǐ lái"
+        },
+        {
+          "personnage": null,
+          "texte": "面对毒贩，志强提出先验货后交钱，并告诉毒贩钱就放在车里。",
+          "traduction": "Face aux trafiquants de drogue, Zhiqiang a proposé de vérifier d'abord les marchandises, puis de payer, et a dit aux trafiquants que l'argent était dans la voiture.",
+          "pinyin": "Miànduì dúfàn, Zhìqiáng tíchū xiān yànhuò hòu jiāoqián, bìng gàosù dúfàn qián jiù fàng zài chē lǐ"
+        },
+        {
+          "personnage": null,
+          "texte": "毒贩拿出毒品，奔向车门去取钱，车内民警扑上去，毒贩来不及反抗就被逮捕了。",
+          "traduction": "Les trafiquants ont sorti la drogue et se sont précipités vers la portière de la voiture pour prendre l'argent. Les policiers à l'intérieur de la voiture se sont jetés sur eux, et les trafiquants ont été arrêtés avant même d'avoir pu résister.",
+          "pinyin": "Dúfàn ná chū dúpǐn, bēn xiàng chēmén qù qǔqián, chēnèi mínjǐng pū shàngqù, dúfàn lái bu jí fǎnkàng jiù bèi dàibǔ le"
+        },
+        {
+          "personnage": null,
+          "texte": "这次，缉毒大队成功破获了当地有史以来最大的一起非法运输贩卖毒品案。",
+          "traduction": "Cette fois, l'unité de lutte contre la drogue a réussi à résoudre le plus grand cas de transport et de trafic illégal de drogue de l'histoire locale.",
+          "pinyin": "Zhè cì, jīdú dàduì chénggōng pòhuò le dāngdì yǒushǐyǐlái zuì dà de yī qǐ fēifǎ yùnshū fànmài dúpǐn àn"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 3,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "小罗是个兵，辉杰是只犬，这原本是一个平面上两条平行而非并列的线，却在缉毒战场上交叉，创造出感人的故事。",
+          "traduction": "Xiao Luo était un soldat, Huijie était un chien. Ce qui était à l'origine deux lignes parallèles et non juxtaposées sur un même plan s'est croisé sur le champ de bataille de la lutte antidrogue, créant une histoire émouvante.",
+          "pinyin": "Xiǎo Luó shì gè bīng, Huījié shì zhī quǎn, zhè yuánběn shì yī gè píngmiàn shàng liǎng tiáo píngxíng ér fēi bìngliè de xiàn, què zài jīdú zhànchǎng shàng jiāochā, chuàngzào chū gǎnrén de gùshì"
+        },
+        {
+          "personnage": null,
+          "texte": "接手缉毒犬辉杰，小罗心里包袱很重。",
+          "traduction": "En prenant en charge Huijie, le chien antidrogue, Xiao Luo avait un lourd fardeau sur le cœur.",
+          "pinyin": "Jiēshǒu jīdúquǎn Huījié, Xiǎo Luó xīn lǐ bāofu hěn zhòng"
+        },
+        {
+          "personnage": null,
+          "texte": "小罗怕狗，小时候被狗狂追的经历让他提起狗就胆怯。",
+          "traduction": "Xiao Luo avait peur des chiens ; son expérience d'être poursuivi furieusement par un chien dans son enfance le rendait craintif chaque fois qu'il parlait de chiens.",
+          "pinyin": "Xiǎo Luó pà gǒu, xiǎoshíhou bèi gǒu kuáng zhuī de jīnglì ràng tā tíqǐ gǒu jiù dǎnqiè"
+        },
+        {
+          "personnage": null,
+          "texte": "和辉杰初次见面，小罗努力和它搞好关系，可任你怎么哄，辉杰就是不理，弄得小罗很着急。",
+          "traduction": "Lors de leur première rencontre avec Huijie, Xiao Luo a essayé de bien s'entendre avec lui, mais peu importe comment il le cajolait, Huijie l'ignorait, ce qui rendait Xiao Luo très inquiet.",
+          "pinyin": "Hé Huījié chūcì jiànmiàn, Xiǎo Luó nǔlì hé tā gǎo hǎo guānxì, kě rèn nǐ zěnme hǒng, Huījié jiù shì bù lǐ, nòng de Xiǎo Luó hěn zháojí"
+        },
+        {
+          "personnage": null,
+          "texte": "没几天，辉杰生病了，小罗悉心照顾它。",
+          "traduction": "Quelques jours plus tard, Huijie est tombé malade, et Xiao Luo l'a soigné avec diligence.",
+          "pinyin": "Méi jǐ tiān, Huījié shēngbìng le, Xiǎo Luó xīxīn zhàogù tā"
+        },
+        {
+          "personnage": null,
+          "texte": "辉杰很快就好了，自此它对小罗非常的信赖和忠诚，每次见到小罗就会亲热地伸出舌头舔一舔。",
+          "traduction": "Huijie s'est vite rétabli. Depuis lors, il a eu une grande confiance et loyauté envers Xiao Luo, et chaque fois qu'il voyait Xiao Luo, il sortait affectueusement sa langue pour le lécher.",
+          "pinyin": "Huījié hěn kuài jiù hǎo le, zì cǐ tā duì Xiǎo Luó fēicháng de xìnlài hé zhōngchéng, měi cì jiàn dào Xiǎo Luó jiù huì qīnrè de shēnchū shétou tiǎn yī tiǎn"
+        },
+        {
+          "personnage": null,
+          "texte": "训练中，辉杰表现突出，无论毒品藏得多隐秘，辉杰一出手，不出一分钟，肯定能查出来。",
+          "traduction": "Pendant l'entraînement, Huijie s'est distingué ; peu importe à quel point la drogue était cachée, Huijie, une fois en action, pouvait certainement la détecter en moins d'une minute.",
+          "pinyin": "Xùnliàn zhōng, Huījié biǎoxiàn túchū, wúlùn dúpǐn cáng de duō yǐnmì, Huījié yī chūshǒu, bù chū yī fēnzhōng, kěndìng néng chá chūlái"
+        },
+        {
+          "personnage": null,
+          "texte": "小罗和辉杰可以正式执行任务了。",
+          "traduction": "Xiao Luo et Huijie pouvaient désormais officiellement exécuter des missions.",
+          "pinyin": "Xiǎo Luó hé Huījié kěyǐ zhèngshì zhíxíng rènwù le"
+        },
+        {
+          "personnage": null,
+          "texte": "这天辉杰按小罗的指令对一辆车实施搜查，很快就从车厢尾部空隙内查出了毒品。",
+          "traduction": "Ce jour-là, Huijie, suivant les instructions de Xiao Luo, a effectué une fouille sur une voiture et a rapidement découvert de la drogue dans un espace à l'arrière du compartiment.",
+          "pinyin": "Zhè tiān Huījié àn Xiǎo Luó de zhǐlìng duì yī liàng chē shíshī sōuchá, hěn kuài jiù cóng chēxiāng wěibù kòngxì nèi chá chū le dúpǐn"
+        },
+        {
+          "personnage": null,
+          "texte": "此后，辉杰屡立战功。",
+          "traduction": "Par la suite, Huijie a accumulé de nombreux exploits militaires.",
+          "pinyin": "Cǐhòu, Huījié lǚlì zhàngōng"
+        },
+        {
+          "personnage": null,
+          "texte": "那是9月的一天，辉杰在一辆车上发现了毒品，它扒开车厢底板上铺着的塑料垫，直接从下面叼出一个装有粉末状毒品的塑料袋，薄薄的塑料袋一咬即破，毒品直接渗入了辉杰的口腔。",
+          "traduction": "C'était un jour de septembre, Huijie a découvert de la drogue dans une voiture. Il a poussé le tapis en plastique posé sur le plancher du coffre et a directement sorti de dessous un sac en plastique contenant de la drogue en poudre. Le sac en plastique, mince, s'est déchiré d'un coup de dent, et la drogue a directement pénétré dans la cavité buccale de Huijie.",
+          "pinyin": "Nà shì 9 yuè de yī tiān, Huījié zài yī liàng chē shàng fāxiàn le dúpǐn, tā bā kāi chēxiāng dǐbǎn shàng pū zhe de sùliào diàn, zhíjiē cóng xiàmiàn diāo chū yī gè zhuāng yǒu fěnmò zhuàng dúpǐn de sùliào dài, bóbo de sùliào dài yī yǎo jí pò, dúpǐn zhíjiē shènrù le Huījié de kǒuqiāng"
+        },
+        {
+          "personnage": null,
+          "texte": "辉杰中毒了，它呼吸急促，无法站立，得赶快上医院。",
+          "traduction": "Huijie a été empoisonné. Sa respiration est devenue rapide, il ne pouvait plus se tenir debout, et il fallait l'emmener d'urgence à l'hôpital.",
+          "pinyin": "Huījié zhòngdú le, tā hūxī jí cù, wúfǎ zhànlì, děi gǎnkuài shàng yīyuàn"
+        },
+        {
+          "personnage": null,
+          "texte": "路上，辉杰眼看就不行了，小罗来不及多想便给辉杰做起了人工呼吸。",
+          "traduction": "En chemin, Huijie était sur le point de succomber. Xiao Luo, sans prendre le temps de réfléchir, a commencé à faire de la respiration artificielle à Huijie.",
+          "pinyin": "Lùshàng, Huījié yǎnkàn jiù bùxíng le, Xiǎo Luó lái bu jí duō xiǎng biàn gěi Huījié zuò qǐ le réngōng hūxī"
+        },
+        {
+          "personnage": null,
+          "texte": "14公里路程，小罗一次次把辉杰从死亡线上拉回来。",
+          "traduction": "Sur une distance de 14 kilomètres, Xiao Luo a ramené Huijie à la vie à maintes reprises du seuil de la mort.",
+          "pinyin": "14 gōnglǐ lùchéng, Xiǎo Luó yīcìcì bǎ Huījié cóng sǐwáng xiàn shàng lā huílái"
+        },
+        {
+          "personnage": null,
+          "texte": "经过抢救，辉杰脱离了生命危险，半个月后它又出现在缉毒岗位上。",
+          "traduction": "Après les secours, Huijie a été hors de danger et, un demi-mois plus tard, il est réapparu à son poste de lutte contre la drogue.",
+          "pinyin": "Jīngguò qiǎngjiù, Huījié tuōlí le shēngmìng wēixiǎn, bàn ge yuè hòu tā yòu chūxiàn zài jīdú gǎngwèi shàng"
+        },
+        {
+          "personnage": null,
+          "texte": "中毒事件让辉杰的身体每况愈下，几年后，辉杰离世。",
+          "traduction": "L'incident de l'empoisonnement a fait que la santé de Huijie s'est détériorée de jour en jour. Quelques années plus tard, Huijie est décédé.",
+          "pinyin": "Zhòngdú shìjiàn ràng Huījié de shēntǐ měikuàngyùxià, jǐ nián hòu, Huījié líshì"
+        },
+        {
+          "personnage": null,
+          "texte": "参加过无数次大大小小“战役”的辉杰走完了它光辉的一生，也给小罗的心中留下了无尽的思念。",
+          "traduction": "Huijie, qui avait participé à d'innombrables \"batailles\" grandes et petites, a achevé sa vie glorieuse, laissant également une nostalgie infinie dans le cœur de Xiao Luo.",
+          "pinyin": "Cānjiā guò wúshù cì dàdàxiǎoxiǎo “zhànyì” de Huījié zǒu wán le tā guānghuī de yīshēng, yě gěi Xiǎo Luó de xīnzhōng liú xià le wú jìn de sīniàn"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "对于猫来说，每天都是假期，想干什么就干什么，什么时候都可以玩儿；",
+          "traduction": "Pour un chat, chaque jour est un jour férié, il fait ce qu'il veut, il peut jouer n'importe quand;",
+          "pinyin": "Duìyú māo lái shuō, měitiān dōu shì jiàqī, xiǎng gàn shénme jiù gàn shénme, shénme shíhòu dōu kěyǐ wánr;"
+        },
+        {
+          "personnage": null,
+          "texte": "不用为生活担心，整天有人管吃管住。",
+          "traduction": "pas besoin de se soucier de la vie, quelqu'un s'occupe de le nourrir et de l'héberger toute la journée.",
+          "pinyin": "bùyòng wèi shēnghuó dānxīn, zhěngtiān yǒurén guǎn chī guǎn zhù."
+        },
+        {
+          "personnage": null,
+          "texte": "也许在猫族里算丑猫一类的，但人看不出来，照样喜欢。",
+          "traduction": "Peut-être serait-il considéré comme un chat laid dans la race féline, mais les gens ne le verraient pas et l'aimeraient quand même.",
+          "pinyin": "Yěxǔ zài māozú lǐ suàn chǒumāo yīlèi de, dàn rén kàn bu chūlái, zhàoyàng xǐhuān."
+        },
+        {
+          "personnage": null,
+          "texte": "做猫晚上12点睡，中午12点起也没人管；",
+          "traduction": "En tant que chat, dormir à minuit et se lever à midi ne dérange personne;",
+          "pinyin": "Zuò māo wǎnshàng shí'èr diǎn shuì, zhōngwǔ shí'èr diǎn qǐ yě méi rén guǎn;"
+        },
+        {
+          "personnage": null,
+          "texte": "不像做人，天天要早早起来去上学，晚点儿睡也不行。",
+          "traduction": "contrairement aux humains, qui doivent se lever tôt tous les jours pour aller à l'école, et ne peuvent pas se coucher tard.",
+          "pinyin": "bù xiàng zuò rén, tiāntiān yào zǎo zǎo qǐlái qù shàngxué, wǎndiǎnr shuì yě bùxíng."
+        },
+        {
+          "personnage": null,
+          "texte": "不过仔细想一想，做猫也有缺点。",
+          "traduction": "Cependant, en y regardant de plus près, être un chat a aussi des inconvénients.",
+          "pinyin": "Bùguò zǐxì xiǎng yī xiǎng, zuò māo yě yǒu quēdiǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "首先，猫只能活十几年，如果我是猫，就快活到头了。",
+          "traduction": "Premièrement, un chat ne vit qu'une dizaine d'années ; si j'étais un chat, ma vie serait presque finie.",
+          "pinyin": "Shǒuxiān, māo zhǐ néng huó shí jǐ nián, rúguǒ wǒ shì māo, jiù kuài huó dào tóu le."
+        },
+        {
+          "personnage": null,
+          "texte": "其次，做猫吃的也不卫生，在人类家里生活的猫还吃掉在地上的食物呢，",
+          "traduction": "Deuxièmement, la nourriture des chats n'est pas hygiénique ; les chats qui vivent chez les humains mangent même la nourriture tombée par terre,",
+          "pinyin": "Qícì, zuò māo chī de yě bù wèishēng, zài rénlèi jiālǐ shēnghuó de māo hái chī diào zài dìshàng de shíwù ne,"
+        },
+        {
+          "personnage": null,
+          "texte": "如果命不好，是只野猫，很可能会吃不上饭。",
+          "traduction": "et si la chance leur tourne le dos, s'ils sont des chats sauvages, ils risquent de ne pas pouvoir manger.",
+          "pinyin": "rúguǒ mìng bù hǎo, shì zhī yěmāo, hěn kěnéng huì chī bu shàng fàn."
+        },
+        {
+          "personnage": null,
+          "texte": "做猫还有缺点，就是生了病也不会说，只能忍着。",
+          "traduction": "Être un chat a un autre inconvénient : s'il tombe malade, il ne peut pas le dire et doit simplement le supporter.",
+          "pinyin": "Zuò māo hái yǒu quēdiǎn, jiù shì shēng le bìng yě bù huì shuō, zhǐ néng rěnzhe."
+        },
+        {
+          "personnage": null,
+          "texte": "做猫不会看电视、不会上网、不会看书，虽然整天都可以玩儿，但是也玩儿不出什么品味来。",
+          "traduction": "Un chat ne peut pas regarder la télévision, surfer sur internet, ni lire des livres. Bien qu'il puisse jouer toute la journée, il ne peut pas développer de goût ou d'intérêt particulier.",
+          "pinyin": "Zuò māo bù huì kàn diànshì, bù huì shàngwǎng, bù huì kàn shū, suīrán zhěngtiān dōu kěyǐ wánr, dànshì yě wánr bu chū shénme pǐnwèi lái."
+        },
+        {
+          "personnage": null,
+          "texte": "猫不能学知识，没有理想，很多事都不能干。",
+          "traduction": "Un chat ne peut pas acquérir de connaissances, n'a pas d'idéal, et ne peut pas faire beaucoup de choses.",
+          "pinyin": "Māo bù néng xué zhīshì, méiyǒu lǐxiǎng, hěn duō shì dōu bù néng gàn."
+        },
+        {
+          "personnage": null,
+          "texte": "想想看，我现在还是当人好了。",
+          "traduction": "En y réfléchissant, je préfère être humain pour l'instant.",
+          "pinyin": "Xiǎng xiǎng kàn, wǒ xiànzài háishì dāng rén hǎo le."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "指纹",
+      "traduction": "empreinte digitale",
+      "pinyin": "zhǐwén",
+      "nature": "n"
+    },
+    {
+      "mot": "舌头",
+      "traduction": "langue (anatomie)",
+      "pinyin": "shétou",
+      "nature": "n"
+    },
+    {
+      "mot": "粉末",
+      "traduction": "poudre",
+      "pinyin": "fěnmò",
+      "nature": "n"
+    },
+    {
+      "mot": "警犬",
+      "traduction": "chien policier",
+      "pinyin": "jīngquǎn",
+      "nature": "n"
+    },
+    {
+      "mot": "农用车",
+      "traduction": "véhicule agricole",
+      "pinyin": "nóngyòngchē",
+      "nature": "n"
+    },
+    {
+      "mot": "化妆",
+      "traduction": "se maquiller",
+      "pinyin": "huàzhuāng",
+      "nature": "v"
+    },
+    {
+      "mot": "屑",
+      "traduction": "miettes, déchets",
+      "pinyin": "xiè",
+      "nature": "n"
+    },
+    {
+      "mot": "抢劫",
+      "traduction": "voler, braquer",
+      "pinyin": "qiǎngjié",
+      "nature": "v"
+    },
+    {
+      "mot": "痕迹",
+      "traduction": "marque, trace",
+      "pinyin": "hénjì",
+      "nature": "n"
+    },
+    {
+      "mot": "停顿",
+      "traduction": "s'arrêter, s'interrompre, marquer une pause",
+      "pinyin": "tíngdùn",
+      "nature": "v"
+    },
+    {
+      "mot": "嫌疑",
+      "traduction": "soupçon",
+      "pinyin": "xiányí",
+      "nature": "n"
+    },
+    {
+      "mot": "线索",
+      "traduction": "indice, piste",
+      "pinyin": "xiànsuǒ",
+      "nature": "n"
+    },
+    {
+      "mot": "歹徒",
+      "traduction": "bandit, malfaiteur",
+      "pinyin": "dāitú",
+      "nature": "n"
+    },
+    {
+      "mot": "恐惧",
+      "traduction": "craintif, effrayé",
+      "pinyin": "kǒngjù",
+      "nature": "adj"
+    },
+    {
+      "mot": "铜",
+      "traduction": "cuivre",
+      "pinyin": "tóng",
+      "nature": "n"
+    },
+    {
+      "mot": "框架",
+      "traduction": "cadre",
+      "pinyin": "kuàngjià",
+      "nature": "n"
+    },
+    {
+      "mot": "残留",
+      "traduction": "rester, subsister",
+      "pinyin": "cánliú",
+      "nature": "v"
+    },
+    {
+      "mot": "刑事",
+      "traduction": "criminel, pénal",
+      "pinyin": "xíngshì",
+      "nature": "adj"
+    },
+    {
+      "mot": "监狱",
+      "traduction": "prison",
+      "pinyin": "jiānyù",
+      "nature": "n"
+    },
+    {
+      "mot": "慎重",
+      "traduction": "prudent, circonspect",
+      "pinyin": "shènzhòng",
+      "nature": "adj"
+    },
+    {
+      "mot": "麻痹",
+      "traduction": "négligent, engourdi",
+      "pinyin": "mábì",
+      "nature": "adj"
+    },
+    {
+      "mot": "失误",
+      "traduction": "faute, erreur",
+      "pinyin": "shīwù",
+      "nature": "n"
+    },
+    {
+      "mot": "考验",
+      "traduction": "tester, mettre à l'épreuve",
+      "pinyin": "kǎoyàn",
+      "nature": "v"
+    },
+    {
+      "mot": "非法",
+      "traduction": "illégal",
+      "pinyin": "fēifǎ",
+      "nature": "adj"
+    },
+    {
+      "mot": "贩卖",
+      "traduction": "vendre, trafiquer",
+      "pinyin": "fànmài",
+      "nature": "v"
+    },
+    {
+      "mot": "平面",
+      "traduction": "plan, surface plane",
+      "pinyin": "píngmiàn",
+      "nature": "n"
+    },
+    {
+      "mot": "平行",
+      "traduction": "être parallèle",
+      "pinyin": "píngxíng",
+      "nature": "v"
+    },
+    {
+      "mot": "并列",
+      "traduction": "être juxtaposé, être côte à côte",
+      "pinyin": "bìngliè",
+      "nature": "v"
+    },
+    {
+      "mot": "交叉",
+      "traduction": "s'entrecroiser, se croiser",
+      "pinyin": "jiāochā",
+      "nature": "v"
+    },
+    {
+      "mot": "包袱",
+      "traduction": "fardeau, charge",
+      "pinyin": "bāofu",
+      "nature": "n"
+    },
+    {
+      "mot": "胆怯",
+      "traduction": "timide, lâche",
+      "pinyin": "dǎnqiè",
+      "nature": "adj"
+    },
+    {
+      "mot": "哄",
+      "traduction": "amadouer, cajoler",
+      "pinyin": "hǒng",
+      "nature": "v"
+    },
+    {
+      "mot": "信赖",
+      "traduction": "faire confiance",
+      "pinyin": "xìnlài",
+      "nature": "v"
+    },
+    {
+      "mot": "忠诚",
+      "traduction": "loyal, fidèle",
+      "pinyin": "zhōngchéng",
+      "nature": "adj"
+    },
+    {
+      "mot": "舔",
+      "traduction": "lécher",
+      "pinyin": "tiǎn",
+      "nature": "v"
+    },
+    {
+      "mot": "空隙",
+      "traduction": "intervalle, espace vide",
+      "pinyin": "kòngxì",
+      "nature": "n"
+    },
+    {
+      "mot": "扒",
+      "traduction": "pousser de côté",
+      "pinyin": "bā",
+      "nature": "v"
+    },
+    {
+      "mot": "垫",
+      "traduction": "tapis, coussin, matelas",
+      "pinyin": "diàn",
+      "nature": "n"
+    },
+    {
+      "mot": "叼",
+      "traduction": "tenir dans la bouche",
+      "pinyin": "diāo",
+      "nature": "v"
+    },
+    {
+      "mot": "口腔",
+      "traduction": "cavité buccale",
+      "pinyin": "kǒuqiāng",
+      "nature": "n"
+    },
+    {
+      "mot": "查获",
+      "traduction": "saisir, traquer et capturer",
+      "pinyin": "cháhuò",
+      "nature": "v"
+    },
+    {
+      "mot": "沉着",
+      "traduction": "calme, posé",
+      "pinyin": "chénzhuó",
+      "nature": "adj"
+    },
+    {
+      "mot": "埋伏",
+      "traduction": "embusquer, tendre une embuscade",
+      "pinyin": "máifú",
+      "nature": "v"
+    },
+    {
+      "mot": "情报",
+      "traduction": "renseignement, information",
+      "pinyin": "qíngbào",
+      "nature": "n"
+    },
+    {
+      "mot": "事迹",
+      "traduction": "exploit, acte, trace, empreinte",
+      "pinyin": "shìjì",
+      "nature": "n"
+    },
+    {
+      "mot": "通讯",
+      "traduction": "communication, correspondance",
+      "pinyin": "tōngxùn",
+      "nature": "n"
+    },
+    {
+      "mot": "物资",
+      "traduction": "matériaux, fournitures",
+      "pinyin": "wùzī",
+      "nature": "n"
+    },
+    {
+      "mot": "迹象",
+      "traduction": "signe, indication",
+      "pinyin": "jìxiàng",
+      "nature": "n"
+    },
+    {
+      "mot": "事态",
+      "traduction": "situation, état des choses",
+      "pinyin": "shìtài",
+      "nature": "n"
+    },
+    {
+      "mot": "推理",
+      "traduction": "raisonnement, inférence, déduire",
+      "pinyin": "tuīlǐ",
+      "nature": "n"
+    },
+    {
+      "mot": "团体",
+      "traduction": "groupe, organisation",
+      "pinyin": "tuántǐ",
+      "nature": "n"
+    },
+    {
+      "mot": "消防",
+      "traduction": "lutte contre l'incendie, pompiers",
+      "pinyin": "xiāofáng",
+      "nature": "n"
+    },
+    {
+      "mot": "追悼",
+      "traduction": "commémorer, rendre hommage (à un défunt)",
+      "pinyin": "zhuīdào",
+      "nature": "v"
+    },
+    {
+      "mot": "事项",
+      "traduction": "article, question, point",
+      "pinyin": "shìxiàng",
+      "nature": "n"
+    },
+    {
+      "mot": "事务",
+      "traduction": "affaires courantes, tâche",
+      "pinyin": "shìwù",
+      "nature": "n"
+    },
+    {
+      "mot": "值班",
+      "traduction": "être de service, de garde",
+      "pinyin": "zhíbān",
+      "nature": "v"
+    },
+    {
+      "mot": "转折",
+      "traduction": "tournant, changement de direction",
+      "pinyin": "zhuǎnzhé",
+      "nature": "n"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure \"为……起见\" exprime l'atteinte d'un certain objectif. Elle est utilisée avec le format 为（了）+ [verbe/adjectif] + 起见 et se place généralement avant le sujet.",
+      "sous_points": [
+        {
+          "structure": "为（了）+ [动词/形容词] + 起见",
+          "description": "Utilisé pour exprimer la raison ou le but d'une action, dans l'optique de. \"为了\" est souvent utilisé, mais \"为\" est également correct. La partie après \"起见\" explique l'intention ou la prudence derrière l'action.",
+          "exemples": [
+            {
+              "texte": "为了慎重起见，她又将其他现场遗留的指尖部位指纹与王某的指纹反复比较，最终认定该系列抢劫案为王某所为。",
+              "traduction": "Par précaution (litt. pour être circonspect), elle a de nouveau comparé à plusieurs reprises les empreintes digitales des bouts de doigts laissées sur d'autres scènes avec celles de Wang, et a finalement déterminé que cette série de vols avait été commise par Wang.",
+              "pinyin": "Wèile shènzhòng qǐjiàn, tā yòu jiāng qítā xiànchǎng yíliú de zhǐjiān bùwèi zhǐwén yǔ Wáng Mǒu de zhǐwén fǎnfù bǐjiào, zuìzhōng rèndìng gāi xìliè qiǎngjié àn wèi Wáng Mǒu suǒwéi"
+            },
+            {
+              "texte": "为安全起见，家庭购买餐具后，可将餐具放在稀释后的食用醋中煮一煮，然后再使用。",
+              "traduction": "Par sécurité (litt. pour la sécurité), après l'achat d'ustensiles de cuisine, on peut les faire bouillir dans du vinaigre comestible dilué avant de les utiliser.",
+              "pinyin": "Wèi ānquán qǐjiàn, jiātíng gòumǎi cānjù hòu, kě jiāng cānjù fàng zài xīshì hòu de shíyòng cù zhōng zhǔ yī zhǔ, rán hòu zài shǐyòng"
+            },
+            {
+              "texte": "通常人们在思考问题时总是习惯于从正面和反面两个角度进行，从正面想想，又从反面想想；在说明问题时，为了周到或强调起见，往往也从正反两方面阐述表达。",
+              "traduction": "Généralement, quand les gens réfléchissent à un problème, ils ont l'habitude de le faire sous deux angles, positif et négatif : y penser d'un côté, puis de l'autre ; lors de l'explication d'un problème, par exhaustivité ou pour insister, on l'expose souvent des deux côtés, positif et négatif.",
+              "pinyin": "Tōngcháng rénmen zài sīkǎo wèntí shí zǒng shì xíguàn yú cóng zhèngmiàn hé fǎnmiàn liǎng ge jiǎodù jìnxíng, cóng zhèngmiàn xiǎng xiǎng, yòu cóng fǎnmiàn xiǎng xiǎng; zài shuōmíng wèntí shí, wèile zhōudào huò qiángdiào qǐjiàn, wǎngwǎng yě cóng zhèngfǎn liǎng fāngmiàn chǎnshù biǎodá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe \"暂且\" (zànqiě) signifie \"temporairement\", \"pour le moment\". Il est utilisé pour indiquer une action ou un état qui est provisoire.",
+      "sous_points": [
+        {
+          "structure": "暂且 + [Verbe/Action]",
+          "description": "Utilisé pour exprimer qu'une action est faite pour l'instant, ou qu'une situation est acceptée temporairement. Il implique souvent une solution temporaire avant une décision ou une action future.",
+          "exemples": [
+            {
+              "texte": "干了几天，小王就不想干了。大家没办法，只得暂且由他去。",
+              "traduction": "Après quelques jours de travail, Xiao Wang ne voulait plus continuer. Personne ne put rien faire, ils durent le laisser faire pour le moment.",
+              "pinyin": "Gàn le jǐ tiān, Xiǎo Wáng jiù bù xiǎng gàn le. Dàjiā méi bànfǎ, zhǐdé zànqiě yóu tā qù"
+            },
+            {
+              "texte": "时间一天天过去，志强心中十分焦急，但他清楚，必须沉着冷静，他决定暂且拖一拖这帮毒贩。",
+              "traduction": "Les jours passaient, Zhiqiang était très inquiet, mais il savait qu'il devait rester calme et posé. Il a décidé de temporiser avec ces trafiquants de drogue.",
+              "pinyin": "Shíjiān yī tiāntiān guòqù, Zhìqiáng xīn zhōng shífēn jiāojí, dàn tā qīngchu, bìxū chénzhuó lěngjìng, tā juédìng zànqiě tuō yī tuō zhè bāng dúfàn"
+            },
+            {
+              "texte": "我们暂且不说染烫发对身体的伤害，对头发巨大的影响就足以引起我们的重视了。",
+              "traduction": "Sans parler pour l'instant des dommages que la teinture et la permanente causent au corps, l'impact énorme sur les cheveux est déjà suffisant pour attirer notre attention.",
+              "pinyin": "Wǒmen zànqiě bù shuō rǎntàngfà duì shēntǐ de shānghài, duì tóufà jùdà de yǐngxiǎng jiù zúyǐ yǐnqǐ wǒmen de zhòngshì le"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Distinction entre les adjectifs \"恐惧\" (kǒngjù) et \"恐怖\" (kǒngbù), tous deux liés à la peur, mais avec des nuances d'utilisation différentes.",
+      "sous_points": [
+        {
+          "structure": "恐惧 (kǒngjù)",
+          "description": "Principalement utilisé pour décrire un sentiment personnel de peur, d'effroi, de frayeur. Il se réfère à l'état psychologique de l'individu. Il peut aussi être un nom pour la 'peur' ou la 'crainte'. Il ne peut pas décrire directement une chose qui est effrayante, mais plutôt l'état d'être effrayé par quelque chose.",
+          "exemples": [
+            {
+              "texte": "他无法克服内心的恐惧，于是拼命呼救。",
+              "traduction": "Il ne pouvait pas surmonter sa peur intérieure, alors il a crié à l'aide désespérément.",
+              "pinyin": "Tā wúfǎ kèfú nèixīn de kǒngjù, yúshì pīnmìng hūjiù"
+            },
+            {
+              "texte": "看到他反常怪异的样子，我很恐惧。(Phrase correcte si l'on exprime son propre sentiment de peur, mais \"他的样子很恐怖\" serait plus courant pour décrire l'apparence)",
+              "traduction": "En voyant son comportement anormal et étrange, j'ai eu très peur (litt. j'étais très craintif).",
+              "pinyin": "Kàn dào tā fǎncháng guàiyì de yàngzi, wǒ hěn kǒngjù"
+            }
+          ]
+        },
+        {
+          "structure": "恐怖 (kǒngbù)",
+          "description": "Utilisé pour décrire quelque chose qui est terrifiant, horrible, qui inspire la peur chez les autres. Il qualifie ce qui provoque le sentiment de peur (une chose, une situation, une atmosphère). Il peut aussi être un nom pour la 'terreur'.",
+          "exemples": [
+            {
+              "texte": "使用这么恐怖残忍的手段太不应该了。",
+              "traduction": "Il est vraiment inacceptable d'utiliser des moyens aussi terrifiants et cruels.",
+              "pinyin": "Shǐyòng zhème kǒngbù cánrěn de shǒuduàn tài bù yìnggāi le"
+            },
+            {
+              "texte": "这个电影太恐怖了，害得我一晚都没敢睡觉。",
+              "traduction": "Ce film était trop terrifiant, à tel point que je n'ai pas osé dormir de la nuit.",
+              "pinyin": "Zhège diànyǐng tài kǒngbù le, hài de wǒ yī wǎn dōu méi gǎn shuìjiào"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La figure de style \"照应\" (zhàoyìng), ou réverbération/écho, fait référence à la manière dont les éléments d'un texte se répondent et se reflètent mutuellement. Cela inclut la réapparition de personnes, d'événements ou d'objets mentionnés précédemment, ou des événements ultérieurs qui sont préparés par des indices antérieurs. Un \"照应\" bien conçu rend la structure de l'article plus cohérente, l'idée principale plus claire, et incite le lecteur à la réflexion et à la remémoration.",
+      "sous_points": [
+        {
+          "structure": "照应 (zhàoyìng) - Réverbération, écho",
+          "description": "Une technique rhétorique qui assure la cohérence et l'unité d'un texte en créant des liens thématiques ou narratifs entre ses différentes parties. Cela peut se manifester par un écho entre le début et la fin, la répétition de motifs, ou l'établissement de parallèles.",
+          "exemples": [
+            {
+              "texte": "我这永久的悔就是：不该离开故乡，离开母亲。(这是散文《永久的悔》的第一段。文章开篇就紧扣主题，使文章题目和内容照应紧密)",
+              "traduction": "Mon regret éternel est : de ne pas avoir dû quitter mon pays natal, quitter ma mère. (C'est le premier paragraphe de l'essai \"Le regret éternel\". L'article colle dès le début au thème, ce qui crée un écho étroit entre le titre et le contenu de l'article.)",
+              "pinyin": "Wǒ zhè yǒngjiǔ de huǐ jiù shì: bù gāi líkāi gùxiāng, líkāi mǔqīn. (Zhè shì sànwén 《Yǒngjiǔ de Huǐ》 de dì yī duàn. Wénzhāng kāipiān jiù jǐnkòu zhǔtí, shǐ wénzhāng tímù hé nèiróng zhàoyìng jǐnmì)"
+            },
+            {
+              "texte": "开头：小罗是个兵，辉杰是只犬，这原本是一个平面上两条平行而非并列的线，却在缉毒战场上交叉，创造出感人的故事。结尾：中毒事件让辉杰的身体每况愈下，几年后，辉杰离世。参加过无数次大大小小“战役”的辉杰走完了它光辉的一生，也给小罗的心中留下了无尽的思念。(开头结尾互相呼应，既使文章结构完整，又概括了全文、揭示了中心)",
+              "traduction": "Début : Xiao Luo était un soldat, Huijie était un chien. Ce qui était à l'origine deux lignes parallèles et non juxtaposées sur un même plan s'est croisé sur le champ de bataille de la lutte antidrogue, créant une histoire émouvante. Fin : L'incident de l'empoisonnement a fait que la santé de Huijie s'est détériorée de jour en jour. Quelques années plus tard, Huijie est décédé. Huijie, qui avait participé à d'innombrables \"batailles\" grandes et petites, a achevé sa vie glorieuse, laissant également une nostalgie infinie dans le cœur de Xiao Luo. (Le début et la fin se font écho mutuellement, ce qui rend la structure de l'article complète, en plus de résumer l'ensemble du texte et de révéler le thème central.)",
+              "pinyin": "Kāitóu: Xiǎo Luó shì gè bīng, Huījié shì zhī quǎn, zhè yuánběn shì yī gè píngmiàn shàng liǎng tiáo píngxíng ér fēi bìngliè de xiàn, què zài jīdú zhànchǎng shàng jiāochā, chuàngzào chū gǎnrén de gùshì. Jiéwěi: Zhòngdú shìjiàn ràng Huījié de shēntǐ měikuàngyùxià, jǐ nián hòu, Huījié líshì. Cānjiā guò wúshù cì dàdàxiǎoxiǎo “zhànyì” de Huījié zǒu wán le tā guānghuī de yīshēng, yě gěi Xiǎo Luó de xīnzhōng liú xià le wú jìn de sīniàn. (Kāitóu jiéwěi hùxiāng hūyìng, jì shǐ wénzhāng jiégòu wánzhěng, yòu gàikuò le quánwén, jiēshì le zhōngxīn)"
+            },
+            {
+              "texte": "我与父亲不相见已二年余了，我最不能忘记的是他的背影。……这时我看见他的背影，我的泪很快地流下来了……他走了几步，回过头看见我，说，“进去吧，里边没人。”等他的背影混入来来往往的人里，再找不着了，我便进来坐下，我的眼泪又来了。……读到此处，在晶莹的泪光中，又看见那肥胖的，青布棉袍，黑布马褂的背影。唉！我不知何时再能与他相见！(有意使“背影”重复出现，使其在反复中得到加强，更好地表现人物或事物，突出中心主题，表明文章线索)",
+              "traduction": "Cela fait plus de deux ans que je n'ai pas vu mon père, et ce que je ne peux pas oublier, c'est sa silhouette de dos... ...À ce moment-là, j'ai vu sa silhouette de dos, et mes larmes ont coulé rapidement... ...Il a fait quelques pas, s'est retourné et m'a vu, disant : \"Entre, il n'y a personne à l'intérieur.\" Quand sa silhouette a disparu parmi la foule qui allait et venait, et que je ne l'ai plus trouvée, je suis entré et me suis assis, et mes larmes sont revenues... ...En lisant ici, dans le scintillement des larmes, je revis cette silhouette dodue, vêtue d'une robe de coton bleu et d'une veste chinoise noire. Hélas ! Je ne sais quand je pourrai le revoir ! (Le fait de faire apparaître intentionnellement la \"silhouette de dos\" à plusieurs reprises la renforce par la répétition, ce qui permet de mieux dépeindre le personnage ou l'objet, de mettre en évidence le thème central et de marquer le fil conducteur de l'article.)",
+              "pinyin": "Wǒ yǔ fùqīn bù xiāngjiàn yǐ èr nián yú le, wǒ zuì bù néng wàngjì de shì tā de bèiyǐng.……Zhè shí wǒ kànjiàn tā de bèiyǐng, wǒ de lèi hěn kuài de liú xiàlái le……Tā zǒu le jǐ bù, huí guò tóu kànjiàn wǒ, shuō, “jìnqù ba, lǐbiān méi rén.” Děng tā de bèiyǐng hùnrù lái láiwǎng wǎng de rén lǐ, zài zhǎo bu zháo le, wǒ biàn jìnlái zuò xià, wǒ de yǎnlèi yòu lái le.…… Dú dào cǐ chù, zài jīngyíng de lèiguāng zhōng, yòu kànjiàn nà féipàng de, qīng bù miánpáo, hēi bù mǎguà de bèiyǐng. Āi! Wǒ bù zhī hé shí zài néng yǔ tā xiāngjiàn! (Yǒuyì shǐ “bèiyǐng” chóngfù chūxiàn, shǐ qí zài fǎnfù zhōng dédào jiāqiáng, gèng hǎo de biǎoxiàn rénwù huò shìwù, túchū zhōngxīn zhǔtí, biǎomíng wénzhāng xiànsuǒ)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "leçon": 17,
+  "titre": "小动物眼中的慢世界",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "你见过这样的场面吗？有人端来一个盛着菜的盘子，立刻飞来一只东张西望的苍蝇，企图落在盘子上，人动手去打，却总是打不中。有人纳闷儿，猫为什么能快速跳跃起来，瞄准都不用，一下就能拍到苍蝇？科学家这样解释：在苍蝇眼里，人类自认为闪电般快速的一拍，只是个慢动作而已。",
+          "traduction": "As-tu déjà vu une scène pareille ? Quelqu'un apporte une assiette pleine de nourriture, et aussitôt une mouche arrive en regardant partout, tentant de se poser sur l'assiette. La personne essaie de la chasser, mais ne la frappe jamais. Certains se demandent pourquoi un chat peut sauter rapidement et attraper une mouche d'un seul coup, sans même viser. Les scientifiques expliquent cela ainsi : aux yeux d'une mouche, un coup de main humain, que nous pensons rapide comme l'éclair, n'est qu'un ralenti.",
+          "pinyin": "Nǐ jiànguò zhèyàng de chǎngmiàn ma? Yǒurén duān lái yīgè chéngzhe cài de pánzi, lìkè fēi lái yī zhī dōngzhāng-xīwàng de cāngying, qìtú luò zài pánzi shàng, rén dòngshǒu qù dǎ, què zǒng shì dǎ bù zhòng. Yǒurén nàmènr, māo wèishéme néng kuàisù tiàoyuè qǐlái, miáozhǔn dōu bù yòng, yīxià jiù néng pāi dào cāngying? Kēxuéjiā zhèyàng jiěshì: Zài cāngying yǎnlǐ, rénlèi zì rènwéi shǎndiànbān kuàisù de yī pāi, zhǐshì ge màn dòngzuò éryǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "有研究表明，昆虫这样的小动物，一秒钟之内接收的信息量，比人类等体型大的生物多得多。如果你观察一下鸽子就会发现，当它的视线扫过周边时，它在微微颤抖，看上去好像体内有另外一个钟表，走得比我们快好几倍。确切地说，在小动物看来，人类反应迟钝、动作迟缓，它们看人类，就像人类看庞大、笨拙的大象。",
+          "traduction": "Des études montrent que les petits animaux comme les insectes reçoivent beaucoup plus d'informations en une seconde que les créatures de grande taille comme les humains. Si vous observez un pigeon, vous remarquerez que lorsque son regard balaye les environs, il tremble légèrement, comme s'il avait une autre horloge interne qui tourne plusieurs fois plus vite que la nôtre. Plus précisément, aux yeux des petits animaux, les humains sont lents à réagir et leurs mouvements sont lents ; ils voient les humains comme les humains voient les éléphants, qui sont énormes et maladroits.",
+          "pinyin": "Yǒu yánjiū biǎomíng, kūnchóng zhèyàng de xiǎo dòngwù, yī miǎozhōng zhī nèi jiēshōu de xìnxī liàng, bǐ rénlèi děng tǐxíng dà de shēngwù duō de duō. Rúguǒ nǐ guānchá yīxià gēzi jiù huì fāxiàn, dāng tā de shìxiàn sǎoguò zhōubiān shí, tā zài wēiwēi chàndǒu, kàn shàngqù hǎoxiàng tǐnèi yǒu lìngwài yīgè zhōngbiǎo, zǒu de bǐ wǒmen kuài hǎo jǐ bèi. Quèqiè de shuō, zài xiǎo dòngwù kàn lái, rénlèi fǎnyìng chídùn, dòngzuò chíhuǎn, tāmen kàn rénlèi, jiù xiàng rénlèi kàn pángdà, bènzhuō de dàxiàng."
+        },
+        {
+          "personnage": null,
+          "texte": "为了量化这种看不见、摸不着的视觉感知，科研人员采用了临界闪光频率的办法。“临界闪光频率”简称“CFF (Critical Flicker Frequency)”，比方说，当一个间隔频率较低的光刺激我们的眼睛时，我们看到的是一明一暗的闪烁，随着光刺激间隔的缩短，我们的视力感到的就会是一个连续的光。CFF值反映的就是眼睛处理光线的速度。处理速度越快，CFF值就越高。",
+          "traduction": "Pour quantifier cette perception visuelle invisible et intangible, les chercheurs scientifiques ont adopté la méthode de la fréquence de fusion des papillotements. La \"fréquence de fusion des papillotements\" est abrégée en \"CFF (Critical Flicker Frequency)\". Par exemple, lorsque notre œil est stimulé par une lumière dont la fréquence d'intervalle est basse, nous voyons un scintillement alternant clair et sombre. À mesure que l'intervalle de stimulation lumineuse se raccourcit, notre vision percevra une lumière continue. La valeur CFF reflète la vitesse à laquelle l'œil traite la lumière. Plus la vitesse de traitement est rapide, plus la valeur CFF est élevée.",
+          "pinyin": "Wèile liànghuà zhè zhǒng kàn bù jiàn, mō bù zháo de shìjué gǎnzhī, kēyán rényuán cǎiyòng le línjiè shǎnguāng pínlǜ de bànfǎ. “Línjiè shǎnguāng pínlǜ” jiǎnchēng “CFF (Critical Flicker Frequency)”, bǐfāng shuō, dāng yīgè jiàngé pínlǜ jiào dī de guāng cìjī wǒmen de yǎnjīng shí, wǒmen kàndào de shì yī míng yī àn de shǎnshuò, suízhe guāng cìjī jiàngé de suōduǎn, wǒmen de shìlì gǎndào de jiù huì shì yīgè liánxù de guāng. CFF zhí fǎnyìng de jiù shì yǎnjīng chǔlǐ guāngxiàn de sùdù. Chǔlǐ sùdù yuè kuài, CFF zhí jiù yuè gāo."
+        },
+        {
+          "personnage": null,
+          "texte": "人眼的CFF为 60HZ¹ 左右，狗，哦，我们姑且换一个文雅的称呼吧，犬的CFF为80HZ。",
+          "traduction": "La CFF de l'œil humain est d'environ 60 HZ. Pour le chien – oh, changeons pour l'instant pour une appellation plus élégante – la CFF du canidé est de 80 HZ.",
+          "pinyin": "Rényǎn de CFF wèi liùshí HZ zuǒyòu, gǒu, ó, wǒmen gūqiě huàn yīgè wényǎ de chēnghu ba, quǎn de CFF wèi bāshí HZ."
+        },
+        {
+          "personnage": null,
+          "texte": "在犬的眼里，电视画面不是连续的，而是一系列静止图像的迅速变换。",
+          "traduction": "Aux yeux du chien, l'image télévisée n'est pas continue, mais une série de transformations rapides d'images fixes.",
+          "pinyin": "Zài quǎn de yǎnlǐ, diànshì huàmiàn bù shì liánxù de, ér shì yī xìliè jìngzhǐ túxiàng de xùnsù biànhuàn."
+        },
+        {
+          "personnage": null,
+          "texte": "苍蝇的CFF高达250HZ，对视觉刺激的反应速度是人眼的4倍。",
+          "traduction": "La CFF de la mouche atteint 250 HZ, sa vitesse de réaction aux stimuli visuels est 4 fois celle de l'œil humain.",
+          "pinyin": "Cāngying de CFF gāodá èrbǎi wǔshí HZ, duì shìjué cìjī de fǎnyìng sùdù shì rényǎn de sì bèi."
+        },
+        {
+          "personnage": null,
+          "texte": "有科学家推论，物种的CFF与其本身的体重和新陈代谢速率有关。",
+          "traduction": "Des scientifiques ont émis l'hypothèse que la CFF d'une espèce est liée à son poids corporel et à son taux de métabolisme.",
+          "pinyin": "Yǒu kēxuéjiā tuīlùn, wùzhǒng de CFF yǔ qí běnshēn de tǐzhòng hé xīnchén-dàixiè sùlǜ yǒuguān."
+        },
+        {
+          "personnage": null,
+          "texte": "体型越小，信号传达到大脑所需时间越短；新陈代谢速率越高，说明传递过程有更充足的能量支持。",
+          "traduction": "Plus la taille du corps est petite, plus le temps nécessaire à la transmission du signal au cerveau est court ; plus le taux de métabolisme est élevé, ce qui indique que le processus de transmission dispose d'un soutien énergétique plus suffisant.",
+          "pinyin": "Tǐxíng yuè xiǎo, xìnhào chuándá dào dànǎo suǒ xū shíjiān yuè duǎn; xīnchén-dàixiè sùlǜ yuè gāo, shuōmíng chuándì guòchéng yǒu gèng chōngzú de néngliàng zhīchí."
+        },
+        {
+          "personnage": null,
+          "texte": "在论证这一推论时，科学家筛选出34种动物，把它们的典型体重、代谢速率和CFF标记在同一张图表中，变量显示出了显著的相关性。",
+          "traduction": "Lors de la démonstration de cette hypothèse, les scientifiques ont sélectionné 34 espèces animales, marquant leur poids corporel typique, leur taux métabolique et leur CFF sur un même graphique, les variables montrant une corrélation significative.",
+          "pinyin": "Zài lùnzhèng zhè yī tuīlùn shí, kēxuéjiā shāixuǎn chū sānshísì zhǒng dòngwù, bǎ tāmen de diǎnxíng tǐzhòng, dàixiè sùlǜ hé CFF biāojì zài tóngyī zhāng túbiǎo zhōng, biànliàng xiǎnshì chū le xiǎnzhù de xiāngguānxìng."
+        },
+        {
+          "personnage": null,
+          "texte": "在科学家的研究中，CFF值名次最靠前的是松鼠。",
+          "traduction": "Dans l'étude des scientifiques, la valeur CFF la mieux classée est celle de l'écureuil.",
+          "pinyin": "Zài kēxuéjiā de yánjiū zhōng, CFF zhí míngcì zuì kàoxián de shì sōngshǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "我们也许曾经发出过这样的感慨：看似渺小的苍蝇既然能躲过人类的攻击，势必有其过人之处。",
+          "traduction": "Nous avons peut-être déjà émis un tel soupir d'émotion : il semble que les mouches insignifiantes, puisqu'elles peuvent échapper aux attaques humaines, doivent avoir des qualités exceptionnelles.",
+          "pinyin": "Wǒmen yěxǔ céngjīng fāchū guò zhèyàng de gǎnkǎi: Kànsì miǎoxiǎo de cāngying jìrán néng duǒguò rénlèi de gōngjí, shìbì yǒu qí guòrén zhī chù."
+        },
+        {
+          "personnage": null,
+          "texte": "确实，它们没有博大精深的思想，不能进行深奥的思考，对强大的对手无能为力，但对外部环境能迅速做出判断，使它们有了更多的生存机会，这一优势真的实惠极了。",
+          "traduction": "En effet, elles n'ont pas de pensées vastes et profondes, ne peuvent pas mener de réflexions complexes, et sont impuissantes face à des adversaires puissants, mais elles peuvent rapidement juger l'environnement extérieur, ce qui leur donne plus de chances de survie. Cet avantage est vraiment très pratique.",
+          "pinyin": "Quèshí, tāmen méiyǒu bódà jīngshēn de sīxiǎng, bù néng jìnxíng shēn'ào de sīkǎo, duì qiángdà de duìshǒu wúnéng wéilì, dàn duì wàibù huánjìng néng xùnsù zuò chū pànduàn, shǐ tāmen yǒu le gèng duō de shēngcún jīhuì, zhè yī yōushì zhēn de shíhuì jí le."
+        },
+        {
+          "personnage": null,
+          "texte": "信息处理速度上的差别，也是小动物看上去更敏捷的原因。",
+          "traduction": "La différence de vitesse de traitement de l'information est également la raison pour laquelle les petits animaux semblent plus agiles.",
+          "pinyin": "Xìnxī chǔlǐ sùdù shàng de chābié, yě shì xiǎo dòngwù kàn shàngqù gèng mǐnjié de yuányīn."
+        },
+        {
+          "personnage": null,
+          "texte": "小猫小狗甚至小孩儿，总显得比成年个体更为好动和焦急，其实对于他们，这只是个悠闲的速度。",
+          "traduction": "Les chatons, les chiots et même les jeunes enfants semblent toujours plus actifs et anxieux que les individus adultes ; en réalité, pour eux, ce n'est qu'une vitesse tranquille.",
+          "pinyin": "Xiǎo māo xiǎo gǒu shènzhì xiǎo háir, zǒng xiǎnde bǐ chéngnián gètǐ gèng wéi hàodòng hé jiāojí, qíshí duìyú tāmen, zhè zhǐshì ge yōuxián de sùdù."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "场面",
+      "traduction": "scène, spectacle",
+      "pinyin": "chǎngmiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "端",
+      "traduction": "porter (à bout de bras, à deux mains)",
+      "pinyin": "duān",
+      "nature": "v."
+    },
+    {
+      "mot": "盛",
+      "traduction": "contenir, remplir",
+      "pinyin": "chéng",
+      "nature": "v."
+    },
+    {
+      "mot": "盘子",
+      "traduction": "assiette, plat",
+      "pinyin": "pánzi",
+      "nature": "n."
+    },
+    {
+      "mot": "立刻",
+      "traduction": "immédiatement",
+      "pinyin": "lìkè",
+      "nature": "adv."
+    },
+    {
+      "mot": "东张西望",
+      "traduction": "regarder de tous côtés, chercher du regard",
+      "pinyin": "dōngzhāng-xīwàng",
+      "nature": "id."
+    },
+    {
+      "mot": "苍蝇",
+      "traduction": "mouche",
+      "pinyin": "cāngying",
+      "nature": "n."
+    },
+    {
+      "mot": "企图",
+      "traduction": "tenter de, essayer de",
+      "pinyin": "qǐtú",
+      "nature": "v./n."
+    },
+    {
+      "mot": "纳闷儿",
+      "traduction": "être perplexe, se demander",
+      "pinyin": "nàmènr",
+      "nature": "v."
+    },
+    {
+      "mot": "跳跃",
+      "traduction": "sauter",
+      "pinyin": "tiàoyuè",
+      "nature": "v."
+    },
+    {
+      "mot": "瞄准",
+      "traduction": "viser",
+      "pinyin": "miáozhǔn",
+      "nature": "v."
+    },
+    {
+      "mot": "闪电",
+      "traduction": "éclair",
+      "pinyin": "shǎndiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "表明",
+      "traduction": "montrer, indiquer",
+      "pinyin": "biǎomíng",
+      "nature": "v."
+    },
+    {
+      "mot": "昆虫",
+      "traduction": "insecte",
+      "pinyin": "kūnchóng",
+      "nature": "n."
+    },
+    {
+      "mot": "体型",
+      "traduction": "stature, corpulence",
+      "pinyin": "tǐxíng",
+      "nature": "n."
+    },
+    {
+      "mot": "鸽子",
+      "traduction": "pigeon",
+      "pinyin": "gēzi",
+      "nature": "n."
+    },
+    {
+      "mot": "视线",
+      "traduction": "ligne de vue, regard",
+      "pinyin": "shìxiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "扫过",
+      "traduction": "balayer (du regard)",
+      "pinyin": "sǎoguò",
+      "nature": "v."
+    },
+    {
+      "mot": "周边",
+      "traduction": "environs, périphérie",
+      "pinyin": "zhōubiān",
+      "nature": "n."
+    },
+    {
+      "mot": "颤抖",
+      "traduction": "trembler, frissonner",
+      "pinyin": "chàndǒu",
+      "nature": "v."
+    },
+    {
+      "mot": "确切",
+      "traduction": "exact, précis",
+      "pinyin": "quèqiè",
+      "nature": "adj."
+    },
+    {
+      "mot": "迟钝",
+      "traduction": "lent, obtus, lourd",
+      "pinyin": "chídùn",
+      "nature": "adj."
+    },
+    {
+      "mot": "迟缓",
+      "traduction": "lent, traînant",
+      "pinyin": "chíhuǎn",
+      "nature": "adj."
+    },
+    {
+      "mot": "庞大",
+      "traduction": "énorme, gigantesque",
+      "pinyin": "pángdà",
+      "nature": "adj."
+    },
+    {
+      "mot": "笨拙",
+      "traduction": "maladroit, gauche",
+      "pinyin": "bènzhuō",
+      "nature": "adj."
+    },
+    {
+      "mot": "量化",
+      "traduction": "quantifier",
+      "pinyin": "liànghuà",
+      "nature": "v."
+    },
+    {
+      "mot": "摸不着",
+      "traduction": "intouchable, insaisissable",
+      "pinyin": "mōbuzháo",
+      "nature": "vc."
+    },
+    {
+      "mot": "视觉",
+      "traduction": "vision, visuel",
+      "pinyin": "shìjué",
+      "nature": "n."
+    },
+    {
+      "mot": "感知",
+      "traduction": "perception",
+      "pinyin": "gǎnzhī",
+      "nature": "n."
+    },
+    {
+      "mot": "科研",
+      "traduction": "recherche scientifique",
+      "pinyin": "kēyán",
+      "nature": "n."
+    },
+    {
+      "mot": "临界",
+      "traduction": "critique (seuil, limite)",
+      "pinyin": "línjiè",
+      "nature": "adj."
+    },
+    {
+      "mot": "频率",
+      "traduction": "fréquence",
+      "pinyin": "pínlǜ",
+      "nature": "n."
+    },
+    {
+      "mot": "刺激",
+      "traduction": "stimuler, excitation",
+      "pinyin": "cìjī",
+      "nature": "v./n."
+    },
+    {
+      "mot": "闪烁",
+      "traduction": "scintiller, clignoter",
+      "pinyin": "shǎnshuò",
+      "nature": "v."
+    },
+    {
+      "mot": "缩短",
+      "traduction": "raccourcir",
+      "pinyin": "suōduǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "连续",
+      "traduction": "continu, consécutif",
+      "pinyin": "liánxù",
+      "nature": "adj."
+    },
+    {
+      "mot": "反映",
+      "traduction": "refléter, réagir",
+      "pinyin": "fǎnyìng",
+      "nature": "v."
+    },
+    {
+      "mot": "处理",
+      "traduction": "traiter, gérer",
+      "pinyin": "chǔlǐ",
+      "nature": "v."
+    },
+    {
+      "mot": "犬",
+      "traduction": "chien (animal)",
+      "pinyin": "quǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "文雅",
+      "traduction": "raffiné, élégant",
+      "pinyin": "wényǎ",
+      "nature": "adj."
+    },
+    {
+      "mot": "推论",
+      "traduction": "inférer, déduire / inférence, déduction",
+      "pinyin": "tuīlùn",
+      "nature": "v./n."
+    },
+    {
+      "mot": "新陈代谢",
+      "traduction": "métabolisme",
+      "pinyin": "xīnchén-dàixiè",
+      "nature": "n."
+    },
+    {
+      "mot": "筛选",
+      "traduction": "filtrer, sélectionner",
+      "pinyin": "shāixuǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "相关性",
+      "traduction": "corrélation",
+      "pinyin": "xiāngguānxìng",
+      "nature": "n."
+    },
+    {
+      "mot": "渺小",
+      "traduction": "minuscule, insignifiant",
+      "pinyin": "miǎoxiǎo",
+      "nature": "adj."
+    },
+    {
+      "mot": "势必",
+      "traduction": "inévitablement, être voué à",
+      "pinyin": "shìbì",
+      "nature": "adv."
+    },
+    {
+      "mot": "过人之处",
+      "traduction": "qualité exceptionnelle, talent supérieur",
+      "pinyin": "guòrén zhī chù",
+      "nature": "n."
+    },
+    {
+      "mot": "博大精深",
+      "traduction": "vaste et profond (connaissance)",
+      "pinyin": "bódà jīngshēn",
+      "nature": "id."
+    },
+    {
+      "mot": "深奥",
+      "traduction": "profond, abstrus",
+      "pinyin": "shēn'ào",
+      "nature": "adj."
+    },
+    {
+      "mot": "无能为力",
+      "traduction": "impuissant, incapable",
+      "pinyin": "wúnéng wéilì",
+      "nature": "id."
+    },
+    {
+      "mot": "实惠",
+      "traduction": "pratique, substantiel / avantage concret",
+      "pinyin": "shíhuì",
+      "nature": "adj./n."
+    },
+    {
+      "mot": "敏捷",
+      "traduction": "agile, rapide",
+      "pinyin": "mǐnjié",
+      "nature": "adj."
+    },
+    {
+      "mot": "焦急",
+      "traduction": "anxieux, inquiet",
+      "pinyin": "jiāojí",
+      "nature": "adj."
+    },
+    {
+      "mot": "悠闲",
+      "traduction": "décontracté, tranquille",
+      "pinyin": "yōuxián",
+      "nature": "adj."
+    },
+    {
+      "mot": "东拉西扯",
+      "traduction": "parler de tout et de rien, divaguer",
+      "pinyin": "dōnglā-xīchě",
+      "nature": "id."
+    },
+    {
+      "mot": "没话找话",
+      "traduction": "chercher des mots pour parler (quand il n'y a rien à dire)",
+      "pinyin": "méihuà zhǎohuà",
+      "nature": "id."
+    },
+    {
+      "mot": "中暑",
+      "traduction": "avoir un coup de chaleur, insolation",
+      "pinyin": "zhòngshǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "中毒",
+      "traduction": "être empoisonné",
+      "pinyin": "zhòngdú",
+      "nature": "v."
+    },
+    {
+      "mot": "姑且",
+      "traduction": "pour l'instant, provisoirement",
+      "pinyin": "gūqiě",
+      "nature": "adv."
+    },
+    {
+      "mot": "感慨",
+      "traduction": "soupirer d'émotion / émotion, lamentation",
+      "pinyin": "gǎnkǎi",
+      "nature": "v./n."
+    },
+    {
+      "mot": "识破",
+      "traduction": "percer à jour, démasquer",
+      "pinyin": "shípò",
+      "nature": "v."
+    },
+    {
+      "mot": "本身",
+      "traduction": "soi-même, en soi",
+      "pinyin": "běnshēn",
+      "nature": "n./adv."
+    },
+    {
+      "mot": "导向",
+      "traduction": "orientation, guider, diriger vers",
+      "pinyin": "dǎoxiàng",
+      "nature": "n./v."
+    },
+    {
+      "mot": "和解",
+      "traduction": "se réconcilier, réconciliation, régler (un conflit)",
+      "pinyin": "héjiě",
+      "nature": "v./n."
+    },
+    {
+      "mot": "搏斗",
+      "traduction": "lutter, combattre, combat, lutte",
+      "pinyin": "bódòu",
+      "nature": "v./n."
+    },
+    {
+      "mot": "保养",
+      "traduction": "entretenir, maintenir, entretien, préservation de la santé",
+      "pinyin": "bǎoyǎng",
+      "nature": "v./n."
+    },
+    {
+      "mot": "苍白",
+      "traduction": "pâle, blême",
+      "pinyin": "cāngbái",
+      "nature": "adj."
+    },
+    {
+      "mot": "腐烂",
+      "traduction": "pourrir, se décomposer, pourri",
+      "pinyin": "fǔlàn",
+      "nature": "v./adj."
+    },
+    {
+      "mot": "陈列",
+      "traduction": "exposer, présenter, exposition",
+      "pinyin": "chénliè",
+      "nature": "v./n."
+    },
+    {
+      "mot": "表决",
+      "traduction": "voter, décision par vote",
+      "pinyin": "biǎojué",
+      "nature": "v./n."
+    },
+    {
+      "mot": "腐蚀",
+      "traduction": "corroder, éroder, corrosion, érosion",
+      "pinyin": "fǔshí",
+      "nature": "v./n."
+    },
+    {
+      "mot": "反思",
+      "traduction": "réfléchir, introspection, réflexion",
+      "pinyin": "fǎnsī",
+      "nature": "v./n."
+    },
+    {
+      "mot": "精华",
+      "traduction": "essence, quintessence, fleur (le meilleur)",
+      "pinyin": "jīnghuá",
+      "nature": "n."
+    },
+    {
+      "mot": "罢工",
+      "traduction": "faire la grève, grève",
+      "pinyin": "bàgōng",
+      "nature": "v./n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“在……眼里/看来” est utilisé pour exprimer le point de vue subjectif de quelqu'un.",
+      "sous_points": [
+        {
+          "structure": "在 + [Personne/Animal/Groupe] + 眼里/看来",
+          "description": "Signifie 'aux yeux de...', 'du point de vue de...', 'selon...'. Il introduit une opinion ou une perception spécifique à l'entité mentionnée.",
+          "exemples": [
+            {
+              "texte": "在苍蝇眼里，人类自认为闪电般快速的一拍，只是个慢动作而已。",
+              "traduction": "Aux yeux d'une mouche, un coup de main humain, que nous pensons rapide comme l'éclair, n'est qu'un ralenti.",
+              "pinyin": "Zài cāngying yǎnlǐ, rénlèi zì rènwéi shǎndiànbān kuàisù de yī pāi, zhǐshì ge màn dòngzuò éryǐ."
+            },
+            {
+              "texte": "确切地说，在小动物看来，人类反应迟钝、动作迟缓，它们看人类，就像人类看庞大、笨拙的大象。",
+              "traduction": "Plus précisément, aux yeux des petits animaux, les humains sont lents à réagir et leurs mouvements sont lents ; ils voient les humains comme les humains voient les éléphants, qui sont énormes et maladroits.",
+              "pinyin": "Quèqiè de shuō, zài xiǎo dòngwù kàn lái, rénlèi fǎnyìng chídùn, dòngzuò chíhuǎn, tāmen kàn rénlèi, jiù xiàng rénlèi kàn pángdà, bènzhuō de dàxiàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“……而已” est une particule modale utilisée à la fin d'une phrase pour signifier 'c'est tout', 'rien de plus', 'seulement'.",
+      "sous_points": [
+        {
+          "structure": "[Phrase] + 而已",
+          "description": "Cette structure atténue l'importance de ce qui précède ou limite sa portée, soulignant que la situation n'est pas plus complexe ou significative que cela.",
+          "exemples": [
+            {
+              "texte": "在苍蝇眼里，人类自认为闪电般快速的一拍，只是个慢动作而已。",
+              "traduction": "Aux yeux d'une mouche, un coup de main humain, que nous pensons rapide comme l'éclair, n'est qu'un ralenti.",
+              "pinyin": "Zài cāngying yǎnlǐ, rénlèi zì rènwéi shǎndiànbān kuàisù de yī pāi, zhǐshì ge màn dòngzuò éryǐ."
+            },
+            {
+              "texte": "我只是发表一下自己的看法而已。",
+              "traduction": "Je ne fais qu'exprimer mon opinion, c'est tout.",
+              "pinyin": "Wǒ zhǐshì fābiǎo yīxià zìjǐ de kànfǎ éryǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“随着……” est une conjonction ou une préposition qui exprime une relation de concomitance ou de causalité entre deux événements ou états, signifiant 'avec', 'au fur et à mesure que', 'à mesure que'.",
+      "sous_points": [
+        {
+          "structure": "随着 + [Nom/Phrase nominale] + [Clause]",
+          "description": "La première partie (après '随着') décrit un changement ou un développement, et la seconde partie décrit un événement ou un état qui en résulte ou qui l'accompagne.",
+          "exemples": [
+            {
+              "texte": "随着光刺激间隔的缩短，我们的视力感到的就会是一个连续的光。",
+              "traduction": "À mesure que l'intervalle de stimulation lumineuse se raccourcit, notre vision percevra une lumière continue.",
+              "pinyin": "Suízhe guāng cìjī jiàngé de suōduǎn, wǒmen de shìlì gǎndào de jiù huì shì yīgè liánxù de guāng."
+            },
+            {
+              "texte": "随着科技的发展，我们的生活变得越来越便利。",
+              "traduction": "Avec le développement de la technologie, nos vies sont devenues de plus en plus pratiques.",
+              "pinyin": "Suízhe kējì de fāzhǎn, wǒmen de shēnghuó biànde yuèláiyuè biànlì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "“东A西B” est un format de structure idiomatique où \"东\" (est) et \"西\" (ouest) sont utilisés avec des verbes ou adjectifs synonymes pour exprimer l'idée de \"partout, dans toutes les directions\" ou \"de manière désordonnée/dispersée\".",
+      "sous_points": [
+        {
+          "structure": "东 + A + 西 + B",
+          "description": "Cette structure décrit une action ou un état qui se manifeste dans de multiples directions ou de manière diffuse/désordonnée. A et B sont souvent des verbes ou des adjectifs de sens similaire, parfois même le même mot.",
+          "exemples": [
+            {
+              "texte": "大家吃完饭没事干，只好东拉西扯地闲聊天儿。",
+              "traduction": "Après avoir mangé, n'ayant rien à faire, tout le monde a dû bavarder de tout et de rien.",
+              "pinyin": "Dàjiā chī wánfàn méi shìgàn, zhǐhǎo dōnglā-xīchě de xiánliáotiānr."
+            },
+            {
+              "texte": "有人端来一个盛着菜的盘子，立刻飞来一只东张西望的苍蝇，企图落在盘子上，人动手去打，却总是打不中。",
+              "traduction": "Quelqu'un apporte une assiette pleine de nourriture, et aussitôt une mouche arrive en regardant partout, tentant de se poser sur l'assiette. La personne essaie de la chasser, mais ne la frappe jamais.",
+              "pinyin": "Yǒurén duān lái yīgè chéngzhe cài de pánzi, lìkè fēi lái yī zhī dōngzhāng-xīwàng de cāngying, qǐtú luò zài pánzi shàng, rén dòngshǒu qù dǎ, què zǒng shì dǎ bù zhòng."
+            },
+            {
+              "texte": "客人还不走，我只好跟他东一句西一句地没话找话说。",
+              "traduction": "L'invité ne partait toujours pas, je n'ai eu d'autre choix que de lui chercher la conversation en parlant de tout et de rien.",
+              "pinyin": "Kèrén hái bù zǒu, wǒ zhǐhǎo gēn tā dōng yī jù xī yī jù de méihuà zhǎohuàshuō."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Le caractère \"中\" prononcé `zhòng` est un verbe qui a plusieurs significations liées à l'idée d'atteindre une cible, de correspondre à quelque chose, ou de subir/recevoir un événement négatif.",
+      "sous_points": [
+        {
+          "structure": "[Sujet] + 中 (zhòng) + [Cible/Événement]",
+          "description": "Signifie \"atteindre (une cible), frapper juste, correspondre exactement\".",
+          "exemples": [
+            {
+              "texte": "有人端来一个盛着菜的盘子，立刻飞来一只东张西望的苍蝇，企图落在盘子上，人动手去打，却总是打不中。",
+              "traduction": "Quelqu'un apporte une assiette pleine de nourriture, et aussitôt une mouche arrive en regardant partout, tentant de se poser sur l'assiette. La personne essaie de la chasser, mais ne la frappe jamais.",
+              "pinyin": "Yǒurén duān lái yīgè chéngzhe cài de pánzi, lìkè fēi lái yī zhī dōngzhāng-xīwàng de cāngying, qǐtú luò zài pánzi shàng, rén dòngshǒu qù dǎ, què zǒng shì dǎ bù zhòng."
+            },
+            {
+              "texte": "今天的谜语，猜中了有奖。",
+              "traduction": "Il y aura un prix pour ceux qui devineront l'énigme d'aujourd'hui.",
+              "pinyin": "Jīntiān de míyǔ, cāi zhòng le yǒu jiǎng."
+            }
+          ]
+        },
+        {
+          "structure": "[Sujet] + 中 (zhòng) + [Événement négatif]",
+          "description": "Signifie \"subir, souffrir de, être atteint de (généralement quelque chose de négatif)\".",
+          "exemples": [
+            {
+              "texte": "晚上再出去吧，中午太热，小心出门中暑。",
+              "traduction": "Sors plutôt le soir, il fait trop chaud à midi, attention à ne pas avoir un coup de chaleur en sortant.",
+              "pinyin": "Wǎnshàng zài chūqù ba, zhōngwǔ tài rè, xiǎoxīn chūmén zhòngshǔ."
+            },
+            {
+              "texte": "这种蘑菇不能吃，吃了会中毒的。",
+              "traduction": "Ce type de champignon ne peut pas être mangé, si tu le manges, tu seras empoisonné.",
+              "pinyin": "Zhè zhǒng mógu bù néng chī, chī le huì zhòngdú de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "“姑且” est un adverbe qui exprime une concession ou une action temporaire, signifiant \"pour l'instant\", \"pour le moment\", \"à titre provisoire\". Il suggère une action faite à contrecœur ou dans l'attente d'une meilleure solution.",
+      "sous_points": [
+        {
+          "structure": "[Sujet] + 姑且 + [Verbe/Action]",
+          "description": "Indique qu'une action est entreprise temporairement ou par compromis, souvent avec l'idée de reconsidérer plus tard ou faute de meilleure option.",
+          "exemples": [
+            {
+              "texte": "狗，哦，我们姑且换一个文雅的称呼吧，犬的CFF为80HZ。",
+              "traduction": "Le chien, oh, changeons pour l'instant pour une appellation plus élégante, la CFF du canidé est de 80 HZ.",
+              "pinyin": "Gǒu, ó, wǒmen gūqiě huàn yīgè wényǎ de chēnghu ba, quǎn de CFF wèi bāshí HZ."
+            },
+            {
+              "texte": "这件事，你姑且先答应下来，然后再慢慢想办法。",
+              "traduction": "Pour cette affaire, tu devrais d'abord accepter pour l'instant, puis tu chercheras lentement une solution.",
+              "pinyin": "Zhè jiàn shì, nǐ gūqiě xiān dāyìng xiàlái, ránhòu zài mànman xiǎng bànfǎ."
+            },
+            {
+              "texte": "别让你妈妈着急了，你姑且按她说的做吧。",
+              "traduction": "Ne fais pas t'inquiéter ta mère, fais ce qu'elle dit pour le moment.",
+              "pinyin": "Bié ràng nǐ māma zháojí le, nǐ gūqiě àn tā shuō de zuò ba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "“势必” et “一定” sont tous deux des adverbes exprimant la certitude, mais avec des nuances différentes. “势必” met l'accent sur l'inévitabilité d'une conséquence due à une tendance ou une situation donnée, tandis que “一定” exprime une certitude plus générale, un impératif ou une conviction forte.",
+      "sous_points": [
+        {
+          "structure": "[Situation/Condition] + 势必 + [Conséquence inévitable]",
+          "description": "“势必” (shìbì) signifie \"forcément\", \"inéluctablement\", \"être voué à\". Il est utilisé pour indiquer qu'un événement ou une conséquence se produira inévitablement en raison des circonstances actuelles ou d'une tendance naturelle. Il a une connotation plus formelle et prédictive.",
+          "exemples": [
+            {
+              "texte": "我们也许曾经发出过这样的感慨：看似渺小的苍蝇既然能躲过人类的攻击，势必有其过人之处。",
+              "traduction": "Nous avons peut-être déjà émis un tel soupir d'émotion : il semble que les mouches insignifiantes, puisqu'elles peuvent échapper aux attaques humaines, doivent inévitablement avoir des qualités exceptionnelles.",
+              "pinyin": "Wǒmen yěxǔ céngjīng fāchū guò zhèyàng de gǎnkǎi: Kànsì miǎoxiǎo de cāngying jìrán néng duǒguò rénlèi de gōngjí, shìbì yǒu qí guòrén zhī chù."
+            },
+            {
+              "texte": "人人都不遵守交通规则，势必会导致交通混乱。",
+              "traduction": "Si tout le monde ne respecte pas le code de la route, cela mènera inévitablement au chaos de la circulation.",
+              "pinyin": "Rénrén dōu bù zūnshǒu jiāotōng guīzé, shìbì huì dǎozhì jiāotōng hùnluàn."
+            }
+          ]
+        },
+        {
+          "structure": "[Sujet] + 一定 + [Verbe/Adjectif]",
+          "description": "“一定” (yīdìng) signifie \"certainement\", \"sûrement\", \"doit\". Il peut exprimer une certitude subjective de l'orateur, un commandement ou une nécessité. Il est plus polyvalent et moins formel que \"势必\".",
+          "exemples": [
+            {
+              "texte": "这件事就交给你了，你一定要把它办好。",
+              "traduction": "Cette affaire te revient, tu dois absolument bien la gérer.",
+              "pinyin": "Zhè jiàn shì jiù jiāo gěi nǐ le, nǐ yīdìng yào bǎ tā bàn hǎo."
+            },
+            {
+              "texte": "他学习这么好，一定能考上名牌大学。",
+              "traduction": "Il étudie si bien, il réussira certainement à entrer dans une université prestigieuse.",
+              "pinyin": "Tā xuéxí zhème hǎo, yīdìng néng kǎoshàng míngpái dàxué."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

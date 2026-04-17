@@ -1,0 +1,1056 @@
+{
+  "leçon": 15,
+  "titre": "教育孩子的艺术",
+  "textes": [
+    {
+      "texte_numero": "15-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "那个一边弹钢琴一边唱歌的男孩子是谁？表演得真棒！",
+          "traduction": "Qui est ce garçon qui joue du piano et chante en même temps ? Il se produit vraiment bien !",
+          "pinyin": "Nàge yìbiān tán gāngqín yìbiān chàng gē de nán háizi shì shéi? Biǎoyǎn de zhēn bàng!"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "是我孙子。去年寒假前的新年晚会他也表演过一次。",
+          "traduction": "C'est mon petit-fils. Il a aussi déjà fait une représentation une fois, lors du Gala du Nouvel An avant les vacances d'hiver l'année dernière.",
+          "pinyin": "Shì wǒ sūnzi. Qùnián hánjià qián de xīnnián wǎnhuì tā yě biǎoyǎnguo yí cì."
+        },
+        {
+          "personnage": "王静",
+          "texte": "我想起来了，这孩子又聪明又可爱，你们教育得真好！",
+          "traduction": "Je me souviens maintenant, cet enfant est à la fois intelligent et mignon, vous l'avez vraiment bien éduqué !",
+          "pinyin": "Wǒ xiǎng qǐlái le, zhè háizi yòu cōngming yòu kě'ài, nǐmen jiàoyù de zhēn hǎo!"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "是他父母教育得好。父母是孩子最重要的老师。他父母不仅教他知识，而且还花了很长时间帮助他养成了非常好的习惯，现在他每天都自己练习弹钢琴。",
+          "traduction": "Ce sont ses parents qui l'ont bien éduqué. Les parents sont les professeurs les plus importants pour les enfants. Ses parents ne lui ont pas seulement enseigné des connaissances, mais ont aussi passé beaucoup de temps à l'aider à développer de très bonnes habitudes. Maintenant, il pratique le piano tout seul tous les jours.",
+          "pinyin": "Shì tā fùmǔ jiàoyù de hǎo. Fùmǔ shì háizi zuì zhòngyào de lǎoshī, tā fùmǔ bùjǐn jiào tā zhīshi, érqiě hái huāle hěn cháng shíjiān bāngzhù tā yǎngchéngle fēicháng hǎo de xíguàn, xiànzài tā měi tiān dōu zìjǐ liànxí tán gāngqín."
+        },
+        {
+          "personnage": "王静",
+          "texte": "让孩子养成一个好习惯实在太重要了，看来我得向他父母好好儿学习。",
+          "traduction": "Faire en sorte que les enfants développent de bonnes habitudes est vraiment trop important. Il semble que je doive bien apprendre de ses parents.",
+          "pinyin": "Ràng háizi yǎngchéng yí ge hǎo xíguàn shízài tài zhòngyào le, kàn lái wǒ děi xiàng tā fùmǔ hǎohāor xuéxí."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "对。如果希望有一个优秀的孩子，你就要先成为一位优秀的父亲或者母亲。",
+          "traduction": "C'est vrai. Si tu espères avoir un enfant excellent, tu dois d'abord devenir un père ou une mère excellent(e).",
+          "pinyin": "Duì. Rúguǒ xīwàng yǒu yí ge yōuxiù de háizi, nǐ jiù yào xiān chéngwéi yí wèi yōuxiù de fùqīn huòzhě mǔqīn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "赶时间",
+          "traduction": "être pressé par le temps",
+          "pinyin": "gǎn shíjiān",
+          "nature": "v."
+        },
+        {
+          "mot": "闹钟",
+          "traduction": "réveil",
+          "pinyin": "nàozhōng",
+          "nature": "n."
+        },
+        {
+          "mot": "害羞",
+          "traduction": "timide",
+          "pinyin": "hàixiū",
+          "nature": "adj."
+        },
+        {
+          "mot": "敲门",
+          "traduction": "frapper à la porte",
+          "pinyin": "qiāo mén",
+          "nature": "v."
+        },
+        {
+          "mot": "打针",
+          "traduction": "faire une piqûre, se faire vacciner",
+          "pinyin": "dǎ zhēn",
+          "nature": "v."
+        },
+        {
+          "mot": "弹钢琴",
+          "traduction": "jouer du piano",
+          "pinyin": "tán gāngqín",
+          "nature": "v."
+        },
+        {
+          "mot": "棒",
+          "traduction": "excellent, génial",
+          "pinyin": "bàng",
+          "nature": "adj."
+        },
+        {
+          "mot": "孙子",
+          "traduction": "petit-fils",
+          "pinyin": "sūnzi",
+          "nature": "n."
+        },
+        {
+          "mot": "寒假",
+          "traduction": "vacances d'hiver",
+          "pinyin": "hánjià",
+          "nature": "n."
+        },
+        {
+          "mot": "父亲",
+          "traduction": "père",
+          "pinyin": "fùqīn",
+          "nature": "n."
+        },
+        {
+          "mot": "父母",
+          "traduction": "parents",
+          "pinyin": "fùmǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "知识",
+          "traduction": "connaissance",
+          "pinyin": "zhīshi",
+          "nature": "n."
+        },
+        {
+          "mot": "养成",
+          "traduction": "cultiver, former (une habitude)",
+          "pinyin": "yǎngchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "习惯",
+          "traduction": "habitude",
+          "pinyin": "xíguàn",
+          "nature": "n."
+        },
+        {
+          "mot": "练习",
+          "traduction": "pratiquer, s'exercer",
+          "pinyin": "liànxí",
+          "nature": "v."
+        },
+        {
+          "mot": "优秀",
+          "traduction": "excellent, remarquable",
+          "pinyin": "yōuxiù",
+          "nature": "adj."
+        },
+        {
+          "mot": "母亲",
+          "traduction": "mère",
+          "pinyin": "mǔqīn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "15-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "看你脸色不太好，是不是昨晚没休息好？",
+          "traduction": "Tu as mauvaise mine, tu n'as pas bien dormi la nuit dernière ?",
+          "pinyin": "Kàn nǐ liǎnsè bù tài hǎo, shì bù shì zuówǎn méi xiūxi hǎo?"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "别提了。我女儿昨晚做作业又做到11点。",
+          "traduction": "N'en parlons pas. Ma fille a encore fait ses devoirs jusqu'à 11 heures hier soir.",
+          "pinyin": "Biéti le. Wǒ nǚ'ér zuówǎn zuò zuòyè yòu zuòdào shíyī diǎn."
+        },
+        {
+          "personnage": "王静",
+          "texte": "睡觉太晚对孩子的身体没有好处。最近孩子作业是不是太多了？",
+          "traduction": "Se coucher trop tard n'est pas bon pour la santé des enfants. Récemment, l'enfant a-t-il trop de devoirs ?",
+          "pinyin": "Shuì jiào tài wǎn duì háizi de shēntǐ méiyǒu hǎochù. Zuìjìn háizi zuòyè shì bu shì tài duō le?"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "主要是她做事情比较慢，比如早上闹钟响了她不醒，我赶时间送她上学，她又急着上厕所。每天因为这些小事批评她，弄得我俩心情都不好。",
+          "traduction": "C'est principalement qu'elle fait les choses assez lentement. Par exemple, le matin, quand le réveil sonne, elle ne se réveille pas. Je suis pressée par le temps pour l'emmener à l'école, et elle se dépêche d'aller aux toilettes. Chaque jour, à cause de ces petites choses, je la critique, ce qui nous met tous les deux de mauvaise humeur.",
+          "pinyin": "Zhǔyào shì tā zuò shìqíng bǐjiào màn, bǐrú zǎoshang nàozhōng xiǎng le tā bù xǐng, wǒ gǎn shíjiān sòng tā shàng xué, tā yòu jí zhe shàng cèsuǒ. Měi tiān yīnwèi zhè xiē xiǎoshì pīpíng tā, nòng de wǒ liǎ xīnqíng dōu bù hǎo."
+        },
+        {
+          "personnage": "王静",
+          "texte": "孩子做事慢，往往是因为他们不会安排自己的时间。你应该让孩子学会管理时间。",
+          "traduction": "Les enfants qui font les choses lentement, c'est souvent parce qu'ils ne savent pas organiser leur temps. Tu devrais laisser l'enfant apprendre à gérer son temps.",
+          "pinyin": "Háizi zuò shì màn, wǎngwǎng shì yīnwèi tāmen bù huì ānpái zìjǐ de shíjiān. Nǐ yīnggāi ràng háizi xuéhuì guǎnlǐ shíjiān."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "看来还是我的教育方法有问题。平时看她做事情慢，总想替她做，以后得让她学会安排时间，自己的事情自己做。",
+          "traduction": "Il semble que ma méthode d'éducation ait toujours un problème. Normalement, quand je la vois faire les choses lentement, je veux toujours le faire à sa place. À l'avenir, je devrai la laisser apprendre à organiser son temps, faire ses propres affaires elle-même.",
+          "pinyin": "Kàn lái háishi wǒ de jiàoyù fāngfǎ yǒu wèntí. Píngshí kàn tā zuò shìqíng màn, zǒng xiǎng tì tā zuò, yǐhòu děi ràng tā xuéhuì ānpái shíjiān, zìjǐ de shìqíng zìjǐ zuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "脸色",
+          "traduction": "teint, mine",
+          "pinyin": "liǎnsè",
+          "nature": "n."
+        },
+        {
+          "mot": "别提了",
+          "traduction": "n'en parlons pas",
+          "pinyin": "biéti le",
+          "nature": "expr."
+        },
+        {
+          "mot": "做到",
+          "traduction": "faire jusqu'à, atteindre",
+          "pinyin": "zuòdào",
+          "nature": "v."
+        },
+        {
+          "mot": "好处",
+          "traduction": "avantage, bénéfice",
+          "pinyin": "hǎochù",
+          "nature": "n."
+        },
+        {
+          "mot": "事情",
+          "traduction": "affaire, chose",
+          "pinyin": "shìqíng",
+          "nature": "n."
+        },
+        {
+          "mot": "醒",
+          "traduction": "se réveiller",
+          "pinyin": "xǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "急",
+          "traduction": "pressé, anxieux",
+          "pinyin": "jí",
+          "nature": "adj."
+        },
+        {
+          "mot": "厕所",
+          "traduction": "toilettes",
+          "pinyin": "cèsuǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "批评",
+          "traduction": "critiquer",
+          "pinyin": "pīpíng",
+          "nature": "v."
+        },
+        {
+          "mot": "弄",
+          "traduction": "faire, rendre",
+          "pinyin": "nòng",
+          "nature": "v."
+        },
+        {
+          "mot": "俩",
+          "traduction": "tous les deux",
+          "pinyin": "liǎ",
+          "nature": "num."
+        },
+        {
+          "mot": "往往",
+          "traduction": "souvent, d'habitude",
+          "pinyin": "wǎngwǎng",
+          "nature": "adv."
+        },
+        {
+          "mot": "安排",
+          "traduction": "organiser, arranger",
+          "pinyin": "ānpái",
+          "nature": "v."
+        },
+        {
+          "mot": "管理",
+          "traduction": "gérer, administrer",
+          "pinyin": "guǎnlǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "方法",
+          "traduction": "méthode",
+          "pinyin": "fāngfǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "平时",
+          "traduction": "en temps normal, d'habitude",
+          "pinyin": "píngshí",
+          "nature": "n."
+        },
+        {
+          "mot": "替",
+          "traduction": "à la place de, pour",
+          "pinyin": "tì",
+          "nature": "prep."
+        }
+      ]
+    },
+    {
+      "texte_numero": "15-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "明天又要带我儿子去医院打针，想想我就头疼。他就怕打针，每次打针都哭得特别厉害。",
+          "traduction": "Demain, je dois encore emmener mon fils à l'hôpital pour une piqûre, rien que d'y penser, j'ai mal à la tête. Il a juste peur des piqûres, chaque fois qu'il se fait piquer, il pleure très fort.",
+          "pinyin": "Míngtiān yòu yào dài wǒ érzi qù yīyuàn dǎ zhēn, xiǎngxiang wǒ jiù tóuténg. Tā jiù pà dǎ zhēn, měi cì dǎ zhēn dōu kū de tèbié lìhai."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "记得我女儿小时候，带她去医院打针，刚开始，她害怕得要哭。我就小声地和护士说我女儿很勇敢，一点儿也不怕打针，女儿听了以后马上就不哭了。",
+          "traduction": "Je me souviens, quand ma fille était petite, je l'ai emmenée à l'hôpital pour une piqûre. Au début, elle avait tellement peur qu'elle était sur le point de pleurer. J'ai alors dit doucement à l'infirmière que ma fille était très courageuse et n'avait pas peur du tout des piqûres. Après avoir entendu cela, ma fille a immédiatement arrêté de pleurer.",
+          "pinyin": "Jìde wǒ nǚ'ér xiǎoshíhou, dài tā qù yīyuàn dǎ zhēn, gāng kāishǐ, tā hàipà de yào kū. Wǒ jiù xiǎoshēng de hé hùshi shuō wǒ nǚ'ér hěn yǒnggǎn, yìdiǎnr yě bù pà dǎ zhēn, nǚ'ér tīngle yǐhòu mǎshàng jiù bù kū le."
+        },
+        {
+          "personnage": "王静",
+          "texte": "原来鼓励和表扬对小孩儿挺有用的，下次我也试试。",
+          "traduction": "Ah, en fait, l'encouragement et les éloges sont très utiles pour les enfants. La prochaine fois, j'essaierai aussi.",
+          "pinyin": "Yuánlái gǔlì hé biǎoyáng duì xiǎoháir tǐng yǒuyòng de, xià cì wǒ yě shìshi."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "不过表扬也是一门艺术，表扬千万不要太多，过多的表扬可能会给孩子带来压力。不仅起不到鼓励的作用，还可能让孩子怀疑自己的能力，变得没有信心。",
+          "traduction": "Cependant, féliciter est aussi un art. Ne félicite surtout pas trop, un excès d'éloges pourrait apporter de la pression aux enfants. Non seulement cela ne servirait pas d'encouragement, mais cela pourrait aussi faire douter les enfants de leurs propres capacités, les rendant sans confiance.",
+          "pinyin": "Bùguò biǎoyáng yě shì yī mén yìshù, biǎoyáng qiānwàn bù yào tài duō, guò duō de biǎoyáng kěnéng huì gěi háizi dàilái yālì. Bùjǐn qǐ bu dào gǔlì de zuòyòng, hái kěnéng ràng háizi huáiyí zìjǐ de nénglì, biànde méiyǒu xìnxīn."
+        },
+        {
+          "personnage": "王静",
+          "texte": "那怎么表扬孩子才会更有效果呢？",
+          "traduction": "Alors, comment faut-il féliciter les enfants pour que ce soit plus efficace ?",
+          "pinyin": "Nà zěnme biǎoyáng háizi cái huì gèng yǒu xiàoguǒ ne?"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "我认为表扬要及时，而且表扬不仅仅要看结果，更要看过程，这样才能鼓励他的积极性，让他变得勇敢，不怕困难。",
+          "traduction": "Je pense que les éloges doivent être opportuns, et que les éloges ne doivent pas seulement regarder le résultat, mais surtout le processus. C'est ainsi que l'on peut encourager son enthousiasme, le rendre courageux et ne pas craindre les difficultés.",
+          "pinyin": "Wǒ rènwéi biǎoyáng yào jíshí, érqiě biǎoyáng bù jǐnjǐn yào kàn jiéguǒ, gèng yào kàn guòchéng, zhèyàng cái néng gǔlì tā de jījíxìng, ràng tā biànde yǒnggǎn, bù pà kùnnán."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "儿子",
+          "traduction": "fils",
+          "pinyin": "érzi",
+          "nature": "n."
+        },
+        {
+          "mot": "医院",
+          "traduction": "hôpital",
+          "pinyin": "yīyuàn",
+          "nature": "n."
+        },
+        {
+          "mot": "头疼",
+          "traduction": "avoir mal à la tête",
+          "pinyin": "tóuténg",
+          "nature": "v."
+        },
+        {
+          "mot": "厉害",
+          "traduction": "fort, sévère",
+          "pinyin": "lìhai",
+          "nature": "adj."
+        },
+        {
+          "mot": "女儿",
+          "traduction": "fille",
+          "pinyin": "nǚ'ér",
+          "nature": "n."
+        },
+        {
+          "mot": "小时候",
+          "traduction": "enfance",
+          "pinyin": "xiǎoshíhou",
+          "nature": "n."
+        },
+        {
+          "mot": "害怕",
+          "traduction": "avoir peur",
+          "pinyin": "hàipà",
+          "nature": "v."
+        },
+        {
+          "mot": "护士",
+          "traduction": "infirmière",
+          "pinyin": "hùshi",
+          "nature": "n."
+        },
+        {
+          "mot": "勇敢",
+          "traduction": "courageux",
+          "pinyin": "yǒnggǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "鼓励",
+          "traduction": "encourager",
+          "pinyin": "gǔlì",
+          "nature": "v."
+        },
+        {
+          "mot": "表扬",
+          "traduction": "féliciter, éloge",
+          "pinyin": "biǎoyáng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "小孩儿",
+          "traduction": "enfant",
+          "pinyin": "xiǎoháir",
+          "nature": "n."
+        },
+        {
+          "mot": "有用",
+          "traduction": "utile",
+          "pinyin": "yǒuyòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "不过",
+          "traduction": "cependant, mais",
+          "pinyin": "bùguò",
+          "nature": "conj."
+        },
+        {
+          "mot": "艺术",
+          "traduction": "art",
+          "pinyin": "yìshù",
+          "nature": "n."
+        },
+        {
+          "mot": "千万",
+          "traduction": "absolument, surtout",
+          "pinyin": "qiānwàn",
+          "nature": "adv."
+        },
+        {
+          "mot": "压力",
+          "traduction": "pression",
+          "pinyin": "yālì",
+          "nature": "n."
+        },
+        {
+          "mot": "起到",
+          "traduction": "jouer (un rôle), produire (un effet)",
+          "pinyin": "qǐdào",
+          "nature": "v."
+        },
+        {
+          "mot": "作用",
+          "traduction": "rôle, effet",
+          "pinyin": "zuòyòng",
+          "nature": "n."
+        },
+        {
+          "mot": "怀疑",
+          "traduction": "douter",
+          "pinyin": "huáiyí",
+          "nature": "v."
+        },
+        {
+          "mot": "能力",
+          "traduction": "capacité",
+          "pinyin": "nénglì",
+          "nature": "n."
+        },
+        {
+          "mot": "信心",
+          "traduction": "confiance",
+          "pinyin": "xìnxīn",
+          "nature": "n."
+        },
+        {
+          "mot": "效果",
+          "traduction": "effet, résultat",
+          "pinyin": "xiàoguǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "及时",
+          "traduction": "opportun, à temps",
+          "pinyin": "jíshí",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "不仅仅",
+          "traduction": "non seulement",
+          "pinyin": "bù jǐnjǐn",
+          "nature": "conj."
+        },
+        {
+          "mot": "结果",
+          "traduction": "résultat",
+          "pinyin": "jiéguǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "过程",
+          "traduction": "processus",
+          "pinyin": "guòchéng",
+          "nature": "n."
+        },
+        {
+          "mot": "积极性",
+          "traduction": "enthousiasme, motivation",
+          "pinyin": "jījíxìng",
+          "nature": "n."
+        },
+        {
+          "mot": "困难",
+          "traduction": "difficulté, difficile",
+          "pinyin": "kùnnán",
+          "nature": "n./adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "15-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "有的孩子在得不到自己想要的东西的时候，会通过哭、扔东西或者故意敲打来引起父母的注意。在这种情况下，建议父母先不要生气，应该停下手中的事情，陪孩子整理整理东西，和他们聊聊天儿，弄清楚他们的问题。父母的关心，可以让孩子心情愉快起来。教育孩子应该选择合适的教育方法，最好不要为了解决问题而骗孩子，这是因为儿童缺少判断能力，看到父母骗人，他们也会学着说假话。",
+          "traduction": "Certains enfants, lorsqu'ils n'obtiennent pas ce qu'ils veulent, cherchent à attirer l'attention de leurs parents en pleurant, en jetant des objets ou en tapant intentionnellement. Dans ce cas, il est conseillé aux parents de ne pas se fâcher tout de suite, mais de poser ce qu'ils sont en train de faire, d'accompagner les enfants pour ranger un peu les affaires, de discuter avec eux et de comprendre leur problème. L'attention des parents peut rendre les enfants de bonne humeur. Pour éduquer les enfants, il faut choisir des méthodes d'éducation appropriées, et il est préférable de ne pas mentir aux enfants pour résoudre un problème, car les enfants manquent de discernement et, en voyant leurs parents mentir, ils apprendront aussi à dire des mensonges.",
+          "pinyin": "Yǒude háizi zài dé bu dào zìjǐ xiǎng yào de dōngxi de shíhou, huì tōngguò kū, rēng dōngxi huòzhě gùyì qiāo dǎ lái yǐnqǐ fùmǔ de zhùyì. Zài zhè zhǒng qíngkuàng xià, jiànyì fùmǔ xiān bùyào shēng qì, yīnggāi tíng xià shǒu zhōng de shìqíng, péi háizi zhěnglǐ zhěnglǐ dōngxi, hé tāmen liáo liáo tiānr, nòng qīngchu tāmen de wèntí. Fùmǔ de guānxīn, kěyǐ ràng háizi xīnqíng yúkuài qilai. Jiàoyù háizi yīnggāi xuǎnzé héshì de jiàoyù fāngfǎ, zuì hǎo bùyào wèile jiějué wèntí ér piàn háizi, zhè shì yīnwèi értóng quēshǎo pànduàn nénglì, kàndào fùmǔ piàn rén, tāmen yě huì xuézhe shuō jiǎhuà."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "扔",
+          "traduction": "jeter",
+          "pinyin": "rēng",
+          "nature": "v."
+        },
+        {
+          "mot": "故意",
+          "traduction": "intentionnellement, délibérément",
+          "pinyin": "gùyì",
+          "nature": "adv."
+        },
+        {
+          "mot": "敲",
+          "traduction": "frapper, cogner",
+          "pinyin": "qiāo",
+          "nature": "v."
+        },
+        {
+          "mot": "引起",
+          "traduction": "provoquer, causer, attirer",
+          "pinyin": "yǐnqǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "停",
+          "traduction": "arrêter, s'arrêter",
+          "pinyin": "tíng",
+          "nature": "v."
+        },
+        {
+          "mot": "整理",
+          "traduction": "ranger, mettre en ordre",
+          "pinyin": "zhěnglǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "聊",
+          "traduction": "discuter, bavarder",
+          "pinyin": "liáo",
+          "nature": "v."
+        },
+        {
+          "mot": "愉快",
+          "traduction": "joyeux, agréable",
+          "pinyin": "yúkuài",
+          "nature": "adj."
+        },
+        {
+          "mot": "选择",
+          "traduction": "choisir, choix",
+          "pinyin": "xuǎnzé",
+          "nature": "v./n."
+        },
+        {
+          "mot": "适合",
+          "traduction": "convenir à, être approprié à",
+          "pinyin": "shìhé",
+          "nature": "v."
+        },
+        {
+          "mot": "骗",
+          "traduction": "mentir, tromper",
+          "pinyin": "piàn",
+          "nature": "v."
+        },
+        {
+          "mot": "缺少",
+          "traduction": "manquer de, être dépourvu de",
+          "pinyin": "quēshǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "判断",
+          "traduction": "juger, jugement",
+          "pinyin": "pànduàn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "假话",
+          "traduction": "mensonge, contre-vérité",
+          "pinyin": "jiǎhuà",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "15-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "七岁左右的儿童普遍好动，坐不住，所以老师在教这个年龄段的孩子时，一定要想办法引起他们的兴趣。只有让他们觉得你教的内容有趣，他们才会愿意努力学习。当孩子不明白时，应该多鼓励他，不要用“懒”“笨”“粗心”这种词批评他，这样对他们的正常发展不好。而且，对不同性格的孩子要使用不同的教育方法。如果孩子比较骄傲，应该让他明白还有很多知识需要学习；要是孩子性格有些害羞，就要经常鼓励他说出自己的看法，这样才能让每一个孩子都健康地发展。",
+          "traduction": "Les enfants d'environ sept ans sont généralement très actifs et ne peuvent pas rester assis. C'est pourquoi, lorsque les enseignants enseignent à cette tranche d'âge, ils doivent trouver des moyens d'éveiller leur intérêt. Ce n'est qu'en leur faisant sentir que le contenu de l'enseignement est intéressant qu'ils seront prêts à étudier avec diligence. Quand un enfant ne comprend pas, il faut l'encourager davantage et ne pas le critiquer avec des mots comme \"paresseux\", \"stupide\" ou \"négligent\", car cela n'est pas bon pour leur développement normal. De plus, il faut utiliser des méthodes d'éducation différentes pour les enfants de différentes personnalités. Si un enfant est plutôt arrogant, il faut lui faire comprendre qu'il y a encore beaucoup de connaissances à acquérir ; si un enfant est un peu timide, il faut souvent l'encourager à exprimer son opinion, c'est ainsi que chaque enfant pourra se développer sainement.",
+          "pinyin": "Qī suì zuǒyòu de értóng pǔbiàn hàodòng, zuò bu zhù, suǒyǐ lǎoshī zài jiāo zhège niánlíng duàn de háizi shí, yīdìng yào xiǎng bànfǎ yǐnqǐ tāmen de xìngqù. Zhǐyǒu ràng tāmen juéde nǐ jiāo de nèiróng yǒuqù, tāmen cái huì yuànyì nǔlì xuéxí. Dāng háizi bù míngbai shí, yīnggāi duō gǔlì tā, bùyào yòng “lǎn” “bèn” “cūxīn” zhè zhǒng cí pīpíng tā, zhèyàng duì tāmen de zhèngcháng fāzhǎn bù hǎo. Érqiě, duì bù tóng xìnggé de háizi yào shǐyòng bù tóng de jiàoyù fāngfǎ. Rúguǒ háizi bǐjiào jiāo'ào, yīnggāi ràng tā míngbai hái yǒu hěn duō zhīshi xūyào xuéxí; yàoshì háizi xìnggé yǒuxiē hàixiū, jiù yào jīngcháng gǔlì tā shuōchū zìjǐ de kànfǎ, zhèyàng cái néng ràng měi yī ge háizi dōu jiànkāng de fāzhǎn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "普遍",
+          "traduction": "général, universel",
+          "pinyin": "pǔbiàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "好动",
+          "traduction": "actif, turbulent",
+          "pinyin": "hàodòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "坐不住",
+          "traduction": "incapable de rester assis",
+          "pinyin": "zuò bu zhù",
+          "nature": "expr."
+        },
+        {
+          "mot": "年龄段",
+          "traduction": "tranche d'âge",
+          "pinyin": "niánlíng duàn",
+          "nature": "n."
+        },
+        {
+          "mot": "兴趣",
+          "traduction": "intérêt",
+          "pinyin": "xìngqù",
+          "nature": "n."
+        },
+        {
+          "mot": "内容",
+          "traduction": "contenu",
+          "pinyin": "nèiróng",
+          "nature": "n."
+        },
+        {
+          "mot": "愿意",
+          "traduction": "vouloir bien, être disposé à",
+          "pinyin": "yuànyì",
+          "nature": "v."
+        },
+        {
+          "mot": "懒",
+          "traduction": "paresseux",
+          "pinyin": "lǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "笨",
+          "traduction": "stupide, maladroit",
+          "pinyin": "bèn",
+          "nature": "adj."
+        },
+        {
+          "mot": "粗心",
+          "traduction": "négligent, inattentif",
+          "pinyin": "cūxīn",
+          "nature": "adj."
+        },
+        {
+          "mot": "正常",
+          "traduction": "normal, régulier",
+          "pinyin": "zhèngcháng",
+          "nature": "adj."
+        },
+        {
+          "mot": "发展",
+          "traduction": "développer, développement",
+          "pinyin": "fāzhǎn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "性格",
+          "traduction": "caractère, personnalité",
+          "pinyin": "xìnggé",
+          "nature": "n."
+        },
+        {
+          "mot": "骄傲",
+          "traduction": "arrogant, fier",
+          "pinyin": "jiāo'ào",
+          "nature": "adj."
+        },
+        {
+          "mot": "看法",
+          "traduction": "opinion, point de vue",
+          "pinyin": "kànfǎ",
+          "nature": "n."
+        },
+        {
+          "mot": "健康",
+          "traduction": "sain, en bonne santé",
+          "pinyin": "jiànkāng",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "15-6",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "孟子（约公元前372—约公元前289），中国古代著名的思想家、教育家，他和孔子一样，是儒家学派的主要代表人物之一。孟子小时候，他的母亲为了让他有一个好的教育环境，曾经搬过三次家。刚开始，他们住在坟墓的附近，孟子经常喜欢模仿别人办丧事。孟母看到后认为那个地方不适合教育儿子，于是就带着孟子搬到市场附近。可是，孟子又模仿着做生意，孟母觉得那里也不适合教育儿子，于是又搬到一个学校旁边。从那以后，孟子就开始好好学习了，最后成为了有才德的圣人。如今的中国，很多父母也是这样，为了让孩子受到更好的教育，想了很多的办法，甚至从一个城市搬到另一个城市，有的还出国陪读。这个故事说明，环境能改变一个人的爱好和习惯，创造一个好的环境对一个人的成长非常重要。",
+          "traduction": "Mencius (environ 372 av. J.-C. – environ 289 av. J.-C.), célèbre penseur et éducateur de la Chine antique, était, comme Confucius, l'une des figures principales de l'école confucéenne. Quand Mencius était jeune, sa mère a déménagé trois fois pour lui offrir un bon environnement éducatif. Au début, ils habitaient près d'un cimetière, et Mencius aimait souvent imiter les gens qui organisaient des funérailles. Sa mère, voyant cela, pensa que cet endroit ne convenait pas pour éduquer son fils, et elle déménagea alors avec Mencius près du marché. Mais Mencius se mit à imiter les commerçants ; sa mère jugea que cet endroit ne lui convenait pas non plus pour éduquer son fils, et elle déménagea à nouveau, cette fois à côté d'une école. À partir de ce moment-là, Mencius commença à étudier sérieusement et devint finalement un sage talentueux et vertueux. De nos jours en Chine, de nombreux parents font de même. Pour que leurs enfants reçoivent une meilleure éducation, ils ont cherché de nombreuses solutions, allant même jusqu'à déménager d'une ville à l'autre, et certains accompagnent même leurs enfants à l'étranger pour leurs études. Cette histoire illustre que l'environnement peut changer les passions et les habitudes d'une personne, et créer un bon environnement est très important pour le développement d'une personne.",
+          "pinyin": "Mèngzǐ (yuē Gōngyuánqián sānbǎi qīshí'èr — yuē Gōngyuánqián èrbǎi bāshíjiǔ), Zhōngguó gǔdài zhùmíng de sīxiǎngjiā, jiàoyùjiā, tā hé Kǒngzǐ yīyàng, shì Rújiā xuépài de zhǔyào dàibiǎo rénwù zhīyī. Mèngzǐ xiǎoshíhou, tā de mǔqīn wèile ràng tā yǒu yī ge hǎo de jiàoyù huánjìng, céngjīng bānguo sān cì jiā. Gāng kāishǐ, tāmen zhù zài fénmù de fùjìn, Mèngzǐ jīngcháng xǐhuan mófǎng biérén bàn sāngshì. Mèngmǔ kàndào hòu rènwéi nàge dìfang bù shìhé jiàoyù érzi, yúshì jiù dàizhe Mèngzǐ bān dào shìchǎng fùjìn. Kěshì, Mèngzǐ yòu mófǎng zhe zuò shēngyi, Mèngmǔ juéde nàli yě bù shìhé jiàoyù érzi, yúshì yòu bān dào yī ge xuéxiào pángbiān. Cóng nà yǐhòu, Mèngzǐ jiù kāishǐ hǎohǎo xuéxí le, zuìhòu chéngwéile yǒu cáidé de shèngrén. Rújīn de Zhōngguó, hěn duō fùmǔ yě shì zhèyàng, wèile ràng háizi shòudào gèng hǎo de jiàoyù, xiǎng le hěn duō de bànfǎ, shènzhì cóng yī ge chéngshì bān dào lìng yī ge chéngshì, yǒude hái chūguó péidú. Zhège gùshi shuōmíng, huánjìng néng gǎibiàn yī ge rén de àihào hé xíguàn, chuàngzào yī ge hǎo de huánjìng duì yī ge rén de chéngzhǎng fēicháng zhòngyào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "护照",
+          "traduction": "passeport",
+          "pinyin": "hùzhào",
+          "nature": "n."
+        },
+        {
+          "mot": "保护",
+          "traduction": "protéger",
+          "pinyin": "bǎohù",
+          "nature": "v."
+        },
+        {
+          "mot": "思想家",
+          "traduction": "penseur",
+          "pinyin": "sīxiǎngjiā",
+          "nature": "n."
+        },
+        {
+          "mot": "教育家",
+          "traduction": "éducateur",
+          "pinyin": "jiàoyùjiā",
+          "nature": "n."
+        },
+        {
+          "mot": "坟墓",
+          "traduction": "tombe",
+          "pinyin": "fénmù",
+          "nature": "n."
+        },
+        {
+          "mot": "模仿",
+          "traduction": "imiter",
+          "pinyin": "mófǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "市场",
+          "traduction": "marché",
+          "pinyin": "shìchǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "圣人",
+          "traduction": "sage",
+          "pinyin": "shèngrén",
+          "nature": "n."
+        },
+        {
+          "mot": "陪读",
+          "traduction": "accompagner (son enfant) pour étudier à l'étranger",
+          "pinyin": "péidú",
+          "nature": "v."
+        },
+        {
+          "mot": "爱好",
+          "traduction": "hobby, passion",
+          "pinyin": "àihào",
+          "nature": "n."
+        },
+        {
+          "mot": "成长",
+          "traduction": "grandir, croissance",
+          "pinyin": "chéngzhǎng",
+          "nature": "v./n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le complément de direction et de possibilité \"起来\" et son utilisation après \"想\".",
+      "sous_points": [
+        {
+          "structure": "动词 + 起来",
+          "description": "Le verbe \"起来\" peut être utilisé après un autre verbe comme complément de direction ou de possibilité, indiquant un mouvement de bas en haut.",
+          "exemples": [
+            {
+              "texte": "你这样躺着看书对眼睛不好，快坐起来！",
+              "traduction": "Ce n'est pas bon pour tes yeux de lire allongé comme ça, lève-toi vite et assieds-toi !",
+              "pinyin": "Nǐ zhèyàng tǎng zhe kàn shū duì yǎnjīng bù hǎo, kuài zuò qǐlái!"
+            },
+            {
+              "texte": "需要长时间坐着工作的人，一小时左右一定要站起来活动活动。",
+              "traduction": "Les personnes qui doivent rester assises longtemps pour travailler doivent absolument se lever et bouger un peu toutes les heures environ.",
+              "pinyin": "Xūyào cháng shíjiān zuò zhe gōngzuò de rén, yī xiǎoshí zuǒyòu yīdìng yào zhàn qǐlái huódòng huódòng."
+            }
+          ]
+        },
+        {
+          "structure": "想 + 起来",
+          "description": "Lorsque \"起来\" est utilisé après le verbe \"想\", il signifie se souvenir de quelqu'un ou quelque chose du passé.",
+          "exemples": [
+            {
+              "texte": "我突然想起来得去银行，所以不能陪你去大使馆了。",
+              "traduction": "Je me suis soudainement souvenu que je devais aller à la banque, donc je ne peux pas t'accompagner à l'ambassade.",
+              "pinyin": "Wǒ túrán xiǎng qǐlái děi qù yínháng, suǒyǐ bù néng péi nǐ qù dàshǐguǎn le."
+            },
+            {
+              "texte": "我想起来了，这孩子又聪明又可爱，你们教育得真好！",
+              "traduction": "Je me souviens maintenant, cet enfant est à la fois intelligent et mignon, vous l'avez vraiment bien éduqué !",
+              "pinyin": "Wǒ xiǎng qǐlái le, zhè háizi yòu cōngming yòu kě'ài, nǐmen jiàoyù de zhēn hǎo!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le verbe \"弄\" pour signifier \"faire\" et remplacer d'autres verbes.",
+      "sous_points": [
+        {
+          "structure": "弄 (en remplacement d'autres verbes)",
+          "description": "Le verbe \"弄\" signifie \"faire\" et peut remplacer d'autres verbes, il est souvent utilisé dans le langage parlé.",
+          "exemples": [
+            {
+              "texte": "A: 关于那个新闻的材料你准备好了吗？我们开会时要用。\nB: 都弄（准备）好了，马上给您送过去。",
+              "traduction": "A: Avez-vous préparé les documents concernant cette nouvelle ? Nous en aurons besoin pour la réunion.\nB: Tout est prêt (préparé), je vous l'envoie tout de suite.",
+              "pinyin": "A: Guānyú nàge xīnwén de cáiliào nǐ zhǔnbèi hǎo le ma? Wǒmen kāihuì shí yào yòng.\nB: Dōu nòng (zhǔnbèi) hǎo le, mǎshàng gěi nín sòng guòqù."
+            },
+            {
+              "texte": "A: 一会儿搬沙发的时候要小心点儿，别弄（碰）坏了。\nB: 没问题，我会注意的。",
+              "traduction": "A: Fais attention quand tu bougeras le canapé tout à l'heure, ne le casse pas (ne le cogne pas).\nB: Pas de problème, je ferai attention.",
+              "pinyin": "A: Yīhuǐr bān shāfā de shíhou yào xiǎoxīn diǎnr, bié nòng (pèng) huài le.\nB: Méi wèntí, wǒ huì zhùyì de."
+            },
+            {
+              "texte": "每天因为这些小事批评她，弄（批评）得我俩心情都不好。",
+              "traduction": "Chaque jour, à cause de ces petites choses, je la critique, ce qui nous (tous les deux) met de mauvaise humeur.",
+              "pinyin": "Měi tiān yīnwèi zhè xiē xiǎoshì pīpíng tā, nòng (pīpíng) de wǒ liǎ xīnqíng dōu bù hǎo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe \"千万\" et sa comparaison avec \"一定\".",
+      "sous_points": [
+        {
+          "structure": "千万 + (不/别/不要/不能) + Verbe/Adjectif",
+          "description": "L'adverbe \"千万\" signifie \"absolument, certainement\" et est souvent suivi d'une forme négative pour exprimer une forte exhortation ou une interdiction.",
+          "exemples": [
+            {
+              "texte": "不过表扬也是一门艺术，表扬千万不要太多，过多的表扬可能会给孩子带来压力。",
+              "traduction": "Cependant, féliciter est aussi un art, ne félicite surtout pas trop, un excès d'éloges pourrait apporter de la pression aux enfants.",
+              "pinyin": "Bùguò biǎoyáng yě shì yī mén yìshù, biǎoyáng qiānwàn bù yào tài duō, guò duō de biǎoyáng kěnéng huì gěi háizi dàilái yālì."
+            },
+            {
+              "texte": "我要等她生日那天再送给她这个礼物，你现在千万别告诉她。",
+              "traduction": "Je vais attendre son anniversaire pour lui offrir ce cadeau, tu ne dois absolument pas le lui dire maintenant.",
+              "pinyin": "Wǒ yào děng tā shēngrì nà tiān zài sòng gěi tā zhège lǐwù, nǐ xiànzài qiānwàn bié gàosù tā."
+            },
+            {
+              "texte": "每个人都应该记住这句话：“开车千万别喝酒，喝酒千万别开车。”",
+              "traduction": "Tout le monde devrait se souvenir de cette phrase : \"Quand tu conduis, ne bois surtout pas, quand tu bois, ne conduis surtout pas.\"",
+              "pinyin": "Měi ge rén dōu yīnggāi jìzhu zhè jù huà: “ Kāichē qiānwàn bié hējiǔ, hējiǔ qiānwàn bié kāichē.”"
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 千万 vs 一定",
+          "description": "Similitude: Les deux sont des adverbes utilisés pour exprimer une exigence ou une exhortation.",
+          "exemples": [
+            {
+              "texte": "通过失败你能获得别人没有的经验，千万/一定不要因为失败就不努力了。",
+              "traduction": "Grâce à l'échec, tu peux acquérir une expérience que d'autres n'ont pas. Il ne faut absolument pas/certainement pas cesser de faire des efforts à cause de l'échec.",
+              "pinyin": "Tōngguò shībài nǐ néng huòdé biérén méiyǒu de jīngyàn, qiānwàn/yīdìng bù yào yīnwèi shībài jiù bù nǔlì le."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 千万 vs 一定 (Différence 1)",
+          "description": "Bien que les deux puissent être utilisés dans des phrases affirmatives ou négatives, \"千万\" est plus souvent utilisé dans les phrases négatives, généralement avec \"别, 要/不要, 不能\". \"一定\" est plus souvent utilisé dans les phrases affirmatives, généralement avec \"要/不要, 能/不能\".",
+          "exemples": [
+            {
+              "texte": "工作只是生活的一部分，出去工作是为了让生活变得更好，因此，千万不要把工作中的不愉快带到生活中来。",
+              "traduction": "Le travail n'est qu'une partie de la vie. Travailler est pour rendre la vie meilleure. Par conséquent, il ne faut absolument pas ramener le malheur du travail dans sa vie personnelle.",
+              "pinyin": "Gōngzuò zhǐshì shēnghuó de yī bùfèn, chūqù gōngzuò shì wèile ràng shēnghuó biànde gèng hǎo, yīncǐ, qiānwàn bù yào bǎ gōngzuò zhōng de bù yúkuài dài dào shēnghuó zhōng lái."
+            },
+            {
+              "texte": "找工作的人一定要到这里看一看，这里提供的工作机会是最多的。",
+              "traduction": "Ceux qui cherchent du travail doivent absolument venir voir ici, c'est ici qu'il y a le plus d'offres d'emploi.",
+              "pinyin": "Zhǎo gōngzuò de rén yīdìng yào dào zhèlǐ kàn yī kàn, zhèlǐ tígōng de gōngzuò jīhuì shì zuì duō de."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 千万 vs 一定 (Différence 2)",
+          "description": "Le ton de \"千万\" est plus poli et doux, signifiant souvent \"espérer que quelqu'un fasse quelque chose\". Le ton de \"一定\" est plus fort, souvent impératif, exigeant que quelqu'un fasse quelque chose fermement.",
+          "exemples": [
+            {
+              "texte": "当机会到来时，千万不要放手，有什么想做的事就马上去做吧。",
+              "traduction": "Quand l'occasion se présente, ne la lâche surtout pas, si tu as quelque chose que tu veux faire, fais-le tout de suite.",
+              "pinyin": "Dāng jīhuì dàolái shí, qiānwàn bù yào fàngshǒu, yǒu shénme xiǎng zuò de shì jiù mǎshàng qù zuò ba."
+            },
+            {
+              "texte": "这几个动作你做得还是不太标准，在正式比赛前一定要练好。",
+              "traduction": "Ces quelques mouvements que tu fais ne sont pas encore très standard, tu dois absolument bien les pratiquer avant le match officiel.",
+              "pinyin": "Zhè jǐ ge dòngzuò nǐ zuò de háishi bù tài biāozhǔn, zài zhèngshì bǐsài qián yīdìng yào liàn hǎo."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 千万 vs 一定 (Différence 3)",
+          "description": "En tant qu'adverbe, \"一定\" peut être utilisé dans les phrases à la première personne pour exprimer la détermination de l'orateur à faire quelque chose, souvent avec \"会/不会\" ou \"能\". \"千万\" n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "感谢您的支持和鼓励，我一定会继续努力。",
+              "traduction": "Merci pour votre soutien et vos encouragements, je continuerai certainement à travailler dur.",
+              "pinyin": "Gǎnxiè nín de zhīchí hé gǔlì, wǒ yīdìng huì jìxù nǔlì."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison: 千万 vs 一定 (Différence 4)",
+          "description": "En tant qu'adverbe, \"一定\" peut également signifier \"sûrement, sans aucun doute\". Sa forme négative \"不一定\" indique que la situation n'est pas certaine et a une implication négative, signifiant \"pas nécessairement\". \"千万\" n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "只要你不放弃希望，不怕辛苦，能够一直坚持努力学习，提高自己的水平和能力，就一定能成功。",
+              "traduction": "Tant que tu ne perds pas espoir, que tu ne crains pas les difficultés, et que tu persévères à étudier et à améliorer ton niveau et tes capacités, tu réussiras certainement.",
+              "pinyin": "Zhǐyào nǐ bù fàngqì xīwàng, bù pà xīnkǔ, nénggòu yīzhí jiānchí nǔlì xuéxí, tígāo zìjǐ de shuǐpíng hé nénglì, jiù yīdìng néng chénggōng."
+            },
+            {
+              "texte": "人们常说：“便宜没好货，好货不便宜。”其实不一定都是这样，有时候质量很好的东西也会很便宜。",
+              "traduction": "On dit souvent : « Ce qui est bon marché n'est pas de bonne qualité, et ce qui est de bonne qualité n'est pas bon marché. » En réalité, ce n'est pas toujours le cas ; parfois, des choses de très bonne qualité peuvent être très bon marché.",
+              "pinyin": "Rénmen cháng shuō: “Piányi méi hǎo huò, hǎo huò bù piányi.” Qíshí bù yīdìng dōu shì zhèyàng, yǒu shíhou zhìliàng hěn hǎo de dōngxi yě huì hěn piányi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le verbe \"来\" utilisé devant un autre verbe pour indiquer l'intention de faire quelque chose.",
+      "sous_points": [
+        {
+          "structure": "来 + Verbe",
+          "description": "Le verbe “来” est utilisé devant un autre verbe pour signifier “être sur le point de faire quelque chose”, généralement utilisé en chinois parlé. Le sens de la phrase ne change pas si “来” est retiré.",
+          "exemples": [
+            {
+              "texte": "这个沙发这么大，你们两个肯定抬不动，我来帮你们一起抬。",
+              "traduction": "Ce canapé est si grand, vous deux ne pourrez certainement pas le soulever, je vais vous aider à le soulever ensemble.",
+              "pinyin": "Zhège shāfá zhème dà, nǐmen liǎng ge kěndìng tái bu dòng, wǒ lái bāng nǐmen yīqǐ tái."
+            },
+            {
+              "texte": "小王经验比较丰富，并且做事认真，这次就让他来负责吧。",
+              "traduction": "Xiao Wang a une expérience relativement riche et travaille sérieusement, cette fois-ci, laissons-le en charge.",
+              "pinyin": "Xiǎo Wáng jīngyàn bǐjiào fēngfù, bìngqiě zuò shì rènzhēn, zhè cì jiù ràng tā lái fùzé ba."
+            },
+            {
+              "texte": "有的孩子在得不到自己想要的东西的时候，会通过哭、扔东西或者故意敲打来引起父母的注意。",
+              "traduction": "Certains enfants, lorsqu'ils n'obtiennent pas ce qu'ils veulent, cherchent à attirer l'attention de leurs parents en pleurant, en jetant des objets ou en tapant intentionnellement.",
+              "pinyin": "Yǒude háizi zài dé bu dào zìjǐ xiǎng yào de dōngxi de shíhou, huì tōngguò kū, rēng dōngxi huòzhě gùyì qiāo dǎ lái yǐnqǐ fùmǔ de zhùyì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Le nom \"左右\" utilisé après un quantificateur pour indiquer une quantité approximative.",
+      "sous_points": [
+        {
+          "structure": "Nombre + (Classificateur) + Nom + 左右",
+          "description": "Le nom “左右” ne peut être utilisé qu'après des numéraux, indiquant une quantité légèrement supérieure ou inférieure à une certaine quantité.",
+          "exemples": [
+            {
+              "texte": "网上买的那本书估计三天左右就能到，你收到了记得给我打个电话说一声。",
+              "traduction": "Le livre acheté en ligne devrait arriver dans environ trois jours. Quand tu le recevras, n'oublie pas de me téléphoner pour me le dire.",
+              "pinyin": "Wǎngshàng mǎi de nà běn shū gūjì sān tiān zuǒyòu jiù néng dào, nǐ shōudàole jìde gěi wǒ dǎ ge diànhuà shuō yī shēng."
+            },
+            {
+              "texte": "这儿不能停车，前方500米左右有个免费停车场，您可以把车停到那儿。",
+              "traduction": "On ne peut pas se garer ici, il y a un parking gratuit à environ 500 mètres devant, vous pouvez y garer votre voiture.",
+              "pinyin": "Zhèr bù néng tíngchē, qiánfāng wǔbǎi mǐ zuǒyòu yǒu ge miǎnfèi tíngchēchǎng, nín kěyǐ bǎ chē tíng dào nàr."
+            },
+            {
+              "texte": "七岁左右的儿童普遍好动，坐不住，所以老师在教这个年龄段的孩子时，一定要想办法引起他们的兴趣。",
+              "traduction": "Les enfants d'environ sept ans sont généralement très actifs et ne peuvent pas rester assis. C'est pourquoi, lorsque les enseignants enseignent à cette tranche d'âge, ils doivent trouver des moyens d'éveiller leur intérêt.",
+              "pinyin": "Qī suì zuǒyòu de értóng pǔbiàn hàodòng, zuò bu zhù, suǒyǐ lǎoshī zài jiāo zhège niánlíng duàn de háizi shí, yīdìng yào xiǎng bànfǎ yǐnqǐ tāmen de xìngqù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Utilisation de \"一定\" comme adjectif pour signifier \"certain\" ou \"approprié\".",
+      "sous_points": [
+        {
+          "structure": "一定的 + Nom",
+          "description": "L'adjectif “一定” signifie “certain” ou “approprié”, tandis que “千万” ne peut pas être utilisé de cette façon.",
+          "exemples": [
+            {
+              "texte": "如果你有一定的语言基础和经济条件，那么出国学习外语是最好的选择，因为语言环境对学习语言有重要的作用。",
+              "traduction": "Si vous avez une certaine base linguistique et des conditions économiques appropriées, alors étudier une langue étrangère à l'étranger est le meilleur choix, car l'environnement linguistique joue un rôle important dans l'apprentissage des langues.",
+              "pinyin": "Rúguǒ nǐ yǒu yīdìng de yǔyán jīchǔ hé jīngjì tiáojiàn, nàme chūguó xuéxí wàiyǔ shì zuì hǎo de xuǎnzé, yīnwèi yǔyán huánjìng duì xuéxí yǔyán yǒu zhòngyào de zuòyòng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "Utilisation de \"一定\" sous forme abrégée ou seule pour répondre.",
+      "sous_points": [
+        {
+          "structure": "一定 (réponse courte)",
+          "description": "Lorsque l'on répond à quelqu'un, \"一定\" peut être utilisé sous une forme courte ou seul. \"千万\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "A: 王老师您刚来这儿工作三年就当了教授，这次你得请客啊。\nB: 一定（请客）。",
+              "traduction": "A: Professeur Wang, vous venez de travailler ici pendant trois ans et vous êtes déjà professeur, cette fois vous devez offrir un repas !\nB: Absolument (j'offrirai un repas).",
+              "pinyin": "A: Wáng lǎoshī nín gāng lái zhèr gōngzuò sān nián jiù dāngle jiàoshòu, zhè cì nǐ děi qǐngkè a.\nB: Yīdìng (qǐngkè)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "leçon": 7,
+  "titre": "最好的医生是自己",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小李",
+          "texte": "你的鼻子怎么流血了？快用纸擦擦。",
+          "traduction": "Comment se fait-il que ton nez saigne ? Essuie vite avec du papier.",
+          "pinyin": "Nǐ de bízi zěnme liúxiě le? Kuài yòng zhǐ cācā."
+        },
+        {
+          "personnage": "小林",
+          "texte": "我还不习惯北方的气候，估计是天气太干。今天天气不是很冷，你怎么穿这么多？",
+          "traduction": "Je ne suis pas encore habitué(e) au climat du nord, j'estime que le temps est trop sec. Aujourd'hui, il ne fait pas très froid, pourquoi portes-tu autant de vêtements ?",
+          "pinyin": "Wǒ hái bù xíguàn běifāng de qìhòu, gūjì shì tiānqì tài gàn. Jīntiān tiānqì bú shì hěn lěng, nǐ zěnme chuān zhème duō?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "就是因为昨天穿得太少，我都感冒了。",
+          "traduction": "C'est justement parce que j'ai mis trop peu de vêtements hier, j'ai attrapé un rhume.",
+          "pinyin": "Jiù shì yīnwèi zuótiān chuān de tài shǎo, wǒ dōu gǎnmào le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "最近感冒的人特别多。你去看医生了吗？",
+          "traduction": "Récemment, il y a beaucoup de gens qui attrapent un rhume. Es-tu allé(e) voir le médecin ?",
+          "pinyin": "Zuìjìn gǎnmào de rén tèbié duō. Nǐ qù kàn yīshēng le ma?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "没有，我只是咳嗽，有点儿头疼，不严重，多喝点儿水就好了。",
+          "traduction": "Non, je tousse juste, j'ai un peu mal à la tête, ce n'est pas grave, boire plus d'eau suffira.",
+          "pinyin": "Méiyǒu, wǒ zhǐ shì késou, yǒudiǎnr tóuténg, bù yánzhòng, duō hē diǎnr shuǐ jiù hǎo le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "春天天气时冷时热，特别容易感冒。这时候一定要多注意保暖，另外，最好经常打开窗户换换空气。",
+          "traduction": "Au printemps, le temps est tantôt froid, tantôt chaud, il est particulièrement facile d'attraper un rhume. À ce moment-là, il faut absolument faire attention à bien se couvrir, et en plus, il est préférable d'ouvrir souvent les fenêtres pour aérer.",
+          "pinyin": "Chūntiān tiānqì shí lěng shí rè, tèbié róngyì gǎnmào. Zhè shíhou yídìng yào duō zhùyì bǎonuǎn, lìngwài, zuìhǎo jīngcháng dǎkāi chuānghu huànhuàn kōngqì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "流血",
+          "traduction": "saigner",
+          "pinyin": "liúxiě",
+          "nature": "verbe"
+        },
+        {
+          "mot": "擦",
+          "traduction": "essuyer",
+          "pinyin": "cā",
+          "nature": "verbe"
+        },
+        {
+          "mot": "气候",
+          "traduction": "climat",
+          "pinyin": "qìhòu",
+          "nature": "nom"
+        },
+        {
+          "mot": "估计",
+          "traduction": "estimer, évaluer",
+          "pinyin": "gūjì",
+          "nature": "verbe"
+        },
+        {
+          "mot": "咳嗽",
+          "traduction": "tousser",
+          "pinyin": "késou",
+          "nature": "verbe"
+        },
+        {
+          "mot": "严重",
+          "traduction": "grave, sérieux",
+          "pinyin": "yánzhòng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "窗户",
+          "traduction": "fenêtre",
+          "pinyin": "chuānghu",
+          "nature": "nom"
+        },
+        {
+          "mot": "空气",
+          "traduction": "air",
+          "pinyin": "kōngqì",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小夏",
+          "texte": "你咳嗽好点儿了吗？医生怎么说的？",
+          "traduction": "Ta toux va mieux ? Qu'a dit le médecin ?",
+          "pinyin": "Nǐ késou hǎo diǎnr le ma? Yīshēng zěnme shuō de?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "还是老样子，他让我以后不要再抽烟了。",
+          "traduction": "C'est toujours pareil, il m'a dit de ne plus fumer à l'avenir.",
+          "pinyin": "Hái shì lǎo yàngzi, tā ràng wǒ yǐhòu bú yào zài chōuyān le."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "抽烟对身体一点儿好处也没有。",
+          "traduction": "Fumer n'apporte aucun bénéfice au corps.",
+          "pinyin": "Chōuyān duì shēntǐ yìdiǎnr hǎochù yě méiyǒu."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "我也知道，可是我觉得抽烟这个动作看上去很帅。",
+          "traduction": "Je le sais aussi, mais je trouve que le geste de fumer a l'air très cool.",
+          "pinyin": "Wǒ yě zhīdào, kěshì wǒ juéde chōuyān zhège dòngzuò kànshàngqù hěn shuài."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "等你身体出现问题了，后悔就来不及了。",
+          "traduction": "Quand ton corps aura des problèmes, il sera trop tard pour regretter.",
+          "pinyin": "Děng nǐ shēntǐ chūxiàn wèntí le, hòuhuǐ jiù láibují le."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "其实家人也一直反对我抽烟，我自己却觉得没什么。但最近总是咳嗽，所以我有些担心了。",
+          "traduction": "En fait, ma famille s'est toujours opposée à ce que je fume, mais moi, je pensais que ce n'était rien. Mais récemment, je tousse toujours, alors je suis un peu inquiet.",
+          "pinyin": "Qíshí jiārén yě yìzhí fǎnduì wǒ chōuyān, wǒ zìjǐ què juéde méi shénme. Dàn zuìjìn zǒng shì késou, suǒyǐ wǒ yǒuxiē dānxīn le."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "抽烟不仅对自己没好处，还会影响周围人的身体健康。为了你和你的家人，别再抽了。",
+          "traduction": "Fumer n'est pas seulement mauvais pour toi, mais cela affecte aussi la santé des gens autour de toi. Pour toi et ta famille, arrête de fumer.",
+          "pinyin": "Chōuyān bùjǐn duì zìjǐ méi hǎochù, hái huì yǐngxiǎng zhōuwéi rén de shēntǐ jiànkāng. Wèile nǐ hé nǐ de jiārén, bié zài chōu le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "抽烟",
+          "traduction": "fumer",
+          "pinyin": "chōuyān",
+          "nature": "verbe"
+        },
+        {
+          "mot": "动作",
+          "traduction": "action, mouvement",
+          "pinyin": "dòngzuò",
+          "nature": "nom"
+        },
+        {
+          "mot": "帅",
+          "traduction": "beau, élégant",
+          "pinyin": "shuài",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "出现",
+          "traduction": "apparaître, survenir",
+          "pinyin": "chūxiàn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "后悔",
+          "traduction": "regretter",
+          "pinyin": "hòuhuǐ",
+          "nature": "verbe"
+        },
+        {
+          "mot": "来不及",
+          "traduction": "être trop tard pour",
+          "pinyin": "láibují",
+          "nature": "verbe"
+        },
+        {
+          "mot": "反对",
+          "traduction": "s'opposer à",
+          "pinyin": "fǎnduì",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小李",
+          "texte": "我最近眼睛总是跳，大夫说是因为我长时间看电脑，眼睛太累。",
+          "traduction": "Récemment, mes yeux tressautent toujours, le docteur a dit que c'était parce que je regardais l'ordinateur trop longtemps et que mes yeux étaient trop fatigués.",
+          "pinyin": "Wǒ zuìjìn yǎnjīng zǒng shì tiào, dàifu shuō shì yīnwèi wǒ cháng shíjiān kàn diànnǎo, yǎnjīng tài lèi."
+        },
+        {
+          "personnage": "小林",
+          "texte": "长时间坐在电脑前面工作，眼睛很容易累。最好是每过一小时就休息休息，然后再开始工作。",
+          "traduction": "Rester assis devant l'ordinateur pendant longtemps, les yeux se fatiguent facilement. Il est préférable de faire une pause toutes les heures, puis de reprendre le travail.",
+          "pinyin": "Cháng shíjiān zuò zài diànnǎo qiánmiàn gōngzuò, yǎnjīng hěn róngyì lèi. Zuìhǎo shì měi guò yì xiǎoshí jiù xiūxi xiūxi, ránhòu zài kāishǐ gōngzuò."
+        },
+        {
+          "personnage": "小李",
+          "texte": "医生也这么说，他还告诉我要多向远处看看，尤其是多看看绿色的植物。",
+          "traduction": "Le médecin a dit la même chose, il m'a aussi dit de regarder plus souvent au loin, surtout de regarder plus de plantes vertes.",
+          "pinyin": "Yīshēng yě zhème shuō, tā hái gàosu wǒ yào duō xiàng yuǎnchù kànkan, yóuqí shì duō kànkan lǜsè de zhíwù."
+        },
+        {
+          "personnage": "小林",
+          "texte": "长时间对着电脑不仅对眼睛不好，身体也会不舒服。研究发现，如果人一天静坐超过6小时，就会影响身体健康。",
+          "traduction": "Rester longtemps devant l'ordinateur n'est pas seulement mauvais pour les yeux, mais le corps aussi ne sera pas à l'aise. Des recherches ont montré que si une personne reste assise immobile plus de 6 heures par jour, cela affectera sa santé.",
+          "pinyin": "Cháng shíjiān duìzhe diànnǎo bùjǐn duì yǎnjīng bù hǎo, shēntǐ yě huì bù shūfu. Yánjiū fāxiàn, rúguǒ rén yì tiān jìngzuò chāoguò liù xiǎoshí, jiù huì yǐngxiǎng shēntǐ jiànkāng."
+        },
+        {
+          "personnage": "小李",
+          "texte": "是啊！像咱们这些久坐办公室的人要注意，有时间应该多站起来活动活动。",
+          "traduction": "Oui ! Ceux d'entre nous qui travaillent sédentairement au bureau doivent faire attention, quand nous avons le temps, nous devrions nous lever et bouger davantage.",
+          "pinyin": "Shì a! Xiàng zánmen zhèxiē jiǔzuò bàngōngshì de rén yào zhùyì, yǒu shíjiān yīnggāi duō zhàn qǐlái huódòng huódòng."
+        },
+        {
+          "personnage": "小林",
+          "texte": "好，咱们午饭后就去附近的公园散散步吧。",
+          "traduction": "D'accord, allons nous promener dans le parc voisin après le déjeuner.",
+          "pinyin": "Hǎo, zánmen wǔfàn hòu jiù qù fùjìn de gōngyuán sàn sàn bù ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "跳",
+          "traduction": "sauter, tressauter (yeux)",
+          "pinyin": "tiào",
+          "nature": "verbe"
+        },
+        {
+          "mot": "大夫",
+          "traduction": "docteur (familier)",
+          "pinyin": "dàifu",
+          "nature": "nom"
+        },
+        {
+          "mot": "累",
+          "traduction": "fatigué",
+          "pinyin": "lèi",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "休息",
+          "traduction": "se reposer",
+          "pinyin": "xiūxi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "远处",
+          "traduction": "au loin, un endroit distant",
+          "pinyin": "yuǎnchù",
+          "nature": "nom"
+        },
+        {
+          "mot": "植物",
+          "traduction": "plante",
+          "pinyin": "zhíwù",
+          "nature": "nom"
+        },
+        {
+          "mot": "不舒服",
+          "traduction": "mal à l'aise, mal en point",
+          "pinyin": "bù shūfu",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "研究",
+          "traduction": "recherche, étudier",
+          "pinyin": "yánjiū",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "静坐",
+          "traduction": "s'asseoir tranquillement, méditer",
+          "pinyin": "jìngzuò",
+          "nature": "verbe"
+        },
+        {
+          "mot": "影响",
+          "traduction": "influencer, affecter",
+          "pinyin": "yǐngxiǎng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "久坐",
+          "traduction": "rester assis longtemps",
+          "pinyin": "jiǔzuò",
+          "nature": "verbe"
+        },
+        {
+          "mot": "办公室",
+          "traduction": "bureau (pièce)",
+          "pinyin": "bàngōngshì",
+          "nature": "nom"
+        },
+        {
+          "mot": "站",
+          "traduction": "se lever, rester debout",
+          "pinyin": "zhàn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "活动",
+          "traduction": "bouger, s'activer, faire de l'exercice",
+          "pinyin": "huódòng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "附近",
+          "traduction": "proche, aux alentours",
+          "pinyin": "fùjìn",
+          "nature": "nom"
+        },
+        {
+          "mot": "公园",
+          "traduction": "parc",
+          "pinyin": "gōngyuán",
+          "nature": "nom"
+        },
+        {
+          "mot": "散步",
+          "traduction": "se promener",
+          "pinyin": "sànbù",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "每个人都希望自己健康，那么什么才是健康呢？过去，人们认为健康就是指身体不生病。但是，现在人们认识到，健康还指精神上的健康。只有身体和精神都健康，才算是真正的健康。有一位教授用数字来说明健康有多么重要：要是健康是1，其他都是1后面的0；如果没有1，不管有多少0也没用。所以我们平时一定要注意锻炼，别等健康出问题了才后悔。",
+          "traduction": "Tout le monde souhaite être en bonne santé, alors qu'est-ce que la santé ? Dans le passé, les gens pensaient que la santé signifiait simplement ne pas être malade. Mais maintenant, les gens réalisent que la santé se réfère aussi à la santé mentale/spirituelle. Ce n'est que si le corps et l'esprit sont tous deux sains que l'on peut considérer que c'est une vraie santé. Un professeur a utilisé des chiffres pour expliquer à quel point la santé est importante : si la santé est 1, tout le reste est un 0 après le 1 ; s'il n'y a pas de 1, peu importe le nombre de 0, c'est inutile. C'est pourquoi nous devons normalement faire attention à l'exercice, ne regrettez pas seulement lorsque la santé a des problèmes.",
+          "pinyin": "Měi ge rén dōu xīwàng zìjǐ jiànkāng, nàme shénme cái shì jiànkāng ne? Guòqù, rénmen rènwéi jiànkāng jiù shì zhǐ shēntǐ bù shēng bìng. Dànshì, xiànzài rénmen rènshì dào, jiànkāng hái zhǐ jīngshén shang de jiànkāng. Zhǐyào shēntǐ hé jīngshén dōu jiànkāng, cái suàn shì zhēnzhèng de jiànkāng. Yǒu yí wèi jiàoshòu yòng shùzi lái shuōmíng jiànkāng yǒu duōme zhòngyào: Yàoshì jiànkāng shì yī, qítā dōu shì yī hòumiàn de líng; rúguǒ méiyǒu yī, bùguǎn yǒu duōshao líng yě méiyòng. Suǒyǐ wǒmen píngshí yídìng yào zhùyì duànliàn, bié děng jiànkāng chū wèntí le cái hòuhuǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "健康",
+          "traduction": "santé, sain",
+          "pinyin": "jiànkāng",
+          "nature": "nom/adjectif"
+        },
+        {
+          "mot": "精神",
+          "traduction": "esprit, mental",
+          "pinyin": "jīngshén",
+          "nature": "nom"
+        },
+        {
+          "mot": "真正",
+          "traduction": "vrai, authentique",
+          "pinyin": "zhēnzhèng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "教授",
+          "traduction": "professeur (université)",
+          "pinyin": "jiàoshòu",
+          "nature": "nom"
+        },
+        {
+          "mot": "数字",
+          "traduction": "chiffre, nombre",
+          "pinyin": "shùzì",
+          "nature": "nom"
+        },
+        {
+          "mot": "说明",
+          "traduction": "expliquer, illustrer",
+          "pinyin": "shuōmíng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "重要",
+          "traduction": "important",
+          "pinyin": "zhòngyào",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "锻炼",
+          "traduction": "s'exercer, faire de l'exercice",
+          "pinyin": "duànliàn",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我听一位医生说过一句话：“最好的医生是自己，最好的药是时间，最好的运动是散步。”前两条我理解得不深，最后一条我完全同意。散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥，而且不会像跑步那样辛苦。晚饭后，一家人一起出去散散步，是一件很幸福的事情。肚子吃饱了需要活动，家人忙了一天需要交流，夫妻说说一天的工作能加深感情，听孩子谈谈学校里有意思的事，一天的烦恼就都跑掉了。",
+          "traduction": "J'ai entendu un médecin dire une phrase : \"Le meilleur médecin, c'est soi-même ; le meilleur médicament, c'est le temps ; le meilleur exercice, c'est la marche.\" Les deux premières phrases, je ne les comprends pas profondément, mais la dernière, je suis tout à fait d'accord. La marche est la méthode d'exercice la plus simple dans la vie, elle permet à la fois d'activer le corps et de perdre du poids, et ce n'est pas aussi fatigant que la course à pied. Après le dîner, toute la famille sort se promener ensemble, c'est une chose très heureuse. Le ventre est plein et a besoin d'activité, la famille a été occupée toute la journée et a besoin de communiquer, les couples peuvent parler du travail de la journée pour approfondir leurs sentiments, écouter les enfants parler des choses intéressantes à l'école, et tous les soucis de la journée s'envolent.",
+          "pinyin": "Wǒ tīng yí wèi yīshēng shuōguò yí jù huà: “Zuì hǎo de yīshēng shì zìjǐ, zuì hǎo de yào shì shíjiān, zuì hǎo de yùndòng shì sàn bù.” Qián liǎng tiáo wǒ lǐjiě de bù shēn, zuìhòu yì tiáo wǒ wánquán tóngyì. Sàn bù shì shēnghuó zhōng zuì jiǎndān de duànliàn fāngfǎ, jì kěyǐ huódòng shēntǐ, yòu kěyǐ jiǎnfèi, érqiě bú huì xiàng pǎo bù nàyàng xīnkǔ. Wǎnfàn hòu, yì jiā rén yìqǐ chūqu sànsàn bù, shì yí jiàn hěn xìngfú de shìqíng. Dùzi chībǎo le xūyào huódòng, jiārén mángle yì tiān xūyào jiāoliú, fūqī shuōshuō yì tiān de gōngzuò néng jiāshēn gǎnqíng, tīng háizi tántan xuéxiào lǐ yǒu yìsi de shì, yì tiān de fánnǎo jiù dōu pǎodiào le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "运动",
+          "traduction": "sport, exercice",
+          "pinyin": "yùndòng",
+          "nature": "nom"
+        },
+        {
+          "mot": "深",
+          "traduction": "profond",
+          "pinyin": "shēn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "完全",
+          "traduction": "entièrement, complètement",
+          "pinyin": "wánquán",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "方法",
+          "traduction": "méthode",
+          "pinyin": "fāngfǎ",
+          "nature": "nom"
+        },
+        {
+          "mot": "辛苦",
+          "traduction": "dur, pénible, fatiguant",
+          "pinyin": "xīnkǔ",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "幸福",
+          "traduction": "heureux",
+          "pinyin": "xìngfú",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "交流",
+          "traduction": "échanger, communiquer",
+          "pinyin": "jiāoliú",
+          "nature": "verbe"
+        },
+        {
+          "mot": "夫妻",
+          "traduction": "couple, mari et femme",
+          "pinyin": "fūqī",
+          "nature": "nom"
+        },
+        {
+          "mot": "加深",
+          "traduction": "approfondir",
+          "pinyin": "jiāshēn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "感情",
+          "traduction": "sentiment, affection",
+          "pinyin": "gǎnqíng",
+          "nature": "nom"
+        },
+        {
+          "mot": "跑掉",
+          "traduction": "s'enfuir, disparaître",
+          "pinyin": "pǎodiào",
+          "nature": "verbe"
+        },
+        {
+          "mot": "烦恼",
+          "traduction": "contrariété, vexation",
+          "pinyin": "fánnǎo",
+          "nature": "nom/adjectif"
+        },
+        {
+          "mot": "减肥",
+          "traduction": "perdre du poids",
+          "pinyin": "jiǎnfèi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "生气",
+          "traduction": "se fâcher, être en colère",
+          "pinyin": "shēngqì",
+          "nature": "verbe/adjectif"
+        },
+        {
+          "mot": "脾气",
+          "traduction": "tempérament, caractère",
+          "pinyin": "píqi",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 6,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "太极是中国古代哲学思想中重要的基本概念，指宇宙的本原。太极拳是一种以太极阴阳为基本理念，结合艺术、中医等理论的一种武术拳法。太极拳动作柔和，速度比较慢，而且学起来也不难，尤其适合中老年人练习。每个人可以根据自己的身体情况，选择合适的运动量。经常练习太极拳，不仅可以保持身体健康，而且还能提高人的修养。",
+          "traduction": "Le Taiji est un concept fondamental important dans la pensée philosophique chinoise antique, désignant l'origine de l'univers. Le Taijiquan est une forme d'art martial de boxe basée sur le concept fondamental du Taiji Yin et Yang, intégrant les théories de l'art, de la médecine traditionnelle chinoise, etc. Les mouvements du Taijiquan sont doux, la vitesse est relativement lente, et il n'est pas difficile à apprendre, particulièrement adapté à la pratique pour les personnes d'âge moyen et âgées. Chacun peut choisir une quantité d'exercice appropriée en fonction de sa propre condition physique. Pratiquer régulièrement le Taijiquan peut non seulement maintenir la santé physique, mais aussi améliorer la cultivation personnelle.",
+          "pinyin": "Tàijí shì Zhōngguó gǔdài zhéxué sīxiǎng zhōng zhòngyào de jīběn gàiniàn, zhǐ yǔzhòu de běnyuán. Tàijíquán shì yì zhǒng yǐ tàijí yīnyáng wéi jīběn lǐniàn, jiéhé yìshù, Zhōngyī děng lǐlùn de yì zhǒng wǔshù quánfǎ. Tàijíquán dòngzuò róuhé, sùdù bǐjiào màn, érqiě xué qǐlái yě bù nán, yóuqí shìhé zhōng lǎonián rén liànxí. Měi ge rén kěyǐ gēnjù zìjǐ de shēntǐ qíngkuàng, xuǎnzé héshì de yùndòngliàng. Jīngcháng liànxí tàijíquán, bùjǐn kěyǐ bǎochí shēntǐ jiànkāng, érqiě hái néng tígāo rén de xiūyǎng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "太极",
+          "traduction": "Taiji",
+          "pinyin": "tàijí",
+          "nature": "nom"
+        },
+        {
+          "mot": "哲学",
+          "traduction": "philosophie",
+          "pinyin": "zhéxué",
+          "nature": "nom"
+        },
+        {
+          "mot": "思想",
+          "traduction": "pensée, idée",
+          "pinyin": "sīxiǎng",
+          "nature": "nom"
+        },
+        {
+          "mot": "概念",
+          "traduction": "concept, idée",
+          "pinyin": "gàiniàn",
+          "nature": "nom"
+        },
+        {
+          "mot": "宇宙",
+          "traduction": "univers",
+          "pinyin": "yǔzhòu",
+          "nature": "nom"
+        },
+        {
+          "mot": "本原",
+          "traduction": "origine, principe fondamental",
+          "pinyin": "běnyuán",
+          "nature": "nom"
+        },
+        {
+          "mot": "太极拳",
+          "traduction": "Taijiquan, boxe Taiji",
+          "pinyin": "tàijíquán",
+          "nature": "nom"
+        },
+        {
+          "mot": "阴阳",
+          "traduction": "Yin et Yang",
+          "pinyin": "yīnyáng",
+          "nature": "nom"
+        },
+        {
+          "mot": "理念",
+          "traduction": "idée, concept, philosophie",
+          "pinyin": "lǐniàn",
+          "nature": "nom"
+        },
+        {
+          "mot": "结合",
+          "traduction": "combiner, lier",
+          "pinyin": "jiéhé",
+          "nature": "verbe"
+        },
+        {
+          "mot": "中医",
+          "traduction": "médecine traditionnelle chinoise",
+          "pinyin": "Zhōngyī",
+          "nature": "nom"
+        },
+        {
+          "mot": "理论",
+          "traduction": "théorie",
+          "pinyin": "lǐlùn",
+          "nature": "nom"
+        },
+        {
+          "mot": "武术",
+          "traduction": "art martial",
+          "pinyin": "wǔshù",
+          "nature": "nom"
+        },
+        {
+          "mot": "拳法",
+          "traduction": "technique de boxe",
+          "pinyin": "quánfǎ",
+          "nature": "nom"
+        },
+        {
+          "mot": "柔和",
+          "traduction": "doux, souple",
+          "pinyin": "róuhé",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "中老年人",
+          "traduction": "personnes d'âge moyen et âgées",
+          "pinyin": "zhōng lǎonián rén",
+          "nature": "nom"
+        },
+        {
+          "mot": "练习",
+          "traduction": "pratiquer, s'exercer",
+          "pinyin": "liànxí",
+          "nature": "verbe/nom"
+        },
+        {
+          "mot": "情况",
+          "traduction": "situation, circonstance",
+          "pinyin": "qíngkuàng",
+          "nature": "nom"
+        },
+        {
+          "mot": "选择",
+          "traduction": "choisir, sélection",
+          "pinyin": "xuǎnzé",
+          "nature": "verbe/nom"
+        },
+        {
+          "mot": "运动量",
+          "traduction": "quantité d'exercice",
+          "pinyin": "yùndòngliàng",
+          "nature": "nom"
+        },
+        {
+          "mot": "保持",
+          "traduction": "maintenir, garder",
+          "pinyin": "bǎochí",
+          "nature": "verbe"
+        },
+        {
+          "mot": "提高",
+          "traduction": "améliorer, élever",
+          "pinyin": "tígāo",
+          "nature": "verbe"
+        },
+        {
+          "mot": "修养",
+          "traduction": "cultivation personnelle, éducation",
+          "pinyin": "xiūyǎng",
+          "nature": "nom"
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le verbe “估计” (gūjì) signifie \"estimer\", \"évaluer\", et exprime une déduction approximative basée sur certaines situations.",
+      "sous_points": [
+        {
+          "structure": "Utilisation générale de 估计",
+          "description": "“估计” est un verbe qui peut être utilisé comme prédicat directement, suivi d'un verbe ou d'une proposition.",
+          "exemples": [
+            {
+              "texte": "我还不习惯北方的气候，估计是天气太干。",
+              "traduction": "Je ne suis pas encore habitué(e) au climat du nord, j'estime que le temps est trop sec.",
+              "pinyin": "Wǒ hái bù xíguàn běifāng de qìhòu, gūjì shì tiānqì tài gàn."
+            },
+            {
+              "texte": "你有没有去问问小王？估计他应该有办法。",
+              "traduction": "As-tu demandé à Xiao Wang ? Je suppose qu'il devrait avoir une solution.",
+              "pinyin": "Nǐ yǒu méiyǒu qù wènwen Xiǎo Wáng? Gūjì tā yīnggāi yǒu bànfǎ."
+            },
+            {
+              "texte": "机场通知飞机晚点一个小时，估计他下午六点才能到上海。",
+              "traduction": "L'aéroport a annoncé un retard d'une heure pour l'avion, j'estime qu'il ne pourra arriver à Shanghai qu'à six heures de l'après-midi.",
+              "pinyin": "Jīchǎng tōngzhī fēijī wǎndiǎn yī ge xiǎoshí, gūjì tā xiàwǔ liù diǎn cái néng dào Shànghǎi."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison entre 估计 et 可能",
+          "description": "Les deux peuvent indiquer une déduction approximative basée sur certaines situations.",
+          "exemples": [
+            {
+              "texte": "今天的工作估计/可能完不成了，因为出了点儿问题。",
+              "traduction": "Le travail d'aujourd'hui ne pourra probablement pas être terminé, car il y a eu un problème.",
+              "pinyin": "Jīntiān de gōngzuò gūjì/kěnéng wán bù liǎo le, yīnwèi chū le diǎnr wèntí."
+            }
+          ]
+        },
+        {
+          "structure": "Différences entre 估计 et 可能 (1)",
+          "description": "1. \"估计\" est un verbe qui peut être directement un prédicat, suivi d'un verbe ou d'une proposition ; tandis que \"可能\" est un verbe modal qui ne peut être placé que devant le verbe pour le modifier, le verbe suivant étant le prédicat."
+        },
+        {
+          "structure": "Différences entre 估计 et 可能 (2)",
+          "description": "2. \"可能\" peut être un adjectif, indiquant la possibilité que quelque chose se réalise ou devienne réalité ; \"估计\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "他这么多天没来上课，最可能的原因就是他回国了。",
+              "traduction": "Il n'est pas venu en classe depuis tant de jours, la raison la plus probable est qu'il est rentré dans son pays.",
+              "pinyin": "Tā zhème duō tiān méi lái shàngkè, zuì kěnéng de yuányīn jiù shì tā huíguó le."
+            }
+          ]
+        },
+        {
+          "structure": "Différences entre 估计 et 可能 (3)",
+          "description": "3. \"可能\" peut être précédé de \"很\" pour former \"很可能\" (très probablement), ce qui renforce l'affirmation de l'estimation, et peut être utilisé avant ou après le sujet ; \"估计\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "很可能他还不知道这件事。",
+              "traduction": "Il est fort probable qu'il ne soit pas encore au courant de cette affaire.",
+              "pinyin": "Hěn kěnéng tā hái bù zhīdào zhè jiàn shì."
+            },
+            {
+              "texte": "他很可能还不知道这件事。",
+              "traduction": "Il est fort probable qu'il ne soit pas encore au courant de cette affaire.",
+              "pinyin": "Tā hěn kěnéng hái bù zhīdào zhè jiàn shì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le verbe “来不及” (láibují) indique que quelque chose ne peut pas être fait parce que le temps est trop court.",
+      "sous_points": [
+        {
+          "structure": "Utilisation de 来不及",
+          "description": "Peut être utilisé seul ou suivi d'un autre verbe.",
+          "exemples": [
+            {
+              "texte": "等你身体出现问题了，后悔就来不及了。",
+              "traduction": "Quand ton corps aura des problèmes, il sera trop tard pour regretter.",
+              "pinyin": "Děng nǐ shēntǐ chūxiàn wèntí le, hòuhuǐ jiù láibují le."
+            },
+            {
+              "texte": "今天来不及开会了，明天我们再找时间说这个问题吧。",
+              "traduction": "Aujourd'hui, il est trop tard pour tenir la réunion, trouvons un autre moment demain pour discuter de ce problème.",
+              "pinyin": "Jīntiān láibují kāihuì le, míngtiān wǒmen zài zhǎo shíjiān shuō zhège wèntí ba."
+            },
+            {
+              "texte": "你不是和同学约了下午两点见面吗？再不走就来不及了。",
+              "traduction": "Tu n'avais pas rendez-vous avec un camarade à deux heures de l'après-midi ? Si tu ne pars pas maintenant, il sera trop tard.",
+              "pinyin": "Nǐ bú shì hé tóngxué yuē le xiàwǔ liǎng diǎn jiànmiàn ma? Zài bù zǒu jiù láibují le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La redoublement d'un mot séparable peut indiquer une courte durée, une tentative ou une action décontractée. La forme est \"AAB\".",
+      "sous_points": [
+        {
+          "structure": "Forme AAB de la redoublement de mots séparables",
+          "description": "Exemples : 散散步 (se promener), 帮帮忙 (rendre service), 睡睡觉 (dormir un peu), 游游泳 (nager un peu).",
+          "exemples": [
+            {
+              "texte": "咱们午饭后就去附近的公园散散步吧。",
+              "traduction": "D'accord, allons nous promener dans le parc voisin après le déjeuner.",
+              "pinyin": "Zánmen wǔfàn hòu jiù qù fùjìn de gōngyuán sàn sàn bù ba."
+            },
+            {
+              "texte": "行李箱怎么这么重啊！你快来帮帮我的忙。",
+              "traduction": "La valise est si lourde ! Viens vite me donner un coup de main.",
+              "pinyin": "Xínglixiāng zěnme zhème zhòng a! Nǐ kuài lái bāng bang wǒ de máng."
+            },
+            {
+              "texte": "周末马克一般在宿舍看看书、听听音乐、睡睡觉。",
+              "traduction": "Le week-end, Marc lit généralement des livres, écoute de la musique et dort un peu dans son dortoir.",
+              "pinyin": "Zhōumò Mǎkè yìbān zài sùshè kànkan shū, tīngting yīnyuè, shuì shuì jiào."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La conjonction “要是” (yàoshi) signifie \"si\", \"au cas où\", et est généralement utilisée dans la structure \"要是...（的话），就...\". \"要是\" introduit une hypothèse, et \"就\" introduit l'action ou le résultat découlant de cette hypothèse.",
+      "sous_points": [
+        {
+          "structure": "要是... (的话), 就...",
+          "description": "Utilisée pour exprimer une condition et sa conséquence.",
+          "exemples": [
+            {
+              "texte": "要是健康是1，其他都是1后面的0。",
+              "traduction": "Si la santé est 1, tout le reste est un 0 après le 1.",
+              "pinyin": "Yàoshì jiànkāng shì yī, qítā dōu shì yī hòumiàn de líng."
+            },
+            {
+              "texte": "要是你想来中国的大学留学，和中国学生一起学习专业课，那么就需要做好这些准备。",
+              "traduction": "Si tu veux venir étudier dans une université chinoise et suivre des cours spécialisés avec des étudiants chinois, alors tu dois faire ces préparatifs.",
+              "pinyin": "Yàoshì nǐ xiǎng lái Zhōngguó de dàxué liúxué, hé Zhōngguó xuéshēng yìqǐ xuéxí zhuānyèkè, nàme jiù xūyào zuò hǎo zhèxiē zhǔnbèi."
+            },
+            {
+              "texte": "要是质量比别人的好的话，那么价格贵一点儿也是可以接受的。",
+              "traduction": "Si la qualité est meilleure que celle des autres, alors un prix un peu plus élevé est acceptable.",
+              "pinyin": "Yàoshì zhìliàng bǐ biérén de hǎo de huà, nàme jiàgé guì yìdiǎnr yě shì kěyǐ jiēshòu de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "L'ensemble de conjonctions “既……又/也/还……” (jì... yòu/yě/hái...) est utilisé pour connecter deux structures verbales ou adjectifs (généralement de structure similaire), indiquant que deux situations, à la fois positives ou à la fois négatives, existent simultanément.",
+      "sous_points": [
+        {
+          "structure": "Utilisation de 既……又/也/还……",
+          "description": "Connecte des structures verbales ou des adjectifs (les deux structures avant et après sont généralement identiques), exprimant une relation parallèle, avec deux aspects à la fois, qui peuvent tous deux être positifs ou tous deux négatifs.",
+          "exemples": [
+            {
+              "texte": "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥。",
+              "traduction": "La marche est la méthode d'exercice la plus simple dans la vie, elle permet à la fois d'activer le corps et de perdre du poids.",
+              "pinyin": "Sànbù shì shēnghuó zhōng zuì jiǎndān de duànliàn fāngfǎ, jì kěyǐ huódòng shēntǐ, yòu kěyǐ jiǎnfèi."
+            },
+            {
+              "texte": "成功离不开交流，交流自然需要说话。会说话的人既容易交到朋友，也容易获得成功。",
+              "traduction": "Le succès est inséparable de la communication, et la communication nécessite naturellement de parler. Les personnes qui savent parler sont à la fois faciles à se faire des amis et faciles à réussir.",
+              "pinyin": "Chénggōng lí bù kāi jiāoliú, jiāoliú zìrán xūyào shuōhuà. Huì shuōhuà de rén jì róngyì jiāo dào péngyou, yě róngyì huòdé chénggōng."
+            },
+            {
+              "texte": "他那个人做事既不认真，动作还慢，这个工作这么重要，还是让别人做吧。",
+              "traduction": "Cette personne n'est ni sérieuse dans son travail, et ses mouvements sont lents, ce travail est si important, il vaut mieux le laisser à quelqu'un d'autre.",
+              "pinyin": "Tā nà ge rén zuòshì jì bù rènzhēn, dòngzuò hái màn, zhège gōngzuò zhème zhòngyào, háishì ràng biérén zuò ba."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

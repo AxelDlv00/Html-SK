@@ -1,0 +1,604 @@
+{
+  "leçon": 5,
+  "titre": "只买对的，不买贵的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "售货员",
+          "texte": "小姐，您好！您想买什么家具？需要我为您介绍一下吗？",
+          "traduction": "Bonjour mademoiselle ! Qu'est-ce que vous souhaitez acheter comme meuble ? Avez-vous besoin que je vous présente quelque chose ?",
+          "pinyin": "Xiǎojiě, nín hǎo! Nín xiǎng mǎi shénme jiājù? Xūyào wǒ wèi nín jièshào yíxià ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "谢谢，我想买沙发。",
+          "traduction": "Merci, je veux acheter un canapé.",
+          "pinyin": "Xièxie, wǒ xiǎng mǎi shāfā."
+        },
+        {
+          "personnage": "售货员",
+          "texte": "您看这个沙发怎么样？现在正在打折，比平时便宜了一千块。",
+          "traduction": "Que pensez-vous de ce canapé ? Il est en promotion en ce moment, il coûte mille kuai de moins que d'habitude.",
+          "pinyin": "Nín kàn zhège shāfā zěnmeyàng? Xiànzài zhèngzài dǎ zhé, bǐ píngshí piányile yìqiān kuài."
+        },
+        {
+          "personnage": "王静",
+          "texte": "价格还可以，就是不知道质量有没有保证。",
+          "traduction": "Le prix est correct, mais je ne sais pas si la qualité est garantie.",
+          "pinyin": "Jiàgé hái kěyǐ, jiùshì bù zhīdào zhìliàng yǒu méiyǒu bǎozhèng."
+        },
+        {
+          "personnage": "售货员",
+          "texte": "您放心，质量肯定不“打折”，这种沙发是今年最流行的。有很多种颜色可以选择，您可以看一下。",
+          "traduction": "Rassurez-vous, la qualité n'est certainement pas \"en promotion\" (réduite). Ce type de canapé est le plus populaire cette année. Il y a de nombreuses couleurs à choisir, vous pouvez jeter un œil.",
+          "pinyin": "Nín fàng xīn, zhìliàng kěndìng bù “dǎ zhé”, zhè zhǒng shāfā shì jīnnián zuì liúxíng de. Yǒu hěn duō zhǒng yánsè kěyǐ xuǎnzé, nín kěyǐ kàn yíxià."
+        },
+        {
+          "personnage": "王静",
+          "texte": "这个蓝色的看上去不错，就要这个吧。",
+          "traduction": "Ce bleu a l'air bien, prenons celui-ci.",
+          "pinyin": "Zhège lánsè de kàn shàngqù bùcuò, jiù yào zhège ba."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "咱家的冰箱太旧了，商场正好打折，我们顺便也买一台吧。",
+          "traduction": "Notre frigo est trop vieux, le centre commercial est en promotion, profitons-en pour en acheter un.",
+          "pinyin": "Zán jiā de bīngxiāng tài jiù le, shāngchǎng zhènghǎo dǎ zhé, wǒmen shùnbiàn yě mǎi yì tái ba."
+        },
+        {
+          "personnage": "李进",
+          "texte": "今天买的东西太多了。再说，这个月家里已经花了五千多了。",
+          "traduction": "Nous avons acheté trop de choses aujourd'hui. En plus, ce mois-ci, la famille a déjà dépensé plus de cinq mille.",
+          "pinyin": "Jīntiān mǎi de dōngxi tài duō le. Zàishuō, zhège yuè jiā li yǐjīng huāle wǔqiān duō le."
+        },
+        {
+          "personnage": "王静",
+          "texte": "这么多？你不会是记错了吧？",
+          "traduction": "Autant ? Tu ne te serais pas trompé(e) ?",
+          "pinyin": "Zhème duō? Nǐ bú huì shì jìcuò le ba?"
+        },
+        {
+          "personnage": "李进",
+          "texte": "没错。上个星期光买沙发就花了两千多。",
+          "traduction": "Non, ce n'est pas une erreur. La semaine dernière, rien que pour acheter un canapé, nous avons dépensé plus de deux mille.",
+          "pinyin": "Méi cuò. Shàng gè xīngqī guāng mǎi shāfā jiù huāle liǎngqiān duō."
+        },
+        {
+          "personnage": "王静",
+          "texte": "但是咱家的冰箱实在太旧了，制冷效果也不太好了，还是买个新的吧。",
+          "traduction": "Mais notre frigo est vraiment trop vieux, l'effet de réfrigération n'est plus très bon, achetons-en un nouveau.",
+          "pinyin": "Dànshì zán jiā de bīngxiāng shízài tài jiù le, zhìlěng xiàoguǒ yě bú tài hǎo le, háishì mǎi gè xīn de ba."
+        },
+        {
+          "personnage": "李进",
+          "texte": "那好吧，我带的现金不够，用你的信用卡吧。",
+          "traduction": "D'accord, je n'ai pas assez d'argent liquide, utilise ta carte de crédit.",
+          "pinyin": "Nà hǎo ba, wǒ dài de xiànjīn bú gòu, yòng nǐ de xìnyòngkǎ ba."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李进",
+          "texte": "李老师邀请咱们去他家做客，给他带点儿什么礼物好呢？",
+          "traduction": "Le professeur Li nous a invités chez lui, quel cadeau serait bien de lui apporter ?",
+          "pinyin": "Lǐ lǎoshī yāoqǐng zánmen qù tā jiā zuò kè, gěi tā dài diǎnr shénme lǐwù hǎo ne?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "他很喜欢葡萄酒，我们就给他买两瓶葡萄酒吧。",
+          "traduction": "Il aime beaucoup le vin, achetons-lui deux bouteilles de vin.",
+          "pinyin": "Tā hěn xǐhuān pútáojiǔ, wǒmen jiù gěi tā mǎi liǎng píng pútáojiǔ ba."
+        },
+        {
+          "personnage": "李进",
+          "texte": "可是这里有这么多种，你知道哪种好吗？",
+          "traduction": "Mais il y en a tellement de sortes ici, sais-tu laquelle est bonne ?",
+          "pinyin": "Kěshì zhèli yǒu zhème duō zhǒng, nǐ zhīdào nǎ zhǒng hǎo ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我觉得这种不错，你看它酒瓶做得都这么艺术。而且电视上经常有它的广告，我想味道应该不错。",
+          "traduction": "Je pense que celui-ci est bien, regarde la bouteille est faite avec tant d'art. Et il y a souvent sa publicité à la télévision, je pense que le goût doit être bon.",
+          "pinyin": "Wǒ juéde zhè zhǒng búcuò, nǐ kàn tā jiǔ píng zuò de dōu zhème yìshù. Érqiě diànshì shang jīngcháng yǒu tā de guǎnggào, wǒ xiǎng wèidào yīnggài búcuò."
+        },
+        {
+          "personnage": "李进",
+          "texte": "广告只会介绍优点，却不会说它的缺点。实际上，很多东西并不像广告上说的那么好，所以不能完全相信广告。",
+          "traduction": "Les publicités ne présentent que les avantages, mais ne parlent pas de leurs inconvénients. En réalité, beaucoup de choses ne sont pas aussi bonnes que ce que disent les publicités, on ne peut donc pas entièrement croire les publicités.",
+          "pinyin": "Guǎnggào zhī huì jièshào yōudiǎn, què bú huì shuō tā de quēdiǎn. Shíjì shang, hěn duō dōngxi bìng bú xiàng guǎnggào shàng shuō de nàme hǎo, suǒyǐ bù néng wánquán xiāngxìn guǎnggào."
+        },
+        {
+          "personnage": "王静",
+          "texte": "你说的也对。",
+          "traduction": "Tu as raison.",
+          "pinyin": "Nǐ shuō de yě duì."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "买衣服只考虑价格当然不好，但是只考虑买好看的也不一定对。我买衣服的标准是“只买对的，不买贵的”。第一，自己穿着舒服；第二，衣服的质量要好，而且又不能太贵。对我来说，衣服的样子流行不流行并不是很重要。很多年龄大的人喜欢在打折的时候买便宜的衣服，但对那些衣服是不是适合自己却考虑得不多。这点是我理解不了的，因为如果不适合自己，即使花钱很少，也是一种浪费。",
+          "traduction": "Il n'est bien sûr pas bon de ne considérer que le prix lors de l'achat de vêtements, mais ne considérer que l'apparence n'est pas forcément juste non plus. Mon critère pour acheter des vêtements est : \"n'acheter que ce qui convient, pas ce qui est cher\". Premièrement, il faut que ce soit confortable à porter ; deuxièmement, la qualité des vêtements doit être bonne, et ils ne doivent pas être trop chers. Pour moi, le style des vêtements, qu'il soit à la mode ou non, n'est pas très important. Beaucoup de personnes âgées aiment acheter des vêtements bon marché en promotion, mais ne réfléchissent pas beaucoup à savoir si ces vêtements leur conviennent ou non. C'est quelque chose que je ne peux pas comprendre, car si ça ne convient pas, même si on dépense très peu d'argent, c'est un gaspillage.",
+          "pinyin": "Mǎi yīfu zhī kǎolù jiàgé dāngrán bù hǎo, dànshì zhī kǎolù mǎi hǎokàn de yě bù yídìng duì. Wǒ mǎi yīfu de biāozhǔn shì “zhī mǎi duì de, bù mǎi guì de”. Dì yī, zìjǐ chuānzhe shūfu; dì èr, yīfu de zhìliàng yào hǎo, érqiě yòu bù néng tài guì. Duì wǒ lái shuō, yīfu de yàngzi liúxíng bù liúxíng bìng bú shì hěn zhòngyào. Hěn duō niánlíng dà de rén xǐhuān zài dǎ zhé de shíhou mǎi piányi de yīfu, dàn duì nàxiē yīfu shì bú shì shìhé zìjǐ què kǎolù de bù duō. Zhè diǎn shì wǒ lǐjiě bù liǎo de, yīnwèi rúguǒ bù shìhé zìjǐ, jíshǐ huā qián hěn shǎo, yě shì yì zhǒng làngfèi."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "现在网上购物变得越来越流行了，年轻人尤其喜欢在网上买东西。在网上几乎什么都可以买到，你可以上网买书、买衣服、买包，还可以买家具、买手机。网上购物能够受到人们的喜爱，原因主要有两个：首先，网上的东西很多，而且比去商店买便宜，这是吸引人们购买的主要原因。其次，人们可以在任何时间上网购买自己喜欢的东西，卖家可以把你买的东西寄到你办公室或者家里，非常方便。",
+          "traduction": "De nos jours, les achats en ligne deviennent de plus en plus populaires, les jeunes aiment particulièrement acheter des choses en ligne. On peut acheter presque tout en ligne, vous pouvez aller en ligne acheter des livres, des vêtements, des sacs, et même des meubles, des téléphones portables. Les achats en ligne sont appréciés des gens pour deux raisons principales : Premièrement, il y a beaucoup de choses en ligne, et c'est moins cher que d'acheter en magasin, c'est la principale raison qui attire les gens à acheter. Deuxièmement, les gens peuvent acheter ce qu'ils aiment en ligne à tout moment, le vendeur peut vous envoyer ce que vous avez acheté à votre bureau ou à votre domicile, c'est très pratique.",
+          "pinyin": "Xiànzài wǎng shàng gòuwù biàn de yuè lái yuè liúxíng le, niánqīng rén yóuqí xǐhuān zài wǎng shàng mǎi dōngxi. Zài wǎng shàng jīhū shénme dōu kěyǐ mǎidào, nǐ kěyǐ shàng wǎng mǎi shū, mǎi yīfu, mǎi bāo, hái kěyǐ mǎi jiājù, mǎi shǒujī. Wǎng shàng gòuwù nénggòu shòudào rénmen de xǐ'ài, yuányīn zhǔyào yǒu liǎng ge: Shǒuxiān, wǎng shàng de dōngxī hěn duō, érqiě bǐ qù shāngdiàn mǎi piányi, zhè shì xīyǐn rénmen gòumǎi de zhǔyào yuányīn. Qícì, rénmen kěyǐ zài rènhé shíjiān shàng wǎng gòumǎi zìjǐ xǐhuān de dōngxī, màijiā kěyǐ bǎ nǐ mǎi de dōngxī jì dào nǐ bàngōngshì huòzhě jiālǐ, fēicháng fāngbiàn."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "家具",
+      "traduction": "meuble, mobilier",
+      "pinyin": "jiājù",
+      "nature": "nom"
+    },
+    {
+      "mot": "沙发",
+      "traduction": "canapé",
+      "pinyin": "shāfā",
+      "nature": "nom"
+    },
+    {
+      "mot": "打折",
+      "traduction": "faire une réduction, être en promotion",
+      "pinyin": "dǎ zhé",
+      "nature": "verbe"
+    },
+    {
+      "mot": "价格",
+      "traduction": "prix",
+      "pinyin": "jiàgé",
+      "nature": "nom"
+    },
+    {
+      "mot": "质量",
+      "traduction": "qualité",
+      "pinyin": "zhìliàng",
+      "nature": "nom"
+    },
+    {
+      "mot": "肯定",
+      "traduction": "certainement, sûrement",
+      "pinyin": "kěndìng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "流行",
+      "traduction": "populaire, à la mode",
+      "pinyin": "liúxíng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "顺便",
+      "traduction": "en passant, par la même occasion",
+      "pinyin": "shùnbiàn",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "台",
+      "traduction": "classificateur (pour les machines, les appareils)",
+      "pinyin": "tái",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "光",
+      "traduction": "seulement, simplement",
+      "pinyin": "guāng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "实在",
+      "traduction": "vraiment, en fait",
+      "pinyin": "shízài",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "制冷",
+      "traduction": "réfrigérer, produire du froid",
+      "pinyin": "zhìlěng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "效果",
+      "traduction": "effet, résultat",
+      "pinyin": "xiàoguǒ",
+      "nature": "nom"
+    },
+    {
+      "mot": "现金",
+      "traduction": "argent liquide, espèces",
+      "pinyin": "xiànjīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "邀请",
+      "traduction": "inviter",
+      "pinyin": "yāoqǐng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "葡萄",
+      "traduction": "raisin",
+      "pinyin": "pútáo",
+      "nature": "nom"
+    },
+    {
+      "mot": "艺术",
+      "traduction": "art",
+      "pinyin": "yìshù",
+      "nature": "nom"
+    },
+    {
+      "mot": "广告",
+      "traduction": "publicité, annonce",
+      "pinyin": "guǎnggào",
+      "nature": "nom"
+    },
+    {
+      "mot": "味道",
+      "traduction": "goût, saveur",
+      "pinyin": "wèidào",
+      "nature": "nom"
+    },
+    {
+      "mot": "优点",
+      "traduction": "mérite, avantage",
+      "pinyin": "yōudiǎn",
+      "nature": "nom"
+    },
+    {
+      "mot": "实际",
+      "traduction": "réalité, fait",
+      "pinyin": "shíjì",
+      "nature": "nom"
+    },
+    {
+      "mot": "受到",
+      "traduction": "recevoir, subir",
+      "pinyin": "shòudào",
+      "nature": "verbe"
+    },
+    {
+      "mot": "考虑",
+      "traduction": "considérer, réfléchir",
+      "pinyin": "kǎolǜ",
+      "nature": "verbe"
+    },
+    {
+      "mot": "任何",
+      "traduction": "n'importe quel, quelconque",
+      "pinyin": "rènhé",
+      "nature": "déterminant"
+    },
+    {
+      "mot": "准时",
+      "traduction": "à l'heure, ponctuel",
+      "pinyin": "zhǔnshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "准备",
+      "traduction": "préparer",
+      "pinyin": "zhǔnbèi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "标准",
+      "traduction": "critère, norme, standard",
+      "pinyin": "biāozhǔn",
+      "nature": "nom"
+    },
+    {
+      "mot": "购物",
+      "traduction": "faire des achats, shopping",
+      "pinyin": "gòuwù",
+      "nature": "verbe/nom"
+    },
+    {
+      "mot": "休闲",
+      "traduction": "loisir, décontracté",
+      "pinyin": "xiūxián",
+      "nature": "nom/adjectif"
+    },
+    {
+      "mot": "娱乐",
+      "traduction": "divertissement, se divertir",
+      "pinyin": "yúlè",
+      "nature": "nom/verbe"
+    },
+    {
+      "mot": "餐饮",
+      "traduction": "restauration (service)",
+      "pinyin": "cānyǐn",
+      "nature": "nom"
+    },
+    {
+      "mot": "砍价",
+      "traduction": "marchander, négocier le prix",
+      "pinyin": "kǎnjià",
+      "nature": "verbe"
+    },
+    {
+      "mot": "掌握",
+      "traduction": "maîtriser, saisir",
+      "pinyin": "zhǎngwò",
+      "nature": "verbe"
+    },
+    {
+      "mot": "方法",
+      "traduction": "méthode, manière",
+      "pinyin": "fāngfǎ",
+      "nature": "nom"
+    },
+    {
+      "mot": "丰富",
+      "traduction": "riche, abondant",
+      "pinyin": "fēngfù",
+      "nature": "adjectif"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe et l'adjectif \"肯定\" (kěndìng) expriment la certitude, l'affirmation ou une nature déterminée.",
+      "sous_points": [
+        {
+          "structure": "肯定 (adverbe)",
+          "description": "Utilisé comme adverbe, signifie \"certainement\", \"sûrement\", \"sans aucun doute\".",
+          "exemples": [
+            {
+              "texte": "您放心，质量肯定不“打折”。",
+              "traduction": "Rassurez-vous, la qualité n'est certainement pas \"en promotion\" (réduite).",
+              "pinyin": "Nín fàng xīn, zhìliàng kěndìng bù “dǎ zhé”."
+            },
+            {
+              "texte": "每天喝一点儿葡萄酒，对身体是有好处的。但是不能喝太多，喝太多酒肯定对身体不好。",
+              "traduction": "Boire un peu de vin tous les jours est bon pour la santé. Mais on ne peut pas en boire trop, boire trop de vin est certainement mauvais pour la santé.",
+              "pinyin": "Měitiān hē yì diǎnr pútáojiǔ, duì shēntǐ shì yǒu hǎochu de. Dànshì bù néng hē tài duō, hē tài duō jiǔ kěndìng duì shēntǐ bù hǎo."
+            }
+          ]
+        },
+        {
+          "structure": "肯定 (adjectif)",
+          "description": "Utilisé comme adjectif, signifie \"certain\", \"clair\", \"définitif\" ou \"affirmé\", \"positif\".",
+          "exemples": [
+            {
+              "texte": "不能肯定的事、没发生过的事，最好不要说。",
+              "traduction": "Il est préférable de ne pas parler des choses incertaines ou qui ne se sont pas produites.",
+              "pinyin": "Bù néng kěndìng de shì, méi fāshēng guò de shì, zuì hǎo bú yào shuō."
+            },
+            {
+              "texte": "“你羡慕浪漫的爱情吗？”相信大部分人的回答都是肯定的。",
+              "traduction": "\"Enviez-vous l'amour romantique ?\" Je crois que la réponse de la plupart des gens est affirmative.",
+              "pinyin": "“Nǐ xiànmù làngmàn de àiqíng ma?” Xiāngxìn dà bùfen rén de huídá dōu shì kěndìng de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'expression \"再说\" peut être utilisée comme verbe pour reporter une action ou comme conjonction pour ajouter une information supplémentaire ou une raison.",
+      "sous_points": [
+        {
+          "structure": "再说 (verbe)",
+          "description": "Utilisé comme verbe, signifie \"mettre de côté\", \"remettre à plus tard\", \"en parler plus tard\".",
+          "exemples": [
+            {
+              "texte": "现在的事，做了再说；以后的事，以后再说。",
+              "traduction": "Les choses d'aujourd'hui, faisons-les d'abord et parlons-en après ; les choses de demain, parlons-en plus tard.",
+              "pinyin": "Xiànzài de shì, zuò le zàishuō; yǐhòu de shì, yǐhòu zàishuō."
+            },
+            {
+              "texte": "A: 你不是很喜欢那件大衣吗？怎么不买了呢？ B: 我真的很喜欢，不过没我的号了，下次再说吧。",
+              "traduction": "A: Tu n'aimais pas beaucoup ce manteau ? Pourquoi ne l'as-tu pas acheté ? B: Je l'aimais vraiment, mais ils n'avaient plus ma taille, on en parlera la prochaine fois.",
+              "pinyin": "A: Nǐ bú shì hěn xǐhuān nà jiàn dàyī ma? Zěnme bù mǎi le ne? B: Wǒ zhēnde hěn xǐhuān, búguò méi wǒ de hào le, xià cì zàishuō ba."
+            }
+          ]
+        },
+        {
+          "structure": "再说 (conjonction)",
+          "description": "Utilisé comme conjonction, ajoute une information supplémentaire, une raison ou une explication à ce qui a été dit précédemment, souvent pour renforcer un argument.",
+          "exemples": [
+            {
+              "texte": "今天买的东西太多了。再说，这个月家里已经花了五千多了。",
+              "traduction": "Nous avons acheté trop de choses aujourd'hui. En plus (D'ailleurs), ce mois-ci, la famille a déjà dépensé plus de cinq mille.",
+              "pinyin": "Jīntiān mǎi de dōngxi tài duō le. Zàishuō, zhège yuè jiā li yǐjīng huāle wǔqiān duō le."
+            },
+            {
+              "texte": "A: 你飞机几点的？怎么还不准备？ B: 晚上八点的，不用急，再说，我就去几天，不用带多少东西。",
+              "traduction": "A: À quelle heure est ton vol ? Pourquoi n'es-tu pas encore prêt(e) ? B: À huit heures du soir, pas besoin de se presser. De plus (D'ailleurs), je n'y vais que pour quelques jours, pas besoin d'apporter beaucoup de choses.",
+              "pinyin": "A: Nǐ fēijī jǐ diǎn de? Zěnme hái bù zhǔnbèi? B: Wǎnshang bā diǎn de, bú yòng jí, zàishuō, wǒ jiù qù jǐ tiān, bú yòng dài duōshao dōngxi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "\"实际\" peut être un nom pour désigner la réalité objective, un adjectif signifiant \"réel\" ou \"concret\", ou utilisé dans l'adverbe \"实际上\" pour indiquer la situation réelle, souvent avec une nuance d'opposition.",
+      "sous_points": [
+        {
+          "structure": "实际 (nom)",
+          "description": "Utilisé comme nom, signifie \"réalité\", \"situation concrète\".",
+          "exemples": [
+            {
+              "texte": "你们做计划应该联系实际。",
+              "traduction": "Vous devriez tenir compte de la réalité lorsque vous faites des plans.",
+              "pinyin": "Nǐmen zuò jìhuà yīnggāi liánxì shíjì."
+            }
+          ]
+        },
+        {
+          "structure": "实际 (adjectif)",
+          "description": "Utilisé comme adjectif, signifie \"réel\", \"concret\", \"pratique\".",
+          "exemples": [
+            {
+              "texte": "A: 听说你大学二年级的时候就开始在广告公司工作了。这样做不会影响你的学习吗？ B: 我认为不会，实际工作能让我更理解书本上的知识。",
+              "traduction": "A: On dit que tu as commencé à travailler dans une agence de publicité en deuxième année d'université. Est-ce que cela n'affecte pas tes études ? B: Je ne pense pas. Le travail pratique peut me faire mieux comprendre les connaissances des livres.",
+              "pinyin": "A: Tīngshuō nǐ dàxué èr niánjí de shíhou jiù kāishǐ zài guǎnggào gōngsī gōngzuò le. Zhèyàng zuò bú huì yǐngxiǎng nǐ de xuéxí ma? B: Wǒ rènwéi bú huì, shíjì gōngzuò néng ràng wǒ gèng lǐjiě shūběn shàng de zhīshi."
+            }
+          ]
+        },
+        {
+          "structure": "实际上 (adverbe)",
+          "description": "Utilisé comme adverbe, signifie \"en fait\", \"en réalité\", \"effectivement\", souvent avec une nuance de contraste ou de correction.",
+          "exemples": [
+            {
+              "texte": "要想别人对你好，你得先对别人好。实际上，我们很多人做不到这一点。",
+              "traduction": "Si tu veux que les autres soient bons avec toi, tu dois d'abord être bon avec les autres. En réalité, beaucoup d'entre nous n'y parviennent pas.",
+              "pinyin": "Yào xiǎng biérén duì nǐ hǎo, nǐ děi xiān duì biérén hǎo. Shíjì shang, wǒmen hěn duō rén zuò bú dào zhè yì diǎn."
+            },
+            {
+              "texte": "广告只会介绍优点，却不会说它的缺点。实际上，很多东西并不像广告上说的那么好，所以不能完全相信广告。",
+              "traduction": "Les publicités ne présentent que les avantages, mais ne parlent pas de leurs inconvénients. En réalité, beaucoup de choses ne sont pas aussi bonnes que ce que disent les publicités, on ne peut donc pas entièrement croire les publicités.",
+              "pinyin": "Guǎnggào zhī huì jièshào yōudiǎn, què bú huì shuō tā de quēdiǎn. Shíjì shang, hěn duō dōngxi bìng bú xiàng guǎnggào shàng shuō de nàme hǎo, suǒyǐ bù néng wánquán xiāngxìn guǎnggào."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La structure \"对...来说\" (duì...láishuō) est utilisée pour indiquer un point de vue, une perspective ou un angle particulier à partir duquel une situation est considérée. Elle signifie \"pour...\", \"en ce qui concerne...\".",
+      "sous_points": [
+        {
+          "structure": "对……来说",
+          "description": "Exprime le point de vue de quelqu'un ou d'un certain groupe.",
+          "exemples": [
+            {
+              "texte": "对我来说，衣服的样子流行不流行并不是很重要。",
+              "traduction": "Pour moi, le style des vêtements, qu'il soit à la mode ou non, n'est pas très important.",
+              "pinyin": "Duì wǒ lái shuō, yīfu de yàngzi liúxíng bù liúxíng bìng bú shì hěn zhòngyào."
+            },
+            {
+              "texte": "对一个女人来说，漂亮、聪明都很重要，但其实更重要的是快乐。",
+              "traduction": "Pour une femme, être belle et intelligente est important, mais en fait, le plus important est d'être heureuse.",
+              "pinyin": "Duì yí ge nǚrén lái shuō, piàoliang, cōngmíng dōu hěn zhòngyào, dàn qíshí gèng zhòngyào de shì kuàilè."
+            },
+            {
+              "texte": "一杯水，对一条小鱼来说，可能很有帮助，它可以在里面游得很好。但是，对一条大鱼来说，一杯水是没有什么帮助的，它需要的是一条河。",
+              "traduction": "Un verre d'eau, pour un petit poisson, peut être très utile, il peut y nager très bien. Mais pour un grand poisson, un verre d'eau n'est d'aucune aide, ce dont il a besoin, c'est d'une rivière.",
+              "pinyin": "Yì bēi shuǐ, duì yì tiáo xiǎoyú lái shuō, kěnéng hěn yǒu bāngzhù, tā kěyǐ zài lǐmiàn yóu de hěn hǎo. Dànshì, duì yì tiáo dàyú lái shuō, yì bēi shuǐ shì méiyǒu shénme bāngzhù de, tā xūyào de shì yì tiáo hé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "L'adverbe \"尤其\" (yóuqí) signifie \"surtout\", \"particulièrement\", et est utilisé pour mettre en évidence un aspect plus prononcé ou une exception notable dans une situation générale.",
+      "sous_points": [
+        {
+          "structure": "尤其 (adverbe)",
+          "description": "Indique un degré plus élevé ou un aspect plus saillant. Le premier membre de phrase présente une situation globale, et le second membre utilise \"尤其\" pour souligner l'aspect le plus remarquable de cette situation.",
+          "exemples": [
+            {
+              "texte": "您女儿真可爱，长得真像您，尤其是眼睛。",
+              "traduction": "Votre fille est vraiment mignonne, elle vous ressemble beaucoup, surtout les yeux.",
+              "pinyin": "Nín nǚ'ér zhēn kě'ài, zhǎng de zhēn xiàng nín, yóuqí shì yǎnjīng."
+            },
+            {
+              "texte": "现在网上购物变得越来越流行了，年轻人尤其喜欢在网上买东西。",
+              "traduction": "De nos jours, les achats en ligne deviennent de plus en plus populaires, les jeunes aiment particulièrement acheter des choses en ligne.",
+              "pinyin": "Xiànzài wǎng shàng gòuwù biàn de yuè lái yuè liúxíng le, niánqīng rén yóuqí xǐhuān zài wǎng shàng mǎi dōngxi."
+            },
+            {
+              "texte": "为了健康，我们应该每年都去医院做一次身体检查，尤其是那些四五十岁的人，这样可以早一些发现问题。",
+              "traduction": "Pour la santé, nous devrions faire un bilan de santé à l'hôpital chaque année, surtout les personnes de quarante ou cinquante ans, cela permet de détecter les problèmes plus tôt.",
+              "pinyin": "Wèi le jiànkāng, wǒmen yīnggāi měi nián dōu qù yīyuàn zuò yí cì shēntǐ jiǎnchá, yóuqí shì nàxiē sì wǔ shí suì de rén, zhèyàng kěyǐ zǎo yì xiē fāxiàn wèntí."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Comparaison entre les adverbes \"尤其\" et \"特别\", qui peuvent tous deux exprimer un aspect particulièrement saillant, mais ont des nuances d'utilisation.",
+      "sous_points": [
+        {
+          "structure": "Similitude: 尤其 / 特别 (adverbes)",
+          "description": "Tous deux peuvent être utilisés comme adverbes pour indiquer un aspect très saillant au sein d'un ensemble ou par rapport à d'autres choses. Ils sont généralement placés dans la deuxième partie de la phrase.",
+          "exemples": [
+            {
+              "texte": "我对音乐很感兴趣，尤其/特别是贝多芬的音乐，我喜欢极了。",
+              "traduction": "Je suis très intéressé(e) par la musique, surtout/particulièrement la musique de Beethoven, je l'adore.",
+              "pinyin": "Wǒ duì yīnyuè hěn gǎnxìngqù, yóuqí/tèbié shì Bèiduōfēn de yīnyuè, wǒ xǐhuān jí le."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1: Utilisation de \"是\"",
+          "description": "Pour exprimer le sens de particularité, \"尤其\" peut être suivi de \"是\" ou non, tandis que \"特别\" est généralement suivi de \"是\".",
+          "exemples": [
+            {
+              "texte": "这次活动办得很不错，尤其王老师讲的那个故事，给我留下很深的印象。",
+              "traduction": "Cet événement a été très réussi, surtout l'histoire racontée par le professeur Wang, qui m'a laissé une profonde impression.",
+              "pinyin": "Zhè cì huódòng bàn de hěn bú cuò, yóuqí Wáng lǎoshī jiǎng de nà ge gùshi, gěi wǒ liú xià hěn shēn de yìnxiàng."
+            },
+            {
+              "texte": "这次活动办得很不错，尤其/特别是王老师讲的那个故事，给我留下很深的印象。",
+              "traduction": "Cet événement a été très réussi, surtout/particulièrement l'histoire racontée par le professeur Wang, qui m'a laissé une profonde impression.",
+              "pinyin": "Zhè cì huódòng bàn de hěn bú cuò, yóuqí/tèbié shì Wáng lǎoshī jiǎng de nà ge gùshi, gěi wǒ liú xià hěn shēn de yìnxiàng."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2: \"特别\" comme adverbe de degré",
+          "description": "\"特别\" peut être utilisé comme adverbe pour exprimer un degré élevé, signifiant \"extrêmement\", \"très\". \"尤其\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "那本小说讲了一个爱情故事，很浪漫，让人特别感动。",
+              "traduction": "Ce roman raconte une histoire d'amour, il est très romantique et émeut particulièrement les gens.",
+              "pinyin": "Nà běn xiǎoshuō jiǎngle yí ge àiqíng gùshi, hěn làngmàn, ràng rén tèbié gǎndòng."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 3: \"特别\" comme adjectif",
+          "description": "\"特别\" peut être utilisé comme adjectif pour signifier \"inhabituel\", \"hors du commun\", \"particulier\". \"尤其\" n'a pas cette utilisation.",
+          "exemples": [
+            {
+              "texte": "如果您有什么特别要求或任何不清楚的地方，请和我们联系。",
+              "traduction": "Si vous avez des exigences particulières ou des points peu clairs, veuillez nous contacter.",
+              "pinyin": "Rúguǒ nín yǒu shénme tèbié yāoqiú huò rènhé bù qīngchu de dìfang, qǐng hé wǒmen liánxì."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "leçon": 25,
+  "titre": "给自己加满水",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "有一位经验丰富的老船长，一次返航中，天气恶劣，他们的船遇到了可怕的巨大风浪。正当水手们慌张得不知如何是好时，老船长命令水手们立刻打开货舱，使劲儿朝里面放水。",
+          "traduction": "Il y avait un vieux capitaine expérimenté. Lors d'un voyage de retour, le temps était exécrable et leur navire rencontra de terribles vagues géantes. Au moment où les marins, paniqués, ne savaient plus quoi faire, le vieux capitaine leur ordonna d'ouvrir immédiatement la cale et de laisser l'eau s'y engouffrer avec force.",
+          "pinyin": "Yǒu yī wèi jīngyàn fēngfù de lǎo chuánzhǎng, yī cì fǎnháng zhōng, tiānqì èliè, tāmen de chuán yùdào le kěpà de jùdà fēnglàng. Zhèngdàng shuǐshǒumen huāngzhāng de bù zhī rúhé shì hǎo shí, lǎo chuánzhǎng mìnglìng shuǐshǒumen lìkè dǎkāi huòcāng, shǐjìnr cháo lǐmiàn fàngshuǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "“船长简直是疯了，这样做只会增加船的压力，船就会下沉得更快，这不是找死吗？”一个年轻的水手骂道。",
+          "traduction": "« Le capitaine est tout simplement fou, faire cela ne fera qu'augmenter la pression sur le navire, et le navire coulera encore plus vite, n'est-ce pas chercher la mort ? » a grondé un jeune marin.",
+          "pinyin": "“Chuánzhǎng jiǎnzhí shì fēng le, zhèyàng zuò zhǐ huì zēngjiā chuán de yālì, chuán jiù huì xiàchén de gèng kuài, zhè bú shì zhǎosǐ ma?” Yī ge niánqīng de shuǐshǒu mà dào."
+        },
+        {
+          "personnage": null,
+          "texte": "看着船长严肃的表情，水手们还是照做了。随着货舱里的水位越升越高，船一点一点地下沉，狂风巨浪依然猛烈，对船的威胁却减小了，船也渐渐取得了平衡。",
+          "traduction": "Voyant l'expression sérieuse du capitaine, les marins firent ce qui leur était dit. À mesure que le niveau d'eau dans la cale montait de plus en plus haut, le navire s'enfonçait petit à petit. Le vent violent et les vagues géantes étaient toujours aussi puissants, mais la menace pour le navire diminua, et le navire retrouva peu à peu son équilibre.",
+          "pinyin": "Kànzhe chuánzhǎng yánsù de biǎoqíng, shuǐshǒumen háishì zhàozuò le. Suízhe huòcāng lǐ de shuǐwèi yuè shēng yuè gāo, chuán yīdiǎn yīdiǎn de xiàchén, kuángfēng jùlàng yīrán měngliè, duì chuán de wēixié què jiǎnxiǎo le, chuán yě jiànjiàn qǔdé le pínghéng."
+        },
+        {
+          "personnage": null,
+          "texte": "船长望着松了一口气的水手们说：“几万吨的钢铁巨轮很少有被打翻的，被打翻的常常是根基很轻的小船。船在有一定重量的时候是最安全的，在空的时候则是最危险的。”",
+          "traduction": "Le capitaine, regardant les marins soulagés, dit : « Il est rare qu'un énorme navire en acier de plusieurs dizaines de milliers de tonnes chavire ; ce sont souvent les petits bateaux avec des fondations légères qui chavirent. Un navire est le plus sûr lorsqu'il a un certain poids, et le plus dangereux lorsqu'il est vide. »",
+          "pinyin": "Chuánzhǎng wàngzhe sōng le yī kǒu qì de shuǐshǒumen shuō: “Jǐ wàn dūn de gāngtiě jùlún hěn shǎo yǒu bèi dǎfān de, bèi dǎfān de chángcháng shì gēnjī hěn qīng de xiǎochuán. Chuán zài yǒu yīdìng zhòngliàng de shíhou shì zuì ānquán de, zài kōng de shíhou zé shì zuì wēixiǎn de.”"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "返航",
+          "traduction": "être sur le chemin du retour (pour un navire ou un avion)",
+          "pinyin": "fǎnháng",
+          "nature": "v."
+        },
+        {
+          "mot": "恶劣",
+          "traduction": "mauvais, exécrable, détestable",
+          "pinyin": "èliè",
+          "nature": "adj."
+        },
+        {
+          "mot": "可怕",
+          "traduction": "terrible, effrayant",
+          "pinyin": "kěpà",
+          "nature": "adj."
+        },
+        {
+          "mot": "风浪",
+          "traduction": "tempête, houle",
+          "pinyin": "fēnglàng",
+          "nature": "n."
+        },
+        {
+          "mot": "慌张",
+          "traduction": "troublé, paniqué",
+          "pinyin": "huāngzhāng",
+          "nature": "adj."
+        },
+        {
+          "mot": "舱",
+          "traduction": "cabine, cale",
+          "pinyin": "cāng",
+          "nature": "n."
+        },
+        {
+          "mot": "使劲（儿）",
+          "traduction": "faire des efforts, forcer",
+          "pinyin": "shǐ jìn (r)",
+          "nature": "v."
+        },
+        {
+          "mot": "朝",
+          "traduction": "vers, en direction de",
+          "pinyin": "cháo",
+          "nature": "prep."
+        },
+        {
+          "mot": "压力",
+          "traduction": "pression",
+          "pinyin": "yālì",
+          "nature": "n."
+        },
+        {
+          "mot": "下沉",
+          "traduction": "couler, s'enfoncer",
+          "pinyin": "xiàchén",
+          "nature": "v."
+        },
+        {
+          "mot": "骂",
+          "traduction": "gronder, injurier",
+          "pinyin": "mà",
+          "nature": "v."
+        },
+        {
+          "mot": "严肃",
+          "traduction": "sérieux, sévère",
+          "pinyin": "yánsù",
+          "nature": "adj."
+        },
+        {
+          "mot": "猛烈",
+          "traduction": "violent, acharné",
+          "pinyin": "měngliè",
+          "nature": "adj."
+        },
+        {
+          "mot": "威胁",
+          "traduction": "menace, menacer",
+          "pinyin": "wēixié",
+          "nature": "n./v."
+        },
+        {
+          "mot": "减小",
+          "traduction": "réduire, diminuer",
+          "pinyin": "jiǎnxiǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "平衡",
+          "traduction": "équilibre, équilibrer",
+          "pinyin": "pínghéng",
+          "nature": "n./v."
+        },
+        {
+          "mot": "松了一口气",
+          "traduction": "pousser un soupir de soulagement",
+          "pinyin": "sōng le yī kǒu qì",
+          "nature": "v. exp."
+        },
+        {
+          "mot": "打翻",
+          "traduction": "renverser, faire chavirer",
+          "pinyin": "dǎfān",
+          "nature": "v."
+        },
+        {
+          "mot": "根基",
+          "traduction": "fondation, base",
+          "pinyin": "gēnjī",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "另一个相似的故事发生在某一著名风景区，那里有一段被当地人称为“鬼谷”的最危险的路段，山路非常窄，两边是万丈深渊。每当导游们带队来这里游览时，一定要让游客们背点或者拿点什么东西。",
+          "traduction": "Une autre histoire similaire s'est déroulée dans une célèbre zone panoramique. Il y a là-bas un tronçon de route, surnommé par les habitants « la Vallée des Fantômes », qui est le plus dangereux. Le chemin de montagne est très étroit, et des deux côtés se trouvent des abîmes de dix mille pieds de profondeur. Chaque fois que les guides y emmènent des groupes de touristes, ils doivent absolument faire en sorte que les visiteurs portent ou tiennent quelque chose.",
+          "pinyin": "Lìng yī ge xiāngsì de gùshi fāshēng zài mǒu yī zhùmíng fēngjǐngqū, nàli yǒu yī duàn bèi dāngdì rén chēng wèi “Guǐgǔ” de zuì wēixiǎn de lùduàn, shānlù fēicháng zhǎi, liǎngbiān shì wànzhàng shēnyuān. Měi dāng dǎoyóumen dàidùi lái zhèlǐ yóulǎn shí, yīdìng yào ràng yóukèmen bèi diǎn huòzhě ná diǎn shénme dōngxi."
+        },
+        {
+          "personnage": null,
+          "texte": "“这么危险的地方，我不拿东西两腿都发抖，再负重前行，那不是更容易摔倒吗？”一位妇女不解地问。",
+          "traduction": "« Dans un endroit si dangereux, même sans rien porter, mes jambes tremblent. Si je dois en plus avancer en portant une charge, ne risque-je pas de tomber encore plus facilement ? » a demandé une femme, perplexe.",
+          "pinyin": "“Zhème wēixiǎn de dìfang, wǒ bù ná dōngxi liǎng tuǐ dōu fādǒu, zài fùzhòng qiánxíng, nà bú shì gèng róngyì shuāidǎo ma?” Yī wèi fùnǚ bùjiě de wèn."
+        },
+        {
+          "personnage": null,
+          "texte": "导游小姐解释道：“这里以前发生过好几起意外，都是迷路的游客在丝毫没有感觉到压力的情况下，一不小心滚下去的。当地人每天都从这条路上背着东西来来往往，却从来没人出事。假如你感觉到了有风险，谨慎地负重前行，反而会更安全。”",
+          "traduction": "La guide a expliqué : « Plusieurs accidents se sont produits ici par le passé. Ce sont toujours des touristes égarés qui, n'ayant ressenti aucune pression, sont tombés par inadvertance. Les habitants du coin passent et repassent sur ce chemin chaque jour en portant des choses, mais personne n'a jamais eu d'accident. Si vous ressentez le risque et avancez prudemment avec une charge, vous serez au contraire plus en sécurité. »",
+          "pinyin": "Dǎoyóu xiǎojiě jiěshì dào: “Zhèlǐ yǐqián fāshēng guò hǎo jǐ qǐ yìwài, dōu shì mílù de yóukè zài sīháo méiyǒu gǎnjué dào yālì de qíngkuàng xià, yī bù xiǎoxīn gǔn xiàqù de. Dāngdì rén měitiān dōu cóng zhè tiáo lù shàng bèizhe dōngxi láilái wǎngwǎng, què cónglái méi rén chūshì. Jiǎrú nǐ gǎnjué dào le yǒu fēngxiǎn, jǐnshèn de fùzhòng qiánxíng, fǎn'ér huì gèng ānquán.”"
+        },
+        {
+          "personnage": null,
+          "texte": "这就是“压力效应”。那些胸怀理想、肩上有责任感的人，才能承受住压力，从历史的风雨中走过“鬼谷”；而那些没有理想，没有一点压力，做一天和尚撞一天钟的人，就像一艘风暴中的空船，往往一场人生的狂风巨浪便会把他们彻底地打翻在地。",
+          "traduction": "C'est « l'effet de pression ». Ceux qui nourrissent des idéaux et qui ont un sens des responsabilités sur leurs épaules peuvent seulement supporter la pression et traverser la « Vallée des Fantômes » des tempêtes de l'histoire ; tandis que ceux qui n'ont pas d'idéaux, qui ne ressentent aucune pression, et qui vivent au jour le jour (litt. « font le moine un jour et sonnent la cloche un jour »), sont comme un navire vide dans une tempête, souvent une seule tempête violente de la vie les renversera complètement à terre.",
+          "pinyin": "Zhè jiù shì “yālì xiàoyìng”. Nàxiē xiōnghuái lǐxiǎng, jiān shàng yǒu zérèngǎn de rén, cái néng chéngshòu zhù yālì, cóng lìshǐ de fēngyǔ zhōng zǒuguò “Guǐgǔ”; ér nàxiē méiyǒu lǐxiǎng, méiyǒu yīdiǎn yālì, zuò yī tiān héshang zhuàng yī tiān zhōng de rén, jiù xiàng yī sōu fēngbào zhōng de kōng chuán, wǎngwǎng yī chǎng rénshēng de kuángfēng jùlàng biàn huì bǎ tāmen chèdǐ de dǎfān zài dì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "相似",
+          "traduction": "similaire, ressemblant",
+          "pinyin": "xiāngsì",
+          "nature": "adj."
+        },
+        {
+          "mot": "风景区",
+          "traduction": "zone panoramique, site touristique",
+          "pinyin": "fēngjǐngqū",
+          "nature": "n."
+        },
+        {
+          "mot": "路段",
+          "traduction": "tronçon de route",
+          "pinyin": "lùduàn",
+          "nature": "n."
+        },
+        {
+          "mot": "窄",
+          "traduction": "étroit",
+          "pinyin": "zhǎi",
+          "nature": "adj."
+        },
+        {
+          "mot": "万丈深渊",
+          "traduction": "abîme de dix mille pieds",
+          "pinyin": "wànzhàng shēnyuān",
+          "nature": "n."
+        },
+        {
+          "mot": "发抖",
+          "traduction": "trembler",
+          "pinyin": "fādǒu",
+          "nature": "v."
+        },
+        {
+          "mot": "负重",
+          "traduction": "porter une charge",
+          "pinyin": "fùzhòng",
+          "nature": "v.p."
+        },
+        {
+          "mot": "摔倒",
+          "traduction": "tomber",
+          "pinyin": "shuāidǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "丝毫",
+          "traduction": "le moindre, un tout petit peu",
+          "pinyin": "sīháo",
+          "nature": "adv."
+        },
+        {
+          "mot": "意外",
+          "traduction": "accident, imprévu",
+          "pinyin": "yìwài",
+          "nature": "n."
+        },
+        {
+          "mot": "滚",
+          "traduction": "rouler, dégringoler",
+          "pinyin": "gǔn",
+          "nature": "v."
+        },
+        {
+          "mot": "来来往往",
+          "traduction": "aller et venir",
+          "pinyin": "láilái wǎngwǎng",
+          "nature": "v.p."
+        },
+        {
+          "mot": "出事",
+          "traduction": "avoir un accident, avoir un problème",
+          "pinyin": "chūshì",
+          "nature": "v.o."
+        },
+        {
+          "mot": "谨慎",
+          "traduction": "prudent, circonspect",
+          "pinyin": "jǐnshèn",
+          "nature": "adj."
+        },
+        {
+          "mot": "胸怀",
+          "traduction": "nourrir (un idéal, un sentiment), avoir à l'esprit",
+          "pinyin": "xiōnghuái",
+          "nature": "v."
+        },
+        {
+          "mot": "理想",
+          "traduction": "idéal",
+          "pinyin": "lǐxiǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "责任感",
+          "traduction": "sens des responsabilités",
+          "pinyin": "zérèngǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "承受",
+          "traduction": "supporter, endurer",
+          "pinyin": "chéngshòu",
+          "nature": "v."
+        },
+        {
+          "mot": "和尚",
+          "traduction": "moine",
+          "pinyin": "héshang",
+          "nature": "n."
+        },
+        {
+          "mot": "撞钟",
+          "traduction": "sonner la cloche (dans l'expression \"做一天和尚撞一天钟\")",
+          "pinyin": "zhuàng zhōng",
+          "nature": "v.p."
+        },
+        {
+          "mot": "彻底",
+          "traduction": "complet, approfondi / complètement, à fond",
+          "pinyin": "chèdǐ",
+          "nature": "adj./adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La préposition \"朝\" (cháo)",
+      "sous_points": [
+        {
+          "structure": "朝 + [direction/objet]",
+          "description": "En tant que verbe, \"朝\" indique faire face à ou se diriger vers. En tant que préposition, elle indique la direction d'une action ou d'un mouvement. Contrairement à \"向\", elle ne peut pas être utilisée comme complément de direction.",
+          "exemples": [
+            {
+              "texte": "我们学校的正门坐西朝东。",
+              "traduction": "L'entrée principale de notre école fait face à l'est.",
+              "pinyin": "Wǒmen xuéxiào de zhèngmén zuò xī cháo dōng."
+            },
+            {
+              "texte": "我进去时，他正脸朝里和李主任商量着什么，没注意到我的到来。",
+              "traduction": "Quand je suis entré, il était en train de discuter de quelque chose avec le directeur Li, le visage tourné vers l'intérieur, et n'a pas remarqué mon arrivée.",
+              "pinyin": "Wǒ jìnqù shí, tā zhèng liǎn cháo lǐ hé Lǐ zhǔrèn shāngliángzhe shénme, méi zhùyì dào wǒ de dàolái."
+            },
+            {
+              "texte": "……老船长命令水手们立刻打开货舱，使劲儿朝里面放水。",
+              "traduction": "...le vieux capitaine ordonna aux marins d'ouvrir immédiatement la cale et de laisser l'eau s'y engouffrer avec force.",
+              "pinyin": "…lǎo chuánzhǎng mìnglìng shuǐshǒumen lìkè dǎkāi huòcāng, shǐjìnr cháo lǐmiàn fàngshuǐ."
+            },
+            {
+              "texte": "我仿佛看到胜利正朝我们走来。",
+              "traduction": "J'ai l'impression de voir la victoire venir à nous.",
+              "pinyin": "Wǒ fǎngfú kàn dào shènglì zhèng cháo wǒmen zǒulái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe \"简直\" (jiǎnzhí)",
+      "sous_points": [
+        {
+          "structure": "[Sujet] 简直 [Verbe/Adjectif/Phrase]",
+          "description": "L'adverbe \"简直\" est utilisé pour indiquer que quelque chose est presque entièrement vrai, mais pas tout à fait. Il exprime un ton d'exagération ou d'emphase.",
+          "exemples": [
+            {
+              "texte": "听到刘方离婚的消息时，我简直不敢相信自己的耳朵。",
+              "traduction": "Quand j'ai appris la nouvelle du divorce de Liu Fang, je n'en croyais tout simplement pas mes oreilles.",
+              "pinyin": "Tīngdào Liú Fāng líhūn de xiāoxi shí, wǒ jiǎnzhí bù gǎn xiāngxìn zìjǐ de ěrduǒ."
+            },
+            {
+              "texte": "这次张小姐变得格外客气、礼貌，与从前相比，简直像换了个人。",
+              "traduction": "Cette fois, Mlle Zhang est devenue particulièrement courtoise et polie, par rapport à avant, c'est tout simplement comme si elle avait changé de personne.",
+              "pinyin": "Zhè cì Zhāng xiǎojiě biàn de géwài kèqi, lǐmào, yǔ cóngqián xiāngbǐ, jiǎnzhí xiàng huàn le ge rén."
+            },
+            {
+              "texte": "“船长简直是疯了，这样做只会增加船的压力，船就会下沉得更快，这不是找死吗？”",
+              "traduction": "« Le capitaine est tout simplement fou, faire cela ne fera qu'augmenter la pression sur le navire, et le navire coulera encore plus vite, n'est-ce pas chercher la mort ? »",
+              "pinyin": "“Chuánzhǎng jiǎnzhí shì fēng le, zhèyàng zuò zhǐ huì zēngjiā chuán de yālì, chuán jiù huì xiàchén de gèng kuài, zhè bú shì zhǎosǐ ma?”"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

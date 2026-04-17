@@ -1,0 +1,736 @@
+{
+  "leçon": 6,
+  "titre": "一分钱一分货",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "张远",
+          "texte": "昨天晚上我给你打电话一直没人接，你忙什么呢？",
+          "traduction": "Hier soir, je t'ai appelé(e) mais personne n'a répondu, qu'est-ce que tu faisais ?",
+          "pinyin": "Zuótiān wǎnshàng wǒ gěi nǐ dǎ diànhuà yìzhí méi rén jiē, nǐ máng shénme ne?"
+        },
+        {
+          "personnage": "李进",
+          "texte": "昨天妻子让我陪她去超市买果汁。我把手机忘在家里了。",
+          "traduction": "Hier, ma femme m'a demandé de l'accompagner au supermarché acheter du jus de fruits. J'avais oublié mon téléphone à la maison.",
+          "pinyin": "Zuótiān qīzi ràng wǒ péi tā qù chāoshì mǎi guǒzhī. Wǒ bǎ shǒujī wàng zài jiā li le."
+        },
+        {
+          "personnage": "张远",
+          "texte": "买这么点儿东西也用不了那么长时间啊！",
+          "traduction": "Acheter si peu de choses ne prend pas autant de temps !",
+          "pinyin": "Mǎi zhème diǎnr dōngxī yě yòng bu liǎo nàme cháng shíjiān a!"
+        },
+        {
+          "personnage": "李进",
+          "texte": "我们先去逛一会儿商场。一进门，售货员就热情地为我们介绍这、介绍那，她买了一条裤子、一件衬衫、两双袜子，然后我们就高高兴兴地回家了。",
+          "traduction": "Nous sommes d'abord allés faire un tour au centre commercial. Dès que nous sommes entrés, la vendeuse nous a présenté avec enthousiasme ceci et cela. Elle a acheté un pantalon, une chemise, deux paires de chaussettes, puis nous sommes rentrés joyeusement à la maison.",
+          "pinyin": "Wǒmen xiān qù guàng yíhuìr shāngchǎng. Yī jìn mén, shòuhuòyuán jiù rèqíng de wèi wǒmen jièshào zhè, jièshào nà, tā mǎile yì tiáo kùzi, yī jiàn chènshān, liǎng shuāng wàzi, ránhòu wǒmen jiù gāogāoxìngxìng de huí jiā le."
+        },
+        {
+          "personnage": "张远",
+          "texte": "买东西时我只看自己想买的，而且喜欢自己看、自己选，不希望被别人打扰。",
+          "traduction": "Quand j'achète des choses, je ne regarde que ce que je veux acheter, et j'aime regarder et choisir moi-même, je ne veux pas être dérangé(e) par les autres.",
+          "pinyin": "Mǎi dōngxī shí wǒ zhī kàn zìjǐ xiǎng mǎi de, érqiě xǐhuān zìjǐ kàn, zìjǐ xuǎn, bù xīwàng bèi biérén dǎrǎo."
+        },
+        {
+          "personnage": "李进",
+          "texte": "是啊！回家以后，我才发现，竟然忘了去商场的超市买果汁！",
+          "traduction": "C'est vrai ! Une fois rentré(e) à la maison, j'ai seulement découvert que j'avais même oublié d'aller au supermarché du centre commercial pour acheter du jus de fruits !",
+          "pinyin": "Shì a! Huí jiā yǐhòu, wǒ cái fāxiàn, jìngrán wàngle qù shāngchǎng de chāoshì mǎi guǒzhī!"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "西红柿新鲜吗？怎么卖？",
+          "traduction": "Les tomates sont-elles fraîches ? Comment les vendez-vous ?",
+          "pinyin": "Xīhóngshì xīnxiān ma? Zěnme mài?"
+        },
+        {
+          "personnage": "售货员",
+          "texte": "七块钱一斤，您放心，保证百分之百新鲜。",
+          "traduction": "Sept kuai le demi-kilo, soyez tranquille, je garantis cent pour cent de fraîcheur.",
+          "pinyin": "Qī kuài qián yì jīn, nín fàng xīn, bǎozhèng bǎi fēn zhī bǎi xīnxiān."
+        },
+        {
+          "personnage": "王静",
+          "texte": "怎么这么贵啊！我记得昨天才三块五一斤，今天的价格是昨天的两倍。",
+          "traduction": "Pourquoi est-ce si cher ! Je me souviens qu'hier c'était seulement trois kuai cinquante le demi-kilo, le prix d'aujourd'hui est le double de celui d'hier.",
+          "pinyin": "Zěnme zhème guì a! Wǒ jìde zuótiān cái sān kuài wǔ yì jīn, jīntiān de jiàgé shì zuótiān de liǎng bèi."
+        },
+        {
+          "personnage": "售货员",
+          "texte": "您问的这种是“绿色”的。一分钱一分货。每天吃一两个这种新鲜的西红柿，对皮肤有好处。",
+          "traduction": "Le type que vous demandez est \"bio\" (vert). Le prix est à la hauteur de la qualité (litt. un centime un produit). Manger une ou deux de ces tomates fraîches tous les jours est bon pour la peau.",
+          "pinyin": "Nín wèn de zhè zhǒng shì “lǜsè” de. Yì fēn qián yì fēn huò. Měi tiān chī yì liǎng ge zhè zhǒng xīnxiān de xīhóngshì, duì pífū yǒu hǎochù."
+        },
+        {
+          "personnage": "王静",
+          "texte": "好，那我先买几个尝尝。",
+          "traduction": "D'accord, alors je vais en acheter quelques-unes pour goûter.",
+          "pinyin": "Hǎo, nà wǒ xiān mǎi jǐ ge chángchang."
+        },
+        {
+          "personnage": "售货员",
+          "texte": "好的，给您西红柿，一共两斤，十四块。",
+          "traduction": "D'accord, voici vos tomates, deux demi-kilos au total, quatorze kuai.",
+          "pinyin": "Hǎo de, gěi nín xīhóngshì, yígòng liǎng jīn, shísì kuài."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "售货员",
+          "texte": "先生，我们店的行李箱都在这里，请问您买什么样的？",
+          "traduction": "Monsieur, tous les bagages de notre magasin sont ici. Excusez-moi, quel type (de bagage) souhaitez-vous acheter ?",
+          "pinyin": "Xiānshēng, wǒmen diàn de xíngli xiāng dōu zài zhèli, qǐngwèn nín mǎi shénme yàng de?"
+        },
+        {
+          "personnage": "李进",
+          "texte": "我想买一个轻一点儿的。",
+          "traduction": "Je voudrais en acheter un plus léger.",
+          "pinyin": "Wǒ xiǎng mǎi yí ge qīng yìdiǎnr de."
+        },
+        {
+          "personnage": "售货员",
+          "texte": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。",
+          "traduction": "Regardez celui-ci, que ce soit du point de vue du prix ou de la qualité, il vaut la peine d'être considéré.",
+          "pinyin": "Nín kànkan zhège, bùguǎn cóng jiàgé fāngmiàn kàn, háishì cóng zhìliàng shàng kàn, dōu shì zhídé kǎolǜ de."
+        },
+        {
+          "personnage": "李进",
+          "texte": "质量是不错。请问这个多少钱？",
+          "traduction": "La qualité est bonne. Excusez-moi, combien coûte celui-ci ?",
+          "pinyin": "Zhìliàng shì búcuò. Qǐngwèn zhège duōshao qián?"
+        },
+        {
+          "personnage": "售货员",
+          "texte": "现在我们商场正好有打折活动，打完折是999。另外，一年内我们都负责免费修理。",
+          "traduction": "Actuellement, notre centre commercial a une promotion, après réduction, il est à 999. De plus, nous sommes responsables de la réparation gratuite pendant un an.",
+          "pinyin": "Xiànzài wǒmen shāngchǎng zhènghǎo yǒu dǎ zhé huódòng, dǎ wán zhé shì jiǔbǎi jiǔshí jiǔ. Lìngwài, yì nián nèi wǒmen dōu fùzé miǎnfèi xiūlǐ."
+        },
+        {
+          "personnage": "李进",
+          "texte": "你们的服务不错，价格也可以，就买这个吧。",
+          "traduction": "Votre service est bon, le prix est aussi acceptable, alors achetons celui-ci.",
+          "pinyin": "Nǐmen de fúwù búcuò, jiàgé yě kěyǐ, jiù mǎi zhège ba."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "顾客朋友们，为了感谢大家的支持，我们书店今天举行“购书送好礼”活动，购书满100元送一个笔记本，满200元送一本词典。另外，一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。如果购书满500元可免费办会员卡，以后购书可打8折。今天过生日的朋友和所有的小朋友还可以获得一份小礼物。欢迎大家选购！",
+          "traduction": "Chers clients et amis, pour vous remercier de votre soutien, notre librairie organise aujourd'hui une activité \"Achat de livres, cadeaux offerts\". Pour tout achat de 100 yuans, recevez un carnet. Pour 200 yuans, recevez un dictionnaire. De plus, certains livres bénéficient également de réductions, parmi lesquels : les romans à 75%, les cartes à 80%, et les livres pour les examens d'études à l'étranger à 60%. Si le montant des achats atteint 500 yuans, vous pouvez obtenir gratuitement une carte de membre, et bénéficierez ensuite d'une réduction de 20% sur les achats. Les amis dont c'est l'anniversaire aujourd'hui et tous les enfants peuvent également recevoir un petit cadeau. Bienvenue à tous pour faire vos achats !",
+          "pinyin": "Gùkè péngyǒumen, wèile gǎnxiè dàjiā de zhīchí, wǒmen shūdiàn jīntiān jǔxíng “Gòushū sòng hǎolǐ” huódòng, gòushū mǎn yìbǎi yuán sòng yí ge bǐjìběn, mǎn èrbǎi yuán sòng yì běn cídiǎn. Lìngwài, yīxiē túshū hái yǒu dǎzhé huódòng, qízhōng, xiǎoshuō qīwǔ zhé, dìtú bā zhé, liúxué kǎoshì yòngshū liù zhé. Rúguǒ gòushū mǎn wǔbǎi yuán kě miǎnfèi bàn huìyuánkǎ, yǐhòu gòushū kě dǎ bā zhé. Jīntiān guò shēngrì de péngyou hé suǒyǒu de xiǎopéngyou hái kěyǐ huòdé yí fèn xiǎolǐwù. Huānyíng dàjiā xuǎngòu!"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "人们常说“一分钱一分货”，意思是东西的质量和价格有很大的关系，也可以说“便宜没好货，好货不便宜”，一般情况下，你花的钱越多，买的东西也就越好。其实也不一定都是这样的。有的时候，质量很好的东西也会很便宜。例如，春天来了，冬天的衣服就会打折，质量很好，还很便宜，花很少的钱就可以买到。一到节日，商场也会举办各种各样的活动，降低价格，这个时候我们也可以买到又便宜又好的东西。",
+          "traduction": "Les gens disent souvent \"On paie pour ce qu'on a\" (litt. un centime, une marchandise), ce qui signifie que la qualité et le prix des choses sont étroitement liés. On peut aussi dire \"Pas cher, pas bon ; bon, pas bon marché\". Généralement, plus vous dépensez d'argent, meilleur est ce que vous achetez. En réalité, ce n'est pas toujours le cas. Parfois, des choses de très bonne qualité peuvent aussi être très bon marché. Par exemple, quand le printemps arrive, les vêtements d'hiver sont en promotion, ils sont de très bonne qualité et bon marché, on peut les acheter pour peu d'argent. Lors des festivals, les centres commerciaux organisent aussi toutes sortes d'activités, baissent les prix, et à ce moment-là, nous pouvons aussi acheter des choses à la fois bon marché et de bonne qualité.",
+          "pinyin": "Rénmen cháng shuō “yì fēn qián yì fēn huò”, yìsi shì dōngxi de zhìliàng hé jiàgé yǒu hěn dà de guānxì, yě kěyǐ shuō “piányí méi hǎo huò, hǎo huò bù piányí”, yìbān qíngkuàng xià, nǐ huā de qián yuè duō, mǎi de dōngxi yě jiù yuè hǎo. Qíshí yě bù yídìng dōu shì zhèyàng de. Yǒu de shíhou, zhìliàng hěn hǎo de dōngxi yě huì hěn piányí. Lìrú, chūntiān lái le, dōngtiān de yīfu jiù huì dǎ zhé, zhìliàng hěn hǎo, hái hěn piányí, huā hěn shǎo de qián jiù kěyǐ mǎidào. Yí dào jiérì, shāngchǎng yě huì jǔbàn gè zhǒng gè yàng de huódòng, jiàngdī jiàgé, zhège shíhou wǒmen yě kěyǐ mǎidào yòu piányí yòu hǎo de dōngxi."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 6,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "绿色食品主要是指那种在整个生产过程中都没有污染的、食用安全的食品。中国的第一批绿色食品是在1990年北京亚运会期间上市的。它一出现就受到了广大市民的欢迎。绿色食品的价格一般高于普通食品，但是绿色食品对身体有好处，而且对于保护环境有着巨大的意义。",
+          "traduction": "Les aliments verts (bio) désignent principalement ce type d'aliments qui, tout au long de leur processus de production, sont exempts de pollution et sûrs à consommer. Le premier lot d'aliments verts en Chine a été mis sur le marché lors des Jeux asiatiques de Pékin en 1990. Dès son apparition, il a été bien accueilli par les citoyens. Le prix des aliments verts est généralement plus élevé que celui des aliments ordinaires, mais les aliments verts sont bons pour la santé et ont une grande signification pour la protection de l'environnement.",
+          "pinyin": "Lǜsè shípǐn zhǔyào shì zhǐ nà zhǒng zài zhěnggè shēngchǎn guòchéng zhōng dōu méiyǒu wūrǎn de, shíyòng ānquán de shípǐn. Zhōngguó de dì yī pī lǜsè shípǐn shì zài yījiǔjiǔlíng nián Běijīng Yàyùnhuì qíjiān shàngshì de. Tā yì chūxiàn jiù shòudàole guǎngdà shìmín de huānyíng. Lǜsè shípǐn de jiàgé yìbān gāoyú pǔtōng shípǐn, dànshì lǜsè shípǐn duì shēntǐ yǒu hǎochù, érqiě duìyú bǎohù huánjìng yǒuzhe jùdà de yìyì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "绿色食品",
+          "traduction": "aliment vert, aliment bio",
+          "pinyin": "lǜsè shípǐn",
+          "nature": "nom"
+        },
+        {
+          "mot": "生产",
+          "traduction": "produire, production",
+          "pinyin": "shēngchǎn",
+          "nature": "verbe/nom"
+        },
+        {
+          "mot": "过程",
+          "traduction": "processus, cours",
+          "pinyin": "guòchéng",
+          "nature": "nom"
+        },
+        {
+          "mot": "污染",
+          "traduction": "pollution, polluer",
+          "pinyin": "wūrǎn",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "食用",
+          "traduction": "comestible, à consommer",
+          "pinyin": "shíyòng",
+          "nature": "adjectif/verbe"
+        },
+        {
+          "mot": "安全",
+          "traduction": "sûr, sécurité",
+          "pinyin": "ānquán",
+          "nature": "adjectif/nom"
+        },
+        {
+          "mot": "批",
+          "traduction": "lot, fournée (classificateur)",
+          "pinyin": "pī",
+          "nature": "classificateur"
+        },
+        {
+          "mot": "亚运会",
+          "traduction": "Jeux asiatiques",
+          "pinyin": "Yàyùnhuì",
+          "nature": "nom"
+        },
+        {
+          "mot": "期间",
+          "traduction": "période, durant",
+          "pinyin": "qíjiān",
+          "nature": "nom"
+        },
+        {
+          "mot": "上市",
+          "traduction": "être mis sur le marché",
+          "pinyin": "shàngshì",
+          "nature": "verbe"
+        },
+        {
+          "mot": "广大",
+          "traduction": "vaste, nombreux",
+          "pinyin": "guǎngdà",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "市民",
+          "traduction": "citoyen",
+          "pinyin": "shìmín",
+          "nature": "nom"
+        },
+        {
+          "mot": "普通",
+          "traduction": "commun, ordinaire",
+          "pinyin": "pǔtōng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "保护",
+          "traduction": "protéger",
+          "pinyin": "bǎohù",
+          "nature": "verbe"
+        },
+        {
+          "mot": "环境",
+          "traduction": "environnement",
+          "pinyin": "huánjìng",
+          "nature": "nom"
+        },
+        {
+          "mot": "巨大",
+          "traduction": "énorme, gigantesque",
+          "pinyin": "jùdà",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "意义",
+          "traduction": "signification, sens",
+          "pinyin": "yìyì",
+          "nature": "nom"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "果汁",
+      "traduction": "jus de fruits",
+      "pinyin": "guǒzhī",
+      "nature": "nom"
+    },
+    {
+      "mot": "售货员",
+      "traduction": "vendeur, vendeuse",
+      "pinyin": "shòuhuòyuán",
+      "nature": "nom"
+    },
+    {
+      "mot": "袜子",
+      "traduction": "chaussettes",
+      "pinyin": "wàzi",
+      "nature": "nom"
+    },
+    {
+      "mot": "打扰",
+      "traduction": "déranger",
+      "pinyin": "dǎrǎo",
+      "nature": "verbe"
+    },
+    {
+      "mot": "竟然",
+      "traduction": "de manière inattendue, étonnamment",
+      "pinyin": "jìngrán",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "西红柿",
+      "traduction": "tomate",
+      "pinyin": "xīhóngshì",
+      "nature": "nom"
+    },
+    {
+      "mot": "百分之",
+      "traduction": "pour cent",
+      "pinyin": "bǎi fēn zhī",
+      "nature": "mesure"
+    },
+    {
+      "mot": "倍",
+      "traduction": "fois, -uple",
+      "pinyin": "bèi",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "皮肤",
+      "traduction": "peau",
+      "pinyin": "pífū",
+      "nature": "nom"
+    },
+    {
+      "mot": "好处",
+      "traduction": "bénéfice, avantage",
+      "pinyin": "hǎochù",
+      "nature": "nom"
+    },
+    {
+      "mot": "尝",
+      "traduction": "goûter",
+      "pinyin": "cháng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "轻",
+      "traduction": "léger",
+      "pinyin": "qīng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "方面",
+      "traduction": "aspect, égard",
+      "pinyin": "fāngmiàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "值得",
+      "traduction": "valoir la peine",
+      "pinyin": "zhídé",
+      "nature": "verbe"
+    },
+    {
+      "mot": "活动",
+      "traduction": "activité, événement",
+      "pinyin": "huódòng",
+      "nature": "nom"
+    },
+    {
+      "mot": "内",
+      "traduction": "dans, à l'intérieur de, en l'espace de",
+      "pinyin": "nèi",
+      "nature": "nom"
+    },
+    {
+      "mot": "免费",
+      "traduction": "être gratuit",
+      "pinyin": "miǎnfèi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "修理",
+      "traduction": "réparer",
+      "pinyin": "xiūlǐ",
+      "nature": "verbe"
+    },
+    {
+      "mot": "支持",
+      "traduction": "soutenir",
+      "pinyin": "zhīchí",
+      "nature": "verbe"
+    },
+    {
+      "mot": "举行",
+      "traduction": "organiser, tenir (une réunion, un événement, etc.)",
+      "pinyin": "jǔxíng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "满",
+      "traduction": "atteindre un quota ou une limite",
+      "pinyin": "mǎn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "其中",
+      "traduction": "parmi lesquels, dedans",
+      "pinyin": "qízhōng",
+      "nature": "nom"
+    },
+    {
+      "mot": "小说",
+      "traduction": "roman, fiction",
+      "pinyin": "xiǎoshuō",
+      "nature": "nom"
+    },
+    {
+      "mot": "会员卡",
+      "traduction": "carte de membre",
+      "pinyin": "huìyuánkǎ",
+      "nature": "nom"
+    },
+    {
+      "mot": "所有",
+      "traduction": "tous, tout",
+      "pinyin": "suǒyǒu",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "获得",
+      "traduction": "obtenir, acquérir",
+      "pinyin": "huòdé",
+      "nature": "verbe"
+    },
+    {
+      "mot": "情况",
+      "traduction": "situation, circonstances",
+      "pinyin": "qíngkuàng",
+      "nature": "nom"
+    },
+    {
+      "mot": "例如",
+      "traduction": "par exemple",
+      "pinyin": "lìrú",
+      "nature": "verbe"
+    },
+    {
+      "mot": "举办",
+      "traduction": "organiser, tenir",
+      "pinyin": "jǔbàn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "各",
+      "traduction": "divers, différents",
+      "pinyin": "gè",
+      "nature": "pronom"
+    },
+    {
+      "mot": "降低",
+      "traduction": "baisser, réduire",
+      "pinyin": "jiàngdī",
+      "nature": "verbe"
+    },
+    {
+      "mot": "绿色食品",
+      "traduction": "aliment vert, aliment bio",
+      "pinyin": "lǜsè shípǐn",
+      "nature": "nom"
+    },
+    {
+      "mot": "生产",
+      "traduction": "produire, production",
+      "pinyin": "shēngchǎn",
+      "nature": "verbe/nom"
+    },
+    {
+      "mot": "过程",
+      "traduction": "processus, cours",
+      "pinyin": "guòchéng",
+      "nature": "nom"
+    },
+    {
+      "mot": "污染",
+      "traduction": "pollution, polluer",
+      "pinyin": "wūrǎn",
+      "nature": "nom/verbe"
+    },
+    {
+      "mot": "食用",
+      "traduction": "comestible, à consommer",
+      "pinyin": "shíyòng",
+      "nature": "adjectif/verbe"
+    },
+    {
+      "mot": "安全",
+      "traduction": "sûr, sécurité",
+      "pinyin": "ānquán",
+      "nature": "adjectif/nom"
+    },
+    {
+      "mot": "批",
+      "traduction": "lot, fournée (classificateur)",
+      "pinyin": "pī",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "亚运会",
+      "traduction": "Jeux asiatiques",
+      "pinyin": "Yàyùnhuì",
+      "nature": "nom"
+    },
+    {
+      "mot": "期间",
+      "traduction": "période, durant",
+      "pinyin": "qíjiān",
+      "nature": "nom"
+    },
+    {
+      "mot": "上市",
+      "traduction": "être mis sur le marché",
+      "pinyin": "shàngshì",
+      "nature": "verbe"
+    },
+    {
+      "mot": "广大",
+      "traduction": "vaste, nombreux",
+      "pinyin": "guǎngdà",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "市民",
+      "traduction": "citoyen",
+      "pinyin": "shìmín",
+      "nature": "nom"
+    },
+    {
+      "mot": "普通",
+      "traduction": "commun, ordinaire",
+      "pinyin": "pǔtōng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "保护",
+      "traduction": "protéger",
+      "pinyin": "bǎohù",
+      "nature": "verbe"
+    },
+    {
+      "mot": "环境",
+      "traduction": "environnement",
+      "pinyin": "huánjìng",
+      "nature": "nom"
+    },
+    {
+      "mot": "巨大",
+      "traduction": "énorme, gigantesque",
+      "pinyin": "jùdà",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "意义",
+      "traduction": "signification, sens",
+      "pinyin": "yìyì",
+      "nature": "nom"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe \"竟然\" (jìngrán) est utilisé avant un verbe ou un adjectif pour exprimer l'étonnement ou le caractère inattendu d'une situation.",
+      "sous_points": [
+        {
+          "structure": "竟然 (adverbe)",
+          "description": "Indique que quelque chose est inattendu, surprenant.",
+          "exemples": [
+            {
+              "texte": "这个歌特别好听，最近很流行，你竟然没听过？",
+              "traduction": "Cette chanson est particulièrement agréable à écouter, très populaire récemment, tu ne l'as même pas entendue ?",
+              "pinyin": "Zhège gē tèbié hǎotīng, zuìjìn hěn liúxíng, nǐ jìngrán méi tīng guò?"
+            },
+            {
+              "texte": "来这家饭馆吃饭的人竟然这么多，排队都排到门口外边去了！",
+              "traduction": "Il y a tellement de gens qui viennent manger dans ce restaurant, la file d'attente va jusqu'à l'extérieur de la porte !",
+              "pinyin": "Lái zhè jiā fànguǎn chīfàn de rén jìngrán zhème duō, páiduì dōu pái dào ménkǒu wàibian qù le!"
+            },
+            {
+              "texte": "回家以后，我才发现，竟然忘了去商场的超市买果汁！",
+              "traduction": "Une fois rentré(e) à la maison, j'ai seulement découvert que j'avais même oublié d'aller au supermarché du centre commercial pour acheter du jus de fruits !",
+              "pinyin": "Huí jiā yǐhòu, wǒ cái fāxiàn, jìngrán wàngle qù shāngchǎng de chāoshì mǎi guǒzhī!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "\"倍\" (bèi) est un classificateur qui exprime un multiple (fois, -uple). C'est un classificateur autonome, généralement non suivi d'un nom.",
+      "sous_points": [
+        {
+          "structure": "倍 (classificateur)",
+          "description": "Utilisé pour indiquer le nombre de fois qu'une quantité est multipliée.",
+          "exemples": [
+            {
+              "texte": "二的五倍是十。",
+              "traduction": "Cinq fois deux font dix. (Le quintuple de deux est dix.)",
+              "pinyin": "Èr de wǔ bèi shì shí."
+            },
+            {
+              "texte": "我的工资是每月5000块，他的工资是我的两倍。",
+              "traduction": "Mon salaire est de 5000 kuai par mois, son salaire est le double du mien.",
+              "pinyin": "Wǒ de gōngzī shì měi yuè wǔqiān kuài, tā de gōngzī shì wǒ de liǎng bèi."
+            },
+            {
+              "texte": "我记得昨天才三块五一斤，今天的价格是昨天的两倍。",
+              "traduction": "Je me souviens qu'hier c'était seulement trois kuai cinquante le demi-kilo, le prix d'aujourd'hui est le double de celui d'hier.",
+              "pinyin": "Wǒ jìde zuótiān cái sān kuài wǔ yì jīn, jīntiān de jiàgé shì zuótiān de liǎng bèi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe \"值得\" (zhídé) indique que faire quelque chose a de la valeur, a un bon résultat, ou vaut la peine.",
+      "sous_points": [
+        {
+          "structure": "值得 (verbe)",
+          "description": "Signifie \"valoir la peine\", \"mériter\".",
+          "exemples": [
+            {
+              "texte": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。",
+              "traduction": "Regardez celui-ci, que ce soit du point de vue du prix ou de la qualité, il vaut la peine d'être considéré.",
+              "pinyin": "Nín kànkan zhège, bùguǎn cóng jiàgé fāngmiàn kàn, háishì cóng zhìliàng shàng kàn, dōu shì zhídé kǎolǜ de."
+            },
+            {
+              "texte": "你应该改改自己的脾气，别总是为一点儿小事生气，不值得。",
+              "traduction": "Tu devrais changer ton caractère, ne te fâche pas toujours pour de petites choses, ça n'en vaut pas la peine.",
+              "pinyin": "Nǐ yīnggāi gǎigai zìjǐ de píqì, bié zǒng shì wèi yì diǎnr xiǎoshì shēngqì, bù zhídé."
+            },
+            {
+              "texte": "我们总是很容易看到一个人的缺点，但是别忘了，他身上的优点更值得我们去发现、去学习。",
+              "traduction": "Nous voyons toujours très facilement les défauts d'une personne, mais n'oublions pas que ses qualités valent encore plus la peine d'être découvertes et étudiées.",
+              "pinyin": "Wǒmen zǒng shì hěn róngyì kàndào yí ge rén de quēdiǎn, dànshì bié wàngle, tā shēnshang de yōudiǎn gèng zhídé wǒmen qù fāxiàn, qù xuéxí."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1: Usage de '值得' (verbe) et '值' (adjectif) pour 'valoir la peine'",
+          "description": "Lorsque 'valoir la peine' est exprimé, \"值得\" est un verbe et peut être suivi d'un verbe ou d'une clause. \"值\" est un adjectif et n'est généralement pas suivi d'autres éléments.",
+          "exemples": [
+            {
+              "texte": "别生气了，咱们不值得为这么点儿小事生气。",
+              "traduction": "Ne te fâche plus, ça ne vaut pas la peine de se fâcher pour une si petite chose.",
+              "pinyin": "Bié shēngqì le, zánmen bù zhídé wèi zhème diǎnr xiǎoshì shēngqì."
+            },
+            {
+              "texte": "为这么点儿小事生气，一点儿也不值。",
+              "traduction": "Se fâcher pour une si petite chose, ça ne vaut pas du tout la peine.",
+              "pinyin": "Wèi zhème diǎnr xiǎoshì shēngqì, yìdiǎnr yě bù zhí."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2: Usage de '值得' et '值' pour 'valoir un prix'",
+          "description": "Les deux peuvent être utilisés comme verbes, mais avec des significations différentes. \"值得\" signifie que le prix est juste/avantageux, et est suivi d'un verbe ou d'une phrase verbale (par exemple, \"值得买\" - vaut la peine d'être acheté). \"值\" indique que la marchandise correspond à son prix, et est suivi d'un montant d'argent.",
+          "exemples": [
+            {
+              "texte": "这个沙发价钱不贵，质量又好，值得买。",
+              "traduction": "Ce canapé n'est pas cher, la qualité est bonne, il vaut la peine d'être acheté.",
+              "pinyin": "Zhège shāfā jiàqián bú guì, zhìliàng yòu hǎo, zhídé mǎi."
+            },
+            {
+              "texte": "这个手机值五千块。",
+              "traduction": "Ce téléphone vaut cinq mille kuai.",
+              "pinyin": "Zhège shǒujī zhí wǔqiān kuài."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "“其中” (qízhōng) est un nom qui signifie “dedans, parmi ceux-là/celles-là”, et désigne une portée, un domaine ou un lieu.",
+      "sous_points": [
+        {
+          "structure": "其中 (nom)",
+          "description": "Signifie \"dans cela, parmi ceux-là/celles-là\", faisant référence à une portée, un domaine ou un lieu.",
+          "exemples": [
+            {
+              "texte": "我们不仅要会读书，还要会选择其中的好书来读。",
+              "traduction": "Non seulement nous devons savoir lire, mais nous devons aussi savoir choisir les bons livres à lire parmi eux.",
+              "pinyin": "Wǒmen bùjǐn yào huì dúshū, hái yào huì xuǎnzé qízhōng de hǎoshū lái dú."
+            },
+            {
+              "texte": "虽然妻子工作很忙，但是她忙在其中也乐在其中。",
+              "traduction": "Bien que ma femme soit très occupée par son travail, elle est occupée et heureuse à travers cela.",
+              "pinyin": "Suīrán qīzi gōngzuò hěn máng, dànshì tā máng zài qízhōng yě lè zài qízhōng."
+            },
+            {
+              "texte": "一些图书还有打折活动，其中，小说7.5折、地图8折、留学考试用书6折。",
+              "traduction": "Certains livres bénéficient également de réductions, parmi lesquels : les romans à 75%, les cartes à 80%, et les livres pour les examens d'études à l'étranger à 60%.",
+              "pinyin": "Yīxiē túshū hái yǒu dǎzhé huódòng, qízhōng, xiǎoshuō qīwǔ zhé, dìtú bā zhé, liúxué kǎoshì yòngshū liù zhé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La partie elliptique dans la structure \"(在)……下\" est généralement un nom ou un verbe dissyllabique avec un modificateur devant, indiquant une condition ou une situation.",
+      "sous_points": [
+        {
+          "structure": "(在)……下 (structure)",
+          "description": "Indique une condition ou une situation. La partie elliptique est généralement un nom ou un verbe dissyllabique avec un modificateur.",
+          "exemples": [
+            {
+              "texte": "一般情况下，你花的钱越多，买的东西也就越好。",
+              "traduction": "Généralement, plus vous dépensez d'argent, meilleur est ce que vous achetez.",
+              "pinyin": "Yìbān qíngkuàng xià, nǐ huā de qián yuè duō, mǎi de dōngxi yě jiù yuè hǎo."
+            },
+            {
+              "texte": "在冬天比较冷的情况下，吃碗热面条会让人觉得很舒服。",
+              "traduction": "Dans la situation où il fait relativement froid en hiver, manger un bol de nouilles chaudes rendra les gens très confortables.",
+              "pinyin": "Zài dōngtiān bǐjiào lěng de qíngkuàng xià, chī wǎn rè miàntiáo huì ràng rén juéde hěn shūfu."
+            },
+            {
+              "texte": "在老师和同学们的帮助下，他的汉语提高得非常快。",
+              "traduction": "Avec l'aide des professeurs et des camarades de classe, son chinois s'est amélioré très rapidement.",
+              "pinyin": "Zài lǎoshī hé tóngxuémen de bāngzhù xià, tā de Hànyǔ tígāo de fēicháng kuài."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

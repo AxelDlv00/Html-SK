@@ -1,0 +1,407 @@
+{
+  "leçon": 15,
+  "titre": "山脉上的雕刻",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "2010年中国西南遭遇百年不遇的干旱，耕地上，庄稼枯萎而死，农作物大面积绝收。就在各地旱情严重、人和牲畜饮水都难的时候，滇南红河哀牢山南部的一片片梯田壮丽依旧，它们依山形而流转，一片片、一层层由半山腰延伸至峡谷，像一张张亮丽的油画，铺天盖地，席卷而至。蔚蓝的天空，漂浮的白云，摇摆的树影，更衬托出梯田的壮美。",
+          "traduction": "En 2010, le sud-ouest de la Chine a été frappé par une sécheresse centennale. Sur les terres cultivées, les récoltes se sont fanées et sont mortes, les cultures ont été entièrement perdues sur de vastes surfaces. Au moment où la sécheresse était sévère partout et où il était difficile pour les humains et le bétail de trouver de l'eau à boire, les rizières en terrasses du sud des montagnes Ailao, dans la préfecture de Honghe au sud du Yunnan, restaient magnifiques. Elles s'étendaient et serpentaient le long des formes de la montagne, s'étirant par pans et par couches depuis le flanc de la montagne jusqu'à la gorge, comme de magnifiques peintures à l'huile, couvrant le ciel et la terre, balayant tout sur leur passage. Le ciel azur, les nuages blancs flottants et les ombres des arbres vacillantes accentuaient encore la splendeur des rizières en terrasses.",
+          "pinyin": "Èrlíngyīliíng nián Zhōngguó Xīnán zāoyù bǎinián bú yù de gānhàn, gēngdì shàng, zhuāngjià kūwěi ér sǐ, nóngzuòwù dàmiànjī juéshōu. Jiù zài gèdì hànqíng yánzhòng, rén hé shēngchù yǐnshuǐ dōu nán de shíhou, Diānnán Hónghé Āiláoshān nánbù de yī piàn piàn tītián zhuànglì yījiù, tāmen yī shānxíng ér liúzhuǎn, yī piàn piàn, yī céng céng yóu bànshānyāo yánshēn zhì xiágǔ, xiàng yī zhāng zhāng liànglì de yóuhuà, pūtiāngàidì, xíjuǎn ér zhì. Wèilán de tiānkōng, piāofú de báiyún, yáobǎi de shùyǐng, gèng chèntuō chū tītián de zhuàngměi."
+        },
+        {
+          "personnage": null,
+          "texte": "我们的车在大山里沿着公路盘旋而行，时而行驶在深深的谷底，时而爬升到海拔一千多米高的山腰。遥望山顶，是大片的森林，峡谷间闪闪发光的是小溪、泉水和瀑布，半山腰是村子，村子下是如山如海、纵横万里、汹涌而来的梯田。",
+          "traduction": "Notre voiture serpentait le long de la route dans les montagnes, roulant tantôt dans le fond profond de la vallée, tantôt montant à mi-hauteur de la montagne, à plus de mille mètres d'altitude. En regardant au loin vers le sommet de la montagne, on voyait de vastes forêts ; entre les gorges, ce qui brillait, c'étaient les ruisseaux, les sources et les cascades ; à mi-hauteur de la montagne se trouvaient des villages, et sous les villages, il y avait des rizières en terrasses, s'étendant à perte de vue comme des montagnes et des mers, sur des milliers de kilomètres, arrivant en vagues impétueuses.",
+          "pinyin": "Wǒmen de chē zài dàshān lǐ yánzhe gōnglù pánxuán ér xíng, shí'ér xíngshǐ zài shēnshēn de gǔdǐ, shí'ér páshēng dào hǎibá yīqiānduō mǐ gāo de shānyāo. Yáowàng shāndǐng, shì dàpiàn de sēnlín, xiágǔ jiān shǎnshǎn fāguāng de shì xiǎoxī, quánshuǐ hé pùbù, bànshānyāo shì cūnzi, cūnzi xià shì rú shān rú hǎi, zònghéng wànlǐ, xiōngyǒng ér lái de tītián."
+        },
+        {
+          "personnage": null,
+          "texte": "尽管已目睹这奇迹无数次，但我每次身临其境，都会为哈尼族山民们在这重重叠叠的山脉上雕塑出的美丽画卷而震惊。这是以大地为背景，用生命和毅力雕刻出的杰出作品，它比万里长城更让我震撼，它比历史悠久的宫殿更让我感动。我不禁问自己，这里的人为什么选择了梯田？后来，我在当地听到了一首古老的曲子，歌词的意思是，祖先们只靠打猎过不了日子，光靠采集树果也过不了日子，于是学会了翻地，学会了种植。他们发现种子和水最亲近，喝过水的种子就是金闪闪的稻谷，从此他们再也离不开梯田和水。经过数十代人的锲而不舍，他们终于将一座座大山，雕塑成了梯田。面对大山，山民们没有对抗，而是选择了服从——他们服从自然规律，选择开辟梯田这种农耕方式，最终与大自然和谐相处。",
+          "traduction": "Bien que j'aie été témoin de ce miracle d'innombrables fois, chaque fois que je m'y trouve, je suis choqué par le magnifique tableau que les montagnards Hani ont sculpté sur ces chaînes de montagnes superposées. C'est une œuvre exceptionnelle sculptée avec la vie et la persévérance, avec la terre comme toile de fond. Elle m'impressionne plus que la Grande Muraille, elle me touche plus que les palais historiques. Je n'ai pu m'empêcher de me demander : pourquoi les gens d'ici ont-ils choisi les rizières en terrasses ? Plus tard, j'ai entendu une vieille mélodie locale dont les paroles signifiaient que les ancêtres ne pouvaient pas vivre en chassant, ni en cueillant uniquement des fruits. Ils ont donc appris à labourer la terre et à planter. Ils ont découvert que les graines et l'eau étaient les plus proches, et que les graines qui avaient bu de l'eau devenaient du riz doré. Dès lors, ils ne pouvaient plus se passer des rizières en terrasses et de l'eau. Après des dizaines de générations de persévérance, ils ont finalement sculpté de grandes montagnes en rizières en terrasses. Face aux montagnes, les montagnards n'ont pas résisté, mais ont choisi d'obéir – ils ont obéi aux lois de la nature, ont choisi ce mode de culture en terrasses, et ont finalement vécu en harmonie avec la nature.",
+          "pinyin": "Jǐnguǎn yǐ mùdǔ zhè qíjí wúshù cì, dàn wǒ měi cì shēnlínqíjìng, dōu huì wèi Hānízú shānmínmen zài zhè chóngchóngdiédié de shānmài shàng diāosù chū de měilì huàjuàn ér zhènhàn. Zhè shì yǐ dàdì wèi bèijǐng, yòng shēngmìng hé yìlì diāokè chū de jiéchū zuòpǐn, tā bǐ wànlǐ chángchéng gèng ràng wǒ zhènhàn, tā bǐ lìshǐ yōujiǔ de gōngdiàn gèng ràng wǒ gǎndòng. Wǒ bùjīn wèn zìjǐ, zhèlǐ de rén wèishéme xuǎnzé le tītián? Hòulái, wǒ zài dāngdì tīngdào le yī shǒu gǔlǎo de qǔzi, gēcí de yìsi shì, zǔxiānmen zhǐ kào dǎliè guò bùliǎo rìzi, guāng kào cǎijí shùguǒ yě guò bùliǎo rìzi, yúshì xuéhuì le fāndì, xuéhuì le zhòngzhí. Tāmen fāxiàn zhǒngzi hé shuǐ zuì qīnjìn, hēguò shuǐ de zhǒngzi jiù shì jīn shǎnshǎn de dàogǔ, cóngcǐ tāmen zài yě lí bù kāi tītián hé shuǐ. Jīngguò shù shí dài rén de qiè'érbùshě, tāmen zhōngyú jiāng yī zuò zuò dàshān, diāosù chéng le tītián. Miànduì dàshān, shānmínmen méiyǒu duìkàng, ér shì xuǎnzé le fúcóng—tāmen fúcóng zìrán guīlǜ, xuǎnzé kāipì tītián zhè zhǒng nónggēng fāngshì, zuìzhōng yǔ dàzìrán héxié xiāngchǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "1300多年，山民们用汗水，用心血，用日复一日的辛勤劳动完成了山脉上的雕刻，任何困难也阻拦不了他们。这幅画卷以其宝贵的生态、文化和审美价值，展示着它的罕见和珍稀。",
+          "traduction": "Pendant plus de 1300 ans, les montagnards ont accompli ces sculptures sur les montagnes avec leur sueur, leur énergie et leur travail acharné jour après jour, aucune difficulté n'a pu les arrêter. Ce tableau, avec ses précieuses valeurs écologiques, culturelles et esthétiques, démontre sa rareté et sa préciosité.",
+          "pinyin": "Yīqiānsānbǎi duō nián, shānmínmen yòng hànshuǐ, yòng xīnxuè, yòng rìfùyīrì de xīnqín láodòng wánchéng le shānmài shàng de diāokè, rènhé kùnnán yě zǔlán bù liǎo tāmen. Zhè fú huàjuàn yǐ qí bǎoguì de shēngtài, wénhuà hé shěnměi jiàzhí, zhǎnshìzhe tā de hǎnjiàn hé zhēnxī."
+        },
+        {
+          "personnage": null,
+          "texte": "有人说：“哈尼梯田的美景让人陶醉，这里的一切无不体现着当地百姓与自然和谐相处的智慧，体现着民众对自身文化和自然环境的尊重。它所蕴含的人与自然高度和谐发展的古老文化特征，正是21世纪人类所追求的一种精神。”",
+          "traduction": "Certains disent : « La beauté des rizières en terrasses Hani enivre les gens. Tout ici incarne la sagesse de la coexistence harmonieuse des habitants avec la nature, et reflète le respect du peuple pour sa propre culture et son environnement naturel. Les caractéristiques de cette ancienne culture, qui contiennent un développement hautement harmonieux entre l'homme et la nature, sont précisément un esprit que l'humanité du 21e siècle recherche. »",
+          "pinyin": "Yǒurén shuō: “Hāní Tītián de měijǐng ràng rén táozuì, zhèlǐ de yīqiè wúbù tǐxiànzhe dāngdì bǎixìng yǔ zìrán héxié xiāngchǔ de zhīhuì, tǐxiànzhe mínzhòng duì zìshēn wénhuà hé zìrán huánjìng de zūnzhòng. Tā suǒ yùnhán de rén yǔ zìrán gāodù héxié fāzhǎn de gǔlǎo wénhuà tèzhēng, zhèng shì èrshíyī shìjì rénlèi suǒ zhuīqiú de yī zhǒng jīngshén.”"
+        },
+        {
+          "personnage": null,
+          "texte": "也有人说，哈尼梯田“是人类的宝贵遗产，它向我们证明人类拥有惊人的创造精神”！",
+          "traduction": "D'autres disent que les rizières en terrasses Hani « sont un héritage précieux de l'humanité, elles nous prouvent que l'humanité possède un esprit créatif étonnant » !",
+          "pinyin": "Yě yǒurén shuō, Hāní Tītián “shì rénlèi de bǎoguì yíchǎn, tā xiàng wǒmen zhèngmíng rénlèi yǒuyǒng jīngrén de chuàngzào jīngshén”!"
+        },
+        {
+          "personnage": null,
+          "texte": "改编自《中国国家地理》文章《不仅仅是风景，红河哈尼梯田》，作者：李旭",
+          "traduction": "Adapté de l'article « Plus qu'un simple paysage, les rizières en terrasses Hani de Honghe » du « National Geographic Chine », auteur : Li Xu.",
+          "pinyin": "Gǎibiān zì 《Zhōngguó Guójiā Dìlǐ》 wénzhāng 《Bùjǐn Jǐn Shì Fēngjǐng, Hónghé Hāní Tītián》, zuòzhě: Lǐ Xù"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "山脉",
+      "traduction": "chaîne de montagnes",
+      "pinyin": "shānmài",
+      "nature": "n."
+    },
+    {
+      "mot": "雕刻",
+      "traduction": "sculpter, graver",
+      "pinyin": "diāokè",
+      "nature": "v."
+    },
+    {
+      "mot": "干旱",
+      "traduction": "sec, aride, sécheresse",
+      "pinyin": "gānhàn",
+      "nature": "adj."
+    },
+    {
+      "mot": "耕地",
+      "traduction": "terre cultivée, terres agricoles",
+      "pinyin": "gēngdì",
+      "nature": "n."
+    },
+    {
+      "mot": "庄稼",
+      "traduction": "récoltes, cultures",
+      "pinyin": "zhuāngjià",
+      "nature": "n."
+    },
+    {
+      "mot": "枯萎",
+      "traduction": "se faner, se flétrir",
+      "pinyin": "kūwěi",
+      "nature": "adj."
+    },
+    {
+      "mot": "牲畜",
+      "traduction": "bétail, animaux domestiques",
+      "pinyin": "shēngchù",
+      "nature": "n."
+    },
+    {
+      "mot": "梯田",
+      "traduction": "rizière en terrasses",
+      "pinyin": "tītián",
+      "nature": "n."
+    },
+    {
+      "mot": "壮丽",
+      "traduction": "magnifique, splendide",
+      "pinyin": "zhuànglì",
+      "nature": "adj."
+    },
+    {
+      "mot": "依旧",
+      "traduction": "comme avant, comme d'habitude, toujours",
+      "pinyin": "yījiù",
+      "nature": "v."
+    },
+    {
+      "mot": "峡谷",
+      "traduction": "gorge, canyon",
+      "pinyin": "xiágǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "铺",
+      "traduction": "étendre, paver, dérouler",
+      "pinyin": "pū",
+      "nature": "v."
+    },
+    {
+      "mot": "卷",
+      "traduction": "emporter, balayer, enrouler",
+      "pinyin": "juǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "蔚蓝",
+      "traduction": "azur, bleu ciel",
+      "pinyin": "wèilán",
+      "nature": "adj."
+    },
+    {
+      "mot": "漂浮",
+      "traduction": "flotter",
+      "pinyin": "piāofú",
+      "nature": "v."
+    },
+    {
+      "mot": "摇摆",
+      "traduction": "balancer, osciller",
+      "pinyin": "yáobǎi",
+      "nature": "v."
+    },
+    {
+      "mot": "衬托",
+      "traduction": "mettre en valeur, servir de faire-valoir",
+      "pinyin": "chèntuō",
+      "nature": "v."
+    },
+    {
+      "mot": "盘旋",
+      "traduction": "tourner en rond, serpenter",
+      "pinyin": "pánxuán",
+      "nature": "v."
+    },
+    {
+      "mot": "时而",
+      "traduction": "parfois, de temps en temps",
+      "pinyin": "shí'ér",
+      "nature": "adv."
+    },
+    {
+      "mot": "海拔",
+      "traduction": "altitude, hauteur au-dessus du niveau de la mer",
+      "pinyin": "hǎibá",
+      "nature": "n."
+    },
+    {
+      "mot": "瀑布",
+      "traduction": "cascade",
+      "pinyin": "pùbù",
+      "nature": "n."
+    },
+    {
+      "mot": "纵横",
+      "traduction": "vertical et horizontal, en longueur et en largeur",
+      "pinyin": "zònghéng",
+      "nature": "adj."
+    },
+    {
+      "mot": "汹涌",
+      "traduction": "déferler, être tumultueux",
+      "pinyin": "xiōngyǒng",
+      "nature": "v."
+    },
+    {
+      "mot": "目睹",
+      "traduction": "voir de ses propres yeux, être témoin de",
+      "pinyin": "mùdǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "重叠",
+      "traduction": "se superposer, se chevaucher",
+      "pinyin": "chóngdié",
+      "nature": "v."
+    },
+    {
+      "mot": "雕塑",
+      "traduction": "sculpter ; sculpture",
+      "pinyin": "diāosù",
+      "nature": "v./n."
+    },
+    {
+      "mot": "毅力",
+      "traduction": "volonté, persévérance",
+      "pinyin": "yìlì",
+      "nature": "n."
+    },
+    {
+      "mot": "杰出",
+      "traduction": "exceptionnel, distingué",
+      "pinyin": "jiéchū",
+      "nature": "adj."
+    },
+    {
+      "mot": "震撼",
+      "traduction": "secouer, choquer, émouvoir",
+      "pinyin": "zhènhàn",
+      "nature": "v."
+    },
+    {
+      "mot": "宫殿",
+      "traduction": "palais",
+      "pinyin": "gōngdiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "不禁",
+      "traduction": "ne pouvoir s'empêcher de",
+      "pinyin": "bùjīn",
+      "nature": "adv."
+    },
+    {
+      "mot": "曲子",
+      "traduction": "mélodie, air",
+      "pinyin": "qǔzi",
+      "nature": "n."
+    },
+    {
+      "mot": "采集",
+      "traduction": "cueillir, collecter",
+      "pinyin": "cǎijí",
+      "nature": "v."
+    },
+    {
+      "mot": "种子",
+      "traduction": "semence, graine",
+      "pinyin": "zhǒngzi",
+      "nature": "n."
+    },
+    {
+      "mot": "稻谷",
+      "traduction": "riz (non décortiqué)",
+      "pinyin": "dàogǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "锲而不舍",
+      "traduction": "persévérer sans relâche, s'acharner à la tâche",
+      "pinyin": "qiè'érbùshě",
+      "nature": "id."
+    },
+    {
+      "mot": "开辟",
+      "traduction": "ouvrir, créer, développer",
+      "pinyin": "kāipì",
+      "nature": "v."
+    },
+    {
+      "mot": "心血",
+      "traduction": "efforts minutieux, énergie dépensée",
+      "pinyin": "xīnxuè",
+      "nature": "n."
+    },
+    {
+      "mot": "辛勤",
+      "traduction": "assidu, laborieux",
+      "pinyin": "xīnqín",
+      "nature": "adj."
+    },
+    {
+      "mot": "阻拦",
+      "traduction": "arrêter, bloquer, entraver",
+      "pinyin": "zǔlán",
+      "nature": "v."
+    },
+    {
+      "mot": "拥有",
+      "traduction": "posséder, avoir",
+      "pinyin": "yōngyǒu",
+      "nature": "v."
+    },
+    {
+      "mot": "具有",
+      "traduction": "posséder, avoir (caractéristiques, qualités abstraites)",
+      "pinyin": "jùyǒu",
+      "nature": "v."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot '时而' (shí'ér) est un adverbe utilisé dans la langue écrite. Il a deux usages principaux: soit en répétition ('时而...，时而...') pour exprimer des situations qui alternent, soit seul pour indiquer qu'une action se répète de manière intermittente ou irrégulière.",
+      "sous_points": [
+        {
+          "structure": "时而 + ..., 时而 + ...",
+          "description": "Cette structure est utilisée avec deux '时而' ou plus pour former une phrase complexe coordonnée, décrivant diverses situations qui alternent.",
+          "exemples": [
+            {
+              "texte": "我们的车在大山里沿着公路盘旋而行，时而行驶在深深的谷底，时而爬升到海拔一千多米高的山腰。",
+              "traduction": "Notre voiture serpentait le long de la route dans les montagnes, roulant tantôt dans le fond profond de la vallée, tantôt montant à mi-hauteur de la montagne, à plus de mille mètres d'altitude.",
+              "pinyin": "Wǒmen de chē zài dàshān lǐ yánzhe gōnglù pánxuán ér xíng, shí'ér xíngshǐ zài shēnshēn de gǔdǐ, shí'ér páshēng dào hǎibá yīqiānduō mǐ gāo de shānyāo."
+            },
+            {
+              "texte": "五彩的蝴蝶颜色鲜艳极了，尤其是在阳光下，时而金黄，时而翠绿，时而由紫变蓝。",
+              "traduction": "Les papillons multicolores ont des couleurs très vives, surtout au soleil, tantôt dorés, tantôt vert jade, tantôt passant du violet au bleu.",
+              "pinyin": "Wǔcǎi de húdié yánsè xiānyàn jí le, yóuqí shì zài yángguāng xià, shí'ér jīnhuáng, shí'ér cuìlǜ, shí'ér yóu zǐ biàn lán."
+            }
+          ]
+        },
+        {
+          "structure": "时而 + Phrase verbale",
+          "description": "Utilisé seul, '时而' indique qu'une certaine action ou un certain comportement se produit ou apparaît de manière répétée mais irrégulière. Il est souvent placé devant un syntagme verbal.",
+          "exemples": [
+            {
+              "texte": "主人去世以后，那狗没有了往日的精神，一点儿东西不吃，时而发出令人伤心的叫声。",
+              "traduction": "Après la mort de son maître, le chien a perdu son énergie d'antan, ne mangeait rien et émettait parfois des gémissements déchirants.",
+              "pinyin": "Zhǔrén qùshì yǐhòu, nà gǒu méiyǒu le wǎngrì de jīngshén, yīdiǎnr dōngxi bù chī, shí'ér fāchū lìng rén shāngxīn de jiàoshēng."
+            },
+            {
+              "texte": "女儿第一天上幼儿园回来特别高兴，时而掏出老师奖励的小红花，看后又小心地珍藏起来。",
+              "traduction": "Ma fille était très contente le premier jour de la maternelle, elle sortait parfois la petite fleur rouge que la maîtresse lui avait donnée en récompense, la regardait puis la rangeait soigneusement.",
+              "pinyin": "Nǚ'ér dì yī tiān shàng yòuéryuán huílái tèbié gāoxìng, shí'ér tāochū lǎoshī jiǎnglì de xiǎo hónghuā, kàn hòu yòu xiǎoxīn de zhēncáng qǐlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot '不禁' (bùjīn) est un adverbe qui signifie 'ne pouvoir s'empêcher de, ne pas pouvoir s'abstenir de'. Il peut être suivi d'un syntagme verbal, d'un syntagme sujet-prédicat ou d'un adjectif.",
+      "sous_points": [
+        {
+          "structure": "不禁 + Syntagme verbal / Syntagme sujet-prédicat / Adjectif",
+          "description": "Exprime une action ou une émotion involontaire ou incontrôlable.",
+          "exemples": [
+            {
+              "texte": "这是以大地为背景，用生命和毅力雕刻出的杰出作品，它比万里长城更让我震撼，它比历史悠久的宫殿更让我感动。我不禁问自己，这里的人为什么选择了梯田？",
+              "traduction": "C'est une œuvre exceptionnelle sculptée avec la vie et la persévérance, avec la terre comme toile de fond. Elle m'impressionne plus que la Grande Muraille, elle me touche plus que les palais historiques. Je n'ai pu m'empêcher de me demander : pourquoi les gens d'ici ont-ils choisi les rizières en terrasses ?",
+              "pinyin": "Zhè shì yǐ dàdì wèi bèijǐng, yòng shēngmìng hé yìlì diāokè chū de jiéchū zuòpǐn, tā bǐ wànlǐ chángchéng gèng ràng wǒ zhènhàn, tā bǐ lìshǐ yōujiǔ de gōngdiàn gèng ràng wǒ gǎndòng. Wǒ bùjīn wèn zìjǐ, zhèlǐ de rén wèishéme xuǎnzé le tītián?"
+            },
+            {
+              "texte": "那是我第一次用汉语演讲，走上讲台，不禁心里有些发慌。",
+              "traduction": "C'était la première fois que je faisais un discours en chinois. En montant sur la tribune, je n'ai pu m'empêcher d'avoir le cœur qui battait.",
+              "pinyin": "Nà shì wǒ dì yī cì yòng Hànyǔ yǎnjiǎng, zǒushàng jiǎngtái, bùjīn xīnlǐ yǒuxiē fāhuāng."
+            },
+            {
+              "texte": "听到这个消息，大家不禁兴奋起来。",
+              "traduction": "En entendant cette nouvelle, tout le monde n'a pu s'empêcher de s'enthousiasmer.",
+              "pinyin": "Tīng dào zhège xiāoxi, dàjiā bùjīn xīngfèn qǐlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le mot '无不' (wúbù) est un adverbe qui signifie 'aucun ne... pas, tous, entièrement'. Il est généralement placé devant un verbe ou un syntagme verbal et est utilisé dans la langue écrite.",
+      "sous_points": [
+        {
+          "structure": "无不 + Verbe/Syntagme verbal",
+          "description": "Exprime une affirmation forte, indiquant que tous les éléments ou toutes les personnes concernées sans exception accomplissent l'action ou possèdent l'attribut.",
+          "exemples": [
+            {
+              "texte": "坏人受到了应有的惩罚，百姓无不拍手称快。",
+              "traduction": "Les méchants ont reçu le châtiment qu'ils méritaient, et le peuple applaudissait à l'unanimité.",
+              "pinyin": "Huàirén shòudào le yīngyǒu de chéngfá, bǎixìng wúbù pāishǒu chēngkuài."
+            },
+            {
+              "texte": "哈尼梯田的美景让人陶醉，这里的一切无不体现着当地百姓与自然和谐相处的智慧，体现着民众对自身文化和自然环境的尊重。",
+              "traduction": "La beauté des rizières en terrasses Hani enivre les gens. Tout ici incarne la sagesse de la coexistence harmonieuse des habitants avec la nature, et reflète le respect du peuple pour sa propre culture et son environnement naturel.",
+              "pinyin": "Hāní Tītián de měijǐng ràng rén táozuì, zhèlǐ de yīqiè wúbù tǐxiànzhe dāngdì bǎixìng yǔ zìrán héxié xiāngchǔ de zhīhuì, tǐxiànzhe mínzhòng duì zìshēn wénhuà hé zìrán huánjìng de zūnzhòng."
+            },
+            {
+              "texte": "在社会教育中，人人都是施教者，又都是受教育者；在人们的学习、生活、工作中，任何人的一言一行，一举一动，无不影响着你周围的人们，而你本身也每时每刻都受着别人的影响。",
+              "traduction": "Dans l'éducation sociale, chacun est à la fois éducateur et éduqué ; dans l'étude, la vie et le travail des gens, chaque parole et chaque action, chaque geste de quiconque influence sans exception les personnes autour de vous, et vous-même êtes également influencé par les autres à chaque instant.",
+              "pinyin": "Zài shèhuì jiàoyù zhōng, rénrén dōu shì shījiàozhě, yòu dōu shì shòujiàoyùzhě; zài rénmen de xuéxí, shēnghuó, gōngzuò zhōng, rènhé rén de yīyányīxíng, yījǔyīdòng, wúbù yǐngxiǎngzhe nǐ zhōuwéi de rénmen, ér nǐ běnshēn yě měishíměikè dōu shòuzhe biérén de yǐngxiǎng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La redondance des composants fait référence à une phrase dont la structure est déjà complète et le sens clair, mais qui contient des mots superflus et inutiles, formant ainsi une phrase grammaticalement incorrecte due à la redondance des composants.",
+      "sous_points": []
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "leçon": 25,
+  "titre": "草船借箭",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "三国时期，东吴大将周瑜觉得自己很有才，却总比不过诸葛亮，心里一直不服气。",
+          "traduction": "Pendant la période des Trois Royaumes, le grand général de Wu de l'Est, Zhou Yu, se sentait très talentueux, mais ne parvenait toujours pas à surpasser Zhuge Liang, et n'était jamais vraiment convaincu dans son cœur.",
+          "pinyin": "Sānguó shíqī, Dōngwú dàjiàng Zhōuyú juéde zìjǐ hěn yǒu cái, què zǒng bǐ buguò Zhūgéliàng, xīnli yīzhí bù fúqì."
+        },
+        {
+          "personnage": null,
+          "texte": "一天，周瑜请来了诸葛亮，说：",
+          "traduction": "Un jour, Zhou Yu invita Zhuge Liang et dit :",
+          "pinyin": "Yī tiān, Zhōuyú qǐngláile Zhūgéliàng, shuō:"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“我们就要跟曹操的军队打仗了。水上作战，用什么武器最好？”",
+          "traduction": "« Nous allons bientôt combattre l'armée de Cao Cao. Pour les combats navals, quelle est la meilleure arme ? »",
+          "pinyin": "“Wǒmen jiùyào gēn Cáocāo de jūnduì dǎzhàng le. Shuǐshàng zuòzhàn, yòng shénme wǔqì zuì hǎo?”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“弓箭。”",
+          "traduction": "« Des arcs et des flèches. »",
+          "pinyin": "“Gōngjiàn.”"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“这话不假。可现在我们缺箭，当务之急是赶造十万支箭，造箭的事就由您承办吧。”",
+          "traduction": "« C'est vrai. Mais il nous manque des flèches, et l'urgence est de fabriquer cent mille flèches. Occupez-vous-en. »",
+          "pinyin": "“Zhè huà bù jiǎ. Kě xiànzài wǒmen quē jiàn, dāngwùzhījí shì gǎnzào shí wàn zhī jiàn, zàojiàn de shì jiù yóu nín chéngbàn ba.”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“您委托的事，当然要办好。箭什么时候用？”",
+          "traduction": "« Bien sûr, je ferai de mon mieux pour ce que vous m'avez confié. Quand avez-vous besoin des flèches ? »",
+          "pinyin": "“Nín wěituō de shì, dāngrán yào bànhǎo. Jiàn shénme shíhou yòng?”"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“即将交战，十天怎么样？”",
+          "traduction": "« Nous allons bientôt combattre, dix jours, ça va ? »",
+          "pinyin": "“Jíjiāng jiāozhàn, shí tiān zěnmeyàng?”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“时间紧迫，三天也行。”",
+          "traduction": "« Le temps presse, trois jours suffiront aussi. »",
+          "pinyin": "“Shíjiān jǐnpò, sān tiān yě xíng.”"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“这是公务，可不能开玩笑。”",
+          "traduction": "« C'est une affaire publique, il ne faut pas plaisanter. »",
+          "pinyin": "“Zhè shì gōngwù, kě bùnéng kāiwánxiào.”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“三天造不好箭，愿受惩罚。”",
+          "traduction": "« Si je ne peux pas fabriquer les flèches en trois jours, je suis prêt à être puni. »",
+          "pinyin": "“Sān tiān zào bù hǎo jiàn, yuàn shòu chéngfá.”"
+        },
+        {
+          "personnage": null,
+          "texte": "周瑜很高兴，设宴款待诸葛亮。诸葛亮临走时叮嘱周瑜：“三天以后，请派人到江边来搬箭。”",
+          "traduction": "Zhou Yu était très content et organisa un banquet pour Zhuge Liang. Au moment de partir, Zhuge Liang lui recommanda : « Dans trois jours, veuillez envoyer quelqu'un au bord de la rivière pour transporter les flèches. »",
+          "pinyin": "Zhōuyú hěn gāoxìng, shèyàn kuǎndài Zhūgéliàng. Zhūgéliàng lín zǒu shí dīngzhǔ Zhōuyú: “Sān tiān yǐhòu, qǐng pài rén dào jiāngbiān lái bān jiàn.”"
+        },
+        {
+          "personnage": "鲁肃",
+          "texte": "“十万支箭，三天怎么造得成？诸葛亮不会说话不算数吧？”",
+          "traduction": "« Cent mille flèches, comment peut-on les fabriquer en trois jours ? Zhuge Liang ne va pas rompre sa promesse, n'est-ce pas ? »",
+          "pinyin": "“Shí wàn zhī jiàn, sān tiān zěnme zào de chéng? Zhūgéliàng bù huì shuōhuà bù suàn shù ba?”"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“我又没有逼迫他，是他自己说的。我得吩咐下属，造箭用的材料，不要给他准备齐全，也不能供应充足，故意给他拖延时间。到期限造不出箭，他就活该受罚了。你去探听探听，他是怎么打算的，回来向我汇报。”",
+          "traduction": "« Je ne l'ai pas forcé, c'est lui qui l'a dit. Je dois ordonner à mes subordonnés de ne pas lui préparer tous les matériaux pour la fabrication des flèches, et de ne pas lui en fournir suffisamment, pour lui faire perdre du temps exprès. S'il ne peut pas fabriquer les flèches avant la date limite, il méritera d'être puni. Va enquêter sur ses intentions et reviens me faire un rapport. »",
+          "pinyin": "“Wǒ yòu méiyǒu bīpò tā, shì tā zìjǐ shuō de. Wǒ děi fēnfù xiàshǔ, zàojiàn yòng de cáiliào, bùyào gěi tā zhǔnbèi qíqúan, yě bùnéng gōngyìng chōngzú, gùyì gěi tā tuōyán shíjiān. Dào qíxiàn zào bu chū jiàn, tā jiù huógāi shòu fá le. Nǐ qù tàntīng tàntīng, tā shì zěnme dǎsuan de, huílái xiàng wǒ huìbào.”"
+        },
+        {
+          "personnage": null,
+          "texte": "鲁肃去探望诸葛亮，见面寒暄过后，诸葛亮说：",
+          "traduction": "Lu Su rendit visite à Zhuge Liang, et après les salutations d'usage, Zhuge Liang dit :",
+          "pinyin": "Lǔsù qù tànwàng Zhūgéliàng, jiànmiàn hánxuān guòhòu, Zhūgéliàng shuō:"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“三天，要十万支箭，你得帮帮我。”",
+          "traduction": "« Trois jours, pour cent mille flèches, tu dois m'aider. »",
+          "pinyin": "“Sān tiān, yào shí wàn zhī jiàn, nǐ děi bāng bāng wǒ.”"
+        },
+        {
+          "personnage": "鲁肃",
+          "texte": "“你不要为难我，我怎么帮得了你？”",
+          "traduction": "« Ne me mets pas dans l'embarras, comment pourrais-je t'aider ? »",
+          "pinyin": "“Nǐ bùyào wéinán wǒ, wǒ zěnme bāng deliǎo nǐ?”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“你借给我二十条船，每条船上要三十名士兵。船用黑布遮挡严密，再把草捆成捆儿，共要一千个，排在船的侧面，我有用。不过这是机密，你得替我保密，不要走漏消息，否则我性命难保。”",
+          "traduction": "« Prête-me vingt bateaux, avec trente soldats sur chaque bateau. Les bateaux devront être recouverts de tissu noir, et il faudra mille bottes de paille, disposées sur les côtés des bateaux, j'en ai besoin. Mais c'est un secret, tu dois garder le silence pour moi, ne laisse échapper aucune nouvelle, sinon ma vie sera en danger. »",
+          "pinyin": "“Nǐ jiè gěi wǒ èrshí tiáo chuán, měi tiáo chuán shàng yào sānshí míng shìbīng. Chuán yòng hēibù zhēdǎng yánmì, zài bǎ cǎo kǔnchéng kǔnr, gòng yào yī qiān ge, pái zài chuán de cèmiàn, wǒ yǒuyòng. Bùguò zhè shì jīmì, nǐ děi tì wǒ bǎomì, bùyào zǒulòu xiāoxi, fǒuzé wǒ xìngmìng nán bǎo.”"
+        },
+        {
+          "personnage": null,
+          "texte": "鲁肃答应了，回来报告周瑜，果然没提借船的事，只说造箭的材料诸葛亮都不用。周瑜沉思良久，猜不出诸葛亮的意图，只好等着。",
+          "traduction": "Lu Su accepta et revint faire son rapport à Zhou Yu, sans mentionner l'emprunt des bateaux, disant seulement que Zhuge Liang n'avait besoin d'aucun matériau pour fabriquer les flèches. Zhou Yu resta longtemps plongé dans ses pensées, incapable de deviner l'intention de Zhuge Liang, et ne put qu'attendre.",
+          "pinyin": "Lǔsù dāyìng le, huílái bàogào Zhōuyú, guǒrán méi tí jiè chuán de shì, zhǐ shuō zàojiàn de cáiliào Zhūgéliàng dōu bù yòng. Zhōuyú chénsī liángjiǔ, cāi bu chū Zhūgéliàng de yìtú, zhǐhǎo děngzhe."
+        },
+        {
+          "personnage": null,
+          "texte": "鲁肃私自弄来二十条快船，按诸葛亮说的安排妥当。头两天，诸葛亮那儿毫无动静，第三天过了午夜，诸葛亮把鲁肃请到船上，说：",
+          "traduction": "Lu Su se procura secrètement vingt bateaux rapides et les arrangea comme Zhuge Liang l'avait demandé. Pendant les deux premiers jours, il n'y eut aucun mouvement du côté de Zhuge Liang. Le troisième jour, après minuit, Zhuge Liang invita Lu Su à bord du bateau et dit :",
+          "pinyin": "Lǔsù sīzì nònglái èrshí tiáo kuàichuán, àn Zhūgéliàng shuō de ānpái tuǒdàng. Tóu liǎng tiān, Zhūgéliàng nàr háowú dòngjìng, dì sān tiān guòle wǔyè, Zhūgéliàng bǎ Lǔsù qǐng dào chuán shàng, shuō:"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“和我一起去取箭。”",
+          "traduction": "« Viens avec moi pour aller chercher les flèches. »",
+          "pinyin": "“Hé wǒ yīqǐ qù qǔ jiàn.”"
+        },
+        {
+          "personnage": null,
+          "texte": "之后吩咐用绳索把船连在一起，朝曹操占领的北岸开去。",
+          "traduction": "Ensuite, il ordonna de relier les bateaux ensemble avec des cordes et de les diriger vers la rive nord occupée par Cao Cao.",
+          "pinyin": "Zhīhòu fēnfù yòng shéngsuǒ bǎ chuán lián zài yīqǐ, cháo Cáocāo zhànlǐng de běi'àn kāiqù."
+        },
+        {
+          "personnage": null,
+          "texte": "此时，大雾封锁了江面，不远处什么都看不清，船悄悄地靠近了曹操的驻扎地。士兵在诸葛亮指定的地点，将船头朝西，船尾朝东，一字摆开。船上的士兵奋力敲鼓，齐声高喊，声音能多响亮就多响亮。",
+          "traduction": "À ce moment-là, un épais brouillard recouvrait la rivière, et on ne pouvait rien voir au loin. Les bateaux s'approchèrent discrètement du camp de Cao Cao. Les soldats, à l'endroit désigné par Zhuge Liang, alignèrent les bateaux, proues vers l'ouest et poupes vers l'est. Les soldats sur les bateaux frappèrent vigoureusement les tambours et crièrent à l'unisson, aussi fort que possible.",
+          "pinyin": "Cǐshí, dàwù fēngsuǒ le jiāngmiàn, bù yuǎnchù shénme dōu kànbùqīng, chuán qiāoqiāo de kàojìnle Cáocāo de zhùzhā dì. Shìbīng zài Zhūgéliàng zhǐdìng de dìdiǎn, jiāng chuántóu cháo xī, chuánwěi cháo dōng, yī zì bǎikāi. Chuán shàng de shìbīng fènlì qiāo gǔ, qíshēng gāohǎn, shēngyīn néng duō xiǎngliàng jiù duō xiǎngliàng."
+        },
+        {
+          "personnage": "鲁肃",
+          "texte": "“曹兵出来怎么办？”",
+          "traduction": "« Que faire si les soldats de Cao Cao sortent ? »",
+          "pinyin": "“Cáobīng chūlái zěnme bàn?”"
+        },
+        {
+          "personnage": "诸葛亮",
+          "texte": "“雾这么大，曹操不敢派兵出来。”",
+          "traduction": "« Avec un brouillard aussi épais, Cao Cao n'oserait pas envoyer de troupes. »",
+          "pinyin": "“Wù zhème dà, Cáocāo bù gǎn pài bīng chūlái.”"
+        },
+        {
+          "personnage": null,
+          "texte": "鲁肃跟诸葛亮来到船上，看到舱中已摆下酒菜，只得心神不定地与诸葛亮饮酒。",
+          "traduction": "Lu Su suivit Zhuge Liang sur le bateau et vit que des mets et du vin étaient déjà servis dans la cabine. Il ne put que boire avec Zhuge Liang, le cœur inquiet.",
+          "pinyin": "Lǔsù gēn Zhūgéliàng láidào chuán shàng, kàndào cāng zhōng yǐ bǎi xià jiǔcài, zhǐděi xīnshén bùdìng de yǔ Zhūgéliàng yǐnjiǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "曹操听到鼓声和叫喊声响成一片，嘱咐下属：",
+          "traduction": "Cao Cao entendit les tambours et les cris résonner de toutes parts, et ordonna à ses subordonnés :",
+          "pinyin": "Cáocāo tīngdào gǔshēng hé jiàohǎn shēng xiǎngchéng yīpiàn, zhǔfù xiàshǔ:"
+        },
+        {
+          "personnage": "曹操",
+          "texte": "“江上大雾茫茫，我们弄不清情况，不要轻易出兵。”",
+          "traduction": "« Le brouillard est épais sur la rivière, nous ne pouvons pas distinguer la situation, n'envoyez pas de troupes à la légère. »",
+          "pinyin": "“Jiāng shàng dà wù mángmáng, wǒmen nòng bù qīng qíngkuàng, bùyào qīngyì chūbīng.”"
+        },
+        {
+          "personnage": null,
+          "texte": "于是，调动了上万名弓箭手一齐朝传来鼓声的方位放箭，箭像雨点一样落在船上。",
+          "traduction": "Alors, il mobilisa plus de dix mille archers qui tirèrent tous ensemble dans la direction d'où venaient les tambours. Les flèches tombèrent sur les bateaux comme de la pluie.",
+          "pinyin": "Yúshì, diàodòngle shàng wàn míng gōngjiànshǒu yīqí cháo chuán lái gǔshēng de fāngwèi fàng jiàn, jiàn xiàng yǔdiǎn yīyàng luòzài chuán shàng."
+        },
+        {
+          "personnage": null,
+          "texte": "一会儿，诸葛亮下令把船转过来，船头朝东，船尾朝西。",
+          "traduction": "Un instant plus tard, Zhuge Liang ordonna de faire tourner les bateaux, proues vers l'est et poupes vers l'ouest.",
+          "pinyin": "Yīhuǐr, Zhūgéliàng xiàlìng bǎ chuán zhuǎnguòlái, chuántóu cháo dōng, chuánwěi cháo xī."
+        },
+        {
+          "personnage": null,
+          "texte": "士兵们情绪高涨，依旧敲鼓高喊，逼近曹军去受箭。",
+          "traduction": "Les soldats, pleins d'entrain, continuèrent à frapper les tambours et à crier, s'approchant de l'armée de Cao Cao pour recevoir les flèches.",
+          "pinyin": "Shìbīngmen qíngxù gāozhàng, yījiù qiāo gǔ gāohǎn, bījìn Cáojūn qù shòu jiàn."
+        },
+        {
+          "personnage": null,
+          "texte": "凌晨，雾还笼罩着江面，船两边的草捆儿上插满了箭。诸葛亮命令士兵启程返航。曹操知道上当了，可诸葛亮的船已经走远了。",
+          "traduction": "À l'aube, le brouillard recouvrait toujours la rivière, et les bottes de paille des deux côtés des bateaux étaient remplies de flèches. Zhuge Liang ordonna aux soldats de lever l'ancre et de rentrer. Cao Cao sut qu'il avait été dupé, mais les bateaux de Zhuge Liang étaient déjà loin.",
+          "pinyin": "Língchén, wù hái lóngzhào zhe jiāngmiàn, chuán liǎngbiān de cǎo kǔnr shàng chāmǎnle jiàn. Zhūgéliàng mìnglìng shìbīng qǐchéng fǎnháng. Cáocāo zhīdào shàngdàng le, kě Zhūgéliàng de chuán yǐjīng zǒuyuǎn le."
+        },
+        {
+          "personnage": null,
+          "texte": "二十条船靠岸的时候，周瑜派来搬箭的人也到了。大致算了算，船上的箭共有十万多支，诸葛亮圆满完成了任务。",
+          "traduction": "Lorsque les vingt bateaux accostèrent, les personnes envoyées par Zhou Yu pour transporter les flèches arrivèrent aussi. Après un calcul approximatif, il y avait plus de cent mille flèches sur les bateaux, et Zhuge Liang avait accompli la mission avec succès.",
+          "pinyin": "Èrshí tiáo chuán kào'àn de shíhou, Zhōuyú pài lái bān jiàn de rén yě dào le. Dàzhì suànlesuàn, chuán shàng de jiàn gòngyǒu shí wàn duō zhī, Zhūgéliàng yuánmǎn wánchéngle rènwu."
+        },
+        {
+          "personnage": null,
+          "texte": "鲁肃见了周瑜，告诉他借箭的经过。周瑜叹着气说：",
+          "traduction": "Lu Su rencontra Zhou Yu et lui raconta le déroulement de l'emprunt des flèches. Zhou Yu soupira et dit :",
+          "pinyin": "Lǔsù jiànle Zhōuyú, gàosù tā jiè jiàn de jīngguò. Zhōuyú tànzhe qì shuō:"
+        },
+        {
+          "personnage": "周瑜",
+          "texte": "“唉，他真是天才，确实比我高明！”",
+          "traduction": "« Hélas, il est vraiment un génie, il est en effet plus intelligent que moi ! »",
+          "pinyin": "“Āi, tā zhēnshi tiāncái, quèshí bǐ wǒ gāomíng!”"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "服气",
+          "traduction": "être convaincu(e)",
+          "pinyin": "fúqì",
+          "nature": "v."
+        },
+        {
+          "mot": "军队",
+          "traduction": "armée, troupes",
+          "pinyin": "jūnduì",
+          "nature": "n."
+        },
+        {
+          "mot": "武器",
+          "traduction": "arme",
+          "pinyin": "wǔqì",
+          "nature": "n."
+        },
+        {
+          "mot": "当务之急",
+          "traduction": "priorité absolue, urgence",
+          "pinyin": "dāngwùzhījí",
+          "nature": null
+        },
+        {
+          "mot": "承办",
+          "traduction": "se charger de, entreprendre",
+          "pinyin": "chéngbàn",
+          "nature": "v."
+        },
+        {
+          "mot": "委托",
+          "traduction": "confier, charger (de)",
+          "pinyin": "wěituō",
+          "nature": "v."
+        },
+        {
+          "mot": "即将",
+          "traduction": "sur le point de, bientôt",
+          "pinyin": "jíjiāng",
+          "nature": "adv."
+        },
+        {
+          "mot": "紧迫",
+          "traduction": "urgent, pressant",
+          "pinyin": "jǐnpò",
+          "nature": "adj."
+        },
+        {
+          "mot": "公务",
+          "traduction": "affaires publiques, affaires officielles",
+          "pinyin": "gōngwù",
+          "nature": "n."
+        },
+        {
+          "mot": "款待",
+          "traduction": "accueillir chaleureusement, divertir avec courtoisie et chaleur",
+          "pinyin": "kuǎndài",
+          "nature": "v."
+        },
+        {
+          "mot": "叮嘱",
+          "traduction": "insister à plusieurs reprises, recommander avec insistance",
+          "pinyin": "dīngzhǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "算数",
+          "traduction": "compter, être valide, tenir (sa promesse)",
+          "pinyin": "suàn shù",
+          "nature": "v."
+        },
+        {
+          "mot": "逼迫",
+          "traduction": "forcer, contraindre",
+          "pinyin": "bīpò",
+          "nature": "v."
+        },
+        {
+          "mot": "吩咐",
+          "traduction": "ordonner, instruire",
+          "pinyin": "fēnfù",
+          "nature": "v."
+        },
+        {
+          "mot": "下属",
+          "traduction": "subordonné",
+          "pinyin": "xiàshǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "充足",
+          "traduction": "suffisant, abondant",
+          "pinyin": "chōngzú",
+          "nature": "adj."
+        },
+        {
+          "mot": "拖延",
+          "traduction": "retarder, différer",
+          "pinyin": "tuōyán",
+          "nature": "v."
+        },
+        {
+          "mot": "期限",
+          "traduction": "délai, échéance",
+          "pinyin": "qīxiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "活该",
+          "traduction": "mériter, bien fait (pour quelqu'un)",
+          "pinyin": "huógāi",
+          "nature": "v."
+        },
+        {
+          "mot": "探听",
+          "traduction": "s'informer, espionner",
+          "pinyin": "tàntīng",
+          "nature": "v."
+        },
+        {
+          "mot": "汇报",
+          "traduction": "rapporter, faire un compte rendu",
+          "pinyin": "huìbào",
+          "nature": "v."
+        },
+        {
+          "mot": "机密",
+          "traduction": "secret, confidentiel",
+          "pinyin": "jīmì",
+          "nature": "n./adj."
+        },
+        {
+          "mot": "启程",
+          "traduction": "partir, prendre la route",
+          "pinyin": "qǐchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "意图",
+          "traduction": "intention",
+          "pinyin": "yìtú",
+          "nature": "n."
+        },
+        {
+          "mot": "叹着气",
+          "traduction": "soupirer",
+          "pinyin": "tànzhe qì",
+          "nature": "v."
+        },
+        {
+          "mot": "为难",
+          "traduction": "mettre dans l'embarras, être embarrassé",
+          "pinyin": "wéinán",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "寒暄",
+          "traduction": "échanger des salutations, faire des civilités",
+          "pinyin": "hánxuān",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“即将” (jíjiāng), adverbe, signifie \"va bientôt\", \"est sur le point de\". Principalement utilisé dans la langue écrite.",
+      "sous_points": [
+        {
+          "structure": "Usage de 即将",
+          "description": "Utilisé pour exprimer une action ou un événement imminent.",
+          "exemples": [
+            {
+              "texte": "诸葛亮说：“您委托的事，当然要办好。箭什么时候用？”周瑜说：“即将交战，十天怎么样？”",
+              "traduction": "Zhuge Liang dit : « Bien sûr, je ferai de mon mieux pour ce que vous m'avez confié. Quand avez-vous besoin des flèches ? » Zhou Yu dit : « Nous allons bientôt combattre, dix jours, ça va ? »",
+              "pinyin": "Zhūgéliàng shuō: “Nín wěituō de shì, dāngrán yào bànhǎo. Jiàn shénme shíhou yòng?” Zhōuyú shuō: “Jíjiāng jiāozhàn, shí tiān zěnmeyàng?”"
+            },
+            {
+              "texte": "我们已经完成了学业，即将走上工作岗位，开始人生新的一页。",
+              "traduction": "Nous avons terminé nos études et sommes sur le point de commencer notre carrière professionnelle, ouvrant une nouvelle page de notre vie.",
+              "pinyin": "Wǒmen yǐjīng wánchéngle xuéyè, jíjiāng zǒushàng gōngzuò gǎngwèi, kāishǐ rénshēng xīn de yī yè."
+            },
+            {
+              "texte": "熊妈妈和她的孩子们胖起来了，他们每天都吃得饱饱的，正在为即将开始的冬眠储存脂肪。",
+              "traduction": "Maman ours et ses petits ont grossi, ils mangent à satiété tous les jours et accumulent des graisses pour l'hibernation qui va bientôt commencer.",
+              "pinyin": "Xióng māma hé tā de háizimen pàng qǐláile, tāmen měi tiān dōu chī dé bǎobǎo de, zhèngzài wèi jíjiāng kāishǐ de dōngmián chúncún zhīfáng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“能A就A” (néng A jiù A) signifie “faire autant que possible...”. Dans ce format, “A” peut être un verbe, un adjectif, ou une phrase avec un verbe ou un adjectif. Les deux “A” représentent le même mot ou phrase. Utilisé en langue orale.",
+      "sous_points": [
+        {
+          "structure": "Usage de 能A就A",
+          "description": "Utilisé pour exprimer l'idée de faire quelque chose au maximum de ses capacités ou de la situation.",
+          "exemples": [
+            {
+              "texte": "这个手机没用多久，能修就修，尽量别换新的。",
+              "traduction": "Ce téléphone n'a pas été utilisé longtemps, répare-le si tu peux, essaie de ne pas en acheter un nouveau.",
+              "pinyin": "Zhège shǒujī méi yòng duōjiǔ, néng xiū jiù xiū, jǐnliàng bié huàn xīn de."
+            },
+            {
+              "texte": "这本书设计的时候能薄就薄，方便携带。",
+              "traduction": "Lors de la conception de ce livre, rendez-le aussi fin que possible pour qu'il soit facile à transporter.",
+              "pinyin": "Zhè běn shū shèjì de shíhou néng báo jiù báo, fāngbiàn xiédài."
+            },
+            {
+              "texte": "这是我们家树上结的苹果，挺多的，你能拿多少就拿多少吧。",
+              "traduction": "Ce sont des pommes de notre arbre, il y en a beaucoup, prends-en autant que tu peux.",
+              "pinyin": "Zhè shì wǒmen jiā shù shàng jié de píngguǒ, tǐng duō de, nǐ néng ná duōshao jiù ná duōshao ba."
+            },
+            {
+              "texte": "船上的士兵奋力敲鼓，齐声高喊，声音能多响亮就多响亮。",
+              "traduction": "Les soldats sur les bateaux frappèrent vigoureusement les tambours et crièrent à l'unisson, aussi fort que possible.",
+              "pinyin": "Chuán shàng de shìbīng fènlì qiāo gǔ, qíshēng gāohǎn, shēngyīn néng duō xiǎngliàng jiù duō xiǎngliàng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Différenciation entre 大致 (dàzhì) et 大体 (dàtǐ).",
+      "sous_points": []
+    },
+    {
+      "point": 4,
+      "description_globale": "La figure de style de la substitution (替代, tìdài) consiste à utiliser une forme substitutive pour remplacer une partie du texte. La substitution permet d'éviter les répétitions, de rendre les phrases plus concises et joue un rôle important dans la liaison du contexte.",
+      "sous_points": [
+        {
+          "structure": "Usage de 替代",
+          "description": "Décrit comment les mots de substitution aident à la cohésion et à la concision du texte.",
+          "exemples": [
+            {
+              "texte": "一天，周瑜请来了诸葛亮，说：“我们就要跟曹操的军队打仗了。水上作战，用什么武器最好？”诸葛亮说：“弓箭。”周瑜说：“这话不假。可现在我们缺箭，当务之急是赶造十万支箭，造箭的事就由您承办吧。”",
+              "traduction": "Un jour, Zhou Yu invita Zhuge Liang et dit : « Nous allons bientôt combattre l'armée de Cao Cao. Pour les combats navals, quelle est la meilleure arme ? » Zhuge Liang répondit : « Des arcs et des flèches. » Zhou Yu dit : « Ce que tu dis n'est pas faux. Mais il nous manque des flèches, et l'urgence est de fabriquer cent mille flèches. Occupe-toi de fabriquer les flèches. »",
+              "pinyin": "Yī tiān, Zhōuyú qǐngláile Zhūgéliàng, shuō: “Wǒmen jiùyào gēn Cáocāo de jūnduì dǎzhàng le. Shuǐshàng zuòzhàn, yòng shénme wǔqì zuì hǎo?” Zhūgéliàng shuō: “Gōngjiàn.” Zhōuyú shuō: “Zhè huà bù jiǎ. Kě xiànzài wǒmen quē jiàn, dāngwùzhījí shì gǎnzào shí wàn zhī jiàn, zàojiàn de shì jiù yóu nín chéngbàn ba.”"
+            },
+            {
+              "texte": "诸葛亮说：“你借给我二十条船，每条船上要三十名士兵。船用黑布遮挡严密，再把草捆成捆儿，共要一千个，排在船的侧面，我有用。不过这是机密，你得替我保密，不要走漏消息，否则我性命难保。”",
+              "traduction": "Zhuge Liang dit : « Prête-moi vingt bateaux, avec trente soldats sur chaque bateau. Les bateaux devront être recouverts de tissu noir, et il faudra mille bottes de paille, disposées sur les côtés des bateaux, j'en ai besoin. Mais c'est un secret, tu dois garder le silence pour moi, ne laisse échapper aucune nouvelle, sinon ma vie sera en danger. »",
+              "pinyin": "Zhūgéliàng shuō: “Nǐ jiè gěi wǒ èrshí tiáo chuán, měi tiáo chuán shàng yào sānshí míng shìbīng. Chuán yòng hēibù zhēdǎng yánmì, zài bǎ cǎo kǔnchéng kǔnr, gòng yào yī qiān ge, pái zài chuán de cèmiàn, wǒ yǒuyòng. Bùguò zhè shì jīmì, nǐ děi tì wǒ bǎomì, bùyào zǒulòu xiāoxi, fǒuzé wǒ xìngmìng nán bǎo.”"
+            },
+            {
+              "texte": "“你喜欢《红楼梦》还是《三国演义》？”“前者吧，我想”，莉莉说。",
+              "traduction": "« Tu préfères \"Le Rêve dans le Pavillon Rouge\" ou \"Les Trois Royaumes\" ? » « Le premier, je crois », dit Lily.",
+              "pinyin": "“Nǐ xǐhuan 《Hónglóumèng》 háishi 《Sānguó Yǎnyì》?” “Qiánzhě ba, wǒ xiǎng”, Lìlì shuō."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

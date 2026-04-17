@@ -1,0 +1,373 @@
+{
+  "leçon": 35,
+  "titre": "植物会出汗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "炎热的夏天，踢完一场球赛，每个队员都已经是汗如雨下。如果这个时候，能到大树下歇一歇，喝口凉开水，吃个冰激凌，放松放松肌肉，缓解一下疲劳，那一定是件美事，可以很快恢复活力。不过，你知道吗，我们之所以能在大树下享受这种湿润荫凉，也是因为大树在“出汗”呢！",
+          "traduction": "Par un été caniculaire, après un match de football, chaque joueur transpirait abondamment. Si, à ce moment-là, on pouvait se reposer sous un grand arbre, boire de l'eau bouillie fraîche, manger une glace, détendre ses muscles, et soulager la fatigue, ce serait certainement une chose agréable, permettant de retrouver rapidement de l'énergie. Mais, saviez-vous que si nous pouvons profiter de cette fraîcheur humide sous un grand arbre, c'est aussi parce que le grand arbre \"transpire\" !",
+          "pinyin": "Yánrè de xiàtiān, tī wán yī chǎng qiúsài, měi gè duìyuán dōu yǐjīng shì hàn rú yǔ xià. Rúguǒ zhège shíhou, néng dào dàshù xià xiē yī xiē, hē kǒu liáng kāishuǐ, chī gè bīngjīlíng, fàngsōng fàngsōng jīròu, huǎnjiě yīxià píláo, nà yīdìng shì jiàn měishì, kěyǐ hěn kuài huīfù huólì. Bùguò, nǐ zhīdào ma, wǒmen zhīsuǒyǐ néng zài dàshù xià xiǎngshòu zhè zhǒng shīrùn yīnliáng, yě shì yīnwèi dàshù zài “chūhàn” ne!"
+        },
+        {
+          "personnage": null,
+          "texte": "人体要保持相对稳定的温度，一旦温度上升，大脑就会指挥我们的身体赶快出汗，这时所有汗腺开始工作，汗水就从毛孔里冒了出来。大树出的“汗”，通常是从叶片的气孔里冒出来的，不过，这种“出汗”可不是为了降低温度，而是为了运输养分。",
+          "traduction": "Le corps humain doit maintenir une température relativement stable. Dès que la température monte, le cerveau ordonne à notre corps de transpirer rapidement. À ce moment-là, toutes les glandes sudoripares commencent à fonctionner, et la sueur sort des pores. La \"transpiration\" des grands arbres, elle, sort généralement des stomates des feuilles. Cependant, cette \"transpiration\" n'est pas destinée à abaisser la température, mais à transporter les nutriments.",
+          "pinyin": "Réntǐ yào bǎochí xiāngduì wěndìng de wēndù, yīdàn wēndù shàngshēng, dànǎo jiù huì zhǐhuī wǒmen de shēntǐ gǎnkuài chūhàn, zhè shí suǒyǒu hànxiàn kāishǐ gōngzuò, hànshuǐ jiù cóng máokǒng lǐ mào le chūlái. Dàshù chū de “hàn”, tōngcháng shì cóng yèpiàn de qìkǒng lǐ mào chūlái de, bùguò, zhè zhǒng “chūhàn” kě bù shì wèile jiàngdī wēndù, ér shì wèile yùnshū yǎngfèn."
+        },
+        {
+          "personnage": null,
+          "texte": "我们都知道这样的常识——植物的根会吸收养分和水分，但是你有没有想过，植物是怎么控制这些成分，把它们运输到十几米甚至上百米的树梢的呢？",
+          "traduction": "Nous connaissons tous cette information de bon sens : les racines des plantes absorbent les nutriments et l'eau. Mais vous êtes-vous déjà demandé comment les plantes contrôlent ces composants et les transportent jusqu'aux cimes des arbres, parfois à plusieurs dizaines, voire des centaines de mètres de hauteur ?",
+          "pinyin": "Wǒmen dōu zhīdào zhèyàng de chángshí — zhíwù de gēn huì xīshōu yǎngfèn hé shuǐfèn, dànshì nǐ yǒu méiyǒu xiǎngguò, zhíwù shì zěnme kòngzhì zhèxiē chéngfèn, bǎ tāmen yùnshū dào shí jǐ mǐ shènzhì shàng bǎi mǐ de shùshāo de ne?"
+        },
+        {
+          "personnage": null,
+          "texte": "最初人们认为大树是通过毛细作用来提水的。所谓“毛细作用”，简单来说，就是水会顺着很细很细的管子向上“爬”，我们在家可以用一个比较细的玻璃管体验一下。玻璃管越细，水爬升的高度就越高。可是，经过测验计算发现，以大树输送管道的尺寸产生的毛细作用，根本无法把水分送到几十米高的地方。",
+          "traduction": "Au début, les gens pensaient que les grands arbres puisaient l'eau par capillarité. La \"capillarité\", en termes simples, signifie que l'eau \"grimpe\" le long de tubes très fins. Nous pouvons en faire l'expérience à la maison avec un tube en verre assez fin. Plus le tube en verre est fin, plus l'eau monte haut. Cependant, après des tests et des calculs, il a été découvert que la capillarité produite par la taille des conduits de transport des grands arbres est absolument incapable de transporter l'eau à des dizaines de mètres de hauteur.",
+          "pinyin": "Zuìchū rénmen rènwéi dàshù shì tōngguò máoxì zuòyòng lái tí shuǐ de. Suǒwèi “máoxì zuòyòng”, jiǎndān lái shuō, jiù shì shuǐ huì shùnzhe hěn xì hěn xì de guǎnzi xiàng shàng “pá”, wǒmen zài jiā kěyǐ yòng yī gè bǐjiào xì de bōlī guǎn tǐyàn yīxià. Bōlī guǎn yuè xì, shuǐ páshēng de gāodù jiù yuè gāo. Kěshì, jīngguò cèyàn jìsuàn fāxiàn, yǐ dàshù shūsòng guǎndào de chǐcùn chǎnshēng de máoxì zuòyòng, gēnběn wúfǎ bǎ shuǐfèn sòng dào jǐ shí mǐ gāo de dìfang."
+        },
+        {
+          "personnage": null,
+          "texte": "实际上，大树利用的是枝干顶端的那些叶片。叶子通过不停地向空气中释放水汽，迫使树干中的水分自动前来补充，这样节节传递，就像是把树根吸收的水分给抽了上来。因为跟蒸腾作用有关，这种特殊的提升力就被称为“蒸腾拉力”。不过，这个大树内部的供水系统具体的运转状况是怎么样的，它们遵守的是一种什么样的秩序，为什么会产生如此巨大的拉力，到目前还是个谜。",
+          "traduction": "En réalité, les grands arbres utilisent les feuilles situées à l'extrémité de leurs branches et troncs. Les feuilles libèrent constamment de la vapeur d'eau dans l'air, forçant l'eau du tronc à venir se reconstituer automatiquement. Ainsi, elle est transmise de section en section, comme si l'eau absorbée par les racines était pompée vers le haut. Parce que c'est lié à la transpiration, cette force d'élévation spéciale est appelée \"force de traction transpiratoire\". Cependant, les détails du fonctionnement interne du système d'approvisionnement en eau des grands arbres, quel type d'ordre ils suivent, et pourquoi une force de traction aussi énorme est générée, restent un mystère à ce jour.",
+          "pinyin": "Shíjì shang, dàshù lìyòng de shì zhīgàn dǐngduān de nàxiē yèpiàn. Yèzi tōngguò bù tíng de xiàng kōngqì zhōng shìfàng shuǐqì, pòshǐ shùgàn zhōng de shuǐfèn zìdòng qiánlái bǔchōng, zhèyàng jiéjié chuándì, jiù xiàng shì bǎ shùgēn xīshōu de shuǐfèn gěi chōu le shànglái. Yīnwèi gēn zhēngténg zuòyòng yǒuguān, zhè zhǒng tèshū de tíshēng lì jiù bèi chēngwéi “zhēngténg lālì”. Bùguò, zhège dàshù nèibù de gōngshuǐ xìtǒng jùtǐ de yùnzhuǎn zhuàngkuàng shì zěnme yàng de, tāmen zūnshǒu de shì yī zhǒng shénme yàng de zhìxù, wèishénme huì chǎnshēng rúcǐ jùdà de lālì, dào mùqián háishì gè mí."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "炎热",
+          "traduction": "caniculaire, brûlant",
+          "pinyin": "yánrè",
+          "nature": "adj."
+        },
+        {
+          "mot": "歇",
+          "traduction": "se reposer, prendre un repos",
+          "pinyin": "xiē",
+          "nature": "v."
+        },
+        {
+          "mot": "开水",
+          "traduction": "eau bouillie",
+          "pinyin": "kāishuǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "冰激凌",
+          "traduction": "crème glacée, glace",
+          "pinyin": "bīngjīlíng",
+          "nature": "n."
+        },
+        {
+          "mot": "肌肉",
+          "traduction": "muscle",
+          "pinyin": "jīròu",
+          "nature": "n."
+        },
+        {
+          "mot": "恢复",
+          "traduction": "récupérer, reprendre",
+          "pinyin": "huīfù",
+          "nature": "v."
+        },
+        {
+          "mot": "湿润",
+          "traduction": "humide",
+          "pinyin": "shīrùn",
+          "nature": "adj."
+        },
+        {
+          "mot": "荫凉",
+          "traduction": "ombragé et frais",
+          "pinyin": "yīnliáng",
+          "nature": "adj."
+        },
+        {
+          "mot": "指挥",
+          "traduction": "commander, diriger",
+          "pinyin": "zhǐhuī",
+          "nature": "v."
+        },
+        {
+          "mot": "赶快",
+          "traduction": "tout de suite, rapidement",
+          "pinyin": "gǎnkuài",
+          "nature": "adv."
+        },
+        {
+          "mot": "汗腺",
+          "traduction": "glande sudoripare",
+          "pinyin": "hànxiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "毛孔",
+          "traduction": "pore",
+          "pinyin": "máokǒng",
+          "nature": "n."
+        },
+        {
+          "mot": "冒",
+          "traduction": "émettre, dégager, faire sortir",
+          "pinyin": "mào",
+          "nature": "v."
+        },
+        {
+          "mot": "片",
+          "traduction": "morceau plat et mince",
+          "pinyin": "piàn",
+          "nature": "n."
+        },
+        {
+          "mot": "常识",
+          "traduction": "connaissance commune, bon sens",
+          "pinyin": "chángshí",
+          "nature": "n."
+        },
+        {
+          "mot": "根",
+          "traduction": "racine",
+          "pinyin": "gēn",
+          "nature": "n."
+        },
+        {
+          "mot": "吸收",
+          "traduction": "absorber, assimiler",
+          "pinyin": "xīshōu",
+          "nature": "v."
+        },
+        {
+          "mot": "控制",
+          "traduction": "contrôler, maîtriser",
+          "pinyin": "kòngzhì",
+          "nature": "v."
+        },
+        {
+          "mot": "成分",
+          "traduction": "élément, composant, ingrédient",
+          "pinyin": "chéngfèn",
+          "nature": "n."
+        },
+        {
+          "mot": "梢",
+          "traduction": "cime, extrémité fine d'une branche",
+          "pinyin": "shāo",
+          "nature": "n."
+        },
+        {
+          "mot": "管子",
+          "traduction": "tube, tuyau",
+          "pinyin": "guǎnzi",
+          "nature": "n."
+        },
+        {
+          "mot": "玻璃",
+          "traduction": "verre",
+          "pinyin": "bōli",
+          "nature": "n."
+        },
+        {
+          "mot": "测验",
+          "traduction": "tester, examen",
+          "pinyin": "cèyàn",
+          "nature": "v."
+        },
+        {
+          "mot": "根本",
+          "traduction": "(souvent dans une phrase négative) du tout, simplement",
+          "pinyin": "gēnběn",
+          "nature": "adv."
+        },
+        {
+          "mot": "枝干",
+          "traduction": "branche, tronc",
+          "pinyin": "zhīgàn",
+          "nature": "n."
+        },
+        {
+          "mot": "释放",
+          "traduction": "libérer, émettre",
+          "pinyin": "shìfàng",
+          "nature": "v."
+        },
+        {
+          "mot": "自动",
+          "traduction": "volontairement, spontanément",
+          "pinyin": "zìdòng",
+          "nature": "adv."
+        },
+        {
+          "mot": "补充",
+          "traduction": "supplémenter, réapprovisionner",
+          "pinyin": "bǔchōng",
+          "nature": "v."
+        },
+        {
+          "mot": "抽",
+          "traduction": "tirer, extraire en tirant",
+          "pinyin": "chōu",
+          "nature": "v."
+        },
+        {
+          "mot": "蒸腾",
+          "traduction": "(de la vapeur) s'élever, se vaporiser",
+          "pinyin": "zhēngténg",
+          "nature": "v."
+        },
+        {
+          "mot": "特殊",
+          "traduction": "spécial, particulier",
+          "pinyin": "tèshū",
+          "nature": "adj."
+        },
+        {
+          "mot": "秩序",
+          "traduction": "ordre, séquence",
+          "pinyin": "zhìxù",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “赶快” (gǎnkuài) signifie 'dépêchez-vous', 'sans tarder', ou 'rapidement', insistant sur l'urgence ou la nécessité d'accélérer une action.",
+      "sous_points": [
+        {
+          "structure": "赶快 + Verbe/Phrase",
+          "description": "Utilisé pour introduire une action à faire rapidement.",
+          "exemples": [
+            {
+              "texte": "我下个月要搬家，得赶快找房子。",
+              "traduction": "Je vais déménager le mois prochain, je dois vite chercher un appartement.",
+              "pinyin": "Wǒ xià gè yuè yào bānjiā, děi gǎnkuài zhǎo fángzi."
+            },
+            {
+              "texte": "这份材料下午开会要用，你赶快把它复印一下。",
+              "traduction": "Ces documents seront utilisés pour la réunion de l'après-midi, tu dois les photocopier rapidement.",
+              "pinyin": "Zhè fèn cáiliào xiàwǔ kāihuì yào yòng, nǐ gǎnkuài bǎ tā fùyìn yīxià."
+            },
+            {
+              "texte": "……一旦温度上升，大脑就会指挥我们的身体赶快出汗，……",
+              "traduction": "...Dès que la température monte, le cerveau ordonne à notre corps de transpirer rapidement,...",
+              "pinyin": "...yīdàn wēndù shàngshēng, dànǎo jiù huì zhǐhuī wǒmen de shēntǐ gǎnkuài chūhàn,..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le mot “片” (piàn) peut être un nom ou un classificateur, décrivant des objets plats et minces ou des collections de choses.",
+      "sous_points": [
+        {
+          "structure": "片 (nom)",
+          "description": "Utilisé comme nom, désigne un objet plat et mince, généralement pas trop grand.",
+          "exemples": [
+            {
+              "texte": "瓶子里装着满满的石头、玻璃碎片和沙子。",
+              "traduction": "La bouteille était remplie de pierres, de morceaux de verre et de sable.",
+              "pinyin": "Píngzi lǐ zhuāngzhe mǎnmǎn de shítou, bōli suìpiàn hé shāzi."
+            },
+            {
+              "texte": "大树们出的“汗”，通常是从叶片的气孔里冒出来的，……",
+              "traduction": "La \"transpiration\" des grands arbres sort généralement des stomates des feuilles,...",
+              "pinyin": "Dàshùmen chū de “hàn”, tōngcháng shì cóng yèpiàn de qìkǒng lǐ mào chūlái de,..."
+            }
+          ]
+        },
+        {
+          "structure": "数词 + 片 + Nom",
+          "description": "Utilisé comme classificateur, pour des choses en plaques, des surfaces larges et continues (comme des champs, des nuages), ou pour des sons et des paysages.",
+          "exemples": [
+            {
+              "texte": "窗外有一棵大树，秋风中，叶子一片片地掉落下来。",
+              "traduction": "Il y a un grand arbre devant la fenêtre. Dans le vent d'automne, les feuilles tombent une à une.",
+              "pinyin": "Chuāngwài yǒu yī kē dàshù, qiūfēng zhōng, yèzi yī piàn piàn de diàoluò xiàlái."
+            },
+            {
+              "texte": "同学们听了，发出一片热烈的欢呼声。",
+              "traduction": "Les élèves ont écouté et ont poussé des acclamations chaleureuses.",
+              "pinyin": "Tóngxuémen tīng le, fāchū yī piàn rèliè de huānhū shēng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le mot “根本” (gēnběn) peut être un nom, un adjectif ou un adverbe, exprimant des notions de base, d'essentiel, ou d'absolu (souvent dans la négation).",
+      "sous_points": [
+        {
+          "structure": "根本 (nom)",
+          "description": "Utilisé comme nom, désigne la partie la plus importante, la base d'une chose.",
+          "exemples": [
+            {
+              "texte": "教育是国家的根本。",
+              "traduction": "L'éducation est le fondement du pays.",
+              "pinyin": "Jiàoyù shì guójiā de gēnběn."
+            },
+            {
+              "texte": "这个办法只能救急，不能从根本上解决问题。",
+              "traduction": "Cette méthode ne peut que résoudre une urgence, elle ne peut pas résoudre le problème fondamentalement.",
+              "pinyin": "Zhège bànfǎ zhǐ néng jiùjí, bù néng cóng gēnběn shàng jiějué wèntí."
+            }
+          ]
+        },
+        {
+          "structure": "根本的 + Nom",
+          "description": "Utilisé comme adjectif, signifie 'principal', 'le plus important', 'décisif'.",
+          "exemples": [
+            {
+              "texte": "谈判还算顺利，一些根本的问题都谈好了。",
+              "traduction": "Les négociations se sont plutôt bien passées, certaines questions fondamentales ont été réglées.",
+              "pinyin": "Tánpàn hái suàn shùnlì, yīxiē gēnběn de wèntí dōu tán hǎo le."
+            },
+            {
+              "texte": "政府工作应从人民的根本利益出发。",
+              "traduction": "Le travail du gouvernement devrait partir des intérêts fondamentaux du peuple.",
+              "pinyin": "Zhèngfǔ gōngzuò yīng cóng rénmín de gēnběn lìyì chūfā."
+            }
+          ]
+        },
+        {
+          "structure": "根本 + 不/没 + Verbe/Adjectif",
+          "description": "Utilisé comme adverbe, indique 'du tout', 'pas du tout', 'simplement pas', principalement dans les phrases négatives pour renforcer la négation.",
+          "exemples": [
+            {
+              "texte": "有时候我会梦见参加考试，可是却发现自己根本读不懂考试的题目。",
+              "traduction": "Parfois, je rêve que je participe à un examen, mais je découvre que je ne comprends absolument pas les sujets de l'examen.",
+              "pinyin": "Yǒushíhou wǒ huì mèngjiàn cānjiā kǎoshì, kěshì què fāxiàn zìjǐ gēnběn dú bù dǒng kǎoshì de tímù."
+            },
+            {
+              "texte": "可是，经过测验计算发现，以大树输送管道的尺寸产生的毛细作用，根本无法把水分送到几十米高的地方。",
+              "traduction": "Cependant, après des tests et des calculs, il a été découvert que la capillarité produite par la taille des conduits de transport des grands arbres est absolument incapable de transporter l'eau à des dizaines de mètres de hauteur.",
+              "pinyin": "Kěshì, jīngguò cèyàn jìsuàn fāxiàn, yǐ dàshù shūsòng guǎndào de chǐcùn chǎnshēng de máoxì zuòyòng, gēnběn wúfǎ bǎ shuǐfèn sòng dào jǐ shí mǐ gāo de dìfang."
+            }
+          ]
+        },
+        {
+          "structure": "根本 + Verbe/Adjectif (positif ou négatif)",
+          "description": "Quand '根本' est utilisé comme adverbe, il signifie aussi 'complètement', 'totalement', 'de fond en comble'.",
+          "exemples": [
+            {
+              "texte": "事情已经根本解决了。",
+              "traduction": "L'affaire a été complètement résolue.",
+              "pinyin": "Shìqing yǐjīng gēnběn jiějué le."
+            },
+            {
+              "texte": "他根本就是在故意找我们的麻烦。",
+              "traduction": "Il nous cherche carrément des ennuis.",
+              "pinyin": "Tā gēnběn jiù shì zài gùyì zhǎo wǒmen de máfan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

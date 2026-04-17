@@ -1,0 +1,261 @@
+{
+  "leçon": 11,
+  "titre": "他比我大三岁",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "王方，昨天和你一起唱歌的人是谁？",
+          "traduction": "Wang Fang, qui était la personne qui chantait avec toi hier ?",
+          "pinyin": "Wáng Fāng, zuótiān hé nǐ yìqǐ chàng gē de rén shì shéi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "一个朋友。",
+          "traduction": "Un ami.",
+          "pinyin": "Yí ge péngyou."
+        },
+        {
+          "personnage": "A",
+          "texte": "什么朋友？是不是男朋友？",
+          "traduction": "Quel genre d'ami ? Est-ce un petit ami ?",
+          "pinyin": "Shénme péngyou? Shì bu shì nánpéngyou?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不是不是，我同学介绍的，昨天第一次见。",
+          "traduction": "Non, non, c'est mon camarade de classe qui me l'a présenté. Nous nous sommes rencontrés pour la première fois hier.",
+          "pinyin": "Bú shì bú shì, wǒ tóngxué jièshào de, zuótiān dì yī cì jiàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "唱歌",
+          "traduction": "chanter",
+          "pinyin": "chàng gē",
+          "nature": "v."
+        },
+        {
+          "mot": "男",
+          "traduction": "homme, masculin",
+          "pinyin": "nán",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "左边这个看报纸的女孩子是你姐姐吗？",
+          "traduction": "La fille à gauche qui lit le journal, c'est ta grande sœur ?",
+          "pinyin": "Zuǒbiān zhège kàn bàozhǐ de nǚ háizi shì nǐ jiējie ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "是，右边写字的那个人是我哥哥。",
+          "traduction": "Oui, et la personne qui écrit à droite est mon grand frère.",
+          "pinyin": "Shì, yòubian xiě zì de nàge rén shì wǒ gēge."
+        },
+        {
+          "personnage": "A",
+          "texte": "你哥哥多大？",
+          "traduction": "Quel âge a ton grand frère ?",
+          "pinyin": "Nǐ gēge duō dà?"
+        },
+        {
+          "personnage": "B",
+          "texte": "25岁，他比我大三岁。",
+          "traduction": "Il a 25 ans, il a trois ans de plus que moi.",
+          "pinyin": "Èrshíwǔ suì, tā bǐ wǒ dà sān suì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "女",
+          "traduction": "femme, féminin",
+          "pinyin": "nǚ",
+          "nature": "adj."
+        },
+        {
+          "mot": "孩子",
+          "traduction": "enfant",
+          "pinyin": "háizi",
+          "nature": "n."
+        },
+        {
+          "mot": "右边",
+          "traduction": "droite, côté droit",
+          "pinyin": "yòubian",
+          "nature": "n."
+        },
+        {
+          "mot": "比",
+          "traduction": "que, comparer à",
+          "pinyin": "bǐ",
+          "nature": "prep."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天的西瓜怎么卖？",
+          "traduction": "Comment vend-on la pastèque aujourd'hui ?",
+          "pinyin": "Jīntiān de xīguā zěnme mài?"
+        },
+        {
+          "personnage": "B",
+          "texte": "三块五一斤。",
+          "traduction": "Trois kuai cinq le demi-kilo.",
+          "pinyin": "Sān kuài wǔ yì jīn."
+        },
+        {
+          "personnage": "A",
+          "texte": "比昨天便宜。",
+          "traduction": "C'est moins cher qu'hier.",
+          "pinyin": "Bǐ zuótiān piányi."
+        },
+        {
+          "personnage": "B",
+          "texte": "是，苹果也比昨天便宜一些。您来点儿吧。",
+          "traduction": "Oui, les pommes sont aussi un peu moins chères qu'hier. Pourquoi ne pas en prendre ?",
+          "pinyin": "Shì, píngguǒ yě bǐ zuótiān piányi yìxiē. Nín lái diǎnr ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "便宜",
+          "traduction": "bon marché, peu cher",
+          "pinyin": "piányi",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "前边说话的那个人就是我的汉语老师。你可能不认识她。",
+          "traduction": "La personne qui parle devant est mon professeur de chinois. Tu ne la connais peut-être pas.",
+          "pinyin": "Qiánbiān shuō huà de nàge rén jiù shì wǒ de Hànyǔ lǎoshī. Nǐ kěnéng bú rènshì tā."
+        },
+        {
+          "personnage": "B",
+          "texte": "是新来的汉语老师吗？",
+          "traduction": "C'est un nouveau professeur de chinois ?",
+          "pinyin": "Shì xīn lái de Hànyǔ lǎoshī ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "是去年来的，她姓王，28岁。",
+          "traduction": "Elle est arrivée l'année dernière. Son nom de famille est Wang, elle a 28 ans.",
+          "pinyin": "Shì qùnián lái de, tā xìng Wáng, èrshíbā suì."
+        },
+        {
+          "personnage": "B",
+          "texte": "她比我们老师小两岁。",
+          "traduction": "Elle a deux ans de moins que notre professeur.",
+          "pinyin": "Tā bǐ wǒmen lǎoshī xiǎo liǎng suì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "说话",
+          "traduction": "parler, dire",
+          "pinyin": "shuō huà",
+          "nature": "v."
+        },
+        {
+          "mot": "可能",
+          "traduction": "peut-être, probablement",
+          "pinyin": "kěnéng",
+          "nature": "aux."
+        },
+        {
+          "mot": "去年",
+          "traduction": "l'année dernière",
+          "pinyin": "qùnián",
+          "nature": "n."
+        },
+        {
+          "mot": "姓",
+          "traduction": "s'appeler (nom de famille), nom de famille",
+          "pinyin": "xìng",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le groupe verbal en tant que modificateur attributif",
+      "sous_points": [
+        {
+          "structure": "Verbe/Phrase verbale + 的 + Nom/Mot central",
+          "description": "Lorsqu'un verbe ou une phrase verbale est utilisé(e) comme modificateur attributif, “的” doit être placé entre le modificateur et le mot modifié.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La phrase avec “比” (1)",
+      "sous_points": [
+        {
+          "structure": "A 比 B + Adjectif",
+          "description": "Une phrase avec “比” est utilisée pour faire une comparaison. Le prédicat de la phrase peut être un adjectif.",
+          "exemples": []
+        },
+        {
+          "structure": "A 没有 B + Adjectif",
+          "description": "“A 没有 B...” est la forme négative d'une phrase avec “比”, indiquant que A n'atteint pas le même niveau que B en termes de l'adjectif.",
+          "exemples": []
+        },
+        {
+          "structure": "A 比 B + Adjectif + (quantité spécifique / 一点儿 / 一些 / 多 / 得多)",
+          "description": "Pour décrire la différence entre les choses, un nombre spécifique est utilisé pour spécifier la différence, “一点儿” ou “一些” indique une légère différence, et “多” ou “得多” indique une différence significative.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe auxiliaire “可能”",
+      "sous_points": [
+        {
+          "structure": "可能 (+ Sujet) + Verbe",
+          "description": "“可能” signifie “peut-être” et indique une estimation. Il est souvent utilisé avant le verbe, et peut aussi être utilisé avant le sujet de la phrase.",
+          "exemples": [
+            {
+              "texte": "他可能早就知道这件事情了。",
+              "traduction": "Il savait peut-être déjà cette affaire.",
+              "pinyin": "Tā kěnéng zǎo jiù zhīdào zhè jiàn shìqing le."
+            },
+            {
+              "texte": "可能我明天不来上课了。",
+              "traduction": "Peut-être que je ne viendrai pas en cours demain.",
+              "pinyin": "Kěnéng wǒ míngtiān bù lái shàngkè le."
+            },
+            {
+              "texte": "你可能不认识她。",
+              "traduction": "Tu ne la connais peut-être pas.",
+              "pinyin": "Nǐ kěnéng bú rènshì tā."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

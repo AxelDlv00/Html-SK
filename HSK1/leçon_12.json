@@ -1,0 +1,324 @@
+{
+  "leçon": 12,
+  "titre": "明天天气怎么样",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天北京的天气怎么样?",
+          "traduction": "Quel temps faisait-il hier à Pékin ?",
+          "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "太热了。",
+          "traduction": "Il faisait trop chaud.",
+          "pinyin": "Tài rè le."
+        },
+        {
+          "personnage": "A",
+          "texte": "明天呢? 明天天气怎么样?",
+          "traduction": "Et demain ? Quel temps fera-t-il demain ?",
+          "pinyin": "Míng tiān ne? Míng tiān tiānqì zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "明天天气很好, 不冷不热。",
+          "traduction": "Demain, il fera beau, ni froid ni chaud.",
+          "pinyin": "Míng tiān tiānqì hěn hǎo, bù lěng bú rè."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "天气",
+          "traduction": "temps (météo)",
+          "pinyin": "tiānqì",
+          "nature": "n."
+        },
+        {
+          "mot": "怎么样",
+          "traduction": "comment (indique la nature, la condition ou la manière)",
+          "pinyin": "zěnmeyàng",
+          "nature": "pron."
+        },
+        {
+          "mot": "太",
+          "traduction": "trop, excessivement",
+          "pinyin": "tài",
+          "nature": "adv."
+        },
+        {
+          "mot": "太……了",
+          "traduction": "trop, extrêmement",
+          "pinyin": "tài……le",
+          "nature": ""
+        },
+        {
+          "mot": "热",
+          "traduction": "chaud",
+          "pinyin": "rè",
+          "nature": "adj."
+        },
+        {
+          "mot": "冷",
+          "traduction": "froid",
+          "pinyin": "lěng",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天会下雨吗?",
+          "traduction": "Va-t-il pleuvoir aujourd'hui ?",
+          "pinyin": "Jīntiān huì xià yǔ ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "今天不会下雨。",
+          "traduction": "Non, il ne va pas pleuvoir aujourd'hui.",
+          "pinyin": "Jīntiān bú huì xià yǔ."
+        },
+        {
+          "personnage": "A",
+          "texte": "王小姐今天会来吗？",
+          "traduction": "Mlle Wang viendra-t-elle aujourd'hui ?",
+          "pinyin": "Wáng xiǎojiě jīntiān huì lái ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不会来，天气太冷了。",
+          "traduction": "Non, elle ne viendra pas. Il fait trop froid.",
+          "pinyin": "Bú huì lái, tiānqì tài lěng le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "下雨",
+          "traduction": "pleuvoir",
+          "pinyin": "xià yǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "下",
+          "traduction": "tomber (pour la pluie, la neige, etc.)",
+          "pinyin": "xià",
+          "nature": "v."
+        },
+        {
+          "mot": "雨",
+          "traduction": "pluie",
+          "pinyin": "yǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "小姐",
+          "traduction": "mademoiselle, jeune femme",
+          "pinyin": "xiǎojiě",
+          "nature": "n."
+        },
+        {
+          "mot": "来",
+          "traduction": "venir",
+          "pinyin": "lái",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你身体怎么样？",
+          "traduction": "Comment allez-vous ?",
+          "pinyin": "Nǐ shēntǐ zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我身体不太好。天气太热了，不爱吃饭。",
+          "traduction": "Je ne me sens pas très bien. Il fait trop chaud, je n'ai pas d'appétit.",
+          "pinyin": "Wǒ shēntǐ bú tài hǎo. Tiānqì tài rè le, bú ài chī fàn."
+        },
+        {
+          "personnage": "A",
+          "texte": "你多吃些水果，多喝水。",
+          "traduction": "Mange plus de fruits et bois plus d'eau.",
+          "pinyin": "Nǐ duō chī xiē shuǐguǒ, duō hē shuǐ."
+        },
+        {
+          "personnage": "B",
+          "texte": "谢谢你，医生。",
+          "traduction": "Merci, docteur.",
+          "pinyin": "Xièxie nǐ, yīshēng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "身体",
+          "traduction": "corps, santé",
+          "pinyin": "shēntǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "爱",
+          "traduction": "aimer, apprécier",
+          "pinyin": "ài",
+          "nature": "v."
+        },
+        {
+          "mot": "些",
+          "traduction": "quelques, un peu de",
+          "pinyin": "xiē",
+          "nature": "m."
+        },
+        {
+          "mot": "水果",
+          "traduction": "fruit",
+          "pinyin": "shuǐguǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "水",
+          "traduction": "eau",
+          "pinyin": "shuǐ",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le pronom interrogatif « 怎么样 »",
+      "sous_points": [
+        {
+          "structure": "« 怎么样 »",
+          "description": "« 怎么样 » est utilisé pour s'enquérir de la condition de quelque chose ou de quelqu'un.",
+          "exemples": [
+            {
+              "texte": "你的汉语怎么样？",
+              "traduction": "Comment est ton chinois ?",
+              "pinyin": "Nǐ de Hànyǔ zěnmeyàng?"
+            },
+            {
+              "texte": "你妈妈身体怎么样？",
+              "traduction": "Comment va la santé de ta mère ?",
+              "pinyin": "Nǐ māma shēntǐ zěnmeyàng?"
+            },
+            {
+              "texte": "明天天气怎么样？",
+              "traduction": "Quel temps fera-t-il demain ?",
+              "pinyin": "Míngtiān tiānqì zěnmeyàng?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Les phrases avec un syntagme sujet-prédicat comme prédicat (主谓谓语句)",
+      "sous_points": [
+        {
+          "structure": "Sujet de la phrase entière + Prédicat de la phrase entière (Sujet + Prédicat)",
+          "description": "En chinois, il existe un type de phrase dans lequel le prédicat est un syntagme sujet-prédicat. Le sujet dans le syntagme sujet-prédicat du prédicat de la phrase entière est généralement une partie du sujet de la phrase entière ou y est lié.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe de degré « 太 »",
+      "sous_points": [
+        {
+          "structure": "太... (了) / 不太...",
+          "description": "L'adverbe « 太 » indique un degré élevé. « 了 » est souvent utilisé à la fin des phrases avec « 太 », mais pas dans les phrases négatives.",
+          "exemples": [
+            {
+              "texte": "太热了。",
+              "traduction": "Il fait trop chaud.",
+              "pinyin": "Tài rè le."
+            },
+            {
+              "texte": "天气太冷了。",
+              "traduction": "Il fait trop froid.",
+              "pinyin": "Tiānqì tài lěng le."
+            },
+            {
+              "texte": "我身体不太好。",
+              "traduction": "Je ne me sens pas très bien.",
+              "pinyin": "Wǒ shēntǐ bú tài hǎo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le verbe modal “会” (2) : exprimer la possibilité",
+      "sous_points": [
+        {
+          "structure": "Sujet + 会 + Verbe",
+          "description": "« 会 » (huì) dans une phrase indique qu'une situation mentionnée est susceptible de se réaliser, ou une possibilité.",
+          "exemples": [
+            {
+              "personnage": "A",
+              "texte": "爸爸八点前会回家吗？",
+              "traduction": "Papa rentrera-t-il à la maison avant huit heures ?",
+              "pinyin": "Bàba bā diǎn qián huì huí jiā ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "会。",
+              "traduction": "Oui.",
+              "pinyin": "Huì."
+            },
+            {
+              "personnage": "A",
+              "texte": "明天她会来吗？",
+              "traduction": "Viendra-t-elle demain ?",
+              "pinyin": "Míngtiān tā huì lái ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "她会来。",
+              "traduction": "Elle viendra.",
+              "pinyin": "Tā huì lái."
+            },
+            {
+              "personnage": "A",
+              "texte": "今天会下雨吗？",
+              "traduction": "Va-t-il pleuvoir aujourd'hui ?",
+              "pinyin": "Jīntiān huì xià yǔ ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "今天不会下雨。",
+              "traduction": "Non, il ne va pas pleuvoir aujourd'hui.",
+              "pinyin": "Jīntiān bú huì xià yǔ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Combinaison de tons dans les mots trisyllabiques (1) : commençant par un premier ton",
+      "sous_points": [
+        {
+          "structure": "Premier ton + X + X",
+          "description": "Cette section aborde la collocation des tons dans les mots trisyllabiques, en particulier ceux commençant par une syllabe au premier ton.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "leçon": 14,
+  "titre": "你看过那个电影吗？",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你看过那个电影 没有？",
+          "traduction": "As-tu vu ce film ?",
+          "pinyin": "Nǐ kànguo nàge diànyǐng méiyǒu?"
+        },
+        {
+          "personnage": "B",
+          "texte": "没看过，听说 很有意思。",
+          "traduction": "Non, je ne l'ai pas vu. J'ai entendu dire qu'il est très intéressant.",
+          "pinyin": "Méi kànguo, tīngshuō hěn yǒu yìsi."
+        },
+        {
+          "personnage": "A",
+          "texte": "那 我们 下个星期一起去看吧？",
+          "traduction": "Alors, si on allait le voir ensemble la semaine prochaine ?",
+          "pinyin": "Nà wǒmen xià ge xīngqī yìqǐ qù kàn ba?"
+        },
+        {
+          "personnage": "B",
+          "texte": "可以，但是我女朋友也想去。",
+          "traduction": "D'accord, mais ma petite amie veut aussi y aller.",
+          "pinyin": "Kěyǐ, dànshì wǒ nǚpéngyou yě xiǎng qù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "有意思",
+          "traduction": "intéressant, amusant",
+          "pinyin": "yǒu yìsi",
+          "nature": "adj."
+        },
+        {
+          "mot": "但是",
+          "traduction": "mais, cependant",
+          "pinyin": "dànshì",
+          "nature": "conj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "听说 你去过 中国，还想 去吗？",
+          "traduction": "On dit que tu es allé en Chine. Tu veux encore y aller ?",
+          "pinyin": "Tīngshuō nǐ qù guo Zhōngguó, hái xiǎng qù ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我 虽然去过好几次，但是还想 再去 玩儿玩儿。",
+          "traduction": "Même si j'y suis allé plusieurs fois, je voudrais y retourner pour m'amuser.",
+          "pinyin": "Wǒ suīrán qù guo hǎo jǐ cì, dànshì hái xiǎng zài qù wánr wánr."
+        },
+        {
+          "personnage": "A",
+          "texte": "那 我们一起去吧。",
+          "traduction": "Alors allons-y ensemble.",
+          "pinyin": "Nà wǒmen yìqǐ qù ba."
+        },
+        {
+          "personnage": "B",
+          "texte": "好啊，到时候我给你打电话。",
+          "traduction": "D'accord, je t'appellerai le moment venu.",
+          "pinyin": "Hǎo a, dào shíhou wǒ gěi nǐ dǎ diànhuà."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "虽然",
+          "traduction": "bien que, quoique",
+          "pinyin": "suīrán",
+          "nature": "conj."
+        },
+        {
+          "mot": "次",
+          "traduction": "fois (classificateur pour les occurrences d'une action)",
+          "pinyin": "cì",
+          "nature": "m."
+        },
+        {
+          "mot": "玩儿",
+          "traduction": "jouer, s'amuser",
+          "pinyin": "wánr",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "明天 天气怎么样?",
+          "traduction": "Quel temps fera-t-il demain ?",
+          "pinyin": "Míngtiān tiānqì zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "虽然是晴天，但是很冷。",
+          "traduction": "Même s'il fait beau, il fait très froid.",
+          "pinyin": "Suīrán shì qíngtiān, dànshì hěn lěng."
+        },
+        {
+          "personnage": "A",
+          "texte": "那还能去跑步吗?",
+          "traduction": "Dans ce cas, peut-on encore aller courir ?",
+          "pinyin": "Nà hái néng qù pǎo bù ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "可以，但是你自己去吧，我还有很多事情要做。",
+          "traduction": "Oui, mais tu iras tout seul, j'ai encore beaucoup de choses à faire.",
+          "pinyin": "Kěyǐ, dànshì nǐ zìjǐ qù ba, wǒ hái yǒu hěn duō shìqíng yào zuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "晴",
+          "traduction": "ensoleillé, clair",
+          "pinyin": "qíng",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你在这个商店买过东西没有？",
+          "traduction": "As-tu déjà acheté des choses dans ce magasin ?",
+          "pinyin": "Nǐ zài zhège shāngdiàn mǎi guo dōngxī méiyǒu?"
+        },
+        {
+          "personnage": "B",
+          "texte": "买过一次，这儿的东西还可以，就是不便宜。",
+          "traduction": "Oui, une fois. Les choses ici sont pas mal, juste pas bon marché.",
+          "pinyin": "Mǎi guo yí cì, zhèr de dōngxī hái kěyǐ, jiù shì bù piányi."
+        },
+        {
+          "personnage": "A",
+          "texte": "我喜欢这件衣服，但是觉得有点儿贵。",
+          "traduction": "J'aime bien ce vêtement, mais je trouve qu'il est un peu cher.",
+          "pinyin": "Wǒ xǐhuan zhè jiàn yīfu, dànshì juéde yǒu diǎnr guì."
+        },
+        {
+          "personnage": "B",
+          "texte": "两百 块还可以，喜欢就买吧。",
+          "traduction": "Deux cents yuans, ça va. Si tu l'aimes, achète-le.",
+          "pinyin": "Liǎng bǎi kuài hái kěyǐ, xǐhuan jiù mǎi ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "百",
+          "traduction": "cent",
+          "pinyin": "bǎi",
+          "nature": "num."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "有意思",
+      "traduction": "intéressant, amusant",
+      "pinyin": "yǒu yìsi",
+      "nature": "adj."
+    },
+    {
+      "mot": "但是",
+      "traduction": "mais, cependant",
+      "pinyin": "dànshì",
+      "nature": "conj."
+    },
+    {
+      "mot": "虽然",
+      "traduction": "bien que, quoique",
+      "pinyin": "suīrán",
+      "nature": "conj."
+    },
+    {
+      "mot": "次",
+      "traduction": "fois (classificateur pour les occurrences d'une action)",
+      "pinyin": "cì",
+      "nature": "m."
+    },
+    {
+      "mot": "玩儿",
+      "traduction": "jouer, s'amuser",
+      "pinyin": "wánr",
+      "nature": "v."
+    },
+    {
+      "mot": "晴",
+      "traduction": "ensoleillé, clair",
+      "pinyin": "qíng",
+      "nature": "adj."
+    },
+    {
+      "mot": "百",
+      "traduction": "cent",
+      "pinyin": "bǎi",
+      "nature": "num."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La particule structurelle “过”",
+      "sous_points": [
+        {
+          "structure": "Verbe + 过",
+          "description": "La particule structurelle “过” (guo) est utilisée après un verbe pour indiquer une expérience passée qui n'a pas duré jusqu'au présent. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        },
+        {
+          "structure": "没(有) + Verbe + 过",
+          "description": "À la forme négative, “没” (ou “没有”) est ajouté avant le verbe. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        },
+        {
+          "structure": "Verbe + 过 + 没有？",
+          "description": "À la forme interrogative, “没有” est ajouté à la fin de la phrase. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La paire de conjonctions “虽然……，但是……”",
+      "sous_points": [
+        {
+          "structure": "虽然……，但是……",
+          "description": "Les conjonctions “虽然……，但是……” (suīrán..., dànshì...) relient deux propositions, formant une phrase complexe indiquant une relation d'opposition.",
+          "exemples": [
+            {
+              "texte": "虽然外面很冷，但是房间里很热。",
+              "traduction": "Bien qu'il fasse très froid dehors, il fait très chaud dans la pièce.",
+              "pinyin": "Suīrán wàimiàn hěn lěng, dànshì fángjiān lǐ hěn rè."
+            },
+            {
+              "texte": "虽然汉字很难，但是我很喜欢写汉字。",
+              "traduction": "Bien que les caractères chinois soient difficiles, j'aime beaucoup écrire des caractères chinois.",
+              "pinyin": "Suīrán Hànzì hěn nán, dànshì wǒ hěn xǐhuan xiě Hànzì."
+            },
+            {
+              "texte": "虽然是晴天，但是很冷。",
+              "traduction": "Bien qu'il fasse beau, il fait très froid.",
+              "pinyin": "Suīrán shì qíngtiān, dànshì hěn lěng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le complément de fréquence “次”",
+      "sous_points": [
+        {
+          "structure": "Verbe + 次",
+          "description": "Le complément de fréquence \"次\" (cì) est généralement placé après le verbe prédicat, indiquant le nombre de fois qu'une action a eu lieu. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        },
+        {
+          "structure": "Verbe + 次 + Objet (lieu) / Verbe + Objet (lieu) + 次",
+          "description": "Lorsque l'objet d'un verbe est un nom de lieu, le complément de fréquence peut être placé soit avant, soit après l'objet. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        },
+        {
+          "structure": "Verbe + Objet (pronom personnel) + 次",
+          "description": "Lorsque l'objet est un pronom personnel, le complément de fréquence doit être placé après l'objet. (Aucun exemple n'a été fourni dans les pages Markdown.)",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

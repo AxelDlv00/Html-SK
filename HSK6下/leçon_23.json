@@ -1,0 +1,35 @@
+{
+  "leçon": 23,
+  "titre": "大数据时代",
+  "textes": [],
+  "vocabulaire": [],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "仿词 (fǎngcí) est une figure de style qui, pour les besoins de l'expression, consiste à remplacer une partie d'un mot existant pour en créer temporairement un nouveau, par analogie sémantique ou phonétique. Cela permet d'exprimer des idées spécifiques ou de créer un effet stylistique.",
+      "sous_points": [
+        {
+          "structure": "仿词 (fǎngcí)",
+          "description": "Création d'un nouveau mot par analogie avec un mot existant (souvent un mot courant), en remplaçant une partie pour exprimer un sens nouveau ou spécifique, souvent avec humour ou pour une connotation particulière.",
+          "exemples": [
+            {
+              "texte": "枯燥的名词解释会让“科盲”们更加摸不着头脑。（“科盲”即模仿“文盲”临时创造出来的词汇。）",
+              "traduction": "Les explications arides des noms rendront les «analphabètes scientifiques» encore plus perplexes. (Le terme «科盲» est un mot créé temporairement en imitant «文盲» - analphabète).",
+              "pinyin": "Kūzào de míngcí jiěshì huì ràng “kēmáng”men gèngjiā mō bù zháo tóunǎo."
+            },
+            {
+              "texte": "十一月，广州还是秋高气爽，北国名城哈尔滨早已“草木皆冰”了。",
+              "traduction": "En novembre, Guangzhou a encore un ciel clair et un temps frais, mais Harbin, la célèbre ville du nord, est déjà «tout glace et herbe» (c'est-à-dire que tout est gelé, imitant l'expression «草木皆兵» qui signifie que tout semble un ennemi).",
+              "pinyin": "Shíyī yuè, Guǎngzhōu háishì qiūgāo-qìshuǎng, běiguó míngchéng Hā'ěrbīn zǎoyǐ “cǎomù jiē bīng” le."
+            },
+            {
+              "texte": "李安失业在家六年，天天扮演“家庭妇男”的角色，但他的心仍然属于导演，以至于后来拍出的电影个个惊人。",
+              "traduction": "Ang Lee est resté au chômage à la maison pendant six ans, jouant tous les jours le rôle d'«homme au foyer» (imitant «家庭妇女» - femme au foyer), mais son cœur appartenait toujours au métier de réalisateur, à tel point que les films qu'il a réalisés par la suite étaient tous étonnants.",
+              "pinyin": "Lǐ Ān shīyè zài jiā liù nián, tiāntiān bànyǎn “jiātíng fùnán” de juésè, dàn tā de xīn réngrán shǔyú dǎoyǎn, yǐ zhìyú hòulái pāichū de diànyǐng gègè jīngrén."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

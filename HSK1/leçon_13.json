@@ -1,0 +1,347 @@
+{
+  "leçon": 13,
+  "titre": "他在学做中国菜呢",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "喂，你在做什么呢？",
+          "traduction": "Hello, qu'est-ce que tu fais ?",
+          "pinyin": "Wèi, nǐ zài zuò shénme ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我在看书呢。",
+          "traduction": "Je lis.",
+          "pinyin": "Wǒ zài kàn shū ne."
+        },
+        {
+          "personnage": "A",
+          "texte": "大卫也在看书吗？",
+          "traduction": "David est-il aussi en train de lire ?",
+          "pinyin": "Dàwèi yě zài kàn shū ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他没看书，他在学做中国菜呢。",
+          "traduction": "Non, il ne lit pas. Il est en train d'apprendre à cuisiner chinois.",
+          "pinyin": "Tā méi kàn shū, tā zài xué zuò Zhōngguó cài ne."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "喂",
+          "traduction": "allô, hey",
+          "pinyin": "wèi",
+          "nature": "int."
+        },
+        {
+          "mot": "也",
+          "traduction": "aussi, également",
+          "pinyin": "yě",
+          "nature": "adv."
+        },
+        {
+          "mot": "学习",
+          "traduction": "étudier, apprendre",
+          "pinyin": "xuéxí",
+          "nature": "v."
+        },
+        {
+          "mot": "大卫",
+          "traduction": "David",
+          "pinyin": "Dàwèi",
+          "nature": "n.pr."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天上午你在做什么呢?",
+          "traduction": "Que faisais-tu hier matin ?",
+          "pinyin": "Zuótiān shàngwǔ nǐ zài zuò shénme ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我在睡觉呢。你呢?",
+          "traduction": "Je dormais. Et toi ?",
+          "pinyin": "Wǒ zài shuì jiào ne. Nǐ ne?"
+        },
+        {
+          "personnage": "A",
+          "texte": "我在家看电视呢。你喜欢看电视吗?",
+          "traduction": "Je regardais la télévision à la maison. Aimes-tu regarder la télévision ?",
+          "pinyin": "Wǒ zài jiā kàn diànshì ne. Nǐ xǐhuan kàn diànshì ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不喜欢看电视，我喜欢看电影。",
+          "traduction": "Non, je n'aime pas regarder la télévision, j'aime regarder des films.",
+          "pinyin": "Wǒ bù xǐhuan kàn diànshì, wǒ xǐhuan kàn diànyǐng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "上午",
+          "traduction": "matin, avant midi",
+          "pinyin": "shàngwǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "睡觉",
+          "traduction": "dormir",
+          "pinyin": "shuì jiào",
+          "nature": "v."
+        },
+        {
+          "mot": "电视",
+          "traduction": "télévision",
+          "pinyin": "diànshì",
+          "nature": "n."
+        },
+        {
+          "mot": "喜欢",
+          "traduction": "aimer, apprécier",
+          "pinyin": "xǐhuan",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "82304155, 这是李老师的电话吗?",
+          "traduction": "82304155. C'est le numéro de téléphone de Mlle Li ?",
+          "pinyin": "Bā èr sān líng sì yāo wǔ wǔ, zhè shì Lǐ lǎoshī de diànhuà ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不是。她的电话是 82304156。",
+          "traduction": "Non. Son numéro est le 82304156.",
+          "pinyin": "Bú shì. Tā de diànhuà shì bā èr sān líng sì yāo wǔ liù."
+        },
+        {
+          "personnage": "A",
+          "texte": "好，我现在给她打电话。",
+          "traduction": "D'accord, je vais l'appeler tout de suite.",
+          "pinyin": "Hǎo, wǒ xiànzài gěi tā dǎ diànhuà."
+        },
+        {
+          "personnage": "B",
+          "texte": "她在工作呢，你下午打吧。",
+          "traduction": "Elle travaille. Appelle-la dans l'après-midi.",
+          "pinyin": "Tā zài gōngzuò ne, nǐ xiàwǔ dǎ ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "给",
+          "traduction": "à, pour",
+          "pinyin": "gěi",
+          "nature": "prep."
+        },
+        {
+          "mot": "打电话",
+          "traduction": "passer un coup de téléphone",
+          "pinyin": "dǎ diànhuà",
+          "nature": "v.o."
+        },
+        {
+          "mot": "吧",
+          "traduction": "particule modale (indique une suggestion, une requête, etc.)",
+          "pinyin": "ba",
+          "nature": "part."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot d'exclamation « 喂 »",
+      "sous_points": [
+        {
+          "structure": "« 喂 »",
+          "description": "Ce mot est souvent utilisé pour appeler quelqu'un ou répondre à un appel téléphonique.",
+          "exemples": [
+            {
+              "personnage": "A",
+              "texte": "喂，李老师在家吗？",
+              "traduction": "Allô, est-ce que le professeur Li est à la maison ?",
+              "pinyin": "Wèi, Lǐ lǎoshī zài jiā ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "她不在家，去学校了。",
+              "traduction": "Elle n'est pas à la maison, elle est allée à l'école.",
+              "pinyin": "Tā bú zài jiā, qù xuéxiào le."
+            },
+            {
+              "personnage": "A",
+              "texte": "喂，你是张小姐吗？",
+              "traduction": "Allô, êtes-vous Mlle Zhang ?",
+              "pinyin": "Wèi, nǐ shì Zhāng xiǎojiě ma?"
+            },
+            {
+              "personnage": "B",
+              "texte": "对，您是？",
+              "traduction": "Oui, qui êtes-vous ?",
+              "pinyin": "Duì, nín shì?"
+            },
+            {
+              "personnage": "A",
+              "texte": "喂，你在做什么呢？",
+              "traduction": "Allô, qu'est-ce que tu fais ?",
+              "pinyin": "Wèi, nǐ zài zuò shénme ne?"
+            },
+            {
+              "personnage": "B",
+              "texte": "我在看书呢。",
+              "traduction": "Je lis.",
+              "pinyin": "Wǒ zài kàn shū ne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 在……呢 » pour indiquer une action en cours",
+      "sous_points": [
+        {
+          "structure": "在 + Verbe (+ Objet) + 呢",
+          "description": "Une action en cours peut être exprimée en ajoutant l'adverbe « 在 » avant un verbe ou en utilisant la particule modale « 呢 » à la fin d'une phrase.",
+          "exemples": [
+            {
+              "texte": "我在睡觉呢。",
+              "traduction": "Je suis en train de dormir.",
+              "pinyin": "Wǒ zài shuì jiào ne."
+            },
+            {
+              "texte": "他在学做中国菜呢。",
+              "traduction": "Il est en train d'apprendre à cuisiner chinois.",
+              "pinyin": "Tā zài xué zuò Zhōngguó cài ne."
+            },
+            {
+              "texte": "我在家看电视呢。",
+              "traduction": "Je suis en train de regarder la télévision à la maison.",
+              "pinyin": "Wǒ zài jiā kàn diànshì ne."
+            }
+          ]
+        },
+        {
+          "structure": "没（在）+ Verbe/Groupe verbal",
+          "description": "La forme négative est « 没（在）+ Verbe/Groupe verbal », sans « 呢 » à la fin de la phrase.",
+          "exemples": [
+            {
+              "texte": "他没看书。",
+              "traduction": "Il ne lisait pas.",
+              "pinyin": "Tā méi kàn shū."
+            },
+            {
+              "texte": "她没在工作。",
+              "traduction": "Elle n'était pas en train de travailler.",
+              "pinyin": "Tā méi zài gōngzuò."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'expression des numéros de téléphone",
+      "sous_points": [
+        {
+          "structure": "Chiffre par chiffre, avec \"1\" lu \"yāo\"",
+          "description": "Les numéros de téléphone sont lus différemment des nombres généraux. Ils sont lus chiffre par chiffre. Le chiffre \"1\" dans un numéro de téléphone est lu \"yāo\".",
+          "exemples": [
+            {
+              "texte": "8069478",
+              "traduction": "8069478",
+              "pinyin": "bā líng liù jiǔ sì qī bā"
+            },
+            {
+              "texte": "13851897623",
+              "traduction": "13851897623",
+              "pinyin": "yāo sān bā wǔ yāo bā jiǔ qī liù èr sān"
+            },
+            {
+              "texte": "82304156",
+              "traduction": "82304156",
+              "pinyin": "bā èr sān líng sì yāo wǔ liù"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La particule modale « 吧 »",
+      "sous_points": [
+        {
+          "structure": "Phrase impérative + 吧",
+          "description": "Lorsqu'elle est utilisée à la fin d'une phrase impérative, la particule modale « 吧 » indique une suggestion ou un commandement avec une humeur adoucie.",
+          "exemples": [
+            {
+              "personnage": "A",
+              "texte": "这儿没有人，请坐吧。",
+              "traduction": "Il n'y a personne ici, asseyez-vous.",
+              "pinyin": "Zhèr méi yǒu rén, qǐng zuò ba."
+            },
+            {
+              "personnage": "B",
+              "texte": "谢谢。",
+              "traduction": "Merci.",
+              "pinyin": "Xièxie."
+            },
+            {
+              "personnage": "A",
+              "texte": "今天我们在家吃饭吧。",
+              "traduction": "Mangeons à la maison aujourd'hui.",
+              "pinyin": "Jīntiān wǒmen zài jiā chī fàn ba."
+            },
+            {
+              "personnage": "B",
+              "texte": "好。",
+              "traduction": "D'accord.",
+              "pinyin": "Hǎo."
+            },
+            {
+              "personnage": "A",
+              "texte": "我现在给她打电话。",
+              "traduction": "Je vais l'appeler tout de suite.",
+              "pinyin": "Wǒ xiànzài gěi tā dǎ diànhuà."
+            },
+            {
+              "personnage": "B",
+              "texte": "她在工作呢，你下午打吧。",
+              "traduction": "Elle travaille, appelle-la dans l'après-midi.",
+              "pinyin": "Tā zài gōngzuò ne, nǐ xiàwǔ dǎ ba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Combinaison de tons dans les mots trisyllabiques (2) : commençant par un deuxième ton",
+      "sous_points": [
+        {
+          "structure": "Deuxième ton + X + X",
+          "description": "Cette section traite de la collocation des tons dans les mots trisyllabiques, en particulier ceux commençant par une syllabe au deuxième ton.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

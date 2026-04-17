@@ -1,0 +1,395 @@
+{
+  "leçon": 19,
+  "titre": "无阳光的深海世界",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "俗话说万物生长靠太阳。人们之所以这样说，是因为历来植物生长离不开阳光，而动物又靠植物维持生命，所以没有阳光，就没有万物，这是众所周知的真理。然而科学家们的深海考察，却向人类早已认定为准则的定义提出了质疑。",
+          "traduction": "On dit communément que toute vie dépend du soleil. La raison pour laquelle les gens disent cela est que, depuis toujours, les plantes ne peuvent pas grandir sans lumière du soleil, et les animaux dépendent des plantes pour maintenir leur vie. Donc, sans lumière du soleil, il n'y a pas de vie, c'est une vérité universellement reconnue. Cependant, les explorations des grands fonds marins par les scientifiques ont remis en question cette définition que l'humanité avait longtemps tenue pour une norme.",
+          "pinyin": "Súhuà shuō wànwù shēngzhǎng kào tàiyáng. Rénmen zhīsuǒyǐ zhèyàng shuō, shì yīnwèi lìlái zhíwù shēngzhǎng lí bù kāi yángguāng, ér dòngwù yòu kào zhíwù wéichí shēngmìng, suǒyǐ méiyǒu yángguāng, jiù méiyǒu wànwù, zhè shì zhòngsuǒzhōuzhī de zhēnlǐ. Rán'ér kēxuéjiāmen de shēnhǎi kǎochá, què xiàng rénlèi zǎo yǐ rèndìng wèi zhǔnzé de dìngyì tíchū le zhíyí."
+        },
+        {
+          "personnage": null,
+          "texte": "潜水到几千米深海底的科学家发现了一个繁殖生命的场所，那里的生物长相古怪，蛤、蚌、蟹、贝壳、红冠蠕虫等等，什么都有。科学家深感诧异：在没有阳光，没有食物，压力又很大的海底，怎么会有这么多生物？它们靠什么生存呢？",
+          "traduction": "Les scientifiques qui ont plongé à plusieurs milliers de mètres de profondeur sous la mer ont découvert un lieu de reproduction de la vie, où les créatures ont une apparence étrange : palourdes, moules, crabes, coquillages, vers tubicoles à couronne rouge, etc., il y a de tout. Les scientifiques furent profondément étonnés : au fond de la mer, sans lumière du soleil, sans nourriture, et avec une pression énorme, comment pouvait-il y avoir autant de créatures ? De quoi dépendent-elles pour survivre ?",
+          "pinyin": "Qiánshuǐ dào jǐ qiānmǐ shēnhǎi dǐ de kēxuéjiā fāxiàn le yīgè fánzhí shēngmìng de chǎngsuǒ, nàlǐ de shēngwù zhǎngxiàng gǔguài, há, bàng, xiè, bèiké, hóngguàn rúchóng děngděng, shénme dōu yǒu. Kēxuéjiā shēnggǎn chàyì: Zài méiyǒu yángguāng, méiyǒu shíwù, yālì yòu hěn dà de hǎidǐ, zěnme huì yǒu zhème duō shēngwù? Tāmen kào shénme shēngcún ne?"
+        },
+        {
+          "personnage": null,
+          "texte": "回到地面后，科学家取出从深海带回的样品，一股带有刺鼻臭蛋气味的硫化氢①气体立即冲了出来，科学家恍然大悟，进而提出了这样的假说——当海水从地壳分裂而成的裂缝渗透到地下时，在高温和高压的作用下，水里所含的硫酸盐②转化成了硫化氢，某些细菌借硫化氢代谢变化，吸收温泉的热量得以繁殖。一些小动物靠过滤细菌维持生命，而小动物又成了大动物的食物来源，这样，就构成了一个新的“食物链”。它们靠来自地球内部的热能维持生命，这种程序叫“化学合成”，是生物科学史上的第一次发现。它告诉人类，在没有阳光的条件下，也可能有生命；它启发人们，要解放思想，迈向地球以外，探索生命存在的新路。",
+          "traduction": "De retour à la surface, les scientifiques ont sorti les échantillons ramenés des profondeurs, et un gaz sulfure d'hydrogène à l'odeur d'œuf pourri piquante s'est immédiatement échappé. Les scientifiques ont soudainement compris et ont ensuite proposé l'hypothèse suivante : lorsque l'eau de mer s'infiltre sous terre par les fissures formées par la division de la croûte terrestre, sous l'effet des hautes températures et des hautes pressions, les sulfates contenus dans l'eau sont transformés en sulfure d'hydrogène. Certaines bactéries, grâce aux changements métaboliques du sulfure d'hydrogène, absorbent la chaleur des sources chaudes et se reproduisent. Certains petits animaux filtrent les bactéries pour maintenir leur vie, et ces petits animaux deviennent à leur tour la source de nourriture des grands animaux. Ainsi, une nouvelle \"chaîne alimentaire\" est constituée. Elles dépendent de l'énergie thermique provenant de l'intérieur de la Terre pour maintenir leur vie. Ce processus s'appelle la \"synthèse chimique\" et constitue la première découverte dans l'histoire de la science biologique. Cela a appris à l'humanité qu'il peut y avoir de la vie même en l'absence de lumière du soleil ; cela a inspiré les gens à libérer leur esprit, à regarder au-delà de la Terre et à explorer de nouvelles voies pour l'existence de la vie.",
+          "pinyin": "Huídào dìmiàn hòu, kēxuéjiā qǔchū cóng shēnhǎi dàihuí de yàngpǐn, yī gǔ dàiyǒu cìbí chòu dàn qìwèi de liúhuàqīng qìtǐ lìjí chōng le chūlái, kēxuéjiā huǎngrándàwù, jìn'ér tíchū le zhèyàng de jiǎshuō—dāng hǎishuǐ cóng dìqiào fēnliè ér chéng de lièfèng shèntòu dào dìxià shí, zài gāowēn hé gāoyā de zuòyòng xià, shuǐ lǐ suǒ hán de liúsuān yán zhuǎnhuà chéng le liúhuàqīng, mǒuxiē xìjūn jiè liúhuàqīng dàixiè biànhuà, xīshōu wēnquán de rèliàng déyǐ fánzhí. Yīxiē xiǎo dòngwù kào guòlǜ xìjūn wéichí shēngmìng, ér xiǎo dòngwù yòu chéng le dà dòngwù de shíwù láiyuán, zhèyàng, jiù gòuchéng le yīgè xīn de “shíwùliàn”. Tāmen kào láizì dìqiú nèibù de rènēng wéichí shēngmìng, zhè zhǒng chéngxù jiào “huàxué héchéng”, shì shēngwù kēxué shǐ shàng de dì yī cì fāxiàn. Tā gàosù rénlèi, zài méiyǒu yángguāng de tiáojiàn xià, yě kěnéng yǒu shēngmìng; tā qǐfā rénmen, yào jiěfàng sīxiǎng, màixiàng dìqiú yǐwài, tànsuǒ shēngmìng cúnzài de xīn lù."
+        },
+        {
+          "personnage": null,
+          "texte": "据悉，这种细菌忍受高温的本领远远超越了我们的想象，它们能在250摄氏度（ 250°C ）的环境下生存。一般情况下，高于 40°C ，大部分植物和动物就无法成活；高于 65°C ，多数细菌会丧失生命，可是，为什么偏偏这种细菌能够存活下来？其中的奥秘到底是什么呢？有人迫不及待地想探究其真相，有人却说，与其把精力用来探索耐高温细菌生命存在的秘密，不如去探索高温和高压下的金星③或其他星球上，是否也有生物存在。",
+          "traduction": "Il est rapporté que la capacité de ces bactéries à supporter les hautes températures dépasse de loin notre imagination ; elles peuvent survivre dans un environnement de 250 degrés Celsius. Normalement, au-dessus de 40°C, la plupart des plantes et des animaux ne peuvent pas survivre ; au-dessus de 65°C, la plupart des bactéries perdent la vie. Mais pourquoi ces bactéries en particulier peuvent-elles survivre ? Quel est le secret derrière tout cela ? Certaines personnes sont impatientes de sonder la vérité, tandis que d'autres disent qu'il vaudrait mieux utiliser son énergie pour explorer si des créatures existent sur Vénus ou d'autres planètes sous haute température et haute pression, plutôt que d'explorer le secret de l'existence de bactéries résistantes aux hautes températures.",
+          "pinyin": "Jù xī, zhè zhǒng xìjūn rěnshòu gāowēn de běnlǐng yuǎnyuǎn chāoyuè le wǒmen de xiǎngxiàng, tāmen néng zài èrbǎiwǔshí shèshìdù de huánjìng xià shēngcún. Yībān qíngkuàng xià, gāoyú sìshí shèshìdù, dàbùfèn zhíwù hé dòngwù jiù wúfǎ chénghuó; gāoyú liùshíwǔ shèshìdù, duōshù xìjūn huì sàngshī shēngmìng, kěshì, wèishénme piānpiān zhè zhǒng xìjūn nénggòu cún huó xiàlái? Qízhōng de àomì dàodǐ shì shénme ne? Yǒurén pòbùjídài de xiǎng tànjiū qí zhēnxiàng, yǒurén què shuō, yǔqí bǎ jīnglì yòng lái tànsuǒ nài gāowēn xìjūn shēngmìng cúnzài de mìmì, bùrú qù tànsuǒ gāowēn hé gāoyā xià de Jīnxīng huò qítā xīngqiú shàng, shìfǒu yě yǒu shēngwù cúnzài."
+        },
+        {
+          "personnage": null,
+          "texte": "不管人类怎么想，这些深海生物依然保持着它们强大而华丽的阵容，有条不紊地过着自己的日子，展现着他们独特的精彩：一丛丛红冠蠕虫，把白色外套管固定在岩石上，保护着自己柔软的身体。它们没有嘴，没有眼，甚至消化系统也不存在，仅靠伸出套管顶端的身体过滤海水中的食物，它们是怎么繁殖后代的呢？体积庞大的巨蚌，造型奇特的白蚌，它们的生理结构，食物基础，甚至它们的门类归属，都使人迷惑不解。这片神秘而广阔的深海世界能为我们提供新的食物资源，成为奇妙的科学研究基地吗？",
+          "traduction": "Peu importe ce que pense l'humanité, ces créatures des profondeurs marines maintiennent toujours leur formation puissante et magnifique, menant leur vie de manière ordonnée et montrant leur splendeur unique : des grappes de vers tubicoles à couronne rouge fixent leurs tubes protecteurs blancs sur les rochers, protégeant leurs corps mous. Elles n'ont pas de bouche, pas d'yeux, et même pas de système digestif. Elles se contentent de filtrer la nourriture de l'eau de mer en étendant la partie supérieure de leur corps hors du tube. Comment se reproduisent-elles ? Les énormes palourdes géantes, les palourdes blanches aux formes étranges, leur structure physiologique, leur base alimentaire, et même leur classification, tout cela laisse perplexe. Ce monde mystérieux et vaste des profondeurs marines peut-il nous fournir de nouvelles ressources alimentaires et devenir une base de recherche scientifique merveilleuse ?",
+          "pinyin": "Bùguǎn rénlèi zěnme xiǎng, zhèxiē shēnhǎi shēngwù yīrán bǎochízhe tāmen qiángdà ér huálì de zhènróng, yǒutiáobùwěn de guòzhe zìjǐ de rìzi, zhǎnxiànzhe tāmen dútè de jīngcǎi: Yī cóngcóng hóngguàn rúchóng, bǎ báisè wàitàoguǎn gùdìng zài yánshí shàng, bǎohùzhe zìjǐ róuruǎn de shēntǐ. Tāmen méiyǒu zuǐ, méiyǒu yǎn, shènzhì xiāohuà xìtǒng yě bù cúnzài, jǐn kào shēnchū tàoguǎn dǐngduān de shēntǐ guòlǜ hǎishuǐ zhōng de shíwù, tāmen shì zěnme fánzhí hòudài de ne? Tǐjī pángdà de jùbàng, zàoxíng qítè de báibàng, tāmen de shēnglǐ jiégòu, shíwù jīchǔ, shènzhì tāmen de ménlèi guīshǔ, dōu shǐ rén míhuòbùjiě. Zhè piàn shénmì ér guǎngkuò de shēnhǎi shìjiè néng wèi wǒmen tígōng xīn de shíwù zīyuán, chéngwéi qímiào de kēxué yánjiū jīdì ma?"
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "蛤蜊",
+      "traduction": "palourde, clovisse",
+      "pinyin": "géli",
+      "nature": "n."
+    },
+    {
+      "mot": "蚌",
+      "traduction": "moule, huître",
+      "pinyin": "bàng",
+      "nature": "n."
+    },
+    {
+      "mot": "蟹",
+      "traduction": "crabe",
+      "pinyin": "xiè",
+      "nature": "n."
+    },
+    {
+      "mot": "贝壳",
+      "traduction": "coquillage",
+      "pinyin": "bèiké",
+      "nature": "n."
+    },
+    {
+      "mot": "红冠蠕虫",
+      "traduction": "ver tubicole à couronne rouge",
+      "pinyin": "hóngguàn rúchóng",
+      "nature": "n."
+    },
+    {
+      "mot": "俗话",
+      "traduction": "dicton populaire, proverbe",
+      "pinyin": "súhuà",
+      "nature": "n."
+    },
+    {
+      "mot": "历来",
+      "traduction": "depuis toujours, de tout temps",
+      "pinyin": "lìlái",
+      "nature": "adv."
+    },
+    {
+      "mot": "维持",
+      "traduction": "maintenir, préserver",
+      "pinyin": "wéichí",
+      "nature": "v."
+    },
+    {
+      "mot": "众所周知",
+      "traduction": "comme chacun sait, de notoriété publique",
+      "pinyin": "zhòngsuǒzhōuzhī",
+      "nature": "id."
+    },
+    {
+      "mot": "真理",
+      "traduction": "vérité",
+      "pinyin": "zhēnlǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "认定",
+      "traduction": "estimer, considérer (fermement)",
+      "pinyin": "rèndìng",
+      "nature": "v."
+    },
+    {
+      "mot": "准则",
+      "traduction": "norme, critère",
+      "pinyin": "zhǔnzé",
+      "nature": "n."
+    },
+    {
+      "mot": "定义",
+      "traduction": "définition",
+      "pinyin": "dìngyì",
+      "nature": "n."
+    },
+    {
+      "mot": "潜水",
+      "traduction": "plonger",
+      "pinyin": "qiánshuǐ",
+      "nature": "v."
+    },
+    {
+      "mot": "繁殖",
+      "traduction": "se reproduire, proliférer",
+      "pinyin": "fánzhí",
+      "nature": "v."
+    },
+    {
+      "mot": "场所",
+      "traduction": "lieu, endroit",
+      "pinyin": "chǎngsuǒ",
+      "nature": "n."
+    },
+    {
+      "mot": "古怪",
+      "traduction": "étrange, bizarre",
+      "pinyin": "gǔguài",
+      "nature": "adj."
+    },
+    {
+      "mot": "诧异",
+      "traduction": "étonné, surpris",
+      "pinyin": "chàyì",
+      "nature": "adj."
+    },
+    {
+      "mot": "样品",
+      "traduction": "échantillon, spécimen",
+      "pinyin": "yàngpǐn",
+      "nature": "n."
+    },
+    {
+      "mot": "刺",
+      "traduction": "irriter, piquer",
+      "pinyin": "cì",
+      "nature": "v."
+    },
+    {
+      "mot": "气味",
+      "traduction": "odeur, senteur",
+      "pinyin": "qìwèi",
+      "nature": "n."
+    },
+    {
+      "mot": "恍然大悟",
+      "traduction": "comprendre tout d'un coup, réaliser soudainement",
+      "pinyin": "huǎngrándàwù",
+      "nature": "id."
+    },
+    {
+      "mot": "进而",
+      "traduction": "ensuite, par la suite",
+      "pinyin": "jìn'ér",
+      "nature": "conj."
+    },
+    {
+      "mot": "阵容",
+      "traduction": "formation, alignement",
+      "pinyin": "zhènróng",
+      "nature": "n."
+    },
+    {
+      "mot": "有条不紊",
+      "traduction": "de manière ordonnée",
+      "pinyin": "yǒutiáobùwěn",
+      "nature": "id."
+    },
+    {
+      "mot": "外套管",
+      "traduction": "tube protecteur (pour mollusques/vers)",
+      "pinyin": "wàitàoguǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "柔软",
+      "traduction": "doux, mou",
+      "pinyin": "róuruǎn",
+      "nature": "adj."
+    },
+    {
+      "mot": "消化系统",
+      "traduction": "système digestif",
+      "pinyin": "xiāohuà xìtǒng",
+      "nature": "n."
+    },
+    {
+      "mot": "过滤",
+      "traduction": "filtrer",
+      "pinyin": "guòlǜ",
+      "nature": "v."
+    },
+    {
+      "mot": "后代",
+      "traduction": "descendance, postérité",
+      "pinyin": "hòudài",
+      "nature": "n."
+    },
+    {
+      "mot": "体积",
+      "traduction": "volume, taille",
+      "pinyin": "tǐjī",
+      "nature": "n."
+    },
+    {
+      "mot": "庞大",
+      "traduction": "énorme, gigantesque",
+      "pinyin": "pángdà",
+      "nature": "adj."
+    },
+    {
+      "mot": "造型",
+      "traduction": "forme, style",
+      "pinyin": "zàoxíng",
+      "nature": "n."
+    },
+    {
+      "mot": "生理结构",
+      "traduction": "structure physiologique",
+      "pinyin": "shēnglǐ jiégòu",
+      "nature": "n."
+    },
+    {
+      "mot": "门类",
+      "traduction": "catégorie, type",
+      "pinyin": "ménlèi",
+      "nature": "n."
+    },
+    {
+      "mot": "归属",
+      "traduction": "appartenir à, attribution",
+      "pinyin": "guīshǔ",
+      "nature": "v./n."
+    },
+    {
+      "mot": "迷惑不解",
+      "traduction": "perplexe, déconcerté",
+      "pinyin": "míhuòbùjiě",
+      "nature": "id."
+    },
+    {
+      "mot": "广阔",
+      "traduction": "vaste, étendu",
+      "pinyin": "guǎngkuò",
+      "nature": "adj."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La conjonction “进而” est utilisée dans la deuxième proposition pour indiquer une étape supplémentaire ou une progression logique basée sur ce qui a déjà été établi. Elle est utilisée dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "A，进而 B",
+          "description": "Indique une progression, une conséquence logique ou une intensification de l'action ou de l'état décrit dans la première proposition.",
+          "exemples": [
+            {
+              "texte": "人是在改造环境的实践中认识环境并接受环境的影响，进而改造自己的。",
+              "traduction": "L'homme reconnaît l'environnement et subit son influence par la pratique de la transformation de l'environnement, et ensuite il se transforme lui-même.",
+              "pinyin": "Rén shì zài gǎizào huánjìng de shíjiàn zhōng rènshi huánjìng bìng jiēshòu huánjìng de yǐngxiǎng, jìn'ér gǎizào zìjǐ de."
+            },
+            {
+              "texte": "想象是维持儿童心理健康的重要手段。想象有减轻心理压力，维持心理平衡，进而促进心理健康的作用。",
+              "traduction": "L'imagination est un moyen important de maintenir la santé mentale des enfants. L'imagination a pour effet de réduire le stress psychologique, de maintenir l'équilibre mental, et par la suite de promouvoir la santé mentale.",
+              "pinyin": "Xiǎngxiàng shì wéichí értóng xīnlǐ jiànkāng de zhòngyào shǒuduàn. Xiǎngxiàng yǒu jiǎnqīng xīnlǐ yālì, wéichí xīnlǐ pínghéng, jìn'ér cùjìn xīnlǐ jiànkāng de zuòyòng."
+            },
+            {
+              "texte": "科学家取出从深海带回的样品，一股带有刺鼻臭蛋气味的硫化氢气体立即冲了出来，科学家恍然大悟，进而提出了这样的假说——当海水从地壳分裂而成的裂缝渗透到地下时，在高温和高压的作用下，水里所含的硫酸盐转化成了硫化氢，某些细菌借硫化氢代谢变化，吸收温泉的热量得以繁殖。",
+              "traduction": "Les scientifiques ont sorti les échantillons ramenés des profondeurs marines, et un gaz sulfure d'hydrogène à l'odeur piquante d'œuf pourri s'est immédiatement échappé. Les scientifiques ont soudainement compris, et ont ensuite proposé l'hypothèse suivante : lorsque l'eau de mer s'infiltre sous terre par les fissures formées par la division de la croûte terrestre, sous l'effet des hautes températures et des hautes pressions, les sulfates contenus dans l'eau sont transformés en sulfure d'hydrogène. Certaines bactéries, grâce aux changements métaboliques du sulfure d'hydrogène, absorbent la chaleur des sources chaudes et se reproduisent.",
+              "pinyin": "Kēxuéjiā qǔchū cóng shēnhǎi dàihuí de yàngpǐn, yī gǔ dàiyǒu cìbí chòu dàn qìwèi de liúhuàqīng qìtǐ lìjí chōng le chūlái, kēxuéjiā huǎngrándàwù, jìn'ér tíchū le zhèyàng de jiǎshuō—dāng hǎishuǐ cóng dìqiào fēnliè ér chéng de lièfèng shèntòu dào dìxià shí, zài gāowēn hé gāoyā de zuòyòng xià, shuǐ lǐ suǒ hán de liúsuān yán zhuǎnhuà chéng le liúhuàqīng, mǒuxiē xìjūn jiè liúhuàqīng dàixiè biànhuà, xīshōu wēnquán de rèliàng déyǐ fánzhí."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le verbe “得以” signifie 'obtenir par ce moyen', 'ainsi pouvoir', 'être capable de'. Le contexte précédent présente souvent la condition qui rend cela possible, et ce qui suit '得以' est généralement le résultat réalisé ou un résultat attendu. Il modifie principalement des verbes ou des syntagmes verbaux, et plus rarement des syntagmes adjectivaux. Il est utilisé dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "条件 + 得以 + 结果",
+          "description": "Exprime qu'un résultat est atteint ou rendu possible grâce à une condition donnée.",
+          "exemples": [
+            {
+              "texte": "在高温和高压的作用下，水里所含的硫酸盐转化成了硫化氢，某些细菌借硫化氢代谢变化，吸收温泉的热量得以繁殖。",
+              "traduction": "Sous l'effet des hautes températures et des hautes pressions, les sulfates contenus dans l'eau sont transformés en sulfure d'hydrogène. Certaines bactéries, grâce aux changements métaboliques du sulfure d'hydrogène, absorbent la chaleur des sources chaudes et parviennent à se reproduire.",
+              "pinyin": "Zài gāowēn hé gāoyā de zuòyòng xià, shuǐ lǐ suǒ hán de liúsuān yán zhuǎnhuà chéng le liúhuàqīng, mǒuxiē xìjūn jiè liúhuàqīng dàixiè biànhuà, xīshōu wēnquán de rèliàng déyǐ fánzhí."
+            },
+            {
+              "texte": "警察用最简单易懂的语言，把自首和逃跑的两种结果分析给他听，使他明白，只有自首，才是他和家人得以解脱的唯一途径。",
+              "traduction": "La police lui a expliqué les deux issues possibles, la reddition et la fuite, dans le langage le plus simple et compréhensible, lui faisant comprendre que seule la reddition était le seul moyen pour lui et sa famille de trouver la libération.",
+              "pinyin": "Jǐngchá yòng zuì jiǎndān yìdǒng de yǔyán, bǎ zìshǒu hé táopǎo de liǎng zhǒng jiéguǒ fēnxī gěi tā tīng, shǐ tā míngbai, zhǐyǒu zìshǒu, cái shì tā hé jiārén déyǐ jiětuō de wéiyī tújìng."
+            },
+            {
+              "texte": "幸亏列车上有位经验丰富的医生，使他得以清醒过来。",
+              "traduction": "Heureusement, il y avait un médecin expérimenté dans le train, ce qui lui a permis de reprendre conscience.",
+              "pinyin": "Xìngkuī lièchē shàng yǒu wèi jīngyàn fēngfù de yīshēng, shǐ tā déyǐ qīngxǐng guòlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe “偏偏” a principalement deux usages.",
+      "sous_points": [
+        {
+          "structure": "偏偏 + [要/不]",
+          "description": "Exprime une intention délibérée d'agir contrairement à une exigence objective ou à la situation objective. Souvent utilisé avec '要' ou '不'.",
+          "exemples": [
+            {
+              "texte": "那里太危险了，大家都劝他不要去，他偏偏要去。",
+              "traduction": "C'était trop dangereux là-bas, tout le monde lui a conseillé de ne pas y aller, mais il a insisté pour y aller quand même.",
+              "pinyin": "Nàlǐ tài wēixiǎn le, dàjiā dōu quàn tā bù yào qù, tā piānpiān yào qù."
+            },
+            {
+              "texte": "我爱做的事，偏偏不让我做；我不爱做的事，倒非做不可，真让人生气！",
+              "traduction": "Ce que j'aime faire, on ne me laisse pas le faire ; ce que je n'aime pas faire, il faut absolument que je le fasse, c'est vraiment énervant !",
+              "pinyin": "Wǒ ài zuò de shì, piānpiān bù ràng wǒ zuò; wǒ bù ài zuò de shì, dào fēi zuò bù kě, zhēn ràng rén shēngqì!"
+            }
+          ]
+        },
+        {
+          "structure": "偏偏 + [fait contraire à l'attente]",
+          "description": "Indique qu'un fait est exactement contraire à un souhait, une exigence ou le bon sens.",
+          "exemples": [
+            {
+              "texte": "30年前我们班那个最不爱说话、最不起眼儿的女生，今天偏偏最成功。",
+              "traduction": "Il y a 30 ans, la fille la plus discrète et la moins remarquée de notre classe est aujourd'hui la plus réussie.",
+              "pinyin": "Sānshí nián qián wǒmen bān nàgè zuì bù ài shuōhuà, zuì bù qǐyǎnr de nǚshēng, jīntiān piānpiān zuì chénggōng."
+            },
+            {
+              "texte": "高于 40°C，大部分植物和动物就无法成活；高于 65°C，多数细菌会丧失生命，可是，为什么偏偏这种细菌能够存活下来？其中的奥秘到底是什么呢？",
+              "traduction": "Au-dessus de 40°C, la plupart des plantes et des animaux ne peuvent pas survivre ; au-dessus de 65°C, la plupart des bactéries perdent la vie. Mais pourquoi ces bactéries en particulier peuvent-elles survivre ? Quel est le secret derrière tout cela ?",
+              "pinyin": "Gāoyú sìshí shèshìdù, dàbùfèn zhíwù hé dòngwù jiù wúfǎ chénghuó; gāoyú liùshíwǔ shèshìdù, duōshù xìjūn huì sàngshī shēngmìng, kěshì, wèishénme piānpiān zhè zhǒng xìjūn nénggòu cún huó xiàlái? Qízhōng de àomì dàodǐ shì shénme ne?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Distinction entre '历来' (lìlái) et '从来' (cónglái). Les deux indiquent 'depuis le passé jusqu'à maintenant', mais ont des nuances d'usage différentes.",
+      "sous_points": [
+        {
+          "structure": "历来 (lìlái)",
+          "description": "Indique 'de tout temps', 'depuis toujours'. Il met l'accent sur la totalité de la période historique où la situation est restée la même. Il modifie principalement les verbes et les adjectifs, et est souvent utilisé dans la langue écrite.",
+          "exemples": [
+            {
+              "texte": "中国历来是一个礼仪之邦，讲究以礼待人。",
+              "traduction": "La Chine a toujours été un pays de courtoisie, insistant sur le fait de traiter les gens avec respect.",
+              "pinyin": "Zhōngguó lìlái shì yīgè lǐyí zhī bāng, jiǎngjiù yǐ lǐ dài rén."
+            }
+          ]
+        },
+        {
+          "structure": "从来 (cónglái)",
+          "description": "Indique 'jamais' ou 'toujours' (si utilisé avec une négation). Il met l'accent sur le fait qu'une chose ne s'est jamais produite ou n'a jamais existé. Il est souvent suivi de mots négatifs comme '没' ou '不'. Il modifie principalement les verbes et les adjectifs, et peut être utilisé en langue parlée comme écrite.",
+          "exemples": [
+            {
+              "texte": "他从来没跟别人吵过架。",
+              "traduction": "Il ne s'est jamais disputé avec personne.",
+              "pinyin": "Tā cónglái méi gēn biérén chǎoguò jià."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "leçon": 8,
+  "titre": "我们下午去看电影，好吗?",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "我们下午去看电影，好吗?",
+          "traduction": "Et si nous allions voir un film cet après-midi ?",
+          "pinyin": "Wǒmen xiàwǔ qù kàn diànyǐng, hǎo ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "今天下午我没有时间，明天下午再去吧。",
+          "traduction": "Je n'ai pas le temps cet après-midi, allons-y plutôt demain après-midi.",
+          "pinyin": "Jīntiān xiàwǔ wǒ méiyǒu shíjiān, míngtiān xiàwǔ zài qù ba."
+        },
+        {
+          "personnage": "A",
+          "texte": "你想看什么电影？",
+          "traduction": "Quel film veux-tu voir ?",
+          "pinyin": "Nǐ xiǎng kàn shénme diànyǐng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "让我想想再告诉你。",
+          "traduction": "Laisse-moi réfléchir et je te le dirai plus tard.",
+          "pinyin": "Ràng wǒ xiǎngxiang zài gàosu nǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "再",
+          "traduction": "de nouveau, encore",
+          "pinyin": "zài",
+          "nature": "adv."
+        },
+        {
+          "mot": "让",
+          "traduction": "laisser, permettre à",
+          "pinyin": "ràng",
+          "nature": "v."
+        },
+        {
+          "mot": "告诉",
+          "traduction": "dire, informer",
+          "pinyin": "gàosu",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "外边天气很好，我们出去运动运动吧！",
+          "traduction": "Il fait très beau dehors, allons faire de l'exercice !",
+          "pinyin": "Wàibian tiānqì hěn hǎo, wǒmen chūqu yùndòng yùndòng ba!"
+        },
+        {
+          "personnage": "B",
+          "texte": "你等等我，好吗？王老师让我给大卫打个电话。",
+          "traduction": "Attends-moi un instant, d'accord ? Le professeur Wang m'a demandé d'appeler David.",
+          "pinyin": "Nǐ děngdeng wǒ, hǎo ma? Wáng lǎoshī ràng wǒ gěi Dàwèi dǎ ge diànhuà."
+        },
+        {
+          "personnage": "A",
+          "texte": "回来再打吧。找大卫有什么事情吗？",
+          "traduction": "Rappelle-le après être rentré. Y a-t-il quelque chose à propos de David ?",
+          "pinyin": "Huílái zài dǎ ba. Zhǎo Dàwèi yǒu shénme shìqing ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "听说大卫病了，我想找时间去看看他。",
+          "traduction": "J'ai entendu dire que David est malade, je voudrais trouver du temps pour aller le voir.",
+          "pinyin": "Tīngshuō Dàwèi bìng le, wǒ xiǎng zhǎo shíjiān qù kànkan tā."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "等",
+          "traduction": "attendre",
+          "pinyin": "děng",
+          "nature": "v."
+        },
+        {
+          "mot": "找",
+          "traduction": "chercher",
+          "pinyin": "zhǎo",
+          "nature": "v."
+        },
+        {
+          "mot": "事情",
+          "traduction": "chose, affaire",
+          "pinyin": "shìqing",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "服务员，我房间的门打不开了。",
+          "traduction": "Serveur/Serveuse, la porte de ma chambre ne s'ouvre plus.",
+          "pinyin": "Fúwùyuán, wǒ fángjiān de mén dǎ bu kāi le."
+        },
+        {
+          "personnage": "B",
+          "texte": "您住哪个房间？",
+          "traduction": "Dans quelle chambre séjournez-vous ?",
+          "pinyin": "Nín zhù nǎge fángjiān?"
+        },
+        {
+          "personnage": "A",
+          "texte": "317。",
+          "traduction": "317.",
+          "pinyin": "Sān yāo qī."
+        },
+        {
+          "personnage": "B",
+          "texte": "好的，我叫人去看看。",
+          "traduction": "D'accord, je vais demander à quelqu'un d'aller vérifier.",
+          "pinyin": "Hǎo de, wǒ jiào rén qù kànkan."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "服务员",
+          "traduction": "serveur/serveuse, employé(e) de service",
+          "pinyin": "fúwùyuán",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你看看这几件衣服怎么样。",
+          "traduction": "Que penses-tu de ces vêtements ?",
+          "pinyin": "Nǐ kànkan zhè jǐ jiàn yīfu zěnmeyàng."
+        },
+        {
+          "personnage": "B",
+          "texte": "这件白的有点儿长，那件黑的有点儿贵。",
+          "traduction": "Cette blanche est un peu longue, celle noire est un peu chère.",
+          "pinyin": "Zhè jiàn bái de yǒudiǎnr cháng, nà jiàn hēi de yǒudiǎnr guì."
+        },
+        {
+          "personnage": "A",
+          "texte": "这件红的呢？这是今天新来的。",
+          "traduction": "Et celle-ci rouge ? C'est une nouveauté d'aujourd'hui.",
+          "pinyin": "Zhè jiàn hóng de ne? Zhè shì jīntiān xīn lái de."
+        },
+        {
+          "personnage": "B",
+          "texte": "让我再看看。",
+          "traduction": "Laisse-moi regarder encore.",
+          "pinyin": "Ràng wǒ zài kànkan."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "白",
+          "traduction": "blanc",
+          "pinyin": "bái",
+          "nature": "adj."
+        },
+        {
+          "mot": "黑",
+          "traduction": "noir",
+          "pinyin": "hēi",
+          "nature": "adj."
+        },
+        {
+          "mot": "贵",
+          "traduction": "cher, coûteux",
+          "pinyin": "guì",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La phrase interrogative avec «……，好吗»",
+      "sous_points": [
+        {
+          "structure": "..., 好吗?",
+          "description": "Utilisé pour demander l'avis ou l'opinion de quelqu'un.",
+          "exemples": [
+            {
+              "texte": "我们一起去吃饭，好吗?",
+              "traduction": "Mangeons ensemble, d'accord ?",
+              "pinyin": "Wǒmen yìqǐ qù chīfàn, hǎo ma?"
+            },
+            {
+              "texte": "你明天下午给我打电话，好吗?",
+              "traduction": "Tu m'appelleras demain après-midi, d'accord ?",
+              "pinyin": "Nǐ míngtiān xiàwǔ gěi wǒ dǎ diànhuà, hǎo ma?"
+            },
+            {
+              "texte": "我们下午去看电影，好吗?",
+              "traduction": "Allons-nous voir un film cet après-midi, d'accord ?",
+              "pinyin": "Wǒmen xiàwǔ qù kàn diànyǐng, hǎo ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe «再»",
+      "sous_points": [
+        {
+          "structure": "再 (zài)",
+          "description": "Indique la répétition ou la continuation d'une action ou d'un état. Il peut aussi indiquer qu'une action se produira dans certaines circonstances.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Les phrases pivot (兼语句)",
+      "sous_points": [
+        {
+          "structure": "兼语句 (jiānjùyǔ)",
+          "description": "Le prédicat d'une phrase pivot est composé de deux syntagmes verbaux, l'objet du premier verbe étant le sujet du second. Le premier verbe est souvent un verbe causatif, tel que «请» (inviter), «让» (laisser) et «叫» (demander).",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La répétition de verbes (动词的重叠) est utilisée pour exprimer une courte durée, une petite quantité, une légère intensité ou une tentative, avec un ton relativement décontracté et informel, et elle est souvent utilisée dans la langue parlée.",
+      "sous_points": [
+        {
+          "structure": "Verbes monosyllabiques : A → AA ou A一A",
+          "description": "Forme de répétition pour les verbes monosyllabiques.",
+          "exemples": [
+            {
+              "texte": "看看 / 看一看",
+              "traduction": "regarder un peu",
+              "pinyin": "kànkan / kàn yi kàn"
+            },
+            {
+              "texte": "读读 / 读一读",
+              "traduction": "lire un peu",
+              "pinyin": "dúdu / dú yi dú"
+            }
+          ]
+        },
+        {
+          "structure": "Verbes disyllabiques : AB → ABAB",
+          "description": "Forme de répétition pour les verbes disyllabiques.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

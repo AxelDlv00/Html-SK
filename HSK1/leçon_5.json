@@ -1,0 +1,232 @@
+{
+  "leçon": 5,
+  "titre": "她女儿今年二十岁",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你家有几口人？",
+          "traduction": "Combien de personnes y a-t-il dans ta famille ?",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我家有三口人。",
+          "traduction": "Il y a trois personnes dans ma famille.",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "家",
+          "traduction": "famille",
+          "pinyin": "jiā",
+          "nature": "n."
+        },
+        {
+          "mot": "有",
+          "traduction": "avoir, il y a",
+          "pinyin": "yǒu",
+          "nature": "v."
+        },
+        {
+          "mot": "口",
+          "traduction": "(classificateur pour les membres de la famille, etc.)",
+          "pinyin": "kǒu",
+          "nature": "class."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你女儿几岁了？",
+          "traduction": "Quel âge a ta fille ?",
+          "pinyin": "Nǐ nǚ'ér jǐ suì le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她今年四岁了。",
+          "traduction": "Elle a quatre ans cette année.",
+          "pinyin": "Tā jīnnián sì suì le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "女儿",
+          "traduction": "fille",
+          "pinyin": "nǚ'ér",
+          "nature": "n."
+        },
+        {
+          "mot": "几",
+          "traduction": "combien (pour des nombres inférieurs à 10)",
+          "pinyin": "jǐ",
+          "nature": "pron."
+        },
+        {
+          "mot": "岁",
+          "traduction": "an (d'âge)",
+          "pinyin": "suì",
+          "nature": "class."
+        },
+        {
+          "mot": "了",
+          "traduction": "(particule indiquant un changement ou une nouvelle situation)",
+          "pinyin": "le",
+          "nature": "part."
+        },
+        {
+          "mot": "今年",
+          "traduction": "cette année",
+          "pinyin": "jīnnián",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "李老师多大了？",
+          "traduction": "Quel âge a le professeur Li ?",
+          "pinyin": "Lǐ lǎoshī duō dà le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她今年50岁了。",
+          "traduction": "Elle a 50 ans cette année.",
+          "pinyin": "Tā jīnnián wǔshí suì le."
+        },
+        {
+          "personnage": "A",
+          "texte": "她女儿呢？",
+          "traduction": "Et sa fille ?",
+          "pinyin": "Tā nǚ'ér ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她女儿今年20岁。",
+          "traduction": "Sa fille a 20 ans cette année.",
+          "pinyin": "Tā nǚ'ér jīnnián èrshí suì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "多",
+          "traduction": "(indique un degré ou une étendue)",
+          "pinyin": "duō",
+          "nature": "adv."
+        },
+        {
+          "mot": "大",
+          "traduction": "grand (pour l'âge)",
+          "pinyin": "dà",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le pronom interrogatif “几”",
+      "sous_points": [
+        {
+          "structure": "几",
+          "description": "Le pronom interrogatif \"几\" est utilisé pour demander une quantité, généralement pour des nombres inférieurs à 10.",
+          "exemples": [
+            {
+              "texte": "你有几个汉语老师？",
+              "traduction": "Combien de professeurs de chinois as-tu ?",
+              "pinyin": "Nǐ yǒu jǐ ge Hànyǔ lǎoshī?"
+            },
+            {
+              "texte": "李老师家有几口人？",
+              "traduction": "Combien de personnes y a-t-il dans la famille du professeur Li ?",
+              "pinyin": "Lǐ lǎoshī jiā yǒu jǐ kǒu rén?"
+            },
+            {
+              "texte": "你女儿几岁了？",
+              "traduction": "Quel âge a ta fille ?",
+              "pinyin": "Nǐ nǚ'ér jǐ suì le?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Nombres inférieurs à 100",
+      "sous_points": [
+        {
+          "structure": "Nombres inférieurs à 100",
+          "description": "Cette section fait référence à une table de nombres non fournie dans le contenu Markdown.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“了” indiquant un changement",
+      "sous_points": [
+        {
+          "structure": "(phrase) + 了",
+          "description": "La particule \"了\" est utilisée à la fin d'une phrase pour indiquer un changement ou l'apparition d'une nouvelle situation.",
+          "exemples": [
+            {
+              "texte": "李老师今年50岁了。",
+              "traduction": "Le professeur Li a 50 ans cette année.",
+              "pinyin": "Lǐ lǎoshī jīnnián wǔshí suì le."
+            },
+            {
+              "texte": "我朋友的女儿今年四岁了。",
+              "traduction": "La fille de mon ami(e) a quatre ans cette année.",
+              "pinyin": "Wǒ péngyou de nǚ'ér jīnnián sì suì le."
+            },
+            {
+              "texte": "你女儿几岁了？",
+              "traduction": "Quel âge a ta fille ?",
+              "pinyin": "Nǐ nǚ'ér jǐ suì le?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La phrase interrogative “多+大”",
+      "sous_points": [
+        {
+          "structure": "多 + 大",
+          "description": "L'expression “多+大” est utilisée dans une phrase pour poser une question sur l'âge.",
+          "exemples": [
+            {
+              "texte": "你多大了？",
+              "traduction": "Quel âge as-tu ?",
+              "pinyin": "Nǐ duō dà le?"
+            },
+            {
+              "texte": "你女儿今年多大了？",
+              "traduction": "Quel âge a ta fille cette année ?",
+              "pinyin": "Nǐ nǚ'ér jīnnián duō dà le?"
+            },
+            {
+              "texte": "李老师多大了？",
+              "traduction": "Quel âge a le professeur Li ?",
+              "pinyin": "Lǐ lǎoshī duō dà le?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

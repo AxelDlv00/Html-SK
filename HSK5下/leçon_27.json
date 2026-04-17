@@ -1,0 +1,461 @@
+{
+  "leçon": 27,
+  "titre": "下棋",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我父亲是一位象棋教练。那一年，我大学放假回家，父亲要跟我下棋，我高兴地答应了。",
+          "traduction": "Mon père est entraîneur d'échecs chinois. Cette année-là, je suis rentré à la maison pour les vacances universitaires, mon père a voulu jouer aux échecs avec moi, et j'ai accepté avec plaisir.",
+          "pinyin": "Wǒ fùqīn shì yī wèi xiàngqí jiàoliàn. Nà yī nián, wǒ dàxué fàngjià huí jiā, fùqīn yào gēn wǒ xiàqí, wǒ gāoxìng de dāyíng le."
+        },
+        {
+          "personnage": null,
+          "texte": "父亲让我先走三步。不到三分钟，我的棋子损失大半，棋盘上空空的，只剩下几个子了。没办法，眼睁睁看着父亲“将军”，我输了。",
+          "traduction": "Mon père m'a laissé faire trois pas en premier. En moins de trois minutes, la plupart de mes pièces étaient perdues, l'échiquier était vide, il ne restait que quelques pièces. Sans solution, j'ai regardé, impuissant, mon père \"mettre en échec\", j'ai perdu.",
+          "pinyin": "Fùqīn ràng wǒ xiān zǒu sānbù. Bù dào sān fēnzhōng, wǒ de qízǐ sǔnshī dàbàn, qípán shàng kōngkōng de, zhī shèng xià jǐ ge zǐ le. Méi bànfǎ, yǎnzhengzheng kànzhe fùqīn “jiāngjūn”, wǒ shū le."
+        },
+        {
+          "personnage": null,
+          "texte": "我不服气，说：“这次运气不好，再来！”第二局又输了，“这次没发挥好，我们再来”！几局下来，基本上都是不到10分钟我就败下阵来。我有些灰心。父亲看着我说：“你初学棋，输是正常的。但是你要知道输在什么地方，要吸取教训。否则，你就再下上10年，也未必能赢。”",
+          "traduction": "Je n'étais pas convaincu, je dis : \"Cette fois, je n'ai pas eu de chance, encore une fois !\" La deuxième partie, j'ai encore perdu, \"Cette fois, je n'ai pas bien joué, recommençons !\" Après quelques parties, j'étais généralement battu en moins de 10 minutes. J'étais un peu découragé. Mon père m'a regardé et m'a dit : \"Tu débutes aux échecs, perdre est normal. Mais tu dois savoir où tu as perdu, et en tirer des leçons. Sinon, même si tu joues encore 10 ans, tu ne pourras peut-être pas gagner.\"",
+          "pinyin": "Wǒ bù fúqì, shuō: “Zhè cì yùnqì bù hǎo, zài lái!” Dì èr jú yòu shū le, “zhè cì méi fāhuī hǎo, wǒmen zài lái”! Jǐ jú xiàlái, jīběn shàng dōu shì bù dào shí fēnzhōng wǒ jiù bàixiàzhènlai. Wǒ yǒuxiē huīxīn. Fùqīn kànzhe wǒ shuō: “Nǐ chū xué qí, shū shì zhèngcháng de. Dànshì nǐ yào zhīdào shū zài shénme dìfang, yào xīqǔ jiàoxùn. Fǒuzé, nǐ jiù zài xià shàng shí nián, yě wèibì néng yíng.”"
+        },
+        {
+          "personnage": null,
+          "texte": "“我知道，我技术没你好，经验也不足。”",
+          "traduction": "\"Je sais, ma technique n'est pas aussi bonne que la tienne, et mon expérience est insuffisante.\"",
+          "pinyin": "“Wǒ zhīdào, wǒ jìshù méi nǐ hǎo, jīngyàn yě bùzú.”"
+        },
+        {
+          "personnage": null,
+          "texte": "“这只是次要因素，不是最重要的。”",
+          "traduction": "\"Ce ne sont que des facteurs secondaires, pas les plus importants.\"",
+          "pinyin": "“Zhè zhǐ shì cìyào yīnsù, bù shì zuì zhòngyào de.”"
+        },
+        {
+          "personnage": null,
+          "texte": "“那最重要的是什么？”我奇怪地问。",
+          "traduction": "\"Alors, qu'est-ce qui est le plus important ?\" J'ai demandé étrangement.",
+          "pinyin": "“Nà zuì zhòngyào de shì shénme?” Wǒ qíguài de wèn."
+        },
+        {
+          "personnage": null,
+          "texte": "“最重要的问题在于你心态不对。你不够珍惜你的棋子。”",
+          "traduction": "\"Le problème le plus important est que ta mentalité n'est pas bonne. Tu ne chéris pas assez tes pièces.\"",
+          "pinyin": "“Zuì zhòngyào de wèntí zàiyú nǐ xīntài bù duì. Nǐ bù gòu zhēnxī nǐ de qízǐ.”"
+        },
+        {
+          "personnage": null,
+          "texte": "“怎么不珍惜呀？我每走一步，都想半天。”我否认说。",
+          "traduction": "\"Comment ça, je ne les chéris pas ? À chaque coup, j'y réfléchis longtemps.\" J'ai nié.",
+          "pinyin": "“Zěnme bù zhēnxī ya? Wǒ měi zǒu yī bù, dōu xiǎng bàntiān.” Wǒ fǒurèn shuō."
+        },
+        {
+          "personnage": null,
+          "texte": "“那是后来。开始你是这样吗？我仔细观察过，你三分之二的棋子是在前三分之一的时间失去的。这期间你好像很有把握，下棋时不假思索，拿起来就走，失去了也不觉得可惜。因为你觉得棋子很多，失一两个不算什么。后三分之二的时间，你又犯了相反的错误：对棋子过于珍惜，每走一步都过于谨慎，一个棋子也不想失，反而一个一个都失去了。”",
+          "traduction": "\"C'était plus tard. Était-ce le cas au début ? J'ai observé attentivement, les deux tiers de tes pièces ont été perdues dans le premier tiers du temps. Pendant cette période, tu semblais très confiant, tu jouais sans réfléchir, tu prenais et tu déplaçais, et tu ne regrettais pas les pertes. Parce que tu pensais avoir beaucoup de pièces, en perdre une ou deux n'était rien. Dans les deux tiers du temps suivants, tu as commis l'erreur inverse : tu chérissais trop tes pièces, tu étais trop prudent à chaque coup, tu ne voulais pas perdre une seule pièce, mais tu les as toutes perdues une par une.\"",
+          "pinyin": "“Nà shì hòulái. Kāishǐ nǐ shì zhèyàng ma? Wǒ zǐxì guānchá guo, nǐ sānfēnzhī'èr de qízǐ shì zài qián sānfēnzhīyī de shíjiān shīqù de. Zhè qíjiān nǐ hǎoxiàng hěn yǒu bǎwò, xiàqí shí bù jiǎ sīsuǒ, ná qǐlái jiù zǒu, shīqù le yě bù juédé kěxī. Yīnwèi nǐ juédé qízǐ hěn duō, shī yī liǎng ge bù suàn shénme. Hòu sānfēnzhī'èr de shíjiān, nǐ yòu fàn le xiāngfǎn de cuòwù: Duì qízǐ guòyú zhēnxī, měi zǒu yī bù dōu guòyú jǐnshèn, yī ge qízǐ yě bù xiǎng shī, fǎn'ér yī ge yī ge dōu shīqù le.”"
+        },
+        {
+          "personnage": null,
+          "texte": "说到这，父亲停下来，把棋子重新在棋盘上摆好，抬起头，看着我，问：“这是一盘待下的棋。我问你，下棋的基本原则是什么？”",
+          "traduction": "Arrivé là, mon père s'est arrêté, a réorganisé les pièces sur l'échiquier, a levé la tête, m'a regardé et a demandé : \"Ceci est une partie d'échecs à jouer. Je te demande, quel est le principe fondamental pour jouer aux échecs ?\"",
+          "pinyin": "Shuō dào zhè, fùqīn tíng xiàlái, bǎ qízǐ chóngxīn zài qípán shàng bǎi hǎo, tái qǐtóu, kànzhe wǒ, wèn: “Zhè shì yī pán dàixià de qí. Wǒ wèn nǐ, xiàqí de jīběn yuánzé shì shénme?”"
+        },
+        {
+          "personnage": null,
+          "texte": "我想也没想，脱口而出：“赢啊！”",
+          "traduction": "Sans même réfléchir, j'ai laissé échapper : \"Gagner !\"",
+          "pinyin": "Wǒ xiǎng yě méi xiǎng, tuōkǒu'érchū: “Yíng a!”"
+        },
+        {
+          "personnage": null,
+          "texte": "“那是目的。”父亲用责备的眼光看了我一眼，“至于原则，是要考虑得失。有得必然有失，有失才会有得。每走一步，你事先都应该想清楚：为了赢得什么，你愿意失去什么，这样才可能赢。可惜，大部分人都像你这样，开始不考虑得失，等到后来失去得多了，又开始舍不得，后果就是屡下屡败。其实不仅是下棋，人生也是如此啊！”",
+          "traduction": "\"C'est l'objectif.\" Mon père m'a jeté un regard réprobateur, \"Quant au principe, c'est de considérer les gains et les pertes. S'il y a un gain, il y aura inévitablement une perte ; ce n'est qu'avec une perte qu'il peut y avoir un gain. À chaque coup, tu devrais réfléchir clairement à l'avance : pour gagner quoi, es-tu prêt à perdre quoi ? C'est ainsi que tu pourras gagner. Malheureusement, la plupart des gens sont comme toi, au début ils ne considèrent pas les gains et les pertes, et quand ils ont trop perdu plus tard, ils commencent à regretter (ne pas vouloir abandonner), le résultat est une défaite après l'autre. En fait, ce n'est pas seulement aux échecs, la vie est aussi comme ça !\"",
+          "pinyin": "“Nà shì mùdì.” Fùqīn yòng zébèi de yǎnguāng kàn le wǒ yī yǎn, “Zhìyú yuánzé, shì yào kǎolǜ déshī. Yǒu dé bìrán yǒu shī, yǒu shī cái huì yǒu dé. Měi zǒu yī bù, nǐ shìxiān dōu yīnggāi xiǎng qīngchǔ: Wèile yíngdé shénme, nǐ yuànyì shīqù shénme, zhèyàng cái kěnéng yíng. Kěxī, dà bùfèn rén dōu xiàng nǐ zhèyàng, kāishǐ bù kǎolǜ déshī, děngdào hòulái shīqù de duō le, yòu kāishǐ shěbudé, hòuguǒ jiù shì lǚ xià lǚ bài. Qíshí bùjǐn shì xiàqí, rénshēng yě shì rúcǐ a!”"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "象棋",
+          "traduction": "(échecs) chinois, jeu de plateau",
+          "pinyin": "xiàngqí",
+          "nature": "n."
+        },
+        {
+          "mot": "教练",
+          "traduction": "entraîneur, instructeur",
+          "pinyin": "jiàoliàn",
+          "nature": "n."
+        },
+        {
+          "mot": "答应",
+          "traduction": "être d'accord, promettre",
+          "pinyin": "dāyíng",
+          "nature": "v."
+        },
+        {
+          "mot": "棋子",
+          "traduction": "pièce d'échecs",
+          "pinyin": "qízǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "损失",
+          "traduction": "perdre, subir une perte",
+          "pinyin": "sǔnshī",
+          "nature": "v./n."
+        },
+        {
+          "mot": "大半",
+          "traduction": "la majeure partie, la plupart",
+          "pinyin": "dàbàn",
+          "nature": "n."
+        },
+        {
+          "mot": "棋盘",
+          "traduction": "échiquier",
+          "pinyin": "qípán",
+          "nature": "n."
+        },
+        {
+          "mot": "空",
+          "traduction": "vide",
+          "pinyin": "kōng",
+          "nature": "adj."
+        },
+        {
+          "mot": "眼睁睁",
+          "traduction": "regarder, impuissant, sans pouvoir intervenir",
+          "pinyin": "yǎnzhengzheng",
+          "nature": "adv."
+        },
+        {
+          "mot": "将军",
+          "traduction": "mettre en échec (aux échecs)",
+          "pinyin": "jiāngjūn",
+          "nature": "v."
+        },
+        {
+          "mot": "服气",
+          "traduction": "être convaincu, admettre sa défaite",
+          "pinyin": "fúqì",
+          "nature": "v."
+        },
+        {
+          "mot": "运气",
+          "traduction": "chance, bonne fortune",
+          "pinyin": "yùnqì",
+          "nature": "n."
+        },
+        {
+          "mot": "发挥",
+          "traduction": "donner le meilleur de soi-même, faire valoir",
+          "pinyin": "fāhuī",
+          "nature": "v."
+        },
+        {
+          "mot": "败下阵来",
+          "traduction": "être vaincu",
+          "pinyin": "bàixiàzhènlai",
+          "nature": "idm."
+        },
+        {
+          "mot": "灰心",
+          "traduction": "être découragé, se décourager",
+          "pinyin": "huīxīn",
+          "nature": "v."
+        },
+        {
+          "mot": "吸取",
+          "traduction": "assimiler, tirer (une leçon)",
+          "pinyin": "xīqǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "教训",
+          "traduction": "leçon, moralité",
+          "pinyin": "jiàoxùn",
+          "nature": "n."
+        },
+        {
+          "mot": "否则",
+          "traduction": "sinon, autrement",
+          "pinyin": "fǒuzé",
+          "nature": "conj."
+        },
+        {
+          "mot": "未必",
+          "traduction": "pas nécessairement, pas forcément",
+          "pinyin": "wèibì",
+          "nature": "adv."
+        },
+        {
+          "mot": "技术",
+          "traduction": "technique, technologie",
+          "pinyin": "jìshù",
+          "nature": "n."
+        },
+        {
+          "mot": "经验",
+          "traduction": "expérience",
+          "pinyin": "jīngyàn",
+          "nature": "n."
+        },
+        {
+          "mot": "不足",
+          "traduction": "insuffisant, pas assez",
+          "pinyin": "bùzú",
+          "nature": "adj."
+        },
+        {
+          "mot": "次要",
+          "traduction": "secondaire",
+          "pinyin": "cìyào",
+          "nature": "adj."
+        },
+        {
+          "mot": "因素",
+          "traduction": "facteur",
+          "pinyin": "yīnsù",
+          "nature": "n."
+        },
+        {
+          "mot": "在于",
+          "traduction": "résider dans, consister en",
+          "pinyin": "zàiyú",
+          "nature": "v."
+        },
+        {
+          "mot": "心态",
+          "traduction": "état d'esprit, mentalité",
+          "pinyin": "xīntài",
+          "nature": "n."
+        },
+        {
+          "mot": "珍惜",
+          "traduction": "chérir, apprécier",
+          "pinyin": "zhēnxī",
+          "nature": "v."
+        },
+        {
+          "mot": "否认",
+          "traduction": "nier, désavouer",
+          "pinyin": "fǒurèn",
+          "nature": "v."
+        },
+        {
+          "mot": "仔细",
+          "traduction": "attentif, minutieux",
+          "pinyin": "zǐxì",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "观察",
+          "traduction": "observer",
+          "pinyin": "guānchá",
+          "nature": "v."
+        },
+        {
+          "mot": "三分之二",
+          "traduction": "deux tiers",
+          "pinyin": "sānfēnzhī'èr",
+          "nature": "n."
+        },
+        {
+          "mot": "把握",
+          "traduction": "saisir, tenir, assurance",
+          "pinyin": "bǎwò",
+          "nature": "v./n."
+        },
+        {
+          "mot": "不假思索",
+          "traduction": "sans réfléchir, sans hésitation",
+          "pinyin": "bù jiǎ sīsuǒ",
+          "nature": "idm."
+        },
+        {
+          "mot": "可惜",
+          "traduction": "dommage, regrettable",
+          "pinyin": "kěxī",
+          "nature": "adj."
+        },
+        {
+          "mot": "犯",
+          "traduction": "commettre (une erreur), enfreindre",
+          "pinyin": "fàn",
+          "nature": "v."
+        },
+        {
+          "mot": "相反",
+          "traduction": "opposé, contraire",
+          "pinyin": "xiāngfǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "过于",
+          "traduction": "trop, excessivement",
+          "pinyin": "guòyú",
+          "nature": "adv."
+        },
+        {
+          "mot": "谨慎",
+          "traduction": "prudent, circonspect",
+          "pinyin": "jǐnshèn",
+          "nature": "adj."
+        },
+        {
+          "mot": "反而",
+          "traduction": "au contraire, inversement",
+          "pinyin": "fǎn'ér",
+          "nature": "adv."
+        },
+        {
+          "mot": "待",
+          "traduction": "attendre, devoir (ici: à jouer)",
+          "pinyin": "dài",
+          "nature": "v."
+        },
+        {
+          "mot": "脱口而出",
+          "traduction": "laisser échapper (une parole)",
+          "pinyin": "tuōkǒu'érchū",
+          "nature": "idm."
+        },
+        {
+          "mot": "责备",
+          "traduction": "réprimander, reprocher",
+          "pinyin": "zébèi",
+          "nature": "v."
+        },
+        {
+          "mot": "至于",
+          "traduction": "quant à, en ce qui concerne",
+          "pinyin": "zhìyú",
+          "nature": "conj."
+        },
+        {
+          "mot": "原则",
+          "traduction": "principe",
+          "pinyin": "yuánzé",
+          "nature": "n."
+        },
+        {
+          "mot": "得失",
+          "traduction": "gains et pertes, avantages et inconvénients",
+          "pinyin": "déshī",
+          "nature": "n."
+        },
+        {
+          "mot": "必然",
+          "traduction": "inévitablement, nécessairement",
+          "pinyin": "bìrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "事先",
+          "traduction": "à l'avance, au préalable",
+          "pinyin": "shìxiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "舍不得",
+          "traduction": "regretter de devoir abandonner/se séparer",
+          "pinyin": "shěbudé",
+          "nature": "v."
+        },
+        {
+          "mot": "后果",
+          "traduction": "conséquence",
+          "pinyin": "hòuguǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "屡下屡败",
+          "traduction": "perdre partie après partie, défaite après défaite",
+          "pinyin": "lǚ xià lǚ bài",
+          "nature": "idm."
+        },
+        {
+          "mot": "如此",
+          "traduction": "ainsi, de cette manière",
+          "pinyin": "rúcǐ",
+          "nature": "conj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国人常常把下棋和人生相比较，说“人生如棋”。这句话可以解释成很多意思，比如：人生就像下棋一样，要有全局观念，不能只看一时一地的情况，要考虑得全面，照顾到全局；或者人生就像下棋一样，一步走错，可能会造成很大的影响；还有人说人生就像下棋一样，必须遵守游戏规则……",
+          "traduction": "Les Chinois comparent souvent le jeu d'échecs à la vie, en disant : \"La vie est comme une partie d'échecs\". Cette phrase peut être interprétée de nombreuses manières, par exemple : la vie est comme une partie d'échecs, il faut avoir une vision globale, ne pas se limiter à une situation momentanée, il faut tout considérer de manière exhaustive et prendre soin de l'ensemble ; ou la vie est comme une partie d'échecs, une erreur peut avoir de grandes conséquences ; d'autres disent que la vie est comme une partie d'échecs, il faut respecter les règles du jeu...",
+          "pinyin": "Zhōngguó rén chángcháng bǎ xiàqí hé rénshēng xiāng bǐjiào, shuō “rénshēng rú qí”. Zhè jù huà kěyǐ jiěshì chéng hěnduō yìsi, bǐrú: Rénshēng jiù xiàng xiàqí yīyàng, yào yǒu quánjú guānniàn, bù néng zhǐ kàn yī shí yī dì de qíngkuàng, yào kǎolǜ de quánmiàn, zhàogù dào quánjú; huòzhě rénshēng jiù xiàng xiàqí yīyàng, yī bù zǒu cuò, kěnéng huì zàochéng hěn dà de yǐngxiǎng; hái yǒu rén shuō rénshēng jiù xiàng xiàqí yīyàng, bìxū zūnshǒu yóuxì guīzé..."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure \"动词 + 下来\" (verbe + xiàlái) indique l'achèvement, et parfois implique également le détachement ou la fixation.",
+      "sous_points": [
+        {
+          "structure": "动词 + 下来 (achèvement/détachement/fixation)",
+          "description": "Utilisé après un verbe pour exprimer la complétude d'une action, avec des nuances de fixation ou de détachement.",
+          "exemples": [
+            {
+              "texte": "你的论文大概什么时候发表？定下来了吗？",
+              "traduction": "Quand votre thèse sera-t-elle publiée ? Est-ce déjà fixé ?",
+              "pinyin": "Nǐ de lùnwén dàgài shénme shíhou fābiǎo? Dìng xiàlái le ma?"
+            },
+            {
+              "texte": "你看，那张纸是从这本书里撕（sī, to tear, to rip）下来的。",
+              "traduction": "Regarde, ce papier a été déchiré de ce livre.",
+              "pinyin": "Nǐ kàn, nà zhāng zhǐ shì cóng zhè běn shū lǐ sī (sī, to tear, to rip) xiàlái de."
+            },
+            {
+              "texte": "几局下来，基本上都是不到10分钟我就败下阵来。",
+              "traduction": "Après quelques parties, j'étais généralement battu en moins de 10 minutes.",
+              "pinyin": "Jǐ jú xiàlái, jīběn shàng dōu shì bù dào shí fēnzhōng wǒ jiù bàixiàzhènlai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "\"舍不得\" (shěbudé), verbe, exprime le fait de ne pas vouloir abandonner, dépenser ou utiliser quelque chose. Sa forme affirmative \"舍得\" (shědé) est souvent utilisée dans les questions, les réponses ou les comparaisons.",
+      "sous_points": [
+        {
+          "structure": "舍不得 (ne pas vouloir se séparer de / regretter d'abandonner)",
+          "description": "Exprime une réticence ou un regret à abandonner, dépenser, ou se séparer de quelque chose ou quelqu'un.",
+          "exemples": [
+            {
+              "texte": "把你最喜欢的玩具送给小朋友，你舍得吗？",
+              "traduction": "Es-tu prêt à donner ton jouet préféré à un enfant ?",
+              "pinyin": "Bǎ nǐ zuì xǐhuan de wánjù sòng gěi xiǎopéngyǒu, nǐ shědé ma?"
+            },
+            {
+              "texte": "有些人对于把钱花在为家庭和自己的生活增加乐趣的事情上，总是有些舍不得。",
+              "traduction": "Certaines personnes sont toujours un peu réticentes à dépenser de l'argent pour des choses qui ajoutent du plaisir à leur vie familiale et personnelle.",
+              "pinyin": "Yǒuxiē rén duìyú bǎ qián huā zài wèi jiātíng hé zìjǐ de shēnghuó zēngjiā lèqù de shìqíng shàng, zǒng shì yǒuxiē shěbudé."
+            },
+            {
+              "texte": "可惜，大部分人都像你这样，开始不考虑得失，等到后来失去得多了，又开始舍不得，后果就是屡下屡败。",
+              "traduction": "Malheureusement, la plupart des gens sont comme toi, au début ils ne considèrent pas les gains et les pertes, et quand ils ont trop perdu plus tard, ils commencent à regretter (ne pas vouloir abandonner), le résultat est une défaite après l'autre.",
+              "pinyin": "Kěxī, dà bùfèn rén dōu xiàng nǐ zhèyàng, kāishǐ bù kǎolǜ déshī, děngdào hòulái shīqù de duō le, yòu kāishǐ shěbudé, hòuguǒ jiù shì lǚ xià lǚ bài."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

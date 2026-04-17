@@ -1,0 +1,676 @@
+{
+  "leçon": 11,
+  "titre": "Méthodes d'apprentissage et avantages de la lecture",
+  "textes": [
+    {
+      "texte_numero": "11-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "大卫",
+          "texte": "你来中国才一年，汉语就说得这么流利，真厉害！",
+          "traduction": "Tu n'es venu en Chine que depuis un an, et tu parles chinois si couramment, c'est vraiment impressionnant !",
+          "pinyin": "Nǐ lái Zhōngguó cái yì nián, Hànyǔ jiù shuō de zhème liúlì, zhēn lìhai!"
+        },
+        {
+          "personnage": "马克",
+          "texte": "谢谢！其实我的语法不太好，很多句子说得都不太准确。",
+          "traduction": "Merci ! En fait, ma grammaire n'est pas très bonne, beaucoup de phrases que je dis ne sont pas très précises.",
+          "pinyin": "Xièxie! Qíshí wǒ de yǔfǎ bú tài hǎo, hěn duō jùzi shuō de dōu bú tài zhǔnquè."
+        },
+        {
+          "personnage": "大卫",
+          "texte": "但是我看你跟中国人交流没什么问题，你是怎么做到的？",
+          "traduction": "Mais je vois que tu n'as aucun problème pour communiquer avec les Chinois, comment as-tu fait ?",
+          "pinyin": "Dànshì wǒ kàn nǐ gēn Zhōngguó rén jiāoliú méi shénme wèntí, nǐ shì zěnme zuò dào de?"
+        },
+        {
+          "personnage": "马克",
+          "texte": "平时多交一些中国朋友，经常和他们聊天儿，听说能力自然就能得到很大的提高。另外，我建议你坚持看中文报纸，这样能学到很多新词语。",
+          "traduction": "Normalement, je me fais plus d'amis chinois, je discute souvent avec eux, et mes capacités d'écoute et d'expression s'améliorent naturellement beaucoup. De plus, je te suggère de persévérer à lire des journaux chinois, ainsi tu pourras apprendre beaucoup de nouveaux mots.",
+          "pinyin": "Píngshí duō jiāo yìxiē Zhōngguó péngyou, jīngcháng hé tāmen liáo tiānr, tīng shuō nénglì zìrán jiù néng dédào hěn dà de tígāo. Lìngwài, wǒ jiànyì nǐ jiānchí kàn Zhōngwén bàozhǐ, zhèyàng néng xuédào hěn duō xīn cíyǔ."
+        },
+        {
+          "personnage": "大卫",
+          "texte": "你太厉害了！连中文报纸都看得懂。",
+          "traduction": "Tu es trop fort ! Tu arrives même à comprendre les journaux chinois.",
+          "pinyin": "Nǐ tài lìhai le! Lián Zhōngwén bàozhǐ dōu kàn de dǒng."
+        },
+        {
+          "personnage": "马克",
+          "texte": "刚开始肯定有困难，不过遇到不认识的词语，你可以查词典，然后写在本子上，有空儿就拿出来复习一下，慢慢地就会发现中文报纸也没那么难了。",
+          "traduction": "Au début, c'est sûrement difficile, mais si tu rencontres des mots que tu ne connais pas, tu peux chercher dans le dictionnaire, puis les écrire dans un carnet, et les revoir dès que tu as du temps libre. Petit à petit, tu découvriras que les journaux chinois ne sont pas si difficiles.",
+          "pinyin": "Gāng kāishǐ kěndìng yǒu kùnnán, búguò yùdào bú rènshí de cíyǔ, nǐ kěyǐ chá cídiǎn, ránhòu xiě zài běnzi shang, yǒu kòngr jiù ná chūlái fùxí yíxià, mànman de jiù huì fāxiàn Zhōngwén bàozhǐ yě méi nàme nán le."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": "11-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小夏",
+          "texte": "考试结束了，你对自己的成绩满意吗？",
+          "traduction": "L'examen est terminé, es-tu satisfait de tes résultats ?",
+          "pinyin": "Kǎoshì jiéshù le, nǐ duì zìjǐ de chéngjì mǎnyì ma?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "说真的，我不太满意。这次阅读考试的题太多了，我没做完。",
+          "traduction": "Pour être honnête, je ne suis pas très satisfait. Il y avait trop de questions à l'examen de lecture cette fois-ci, je n'ai pas eu le temps de toutes les faire.",
+          "pinyin": "Shuō zhēn de, wǒ bú tài mǎnyì. Zhè cì yuèdú kǎoshì de tí tài duō le, wǒ méi zuò wán."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "两个小时的时间应该来得及吧？",
+          "traduction": "Deux heures, ça devrait être suffisant, non ?",
+          "pinyin": "Liǎng ge xiǎoshí de shíjiān yīnggāi láidejí ba?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "这次主要是因为我先做了比较难、比较复杂的题，结果花了太多时间，后面简单的题我虽然会，可是时间来不及，最后只好放弃了。",
+          "traduction": "Cette fois, c'est principalement parce que j'ai d'abord fait les questions les plus difficiles et les plus complexes, ce qui m'a fait perdre trop de temps. Les questions simples qui suivaient, je savais les faire, mais je n'ai pas eu le temps, et j'ai dû abandonner à la fin.",
+          "pinyin": "Zhè cì zhǔyào shì yīnwèi wǒ xiān zuòle bǐjiào nán, bǐjiào fùzá de tí, jiéguǒ huāle tài duō shíjiān, hòumiàn jiǎndān de tí wǒ suīrán huì, kěshì shíjiān láibují, zuìhòu zhǐhǎo fàngqì le."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "其实我考得也不怎么样。有几个填空题不会做，有几个选择题，实在想不出来该选哪个，就随便猜了一个答案，结果一个都没猜对。",
+          "traduction": "En fait, je n'ai pas très bien réussi non plus. Il y avait quelques questions à remplir que je ne savais pas faire, et pour plusieurs questions à choix multiples, je ne savais vraiment pas laquelle choisir, alors j'ai deviné une réponse au hasard, et je n'en ai pas eu une seule de juste.",
+          "pinyin": "Qíshí wǒ kǎo de yě bù zěnmeyàng. Yǒu jǐ ge tiánkòng tí bú huì zuò, yǒu jǐ ge xuǎnzé tí, shízài xiǎng bu chūlái gāi xuǎn nǎ ge, jiù suíbiàn cāile yí ge dá'àn, jiéguǒ yí ge dōu méi cāiduì."
+        },
+        {
+          "personnage": "小雨",
+          "texte": "看来要想考好，不但要认真复习，还得注意考试的方法，否则，会做的题也没时间做了。",
+          "traduction": "Il semble que pour bien réussir l'examen, il faut non seulement réviser sérieusement, mais aussi faire attention à la méthode d'examen, sinon, même les questions que l'on sait faire n'auront pas le temps d'être traitées.",
+          "pinyin": "Kàn lái yào xiǎng kǎohǎo, bùdàn yào rènzhēn fùxí, hái děi zhùyì kǎoshì de fāngfǎ, fǒuzé, huì zuò de tí yě méi shíjiān zuò le."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": "11-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "你的客厅里怎么到处是书啊？这些书你都喜欢看吗？",
+          "traduction": "Comment se fait-il qu'il y ait des livres partout dans ton salon ? Tu aimes lire tous ces livres ?",
+          "pinyin": "Nǐ de kètīng li zěnme dàochù shì shū a? Zhèxiē shū nǐ dōu xǐhuan kàn ma?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "当然，我每天都要看书。无论是普通杂志，还是著名小说，只要打开它们，就会发现，世界上有那么多有意思的事情，有那么多不一样的生活。",
+          "traduction": "Bien sûr, je dois lire tous les jours. Qu'il s'agisse de magazines ordinaires ou de romans célèbres, il suffit de les ouvrir pour découvrir qu'il y a tant de choses intéressantes et tant de vies différentes dans le monde.",
+          "pinyin": "Dāngrán, wǒ měi tiān dōu yào kàn shū. Wúlùn shì pǔtōng zázhì, háishì zhùmíng xiǎoshuō, zhǐyào dǎkāi tāmen, jiù huì fāxiàn, shìjiè shang yǒu nàme duō yǒu yìsi de shìqíng, yǒu nàme duō bù yīyàng de shēnghuó."
+        },
+        {
+          "personnage": "小林",
+          "texte": "想不到你工作那么忙，还能每天坚持阅读。",
+          "traduction": "Je n'aurais jamais cru que tu pouvais lire tous les jours malgré ton travail si prenant.",
+          "pinyin": "Xiǎngbudào nǐ gōngzuò nàme máng, hái néng měi tiān jiānchí yuèdú."
+        },
+        {
+          "personnage": "小李",
+          "texte": "如果3分钟读一页书，半个小时就可以读10页。每天花半个小时来读书，一个月就可以读300页，差不多就是一本书了。",
+          "traduction": "Si on lit une page en 3 minutes, on peut lire 10 pages en une demi-heure. En consacrant une demi-heure par jour à la lecture, on peut lire 300 pages par mois, ce qui représente environ un livre.",
+          "pinyin": "Rúguǒ sān fēnzhōng dú yì yè shū, bàn ge xiǎoshí jiù kěyǐ dú shí yè. Měi tiān huā bàn ge xiǎoshí lái dú shū, yí ge yuè jiù kěyǐ dú sānbǎi yè, chàbuduō jiù shì yì běn shū le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "是啊，一个真正爱看书的人总能找出时间来阅读。",
+          "traduction": "Oui, une personne qui aime vraiment lire trouve toujours le temps de lire.",
+          "pinyin": "Shì a, yí ge zhēnzhèng ài kàn shū de rén zǒng néng zhǎo chū shíjiān lái yuèdú."
+        },
+        {
+          "personnage": "小李",
+          "texte": "坚持阅读，除了能增加知识外，还能帮助我减轻压力，人也会变得轻松起来。",
+          "traduction": "Persévérer dans la lecture, en plus d'augmenter les connaissances, peut aussi m'aider à réduire le stress, et on devient plus détendu.",
+          "pinyin": "Jiānchí yuèdú, chúle néng zēngjiā zhīshí wài, hái néng bāngzhù wǒ jiǎnqīng yālì, rén yě huì biàn de qīngsōng qǐlái."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": "11-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "根据调查，阅读能力好的人，不但容易找到工作，而且工资也比较高。",
+          "traduction": "Selon une enquête, les personnes ayant de bonnes capacités de lecture trouvent non seulement plus facilement un emploi, mais leur salaire est aussi plus élevé.",
+          "pinyin": "Gēnjù diàochá, yuèdú nénglì hǎo de rén, bùdàn róngyì zhǎodào gōngzuò, érqiě gōngzī yě bǐjiào gāo."
+        },
+        {
+          "personnage": null,
+          "texte": "怎么才能有效提高自己的阅读能力呢？做读书笔记就是其中一种好方法。",
+          "traduction": "Comment peut-on améliorer efficacement ses capacités de lecture ? Faire des notes de lecture est l'une de ces bonnes méthodes.",
+          "pinyin": "Zěnme cái néng yǒuxiào tígāo zìjǐ de yuèdú nénglì ne? Zuò dúshū bǐjì jiù shì qízhōng yì zhǒng hǎo fāngfǎ."
+        },
+        {
+          "personnage": null,
+          "texte": "读书笔记有很多种，最简单的就是把自己喜欢或者觉得有用的词语和句子记下来。",
+          "traduction": "Il existe de nombreux types de notes de lecture. Le plus simple est de noter les mots et phrases que l'on aime ou que l'on trouve utiles.",
+          "pinyin": "Dúshū bǐjì yǒu hěn duō zhǒng, zuì jiǎndàn de jiù shì bǎ zìjǐ xǐhuàn huòzhě juéde yǒuyòng de cíyǔ hé jùzi jì xialai."
+        },
+        {
+          "personnage": null,
+          "texte": "另外，在看完一篇文章或一本书之后，还可以把它的主要内容和自己的想法写下来。",
+          "traduction": "De plus, après avoir lu un article ou un livre, on peut également en écrire le contenu principal et ses propres idées.",
+          "pinyin": "Lìngwài, zài kànwán yì piān wénzhāng huò yì běn shū zhīhòu, hái kěyǐ bǎ tā de zhǔyào nèiróng hé zìjǐ de xiǎngfǎ xiě xialai."
+        },
+        {
+          "personnage": null,
+          "texte": "然而，你不能完全相信书本上的内容，要有自己的看法和判断。",
+          "traduction": "Cependant, tu ne peux pas croire complètement ce qui est écrit dans les livres ; tu dois avoir tes propres opinions et jugements.",
+          "pinyin": "Rán'ér, nǐ bù néng wánquán xiāngxìn shūběn shang de nèiróng, yào yǒu zìjǐ de kànfǎ hé pànduàn."
+        },
+        {
+          "personnage": null,
+          "texte": "坚持做读书笔记，对提高阅读能力有很大帮助。",
+          "traduction": "Persévérer à prendre des notes de lecture est d'une grande aide pour améliorer la capacité de lecture.",
+          "pinyin": "Jiānchí zuò dúshū bǐjì, duì tígāo yuèdú nénglì yǒu hěn dà bāngzhù."
+        }
+      ]
+    },
+    {
+      "texte_numero": "11-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "“读书好 (hǎo)，读好 (hào)书，好 (hào)读书”。",
+          "traduction": "« Lire est bon, lire de bons livres, aimer lire. »",
+          "pinyin": "“Dú shū hǎo, dú hǎo shū, hào dú shū”."
+        },
+        {
+          "personnage": null,
+          "texte": "虽然这句话只用了三个相同的汉字，但是不同的顺序却表示了不同的意思。",
+          "traduction": "Bien que cette phrase n'utilise que trois caractères chinois identiques, leur ordre différent exprime des significations différentes.",
+          "pinyin": "Suīrán zhè jù huà zhǐ yòngle sān ge xiāngtóng de Hànzì, dànshì bù tóng de shùnxù què biǎoshìle bù tóng de yìsi."
+        },
+        {
+          "personnage": null,
+          "texte": "首先，“读书好”说的是读书有很多好处；其次，每个人的时间都是有限的，不可能把世界上每一本书都读完，所以要读好的书；",
+          "traduction": "Premièrement, « 读书好 » (Dú shū hǎo) signifie que la lecture a de nombreux avantages ; deuxièmement, le temps de chacun est limité, il est impossible de lire tous les livres du monde, il faut donc lire de bons livres ;",
+          "pinyin": "Shǒuxiān, “dú shū hǎo” shuō de shì dú shū yǒu hěn duō hǎochù; qíci, měi ge rén de shíjiān dōu shì yǒuxiàn de, bù kěnéng bǎ shìjiè shang měi yì běn shū dōu dúwán, suǒyǐ yào dú hǎo de shū;"
+        },
+        {
+          "personnage": null,
+          "texte": "最后，“好读书”就是要养成阅读的习惯，使读书真正成为自己的兴趣爱好。",
+          "traduction": "Enfin, « 好读书 » (Hào dú shū) signifie qu'il faut prendre l'habitude de lire, afin que la lecture devienne véritablement un intérêt et un hobby.",
+          "pinyin": "Zuìhòu, “hào dú shū” jiù shì yào yǎngchéng yuèdú de xíguàn, shǐ dú shū zhēnzhèng chéngwéi zìjǐ de xìngqù àihào."
+        },
+        {
+          "personnage": null,
+          "texte": "阅读有许多好处，它能丰富你的知识，让你找到解决问题的办法；",
+          "traduction": "La lecture a de nombreux avantages, elle peut enrichir tes connaissances, te permettre de trouver des solutions aux problèmes ;",
+          "pinyin": "Yuèdú yǒu xǔduō hǎochù, tā néng fēngfù nǐ de zhīshi, ràng nǐ zhǎodào jiějué wèntí de bànfǎ."
+        },
+        {
+          "personnage": null,
+          "texte": "同时，它还会丰富你的情感，使你的生活更精彩。",
+          "traduction": "En même temps, elle enrichira aussi tes émotions et rendra ta vie plus merveilleuse.",
+          "pinyin": "Tóngshí, tā hái huì fēngfù nǐ de qínggǎn, shǐ nǐ de shēnghuó gèng jīngcǎi."
+        },
+        {
+          "personnage": null,
+          "texte": "所以，让阅读成为你的习惯吧！",
+          "traduction": "Alors, fais de la lecture ton habitude !",
+          "pinyin": "Suǒyǐ, ràng yuèdú chéngwéi nǐ de xíguàn ba!"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "阅读",
+      "traduction": "lire",
+      "pinyin": "yuèdú",
+      "nature": "v."
+    },
+    {
+      "mot": "来得及",
+      "traduction": "il est encore temps (de faire qch)",
+      "pinyin": "láidejí",
+      "nature": "v."
+    },
+    {
+      "mot": "复杂",
+      "traduction": "compliqué",
+      "pinyin": "fùzá",
+      "nature": "adj."
+    },
+    {
+      "mot": "只好",
+      "traduction": "ne pouvoir que, être obligé de",
+      "pinyin": "zhǐhǎo",
+      "nature": "adv."
+    },
+    {
+      "mot": "填空",
+      "traduction": "remplir les blancs",
+      "pinyin": "tiánkòng",
+      "nature": "v."
+    },
+    {
+      "mot": "猜",
+      "traduction": "deviner",
+      "pinyin": "cāi",
+      "nature": "v."
+    },
+    {
+      "mot": "否则",
+      "traduction": "sinon, autrement",
+      "pinyin": "fǒuzé",
+      "nature": "conj."
+    },
+    {
+      "mot": "调查",
+      "traduction": "enquêter, enquête",
+      "pinyin": "diàochá",
+      "nature": "v./n."
+    },
+    {
+      "mot": "阅读能力",
+      "traduction": "capacité de lecture",
+      "pinyin": "yuèdú nénglì",
+      "nature": "n."
+    },
+    {
+      "mot": "有效",
+      "traduction": "efficace",
+      "pinyin": "yǒuxiào",
+      "nature": "adj."
+    },
+    {
+      "mot": "读书笔记",
+      "traduction": "notes de lecture",
+      "pinyin": "dúshū bǐjì",
+      "nature": "n."
+    },
+    {
+      "mot": "其中",
+      "traduction": "parmi eux, dont",
+      "pinyin": "qízhōng",
+      "nature": "pron."
+    },
+    {
+      "mot": "词语",
+      "traduction": "mot, terme",
+      "pinyin": "cíyǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "文章",
+      "traduction": "article, essai",
+      "pinyin": "wénzhāng",
+      "nature": "n."
+    },
+    {
+      "mot": "然而",
+      "traduction": "cependant, pourtant",
+      "pinyin": "rán'ér",
+      "nature": "conj."
+    },
+    {
+      "mot": "完全",
+      "traduction": "complètement, entièrement",
+      "pinyin": "wánquán",
+      "nature": "adv."
+    },
+    {
+      "mot": "相信",
+      "traduction": "croire",
+      "pinyin": "xiāngxìn",
+      "nature": "v."
+    },
+    {
+      "mot": "看法",
+      "traduction": "opinion, point de vue",
+      "pinyin": "kànfǎ",
+      "nature": "n."
+    },
+    {
+      "mot": "判断",
+      "traduction": "juger, jugement",
+      "pinyin": "pànduàn",
+      "nature": "v./n."
+    },
+    {
+      "mot": "帮助",
+      "traduction": "aider, aide",
+      "pinyin": "bāngzhù",
+      "nature": "v./n."
+    },
+    {
+      "mot": "顺序",
+      "traduction": "ordre, séquence",
+      "pinyin": "shùnxù",
+      "nature": "n."
+    },
+    {
+      "mot": "表示",
+      "traduction": "exprimer, montrer",
+      "pinyin": "biǎoshì",
+      "nature": "v."
+    },
+    {
+      "mot": "首先",
+      "traduction": "d'abord, en premier lieu",
+      "pinyin": "shǒuxiān",
+      "nature": "adv."
+    },
+    {
+      "mot": "其次",
+      "traduction": "ensuite, deuxièmement",
+      "pinyin": "qícì",
+      "nature": "adv."
+    },
+    {
+      "mot": "有限",
+      "traduction": "limité",
+      "pinyin": "yǒuxiàn",
+      "nature": "adj."
+    },
+    {
+      "mot": "养成",
+      "traduction": "cultiver, prendre (une habitude)",
+      "pinyin": "yǎngchéng",
+      "nature": "v."
+    },
+    {
+      "mot": "习惯",
+      "traduction": "habitude, s'habituer",
+      "pinyin": "xíguàn",
+      "nature": "n./v."
+    },
+    {
+      "mot": "兴趣",
+      "traduction": "intérêt",
+      "pinyin": "xìngqù",
+      "nature": "n."
+    },
+    {
+      "mot": "爱好",
+      "traduction": "hobby, aimer",
+      "pinyin": "àihào",
+      "nature": "n./v."
+    },
+    {
+      "mot": "丰富",
+      "traduction": "enrichir, riche",
+      "pinyin": "fēngfù",
+      "nature": "v./adj."
+    },
+    {
+      "mot": "知识",
+      "traduction": "connaissance",
+      "pinyin": "zhīshi",
+      "nature": "n."
+    },
+    {
+      "mot": "解决",
+      "traduction": "résoudre",
+      "pinyin": "jiějué",
+      "nature": "v."
+    },
+    {
+      "mot": "办法",
+      "traduction": "méthode, solution",
+      "pinyin": "bànfǎ",
+      "nature": "n."
+    },
+    {
+      "mot": "情感",
+      "traduction": "émotion, sentiment",
+      "pinyin": "qínggǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "精彩",
+      "traduction": "merveilleux, splendide",
+      "pinyin": "jīngcǎi",
+      "nature": "adj."
+    },
+    {
+      "mot": "同时",
+      "traduction": "en même temps, simultanément",
+      "pinyin": "tóngshí",
+      "nature": "conj./n."
+    },
+    {
+      "mot": "著名",
+      "traduction": "célèbre",
+      "pinyin": "zhùmíng",
+      "nature": "adj."
+    },
+    {
+      "mot": "增加",
+      "traduction": "augmenter",
+      "pinyin": "zēngjiā",
+      "nature": "v."
+    },
+    {
+      "mot": "准确",
+      "traduction": "précis, exact",
+      "pinyin": "zhǔnquè",
+      "nature": "adj."
+    },
+    {
+      "mot": "内容",
+      "traduction": "contenu",
+      "pinyin": "nèiróng",
+      "nature": "n."
+    },
+    {
+      "mot": "厉害",
+      "traduction": "génial, impressionnant, sévère",
+      "pinyin": "lìhai",
+      "nature": "adj."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La préposition “连” (lián) est souvent utilisée dans la structure “连……也/都……” pour l'emphase. Le locuteur explique une autre situation en mettant l'accent sur un cas extrême.",
+      "sous_points": [
+        {
+          "structure": "连 + Sujet + 也/都 + ...",
+          "description": "Le nom suivant “连” peut être le sujet.",
+          "exemples": [
+            {
+              "texte": "如果连你自己都不喜欢自己，又怎么能让别人喜欢你呢？",
+              "traduction": "Si même toi, tu ne t'aimes pas, comment peux-tu faire en sorte que les autres t'aiment ?",
+              "pinyin": "Rúguǒ lián nǐ zìjǐ dōu bù xǐhuan zìjǐ, yòu zěnme néng ràng biérén xǐhuan nǐ ne?"
+            },
+            {
+              "texte": "广告越来越多，几乎无处不在。不只是电视上有广告，公共汽车、地铁上也有很多广告，连我住的楼的电梯里都有三个广告。",
+              "traduction": "Les publicités sont de plus en plus nombreuses, presque omniprésentes. Il n'y a pas seulement des publicités à la télévision, il y en a aussi beaucoup dans les bus et le métro, même dans l'ascenseur de l'immeuble où j'habite, il y en a trois.",
+              "pinyin": "Guǎnggào yuè lái yuè duō, jīhū wúchù bú zài. Bù zhǐ shì diànshì shang yǒu guǎnggào, gōnggòng qìchē, dìtiě shang yě yǒu hěn duō guǎnggào, lián wǒ zhù de lóu de diàntī lǐ dōu yǒu sān ge guǎnggào."
+            }
+          ]
+        },
+        {
+          "structure": "连 + Objet préposé + 也/都 + ...",
+          "description": "Le nom suivant “连” peut également être un objet préposé.",
+          "exemples": [
+            {
+              "texte": "你太厉害了！连中文报纸都看得懂。",
+              "traduction": "Tu es trop fort ! Tu arrives même à comprendre les journaux chinois.",
+              "pinyin": "Nǐ tài lìhai le! Lián Zhōngwén bàozhǐ dōu kàn de dǒng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La conjonction “否则” (fǒuzé) signifie “sinon” ou “autrement”. La phrase qui la suit indique le résultat déduit de la phrase précédente ou offre un autre choix.",
+      "sous_points": [
+        {
+          "structure": "..., 否则 + [conséquence/alternative]",
+          "description": "Exprime une conséquence si la condition préalable n'est pas remplie, ou propose une alternative.",
+          "exemples": [
+            {
+              "texte": "他一定有重要的事找你，否则不会打这么多次电话来。",
+              "traduction": "Il doit avoir quelque chose d'important à te dire, sinon il n'appellerait pas autant de fois.",
+              "pinyin": "Tā yídìng yǒu zhòngyào de shì zhǎo nǐ, fǒuzé bú huì dǎ zhème duō cì diànhuà lái."
+            },
+            {
+              "texte": "你最好下午四点前去公司找她，否则就明天早上再去。",
+              "traduction": "Tu ferais mieux d'aller la voir à l'entreprise avant quatre heures de l'après-midi, sinon tu devras y retourner demain matin.",
+              "pinyin": "Nǐ zuìhǎo xiàwǔ sì diǎn qián qù gōngsī zhǎo tā, fǒuzé jiù míngtiān zǎoshang zài qù."
+            },
+            {
+              "texte": "看来要想考好，不但要认真复习，还得注意考试的方法，否则会做的题也没时间做了。",
+              "traduction": "Il semble que pour bien réussir l'examen, il faut non seulement réviser sérieusement, mais aussi faire attention à la méthode d'examen, sinon, même les questions que l'on sait faire n'auront pas le temps d'être traitées.",
+              "pinyin": "Kàn lái yào xiǎng kǎohǎo, bùdàn yào rènzhēn fùxí, hái děi zhùyì kǎoshì de fāngfǎ, fǒuzé huì zuò de tí yě méi shíjiān zuò le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La conjonction “无论” (wúlùn) indique que le résultat ou la conclusion ne changera pas quelles que soient les circonstances. Elle est généralement utilisée dans la structure “无论……都/也……”. “无论” peut être suivi d'éléments coordonnés exprimant un choix, ou d'un pronom interrogatif indéfini.",
+      "sous_points": [
+        {
+          "structure": "无论 + [choix / pronom interrogatif indéfini] + 都/也 + ...",
+          "description": "Utilisé pour montrer qu'une situation reste inchangée quelles que soient les alternatives ou la référence indéfinie.",
+          "exemples": [
+            {
+              "texte": "无论是普通杂志，还是著名小说，只要打开它们，就会发现，世界上有那么多有意思的事情，有那么多不一样的生活。",
+              "traduction": "Qu'il s'agisse de magazines ordinaires ou de romans célèbres, il suffit de les ouvrir pour découvrir qu'il y a tant de choses intéressantes et tant de vies différentes dans le monde.",
+              "pinyin": "Wúlùn shì pǔtōng zázhì, háishì zhùmíng xiǎoshuō, zhǐyào dǎkāi tāmen, jiù huì fāxiàn, shìjiè shang yǒu nàme duō yǒu yìsi de shìqíng, yǒu nàme duō bù yīyàng de shēnghuó."
+            },
+            {
+              "texte": "无论做什么事都要注意方法，正确的方法可以让我们做得更好。",
+              "traduction": "Quelle que soit la chose que l'on fasse, il faut faire attention à la méthode, une méthode correcte peut nous permettre de mieux faire.",
+              "pinyin": "Wúlùn zuò shénme shì dōu yào zhùyì fāngfǎ, zhèngquè de fāngfǎ kěyǐ ràng wǒmen zuò de gèng hǎo."
+            },
+            {
+              "texte": "这次比赛他已经打出了自己最好的水平，无论结果怎么样，我们都应该为他高兴。",
+              "traduction": "Lors de cette compétition, il a déjà montré son meilleur niveau, quel que soit le résultat, nous devrions être heureux pour lui.",
+              "pinyin": "Zhè cì bǐsài tā yǐjīng dǎ chūle zìjǐ zuì hǎo de shuǐpíng, wúlùn jiéguǒ zěnmeyàng, wǒmen dōu yīnggāi wèi tā gāoxìng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Comparaison entre “无论” et “不管”.",
+      "sous_points": [
+        {
+          "structure": "Similarités",
+          "description": "Les deux peuvent être utilisés comme conjonctions, indiquant que le résultat ou la conclusion ne changera pas quelles que soient les circonstances. Ils sont souvent utilisés avec “都/也”. Les deux peuvent être suivis d'un pronom interrogatif indéfini ou d'éléments coordonnés exprimant un choix.",
+          "exemples": [
+            {
+              "texte": "无论/不管干什么事情，最好都能提前做好计划。",
+              "traduction": "Quelle que soit la chose à faire, il est préférable de faire un plan à l'avance.",
+              "pinyin": "Wúlùn/bùguǎn gàn shénme shìqíng, zuìhǎo dōu néng tíqián zuò hǎo jìhuà."
+            },
+            {
+              "texte": "无论/不管是烦恼的事，还是愉快的事，我每天都会在日记里记下来。",
+              "traduction": "Qu'il s'agisse de choses ennuyeuses ou de choses agréables, je les note toutes dans mon journal chaque jour.",
+              "pinyin": "Wúlùn/bùguǎn shì fánnǎo de shì, háishì yúkuài de shì, wǒ měi tiān dōu huì zài rìjì lǐ jì xiàlái."
+            }
+          ]
+        },
+        {
+          "structure": "Différences 1",
+          "description": "“不管” est plus couramment utilisé à l'oral et ne peut pas être suivi de mots formels ou classiques tels que “如何” (rúhé) ou “是否” (shìfǒu) ; “无论” est plus souvent utilisé à l'écrit et n'a pas cette restriction.",
+          "exemples": [
+            {
+              "texte": "无论如何，我都不会离开你。",
+              "traduction": "Quoi qu'il arrive, je ne te quitterai pas.",
+              "pinyin": "Wúlùn rúhé, wǒ dōu bú huì líkāi nǐ."
+            }
+          ]
+        },
+        {
+          "structure": "Différences 2",
+          "description": "“不管” peut être suivi d'une forme affirmative-négative ; lorsque “无论” est suivi d'une forme affirmative-négative, “还是/跟/与” est généralement utilisé entre les éléments affirmatif et négatif.",
+          "exemples": [
+            {
+              "texte": "不管热不热，他总是穿这么多。",
+              "traduction": "Qu'il fasse chaud ou non, il s'habille toujours autant.",
+              "pinyin": "Bùguǎn rè bu rè, tā zǒng shì chuān zhème duō."
+            },
+            {
+              "texte": "无论/不管热还是不热，他总是穿这么多。",
+              "traduction": "Qu'il fasse chaud ou non, il s'habille toujours autant.",
+              "pinyin": "Wúlùn/bùguǎn rè háishì bù rè, tā zǒng shì chuān zhème duō."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La conjonction “然而” (rán'ér) est utilisée au début de la deuxième partie d'une phrase pour indiquer un tournant de sens, principalement dans le langage écrit. Elle peut être suivie d'une virgule pour indiquer une pause.",
+      "sous_points": [
+        {
+          "structure": "..., 然而 + [phrase]",
+          "description": "Utilisé pour introduire une idée contrastante ou une tournure inattendue, similaire à 'cependant' ou 'pourtant'.",
+          "exemples": [
+            {
+              "texte": "他虽然失败了很多次，然而一直没有放弃。",
+              "traduction": "Bien qu'il ait échoué de nombreuses fois, il n'a jamais abandonné.",
+              "pinyin": "Tā suīrán shībài le hěn duō cì, rán'ér yìzhí méiyǒu fàngqì."
+            },
+            {
+              "texte": "很多人觉得自己的生活是幸福的，然而每个人对幸福的看法却不完全相同。",
+              "traduction": "Beaucoup de gens pensent que leur propre vie est heureuse, cependant, l'opinion de chacun sur le bonheur n'est pas tout à fait la même.",
+              "pinyin": "Hěn duō rén juéde zìjǐ de shēnghuó shì xìngfú de, rán'ér měi ge rén duì xìngfú de kànfǎ què bù wánquán xiāngtóng."
+            },
+            {
+              "texte": "另外，在看完一篇文章或一本书之后，还可以把它的主要内容和自己的想法写下来。然而，你不能完全相信书本上的内容，要有自己的看法和判断。",
+              "traduction": "De plus, après avoir lu un article ou un livre, on peut également en écrire le contenu principal et ses propres idées. Cependant, tu ne peux pas croire complètement ce qui est écrit dans les livres ; tu dois avoir tes propres opinions et jugements.",
+              "pinyin": "Lìngwài, zài kànwán yì piān wénzhāng huò yì běn shū zhīhòu, hái kěyǐ bǎ tā de zhǔyào nèiróng hé zìjǐ de xiǎngfǎ xiě xialai. Rán'ér, nǐ bù néng wánquán xiāngxìn shūběn shang de nèiróng, yào yǒu zìjǐ de kànfǎ hé pànduàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Le mot “同时” (tóngshí) peut être utilisé comme conjonction ou comme nom.",
+      "sous_points": [
+        {
+          "structure": "同时 (conjonction)",
+          "description": "En tant que conjonction, “同时” introduit une remarque supplémentaire, indiquant qu'une autre situation ou conséquence se produit. Il est souvent utilisé avec “又” (yòu), “也” (yě), ou “还” (hái).",
+          "exemples": [
+            {
+              "texte": "因为小孩子的想法没有那么复杂，所以他们总是很快乐。同时，小孩子也是最诚实的。",
+              "traduction": "Parce que les enfants n'ont pas des pensées si complexes, ils sont toujours très heureux. En même temps, les enfants sont aussi les plus honnêtes.",
+              "pinyin": "Yīnwèi xiǎoháizi de xiǎngfǎ méiyǒu nàme fùzá, suǒyǐ tāmen zǒng shì hěn kuàilè. Tóngshí, xiǎoháizi yě shì zuì chéngshí de."
+            },
+            {
+              "texte": "阅读有许多好处，它能丰富你的知识，让你找到解决问题的办法；同时，它还会丰富你的情感，使你的生活更精彩。",
+              "traduction": "La lecture a de nombreux avantages, elle peut enrichir tes connaissances, te permettre de trouver des solutions aux problèmes ; en même temps, elle enrichira aussi tes émotions et rendra ta vie plus merveilleuse.",
+              "pinyin": "Yuèdú yǒu xǔduō hǎochù, tā néng fēngfù nǐ de zhīshi, ràng nǐ zhǎodào jiějué wèntí de bànfǎ; tóngshí, tā hái huì fēngfù nǐ de qínggǎn, shǐ nǐ de shēnghuó gèng jīngcǎi."
+            }
+          ]
+        },
+        {
+          "structure": "在...的同时 (nom)",
+          "description": "En tant que nom, “同时” indique que des actions ou des événements se produisent au même moment. La structure courante est “在……（的）同时” (zài… (de) tóngshí), signifiant 'en même temps que...' ou 'pendant que...'.",
+          "exemples": [
+            {
+              "texte": "李教授讲的这个故事让人觉得好笑的同时，又让人觉得有些难过。",
+              "traduction": "L'histoire racontée par le professeur Li, tout en faisant rire les gens, les a aussi un peu attristés.",
+              "pinyin": "Lǐ jiàoshòu jiǎng de zhè ge gùshi ràng rén juéde hǎoxiào de tóngshí, yòu ràng rén juéde yǒuxiē nánguò."
+            },
+            {
+              "texte": "在学习汉语的同时，我还了解了中国文化，认识了很多中国朋友。",
+              "traduction": "En même temps que j'étudiais le chinois, j'ai aussi appris à connaître la culture chinoise et rencontré de nombreux amis chinois.",
+              "pinyin": "Zài xuéxí Hànyǔ de tóngshí, wǒ hái liǎojiě le Zhōngguó wénhuà, rènshí le hěn duō Zhōngguó péngyou."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

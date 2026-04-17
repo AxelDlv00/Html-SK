@@ -1,0 +1,676 @@
+{
+  "leçon": 4,
+  "titre": "不要太着急赚钱",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "听说你又换工作了？今年已经换了三次工作了吧？",
+          "traduction": "J'ai entendu dire que tu avais encore changé de travail ? Cette année, tu as déjà changé de travail trois fois, n'est-ce pas ?",
+          "pinyin": "Tīngshuō nǐ yòu huàn gōngzuò le? Jīnnián yǐjīng huànle sān cì gōngzuò le ba?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "别提了！我以为新工作比以前的好，没想到还没有以前好呢。",
+          "traduction": "N'en parlons plus ! Je pensais que le nouveau travail était meilleur qu'avant, mais je ne m'attendais pas à ce qu'il soit même moins bien qu'avant.",
+          "pinyin": "Bié tí le! Wǒ yǐwéi xīn gōngzuò bǐ yǐqián de hǎo, méi xiǎngdào hái méiyǒu yǐqián hǎo ne."
+        },
+        {
+          "personnage": "小林",
+          "texte": "上次那份工作你只做了两个月就离开了，其实，完全适应一个新的工作需要一年时间，所以，经常换工作不一定好。",
+          "traduction": "La dernière fois, tu n'as fait ce travail que deux mois avant de partir. En fait, s'adapter complètement à un nouveau travail prend un an, donc, changer souvent de travail n'est pas forcément bon.",
+          "pinyin": "Shàng cì nà fèn gōngzuò nǐ zhǐ zuòle liǎng ge yuè jiù líkāi le, qíshí, wánquán shìyìng yí ge xīn de gōngzuò xūyào yì nián shíjiān, suǒyǐ, jīngcháng huàn gōngzuò bù yídìng hǎo."
+        },
+        {
+          "personnage": "小李",
+          "texte": "我也明白。但是那份工作的收入太少了！",
+          "traduction": "Je comprends aussi. Mais le revenu de ce travail était trop faible !",
+          "pinyin": "Wǒ yě míngbai. Dànshì nà fèn gōngzuò de shōurù tài shǎo le!"
+        },
+        {
+          "personnage": "小林",
+          "texte": "你才到新公司，不要太急着赚钱，多学习才是最重要的。",
+          "traduction": "Tu viens juste d'arriver dans la nouvelle entreprise, ne te précipite pas trop pour gagner de l'argent, apprendre davantage est le plus important.",
+          "pinyin": "Nǐ cái dào xīn gōngsī, búyào tài jí zhe zhuàn qián, duō xuéxí cái shì zuì zhòngyào de."
+        },
+        {
+          "personnage": "小李",
+          "texte": "好。我一定会努力把现在这份工作做好。",
+          "traduction": "D'accord. Je ferai de mon mieux pour bien faire ce travail actuel.",
+          "pinyin": "Hǎo. Wǒ yídìng huì nǔlì bǎ xiànzài zhè fèn gōngzuò zuòhǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "提",
+          "traduction": "mentionner",
+          "pinyin": "tí",
+          "nature": "verbe"
+        },
+        {
+          "mot": "以为",
+          "traduction": "penser, croire (à tort)",
+          "pinyin": "yǐwéi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "份",
+          "traduction": "classificateur (pour les emplois, entre autres)",
+          "pinyin": "fèn",
+          "nature": "classificateur"
+        },
+        {
+          "mot": "完全",
+          "traduction": "complètement",
+          "pinyin": "wánquán",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "赚",
+          "traduction": "gagner (de l'argent)",
+          "pinyin": "zhuàn",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王经理",
+          "texte": "那份调查还要多长时间才能做完？",
+          "traduction": "Combien de temps faudra-t-il encore pour terminer cette enquête ?",
+          "pinyin": "Nà fèn diàochá hái yào duō cháng shíjiān cái néng zuòwán?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "按原来的计划应该是两周，但是我们可以提前完成，周末保证做完。",
+          "traduction": "Selon le plan initial, cela devrait prendre deux semaines, mais nous pouvons le terminer en avance et garantir que ce sera fait pour le week-end.",
+          "pinyin": "Àn yuánlái de jìhuà yīnggāi shì liǎng zhōu, dànshì wǒmen kěyǐ tíqián wánchéng, zhōumò bǎozhèng zuòwán."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "虽然最近工作很忙，但你们也要注意身体啊。",
+          "traduction": "Bien que le travail soit très prenant dernièrement, vous devez aussi faire attention à votre santé.",
+          "pinyin": "Suīrán zuìjìn gōngzuò hěn máng, dàn nǐmen yě yào zhùyì shēntǐ a."
+        },
+        {
+          "personnage": "小李",
+          "texte": "谢谢您！现在有很多事情等着我做，真不知道该先做哪个好。",
+          "traduction": "Merci ! J'ai beaucoup de choses qui m'attendent, je ne sais vraiment pas par laquelle commencer.",
+          "pinyin": "Xièxie nín! Xiànzài yǒu hěn duō shìqíng děngzhe wǒ zuò, zhēn bù zhīdào gāi xiān zuò nǎge hǎo."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "每天早上我都把当天计划要做的事情写在笔记本上，提醒自己安排好时间。你也可以试试这样做。",
+          "traduction": "Chaque matin, j'écris sur mon carnet les choses que j'ai prévu de faire ce jour-là pour me rappeler d'organiser mon temps. Tu peux aussi essayer de faire ça.",
+          "pinyin": "Měi tiān zǎoshang wǒ dōu bǎ dàngtiān jìhuà yào zuò de shìqíng xiě zài bǐjìběn shang, tíxǐng zìjǐ ānpái hǎo shíjiān. Nǐ yě kěyǐ shìshì zhèyàng zuò."
+        },
+        {
+          "personnage": "小李",
+          "texte": "这个办法真不错！这样我就不会手忙脚乱了。",
+          "traduction": "Cette méthode est vraiment bonne ! De cette façon, je ne serai plus débordé.",
+          "pinyin": "Zhège bànfǎ zhēn búcuò! Zhèyàng wǒ jiù bú huì shǒumáng-jiǎoluàn le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "原来",
+          "traduction": "original, d'origine",
+          "pinyin": "yuánlái",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "计划",
+          "traduction": "planifier ; plan",
+          "pinyin": "jìhuà",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "保证",
+          "traduction": "garantir",
+          "pinyin": "bǎozhèng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "提醒",
+          "traduction": "rappeler",
+          "pinyin": "tíxǐng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "乱",
+          "traduction": "désordonné, confus",
+          "pinyin": "luàn",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王经理",
+          "texte": "什么事让你这么高兴啊？",
+          "traduction": "Qu'est-ce qui te rend si heureux ?",
+          "pinyin": "Shénme shì ràng nǐ zhème gāoxìng a?"
+        },
+        {
+          "personnage": "马经理",
+          "texte": "我们和上次那个公司的生意终于谈成了。",
+          "traduction": "Nos affaires avec cette entreprise de la dernière fois ont finalement abouti.",
+          "pinyin": "Wǒmen hé shàng cì nàge gōngsī de shēngyì zhōngyú tánchéng le."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "太好了！你工作那么努力，公司会越来越好的。",
+          "traduction": "C'est super ! Tu travailles si dur, l'entreprise ira de mieux en mieux.",
+          "pinyin": "Tài hǎo le! Nǐ gōngzuò nàme nǔlì, gōngsī huì yuè lái yuè hǎo de."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "我原来以为做生意很简单，后来才发现其实并不容易，现在赚钱越来越难了。",
+          "traduction": "Je pensais au début que faire des affaires était très simple, mais plus tard j'ai découvert que ce n'était pas facile du tout, et maintenant gagner de l'argent est de plus en plus difficile.",
+          "pinyin": "Wǒ yuánlái yǐwéi zuò shēngyì hěn jiǎndān, hòulái cái fāxiàn qíshí bìng bù róngyì, xiànzài zhuàn qián yuè lái yuè nán le."
+        },
+        {
+          "personnage": "王经理",
+          "texte": "慢慢来，万事开头难，重要的是要多积累经验。",
+          "traduction": "Vas-y doucement, le début est toujours difficile pour toute chose, l'important est d'accumuler davantage d'expérience.",
+          "pinyin": "Mànmàn lái, wànshì kāitóu nán, zhòngyào de shì yào duō jīlěi jīngyàn."
+        },
+        {
+          "personnage": "马经理",
+          "texte": "我相信经过我们大家的努力，公司的生意会越做越大，一切都会好的。",
+          "traduction": "Je crois qu'avec les efforts de nous tous, les affaires de l'entreprise vont s'agrandir de plus en plus, et tout ira bien.",
+          "pinyin": "Wǒ xiāngxìn jīngguò wǒmen dàjiā de nǔlì, gōngsī de shēngyì huì yuè zuò yuè dà, yíqiè dōu huì hǎo de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "生意",
+          "traduction": "affaires, commerce",
+          "pinyin": "shēngyì",
+          "nature": "nom"
+        },
+        {
+          "mot": "谈",
+          "traduction": "parler, discuter",
+          "pinyin": "tán",
+          "nature": "verbe"
+        },
+        {
+          "mot": "并",
+          "traduction": "(utilisé avant un négatif pour insister)",
+          "pinyin": "bìng",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "积累",
+          "traduction": "accumuler",
+          "pinyin": "jīlěi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "一切",
+          "traduction": "tout",
+          "pinyin": "yíqiè",
+          "nature": "pronom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我们今年的工作都已经按照计划完成了。这一段时间，尽管工作很紧张，中间也遇到了很多困难，但是因为有大家的努力，我们成功地解决了问题，顺利地完成了工作，非常感谢大家对我的帮助！另外，马经理让我告诉大家一个好消息，因为大家按时完成了工作，公司决定这个月给每人多发三千元奖金。感谢大家这三个多月的努力工作，希望明年能有更大的成绩！",
+          "traduction": "Le travail de cette année a déjà été accompli selon le plan. Pendant cette période, bien que le travail ait été très intense et que nous ayons rencontré beaucoup de difficultés, grâce aux efforts de tous, nous avons réussi à résoudre les problèmes et à accomplir le travail avec succès. Un grand merci à tous pour votre aide ! De plus, le manager Ma m'a demandé de vous annoncer une bonne nouvelle : parce que tout le monde a terminé le travail à temps, l'entreprise a décidé de donner à chacun un bonus supplémentaire de trois mille yuans ce mois-ci. Merci à tous pour vos efforts de ces plus de trois derniers mois, j'espère que nous aurons de plus grands succès l'année prochaine !",
+          "pinyin": "Wǒmen jīnnián de gōngzuò dōu yǐjīng ànzhào jìhuà wánchéng le. Zhè yí duàn shíjiān, jǐnguǎn gōngzuò hěn jǐnzhāng, zhōngjiān yě yùdào le hěn duō kùnnan, dànshì yīnwèi yǒu dàjiā de nǔlì, wǒmen chénggōng de jiějuéle wèntí, shùnlì de wánchéngle gōngzuò, fēicháng gǎnxiè dàjiā duì wǒ de bāngzhù! Lìngwài, Mǎ jīnglǐ ràng wǒ gàosu dàjiā yí ge hǎo xiāoxi, yīnwèi dàjiā ànshí wánchéngle gōngzuò, gōngsī juédìng zhège yuè gěi měi rén duō fā sānqiān yuán jiǎngjīn. Gǎnxiè dàjiā zhè sān ge duō yuè de nǔlì gōngzuò, xīwàng míngnián néng yǒu gèng dà de chéngjì!"
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "年轻人刚开始工作的时候，不要太急着赚钱，不要眼睛里只有工资和奖金。在工作的前几年，重要的是丰富自己的工作经验，学习与同事交流的方法，积累专业知识，这些比收入重要多了。但是很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。这时，我们最需要的就是对工作的责任心。一个人即使能力再高，经验再丰富，如果对工作没有责任心，也很难把工作做好。",
+          "traduction": "Quand les jeunes commencent à travailler, ne vous précipitez pas trop pour gagner de l'argent, n'ayez pas seulement le salaire et les primes en tête. Les premières années de travail, le plus important est d'enrichir votre expérience professionnelle, d'apprendre des méthodes de communication avec les collègues, d'accumuler des connaissances professionnelles, ces choses sont bien plus importantes que le revenu. Mais souvent, nous sommes obligés de faire des travaux que nous ne voulons pas faire, voire que nous n'aimons pas du tout. À ce moment-là, ce dont nous avons le plus besoin, c'est du sens des responsabilités au travail. Même si une personne a de grandes capacités et une riche expérience, si elle n'a pas le sens des responsabilités au travail, il lui sera difficile de bien faire son travail.",
+          "pinyin": "Niánqīng rén gāng kāishǐ gōngzuò de shíhou, búyào tài jí zhe zhuàn qián, búyào yǎnjīng lǐ zhǐyǒu gōngzī hé jiǎngjīn. Zài gōngzuò de qián jǐ nián, zhòngyào de shì fēngfù zìjǐ de gōngzuò jīngyàn, xuéxí yǔ tóngshì jiāoliú de fāngfǎ, jīlěi zhuānyè zhīshì, zhèxiē bǐ shōurù zhòngyào duō le. Dànshì hěn duō shíhou, wǒmen bù dé bú qù zuò yīxiē zìjǐ bú yuànyì zuò shènzhì shì fēicháng bù xǐhuan de gōngzuò. Zhè shí, wǒmen zuì xūyào de jiù shì duì gōngzuò de zérènxīn. Yí ge rén jíshǐ nénglì zài gāo, jīngyàn zài fēngfù, rúguǒ duì gōngzuò méiyǒu zérènxīn, yě hěn nán bǎ gōngzuò zuòhǎo."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "感谢",
+      "traduction": "remercier",
+      "pinyin": "gǎnxiè",
+      "nature": "verbe"
+    },
+    {
+      "mot": "谈生意",
+      "traduction": "faire des affaires, négocier",
+      "pinyin": "tán shēngyì",
+      "nature": "expression verbale"
+    },
+    {
+      "mot": "知识",
+      "traduction": "connaissance, savoir",
+      "pinyin": "zhīshì",
+      "nature": "nom"
+    },
+    {
+      "mot": "按时",
+      "traduction": "à l'heure, ponctuellement",
+      "pinyin": "ànshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "赚钱",
+      "traduction": "gagner de l'argent",
+      "pinyin": "zhuàn qián",
+      "nature": "expression verbale"
+    },
+    {
+      "mot": "手忙脚乱",
+      "traduction": "être dans tous ses états, être débordé",
+      "pinyin": "shǒumáng-jiàoluàn",
+      "nature": "expression idiomatique"
+    },
+    {
+      "mot": "调查",
+      "traduction": "enquêter, faire une enquête",
+      "pinyin": "diàochá",
+      "nature": "verbe/nom"
+    },
+    {
+      "mot": "提前",
+      "traduction": "en avance, avant l'heure",
+      "pinyin": "tíqián",
+      "nature": "adverbe/verbe"
+    },
+    {
+      "mot": "经验",
+      "traduction": "expérience",
+      "pinyin": "jīngyàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "提",
+      "traduction": "mentionner",
+      "pinyin": "tí",
+      "nature": "verbe"
+    },
+    {
+      "mot": "以为",
+      "traduction": "penser, croire (à tort)",
+      "pinyin": "yǐwéi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "份",
+      "traduction": "classificateur (pour les emplois, entre autres)",
+      "pinyin": "fèn",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "完全",
+      "traduction": "complètement",
+      "pinyin": "wánquán",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "赚",
+      "traduction": "gagner (de l'argent)",
+      "pinyin": "zhuàn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "原来",
+      "traduction": "original, d'origine",
+      "pinyin": "yuánlái",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "计划",
+      "traduction": "planifier ; plan",
+      "pinyin": "jìhuà",
+      "nature": "nom/verbe"
+    },
+    {
+      "mot": "保证",
+      "traduction": "garantir",
+      "pinyin": "bǎozhèng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "提醒",
+      "traduction": "rappeler",
+      "pinyin": "tíxǐng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "乱",
+      "traduction": "désordonné, confus",
+      "pinyin": "luàn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "生意",
+      "traduction": "affaires, commerce",
+      "pinyin": "shēngyì",
+      "nature": "nom"
+    },
+    {
+      "mot": "谈",
+      "traduction": "parler, discuter",
+      "pinyin": "tán",
+      "nature": "verbe"
+    },
+    {
+      "mot": "并",
+      "traduction": "(utilisé avant un négatif pour insister)",
+      "pinyin": "bìng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "积累",
+      "traduction": "accumuler",
+      "pinyin": "jīlěi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "一切",
+      "traduction": "tout",
+      "pinyin": "yíqiè",
+      "nature": "pronom"
+    },
+    {
+      "mot": "按照",
+      "traduction": "selon, conformément à",
+      "pinyin": "ànzhào",
+      "nature": "préposition"
+    },
+    {
+      "mot": "要求",
+      "traduction": "exigence, demander",
+      "pinyin": "yāoqiú",
+      "nature": "nom/verbe"
+    },
+    {
+      "mot": "放心",
+      "traduction": "être rassuré, se tranquilliser",
+      "pinyin": "fàngxīn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "甚至",
+      "traduction": "même, à tel point que",
+      "pinyin": "shènzhì",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "公共汽车",
+      "traduction": "bus",
+      "pinyin": "gōnggòng qìchē",
+      "nature": "nom"
+    },
+    {
+      "mot": "骑",
+      "traduction": "monter (à vélo, à cheval, etc.)",
+      "pinyin": "qí",
+      "nature": "verbe"
+    },
+    {
+      "mot": "自行车",
+      "traduction": "vélo",
+      "pinyin": "zìxíngchē",
+      "nature": "nom"
+    },
+    {
+      "mot": "上班",
+      "traduction": "aller au travail",
+      "pinyin": "shàngbān",
+      "nature": "verbe"
+    },
+    {
+      "mot": "不得不",
+      "traduction": "être obligé de, devoir",
+      "pinyin": "bùdébù",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "迟到",
+      "traduction": "être en retard",
+      "pinyin": "chídào",
+      "nature": "verbe"
+    },
+    {
+      "mot": "责任心",
+      "traduction": "sens des responsabilités",
+      "pinyin": "zérènxīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "错过",
+      "traduction": "manquer (une occasion)",
+      "pinyin": "cuòguò",
+      "nature": "verbe"
+    },
+    {
+      "mot": "机会",
+      "traduction": "opportunité",
+      "pinyin": "jīhuì",
+      "nature": "nom"
+    },
+    {
+      "mot": "相信",
+      "traduction": "croire",
+      "pinyin": "xiāngxìn",
+      "nature": "verbe"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le verbe \"以为\" est souvent utilisé pour indiquer que ce que le locuteur pensait ne correspond pas à la réalité.",
+      "sous_points": [
+        {
+          "structure": "以为 + [phrase]",
+          "description": "Exprime une croyance ou une supposition qui s'avère être fausse ou différente de la réalité. Il souligne l'écart entre la pensée du locuteur et le fait réel.",
+          "exemples": [
+            {
+              "texte": "她汉语说得那么好，我还以为她是中国人。",
+              "traduction": "Elle parle si bien chinois, je pensais qu'elle était Chinoise.",
+              "pinyin": "Tā Hànyǔ shuō de nàme hǎo, wǒ hái yǐwéi tā shì Zhōngguórén."
+            },
+            {
+              "texte": "马克以为今天是星期一，到了学校一看，没人来上课，才发现今天是星期天。",
+              "traduction": "Mark pensait que c'était lundi aujourd'hui, mais une fois arrivé à l'école, il a vu que personne n'était venu en cours et a découvert que c'était dimanche.",
+              "pinyin": "Mǎkè yǐwéi jīntiān shì Xīngqīyī, dào le xuéxiào yī kàn, méi rén lái shàngkè, cái fāxiàn jīntiān shì Xīngqītiān."
+            },
+            {
+              "texte": "我以为新工作比以前的好，没想到还没有以前好呢。",
+              "traduction": "Je pensais que le nouveau travail était meilleur qu'avant, mais je ne m'attendais pas à ce qu'il soit même moins bien qu'avant.",
+              "pinyin": "Wǒ yǐwéi xīn gōngzuò bǐ yǐqián de hǎo, méi xiǎngdào hái méiyǒu yǐqián hǎo ne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "\"原来\" peut être utilisé comme nom, adjectif ou adverbe, pour exprimer des situations originales ou des découvertes inattendues, souvent en contraste avec la situation actuelle.",
+      "sous_points": [
+        {
+          "structure": "原来 (nom)",
+          "description": "Signifie \"au début, autrefois\", et la situation décrite ensuite est différente de la situation passée.",
+          "exemples": [
+            {
+              "texte": "坐火车从北京到上海，原来最快差不多需要12个小时，现在有了高铁，5个小时就能到。",
+              "traduction": "Prendre le train de Pékin à Shanghai, à l'origine, prenait près de 12 heures au plus rapide, mais maintenant avec le TGV, on peut y arriver en 5 heures.",
+              "pinyin": "Zuò huǒchē cóng Běijīng dào Shànghǎi, yuánlái zuì kuài chàbuduō xūyào 12 ge xiǎoshí, xiànzài yǒu le gāotiě, 5 ge xiǎoshí jiù néng dào."
+            }
+          ]
+        },
+        {
+          "structure": "原来 (adjectif)",
+          "description": "Signifie \"d'avant, inchangé\". Ne peut pas être utilisé seul comme prédicat. Lorsque il modifie un nom, \"的\" doit être ajouté après.",
+          "exemples": [
+            {
+              "texte": "按原来的计划应该是两周，但是我们可以提前完成。",
+              "traduction": "Selon le plan original, cela devrait prendre deux semaines, mais nous pouvons le terminer en avance.",
+              "pinyin": "Àn yuánlái de jìhuà yīnggāi shì liǎng zhōu, dànshì wǒmen kěyǐ tíqián wánchéng."
+            }
+          ]
+        },
+        {
+          "structure": "原来 (adverbe - indiquant une période passée)",
+          "description": "Indique \"une certaine période dans le passé\", impliquant que la situation a changé maintenant.",
+          "exemples": [
+            {
+              "texte": "她原来是汉语老师，现在已经成了一名律师。",
+              "traduction": "Elle était auparavant professeur de chinois, mais maintenant elle est devenue avocate.",
+              "pinyin": "Tā yuánlái shì Hànyǔ lǎoshī, xiànzài yǐjīng chéngle yī míng lǜshī."
+            }
+          ]
+        },
+        {
+          "structure": "原来 (adverbe - indiquant une découverte inattendue)",
+          "description": "Indique la découverte d'une situation auparavant inconnue. Peut être utilisé avant ou après le sujet.",
+          "exemples": [
+            {
+              "texte": "马克一直等李明回电话，可是电话一晚上都没来，原来李明把马克的电话号码记错了。",
+              "traduction": "Marc a attendu que Li Ming rappelle toute la nuit, mais le téléphone n'a jamais sonné, il s'avère que Li Ming avait noté le numéro de téléphone de Marc de manière incorrecte.",
+              "pinyin": "Mǎkè yīzhí děng Lǐ Míng huí diànhuà, kěshì diànhuà yī wǎnshang dōu méi lái, yuánlái Lǐ Míng bǎ Mǎkè de diànhuà hàomǎ jì cuò le."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison avec 本来 - Similarités",
+          "description": "Les deux peuvent être des adjectifs signifiant \"original, inchangé\", ou des adverbes indiquant que \"la situation passée est différente de la situation actuelle\".",
+          "exemples": [
+            {
+              "texte": "这是它原来/本来的颜色，不过现在已经穿了好几年，颜色都变了。",
+              "traduction": "C'est sa couleur originale, mais maintenant, après l'avoir portée pendant plusieurs années, la couleur a changé.",
+              "pinyin": "Zhè shì tā yuánlái/běnlái de yánsè, búguò xiànzài yǐjīng chuān le hǎo jǐ nián, yánsè dōu biàn le."
+            },
+            {
+              "texte": "我家原来/本来住这儿附近，不过这里以前不像现在有这么多楼房。",
+              "traduction": "Ma famille habitait autrefois près d'ici, mais avant, cet endroit n'avait pas autant d'immeubles qu'aujourd'hui.",
+              "pinyin": "Wǒ jiā yuánlái/běnlái zhù zhèr fùjìn, búguò zhèlǐ yǐqián bú xiàng xiànzài yǒu zhème duō lóufáng."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison avec 本来 - Différences",
+          "description": "\"原来\" comme adverbe peut indiquer \"une situation auparavant inconnue a été découverte\" ; \"本来\" comme adverbe peut indiquer \"cela aurait dû être comme ça selon la logique\".",
+          "exemples": [
+            {
+              "texte": "我还以为是谁帮我打扫房间呢，原来是你啊！",
+              "traduction": "Je pensais que c'était quelqu'un d'autre qui m'aidait à nettoyer ma chambre, alors c'était toi !",
+              "pinyin": "Wǒ hái yǐwéi shì shéi bāng wǒ dǎsǎo fángjiān ne, yuánlái shì nǐ a!"
+            },
+            {
+              "texte": "这本书本来应该昨天还给你，真不好意思。",
+              "traduction": "Ce livre aurait dû te être rendu hier, je suis vraiment désolé.",
+              "pinyin": "Zhè běn shū běnlái yīnggāi zuótiān huán gěi nǐ, zhēn bù hǎoyìsi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe \"并\" est utilisé avant des mots négatifs comme \"不 / 没(有)\" pour renforcer la négation. Il est souvent utilisé dans des phrases exprimant une transition de sens pour nier une certaine opinion et expliquer la situation réelle.",
+      "sous_points": [
+        {
+          "structure": "并 + 不 / 没(有) + [verbe/adjectif]",
+          "description": "Renforce la négation, souvent pour corriger une perception erronée ou une attente. Il met l'accent sur le fait que la situation n'est pas telle qu'on pourrait le croire.",
+          "exemples": [
+            {
+              "texte": "其实，人们将来做什么工作可能和上学学的专业并没有太大关系。",
+              "traduction": "En fait, le travail que les gens feront à l'avenir n'aura peut-être pas une très grande relation avec la majeure qu'ils ont étudiée à l'école.",
+              "pinyin": "Qíshí, rénmen jiānglái zuò shénme gōngzuò kěnéng hé shàngxué xué de zhuānyè bìng méiyǒu tài dà guānxì."
+            },
+            {
+              "texte": "我原来以为做生意很简单，后来才发现其实并不容易。",
+              "traduction": "Je pensais au début que faire des affaires était très simple, mais plus tard j'ai découvert que ce n'était pas facile du tout.",
+              "pinyin": "Wǒ yuánlái yǐwéi zuò shēngyì hěn jiǎndān, hòulái cái fāxiàn qíshí bìng bù róngyì."
+            },
+            {
+              "texte": "根据调查，人每天晚上最少应该睡7个小时，但是这并不适合每一个人。",
+              "traduction": "Selon l'enquête, les gens devraient dormir au moins 7 heures par nuit, mais cela ne convient pas à tout tout le monde.",
+              "pinyin": "Gēnjù diàochá, rén měitiān wǎnshang zuìshǎo yīnggāi shuì 7 ge xiǎoshí, dànshì zhè bìng bù shìhé měi yīgè rén."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La préposition \"按照\" signifie \"selon\" ou \"conformément à\", similaire à \"根据\". Elle introduit la base ou la référence d'une action ou d'une situation.",
+      "sous_points": [
+        {
+          "structure": "按照 + [Nom/Phrase]",
+          "description": "Indique que l'action ou la situation est conforme à une certaine norme, un plan, une règle, ou une expérience.",
+          "exemples": [
+            {
+              "texte": "我们今年的工作都已经按照计划完成了。",
+              "traduction": "Le travail de cette année a déjà été accompli selon le plan.",
+              "pinyin": "Wǒmen jīnnián de gōngzuò dōu yǐjīng ànzhào jìhuà wánchéng le."
+            },
+            {
+              "texte": "这回材料都按照银行的要求准备好了吧？",
+              "traduction": "Cette fois, tous les documents ont été préparés conformément aux exigences de la banque, n'est-ce pas ?",
+              "pinyin": "Zhè huí cáiliào dōu ànzhào yínháng de yāoqiú zhǔnbèi hǎo le ba?"
+            },
+            {
+              "texte": "按照经验，这个问题应该可以很快解决，请大家放心。",
+              "traduction": "Selon l'expérience, ce problème devrait pouvoir être résolu rapidement, soyez tranquilles.",
+              "pinyin": "Ànzhào jīngyàn, zhè ge wèntí yīnggāi kěyǐ hěn kuài jiějué, qǐng dàjiā fàngxīn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "L'adverbe \"甚至\" (shènzhì) met l'accent sur un cas ou un exemple saillant. Il peut être placé avant le dernier élément d'une série de noms, de verbes ou de clauses coordonnées pour souligner cet élément.",
+      "sous_points": [
+        {
+          "structure": "[Phrase], 甚至 + [élément saillant]",
+          "description": "Utilisé pour introduire un exemple qui est au-delà des attentes ou qui est particulièrement extrême, renforçant l'idée principale. Il peut signifier \"même\", \"voire\", \"jusqu'à\".",
+          "exemples": [
+            {
+              "texte": "这个房子离您公司也不远，您可以坐公共汽车甚至可以骑自行车上班。",
+              "traduction": "Cette maison n'est pas loin de votre entreprise, vous pouvez prendre le bus ou même aller au travail à vélo.",
+              "pinyin": "Zhège fángzi lí nín gōngsī yě bù yuǎn, nín kěyǐ zuò gōnggòng qìchē shènzhì kěyǐ qí zìxíngchē shàngbān."
+            },
+            {
+              "texte": "很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。",
+              "traduction": "Souvent, nous sommes obligés de faire des travaux que nous ne voulons pas faire, voire que nous n'aimons pas du tout.",
+              "pinyin": "Hěn duō shíhou, wǒmen bù dé bú qù zuò yīxiē zìjǐ bú yuànyì zuò shènzhì shì fēicháng bù xǐhuan de gōngzuò."
+            },
+            {
+              "texte": "迟到会让别人觉得你没有责任心，使你错过重要的机会，甚至会让别人不再相信你。",
+              "traduction": "Être en retard donnera aux autres l'impression que vous n'avez pas le sens des responsabilités, vous fera manquer des opportunités importantes, et pourrait même faire en sorte que les autres ne vous croient plus.",
+              "pinyin": "Chídào huì ràng biérén juéde nǐ méiyǒu zérènxīn, shǐ nǐ cuòguò zhòngyào de jīhuì, shènzhì hái huì ràng biérén bú zài xiāngxìn nǐ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "leçon": 1,
+  "titre": "你好",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你好!",
+          "traduction": "Bonjour !",
+          "pinyin": "Nǐ hǎo!"
+        },
+        {
+          "personnage": "B",
+          "texte": "你好!",
+          "traduction": "Bonjour !",
+          "pinyin": "Nǐ hǎo!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "你",
+          "traduction": "tu, vous (singulier)",
+          "pinyin": "nǐ",
+          "nature": "pron."
+        },
+        {
+          "mot": "好",
+          "traduction": "bon, bien",
+          "pinyin": "hǎo",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "您好!",
+          "traduction": "Bonjour ! (formel)",
+          "pinyin": "Nín hǎo!"
+        },
+        {
+          "personnage": "B",
+          "texte": "你们好!",
+          "traduction": "Bonjour ! (pluriel)",
+          "pinyin": "Nǐmen hǎo!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "您",
+          "traduction": "vous (poli)",
+          "pinyin": "nín",
+          "nature": "pron."
+        },
+        {
+          "mot": "你们",
+          "traduction": "vous (pluriel)",
+          "pinyin": "nǐmen",
+          "nature": "pron."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "对不起!",
+          "traduction": "Pardon !",
+          "pinyin": "Duìbuqǐ!"
+        },
+        {
+          "personnage": "B",
+          "texte": "没关系!",
+          "traduction": "Ce n'est rien !",
+          "pinyin": "Méi guānxì!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "对不起",
+          "traduction": "être désolé",
+          "pinyin": "duìbuqǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "没关系",
+          "traduction": "ce n'est pas grave, ce n'est rien",
+          "pinyin": "méi guānxì",
+          "nature": ""
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "上课！",
+          "traduction": "La classe commence !",
+          "pinyin": "Shàng kè!"
+        },
+        {
+          "personnage": null,
+          "texte": "下课！",
+          "traduction": "La classe est finie !",
+          "pinyin": "Xià kè!"
+        },
+        {
+          "personnage": null,
+          "texte": "现在休息！",
+          "traduction": "Faites une pause maintenant !",
+          "pinyin": "Xiànzài xiūxí!"
+        },
+        {
+          "personnage": null,
+          "texte": "看黑板！",
+          "traduction": "Regardez le tableau noir !",
+          "pinyin": "Kàn hēibǎn!"
+        },
+        {
+          "personnage": null,
+          "texte": "跟我读！",
+          "traduction": "Lisez après moi !",
+          "pinyin": "Gēn wǒ dú!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "上课",
+          "traduction": "commencer le cours",
+          "pinyin": "shàngkè",
+          "nature": "v."
+        },
+        {
+          "mot": "下课",
+          "traduction": "finir le cours",
+          "pinyin": "xiàkè",
+          "nature": "v."
+        },
+        {
+          "mot": "现在",
+          "traduction": "maintenant",
+          "pinyin": "xiànzài",
+          "nature": "adv."
+        },
+        {
+          "mot": "休息",
+          "traduction": "se reposer",
+          "pinyin": "xiūxí",
+          "nature": "v."
+        },
+        {
+          "mot": "看",
+          "traduction": "regarder",
+          "pinyin": "kàn",
+          "nature": "v."
+        },
+        {
+          "mot": "黑板",
+          "traduction": "tableau noir",
+          "pinyin": "hēibǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "跟",
+          "traduction": "avec, suivre",
+          "pinyin": "gēn",
+          "nature": "prep./v."
+        },
+        {
+          "mot": "我",
+          "traduction": "je, moi",
+          "pinyin": "wǒ",
+          "nature": "pron."
+        },
+        {
+          "mot": "读",
+          "traduction": "lire",
+          "pinyin": "dú",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [],
+      "vocabulaire": [
+        {
+          "mot": "一",
+          "traduction": "un, un seul",
+          "pinyin": "yī",
+          "nature": "num."
+        },
+        {
+          "mot": "二",
+          "traduction": "deux",
+          "pinyin": "èr",
+          "nature": "num."
+        },
+        {
+          "mot": "三",
+          "traduction": "trois",
+          "pinyin": "sān",
+          "nature": "num."
+        },
+        {
+          "mot": "十",
+          "traduction": "dix",
+          "pinyin": "shí",
+          "nature": "num."
+        },
+        {
+          "mot": "八",
+          "traduction": "huit",
+          "pinyin": "bā",
+          "nature": "num."
+        },
+        {
+          "mot": "六",
+          "traduction": "six",
+          "pinyin": "liù",
+          "nature": "num."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Introduction aux initiales et finales du Hanyu Pinyin.",
+      "sous_points": [
+        {
+          "structure": "Généralités",
+          "description": "Le Hanyu Pinyin est le système de romanisation du mandarin. Il est composé d'initiales (consonnes) et de finales (voyelles ou combinaisons de voyelles).",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Les quatre tons du chinois et leur importance.",
+      "sous_points": [
+        {
+          "structure": "Identification des tons",
+          "description": "Le chinois mandarin possède quatre tons fondamentaux : le premier ton (haut et plat), le deuxième ton (montant), le troisième ton (descendant puis montant), et le quatrième ton (descendant). Les tons sont essentiels pour distinguer le sens des mots.",
+          "exemples": [
+            {
+              "texte": "ā",
+              "traduction": "premier ton",
+              "pinyin": "ā"
+            },
+            {
+              "texte": "á",
+              "traduction": "deuxième ton",
+              "pinyin": "á"
+            },
+            {
+              "texte": "ǎ",
+              "traduction": "troisième ton",
+              "pinyin": "ǎ"
+            },
+            {
+              "texte": "à",
+              "traduction": "quatrième ton",
+              "pinyin": "à"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La structure des syllabes chinoises.",
+      "sous_points": [
+        {
+          "structure": "Composition des syllabes",
+          "description": "Une syllabe chinoise est généralement composée d'une initiale, d'une finale et d'un ton. Un caractère chinois correspond généralement à une syllabe. Une syllabe peut ne pas avoir d'initiale, mais doit toujours avoir une finale et un ton.",
+          "exemples": []
+        },
+        {
+          "structure": "Règles spéciales pour les finales 'i', 'ü', 'u' seules",
+          "description": "Lorsque 'i' ou 'ü' forment une syllabe à elles seules, 'y' est ajouté avant la finale, et les deux points sur 'ü' sont supprimés. Lorsque 'u' forme une syllabe à elle seule, 'w' est ajouté avant la finale.",
+          "exemples": [
+            {
+              "texte": "一",
+              "traduction": "un",
+              "pinyin": "yī"
+            },
+            {
+              "texte": "鱼",
+              "traduction": "poisson",
+              "pinyin": "yú"
+            },
+            {
+              "texte": "五",
+              "traduction": "cinq",
+              "pinyin": "wǔ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Règle de changement de ton pour deux troisièmes tons consécutifs.",
+      "sous_points": [
+        {
+          "structure": "Sandhi tonal 3+3",
+          "description": "Lorsque deux syllabes au troisième ton sont lues consécutivement, le premier troisième ton se transforme en deuxième ton (3+3 devient 2+3). Cependant, à l'écrit, les tons originaux doivent être conservés.",
+          "exemples": [
+            {
+              "texte": "你好",
+              "traduction": "bonjour",
+              "pinyin": "nǐ hǎo"
+            },
+            {
+              "texte": "可以",
+              "traduction": "pouvoir, cela va",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "texte": "辅导",
+              "traduction": "guider, encadrer",
+              "pinyin": "fǔdǎo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

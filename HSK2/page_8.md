@@ -1,0 +1,17 @@
+7
+
+# Preface
+
+Since 2009 when Hanban introduced the New Chinese Proficiency Test (HSK), there has been a rapid increase in the number of HSK candidates as the number of Chinese learners keeps growing. The global number of HSK candidates reached 310,000 in 2012, and the number in the first quarter of 2013 alone was around 70,000. With International Chinese Education gaining more strength as an academic discipline and more Confucius Institutes being established in the world, the number of HSK candidates will be even larger in the future. How to guide such a huge group to learn Chinese effectively and how to help them improve their Chinese language skills in all aspects and achieve good results in the HSK test are the questions we’ve always been thinking about and studying on. We believe that compiling a series of course books based on the Chinese Proficiency Test Syllabus which “combines testing and teaching” and “promotes teaching and learning by testing” could be a solution. Under the guidance of the Chinese Tests Center of Hanban and Beijing Language and Culture University Press, we developed *HSK Standard Course* (hereinafter referred to as Course), a series of new type of course books combining testing and teaching, based on years’ experience of Chinese teaching and research on HSK.
+
+## 1. Concepts of Compilation
+
+In the 21st century, the idea of second language teaching has entered a post-methodological age, in which it is people-oriented, emphasizing group study and cooperation, embracing the communicative, task-based and theme-based approaches and aiming at developing learners’ integrated language skills. Under the guidance of these concepts, the compilation of the Course has displayed the following features:
+
+### 1. Students-Centered, and Stressing the Development of Students’ Integrated Language Skills
+
+The premise of the concept “combination of testing and teaching” is to serve students’ needs for taking the test, but it is not merely about test-taking. Our concern is how to improve students’ language skills under the premise of serving their needs for taking the test, which is also one of the distinctive features of this series. Take HSK Level 1 and Level 2 tests for instance. Though tests at Levels 1-2 have only listening and reading parts, not involving speaking and writing, we’ve still provided pertinent materials and exercises for Chinese pronunciation and characters in the course books at these levels. Besides, absorbing the strengths of the aural-oral and cognitive approaches, the texts are mainly made up of “situations + dialogues + pictures” which cultivate students’ listening and speaking skills, and the workbooks focus on training students’ listening, reading and writing skills so as to improve their integrated language ability.
+
+### 2. Integrating the Essential Ideas of the Communicative Approach and Task-Based Language Teaching
+
+The communicative approach stresses the appropriateness in language use and the role of context, while task-based language teaching emphasizes the authenticity of language and the acquisition of language through tasks. Both approaches attach much importance to the authenticity of language, the design of situations as well as the development of language skills in communication. HSK is not an achievement test based on any textbook; it is a proficiency test assessing learners’ language abilities, designed on the basis of the Chinese

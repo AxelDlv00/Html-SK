@@ -1,0 +1,533 @@
+{
+  "leçon": 9,
+  "titre": "没有手机的日子",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "开会时老板火了：“别假装正经，我知道你们都在玩儿手机，那玩意儿就那么好玩儿？”",
+          "traduction": "Quand le patron s'est fâché en réunion : « Ne faites pas semblant d'être sérieux, je sais que vous jouez tous avec vos téléphones, c'est si amusant que ça ? »",
+          "pinyin": "Kāihuì shí lǎobǎn huǒ le: “Bié jiǎzhuāng zhèngjìng, wǒ zhīdào nǐmen dōu zài wánr shǒujī, nà wányìr jiù nàme hǎowánr?”"
+        },
+        {
+          "personnage": null,
+          "texte": "老板指着我：“你说说，看了什么？比我说话还有意思？”",
+          "traduction": "Le patron m'a pointé du doigt : « Dis-moi, qu'as-tu regardé ? C'est plus intéressant que ce que je dis ? »",
+          "pinyin": "Lǎobǎn zhǐ zhe wǒ: “Nǐ shuōshuo, kàn le shénme? Bǐ wǒ shuōhuà hái yǒu yìsi?”"
+        },
+        {
+          "personnage": null,
+          "texte": "我脸憋得通红，说：“一对年轻人边开车边拿手机拍照，把桥撞坏了，没报警，先下车拍照发微信。要不要转发给您？”",
+          "traduction": "Mon visage est devenu tout rouge, j'ai dit : « Un jeune couple a pris des photos avec leur téléphone en conduisant, a percuté le pont, n'a pas appelé la police, mais est d'abord descendu de voiture pour prendre des photos et les envoyer sur WeChat. Voulez-vous que je vous le transfère ? »",
+          "pinyin": "Wǒ liǎn biē de tōnghóng, shuō: “Yī duì niánqīngrén biān kāichē biān ná shǒujī pāizhào, bǎ qiáo zhuàng huài le, méi bàojǐng, xiān xiàchē pāizhào fā Wēixìn. Yào bu yào zhuǎnfā gěi nín?”"
+        },
+        {
+          "personnage": null,
+          "texte": "老板一摆手：“你们呀，都让手机给绑架了，这么过日子，不受罪吗？”",
+          "traduction": "Le patron a fait un geste de la main : « Vous tous, vous êtes comme kidnappés par vos téléphones, vivre ainsi, ça ne vous fait pas souffrir ? »",
+          "pinyin": "Lǎobǎn yī bǎi shǒu: “Nǐmen ya, dōu ràng shǒujī gěi bǎngjià le, zhème guò rìzi, bù shòu zuì ma?”"
+        },
+        {
+          "personnage": null,
+          "texte": "一同事举手：“老板，刚搜索了一下，离不开手机也是一种精神病。”",
+          "traduction": "Un collègue a levé la main : « Patron, je viens de chercher rapidement, être incapable de se passer de son téléphone est aussi une sorte de maladie mentale. »",
+          "pinyin": "Yī tóngshì jǔ shǒu: “Lǎobǎn, gāng suǒsuǒ le yī xià, lí bù kāi shǒujī yě shì yī zhǒng jīngshénbìng.”"
+        },
+        {
+          "personnage": null,
+          "texte": "老板大吼：“有病就得治！”随后罩着脸扔下一句话：“以后开会谁都不许带手机！”",
+          "traduction": "Le patron a hurlé : « Si on est malade, il faut se soigner ! » Puis, le visage couvert (ou avec un air grave), il a lâché une phrase : « À l'avenir, personne n'est autorisé à apporter son téléphone portable en réunion ! »",
+          "pinyin": "Lǎobǎn dà hǒu: “Yǒu bìng jiù děi zhì!” Suíhòu zhàozhe liǎn rēng xià yī jù huà: “Yǐhòu kāihuì shéi dōu bù xǔ dài shǒujī!”"
+        },
+        {
+          "personnage": null,
+          "texte": "老板说的没错，特别是有了智能手机，我就成了手机的奴隶，对什么都麻木了，心里只有手机：三分钟看一次新闻；十分钟发一次微信；吃饭前先拍照；狼吞虎咽吃完，又埋头看微信；睡觉之前先给手机充电……把手机它老人家伺候得好好的。有一次阿毛对我说：“我跟你说话呢，你干吗老看手机？”我冲他眨眨眼，说：“那你也拿出手机，咱们手机上聊吧，保证不分心！”",
+          "traduction": "Le patron avait raison, surtout depuis que j'ai un smartphone, je suis devenu l'esclave de mon téléphone, je suis devenu indifférent à tout, je n'ai que mon téléphone en tête : je lis les nouvelles toutes les trois minutes ; j'envoie un message WeChat toutes les dix minutes ; je prends des photos avant de manger ; après avoir dévoré à toute vitesse, je me plonge à nouveau dans WeChat ; je charge mon téléphone avant de dormir... Je chouchoute mon cher téléphone. Une fois, Ah Mao m'a dit : « Je te parle, pourquoi regardes-tu toujours ton téléphone ? » Je lui ai fait un clin d'œil et j'ai dit : « Alors, toi aussi, sors ton téléphone, parlons sur le téléphone, je te garantis que je ne serai pas distrait ! »",
+          "pinyin": "Lǎobǎn shuō de méi cuò, tèbié shì yǒu le zhìnéng shǒujī, wǒ jiù chéng le shǒujī de núlì, duì shénme dōu mámù le, xīnli zhǐ yǒu shǒujī: Sān fēnzhōng kàn yī cì xīnwén; shí fēnzhōng fā yī cì Wēixìn; chīfàn qián xiān pāizhào; lángtūn-hǔyàn chī wán, yòu máitóu kàn Wēixìn; shuìjiào zhīqián xiān gěi shǒujī chōngdiàn…… Bǎ shǒujī tā lǎo rénjiā cìhou de hǎohǎo de. Yǒu yī cì Āmáo duì wǒ shuō: “Wǒ gēn nǐ shuōhuà ne, nǐ gànmá lǎo kàn shǒujī?” Wǒ chōng tā zhǎ zhǎ yǎn, shuō: “Nà nǐ yě ná chū shǒujī, zánmen shǒujī shàng liáo ba, bǎozhèng bù fēnxīn!”"
+        },
+        {
+          "personnage": null,
+          "texte": "离开了手机，难道会死吗？何不尝试一下一周关机一天？说干就干，索性这礼拜就开始。",
+          "traduction": "Si je me sépare de mon téléphone, est-ce que je vais mourir ? Pourquoi ne pas essayer d'éteindre mon téléphone un jour par semaine ? Sitôt dit, sitôt fait, je vais commencer dès cette semaine.",
+          "pinyin": "Lí kāi le shǒujī, nándào huì sǐ ma? Hé bù chángshì yī xià yī zhōu guānjī yī tiān? Shuō gàn jiù gàn, suǒxìng zhè lǐbài jiù kāishǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "周日，我按小学生的作息时间七点起床，之后，先着手安置我的手机。为了防止自己意志薄弱，我找来个精致的盒子，把手机层层包好，庄重地放在盒子里，收到衣柜最里面。为了分散注意力，我决定去公园锻炼我那僵硬的四肢，因为迷上智能手机以后，我已经好久不锻炼了。",
+          "traduction": "Dimanche, je me suis levé à sept heures selon l'emploi du temps des écoliers. Ensuite, j'ai commencé par ranger mon téléphone. Pour éviter d'avoir une volonté faible, j'ai trouvé une boîte exquise, j'ai bien enveloppé le téléphone couche par couche, je l'ai placé solennellement dans la boîte et l'ai rangé au fond de l'armoire. Pour me distraire, j'ai décidé d'aller au parc pour exercer mes membres raides, car depuis que j'étais obsédé par mon smartphone, je n'avais pas fait d'exercice depuis longtemps.",
+          "pinyin": "Zhōurì, wǒ àn xiǎoxuéshēng de zuòxī shíjiān qī diǎn qǐchuáng, zhīhòu, xiān zhuóshǒu ānzhì wǒ de shǒujī. Wèile fángzhǐ zìjǐ yìzhì bóruò, wǒ zhǎo lái ge jīngzhì de hézi, bǎ shǒujī céngcéng bāo hǎo, zhuāngzhòng de fàng zài hézi lǐ, shōu dào yīguì zuì lǐmiàn. Wèile fēnsàn zhùyìlì, wǒ juédìng qù gōngyuán duànliàn wǒ nà jiāngyìng de sìzhī, yīnwèi mí shàng zhìnéng shǒujī yǐhòu, wǒ yǐjīng hǎojiǔ bù duànliàn le."
+        },
+        {
+          "personnage": null,
+          "texte": "公园里唱的跳的都有。跳舞是我的特长，我兴高采烈地跳起了摇滚，既能娱乐身心，又能锻炼身体，一举两得。",
+          "traduction": "Au parc, il y avait des gens qui chantaient et qui dansaient. La danse est ma spécialité, j'ai commencé à danser du rock and roll avec entrain, ce qui me permettait à la fois de me divertir l'esprit et le corps, et de faire de l'exercice physique, d'une pierre deux coups.",
+          "pinyin": "Gōngyuán lǐ chàng de tiào de dōu yǒu. Tiàowǔ shì wǒ de tècháng, wǒ xìnggāo-cǎiliè de tiào qǐ le yáogǔn, jì néng yúlè shēnxīn, yòu néng duànliàn shēntǐ, yìjǔ-liǎngdé."
+        },
+        {
+          "personnage": null,
+          "texte": "跳完舞，我往家走，突然想起被冷落了半天儿的手机，急忙赶回家，打开衣柜，手机还在，我心里踏实了许多。五个小时没碰它，我心空虚得要命，我决定用熬粥这件最消耗时间的事来弥补心中的空虚。烧水，下来，看着雪白的米在沸腾的水中翻滚，屋子里渐渐弥漫着粥的香气，屋外竟然传来了鸟的叫声，我的心慢慢静了下来。要在往常，我一定早待不住了，惦记着某某侦探的案件是不是有了突破，科学家是否有了震惊世界的发现，彩票大奖开了没有，前两天的恐怖袭击到底是谁干的……",
+          "traduction": "Après la danse, je suis rentré chez moi, me souvenant soudain de mon téléphone délaissé depuis une demi-journée. Je me suis précipité à la maison, j'ai ouvert l'armoire, le téléphone était toujours là, mon cœur s'est beaucoup apaisé. Cinq heures sans y toucher, mon cœur était extrêmement vide, j'ai décidé d'utiliser la préparation de la bouillie, la chose la plus chronophage, pour combler le vide dans mon cœur. Faire bouillir de l'eau, puis me poser, regardant le riz blanc comme neige rouler dans l'eau bouillante, l'odeur de la bouillie s'est peu à peu répandue dans la pièce, et dehors, des chants d'oiseaux se sont fait entendre, mon cœur s'est lentement apaisé. En temps normal, je n'aurais certainement pas pu rester en place, m'inquiétant de savoir si l'affaire de tel détective avait fait une percée, si les scientifiques avaient fait une découverte qui choquerait le monde, si le gros lot de la loterie était tombé, qui avait commis l'attaque terroriste des deux jours précédents...",
+          "pinyin": "Tiào wán wǔ, wǒ wǎng jiā zǒu, túrán xiǎng qǐ bèi lěngluò le bàntiānr de shǒujī, jí máng gǎn huí jiā, dǎkāi yīguì, shǒujī hái zài, wǒ xīnli tāshi le xǔduō. Wǔ ge xiǎoshí méi pèng tā, wǒ xīn kōngxū de yàomìng, wǒ juédìng yòng áo zhōu zhè jiàn zuì xiāohào shíjiān de shì lái míbǔ xīnzhōng de kōngxū. Shāoshuǐ, xiàlái, kàn zhe xuěbái de mǐ zài fèiténg de shuǐ zhōng fāngǔn, wūzi lǐ jiànjiàn mímàn zhe zhōu de xiāngqì, wūwài jìngrán chuán lái le niǎo de jiàoshēng, wǒ de xīn mànman jìng le xiàlái. Yào zài wǎngcháng, wǒ yīdìng zǎo dài bu zhù le, diànjì zhe mǒumǒu zhēntàn de ànjiàn shì bu shì yǒu le tūpò, kēxuéjiā shìfǒu yǒu le zhènjīng shìjiè de fāxiàn, cǎipiào dàjiǎng kāi le méiyǒu, qián liǎng tiān de kǒngbù xíjī dàodǐ shì shéi gàn de……"
+        },
+        {
+          "personnage": null,
+          "texte": "没有手机的干扰，生活这么安宁，我突然有了一种回归生活的欣慰。",
+          "traduction": "Sans l'interférence du téléphone portable, la vie était si paisible, j'ai soudain ressenti un sentiment de réconfort en revenant à la vie.",
+          "pinyin": "Méiyǒu shǒujī de gānrǎo, shēnghuó zhème ānníng, wǒ túrán yǒu le yī zhǒng huíguī shēnghuó de xīnwèi."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "正经",
+      "traduction": "sérieux, correct",
+      "pinyin": "zhèngjìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "玩意儿",
+      "traduction": "jouet, chose",
+      "pinyin": "wányìr",
+      "nature": "n."
+    },
+    {
+      "mot": "憋",
+      "traduction": "retenir, refouler",
+      "pinyin": "biē",
+      "nature": "v."
+    },
+    {
+      "mot": "报警",
+      "traduction": "appeler la police",
+      "pinyin": "bào jǐng",
+      "nature": "v."
+    },
+    {
+      "mot": "绑架",
+      "traduction": "kidnapper",
+      "pinyin": "bǎngjià",
+      "nature": "v."
+    },
+    {
+      "mot": "受罪",
+      "traduction": "souffrir des épreuves, passer un mauvais moment",
+      "pinyin": "shòu zuì",
+      "nature": "v."
+    },
+    {
+      "mot": "吼",
+      "traduction": "crier, rugir",
+      "pinyin": "hǒu",
+      "nature": "v."
+    },
+    {
+      "mot": "智能",
+      "traduction": "intelligent, smart",
+      "pinyin": "zhìnéng",
+      "nature": "adj."
+    },
+    {
+      "mot": "奴隶",
+      "traduction": "esclave",
+      "pinyin": "núlì",
+      "nature": "n."
+    },
+    {
+      "mot": "麻木",
+      "traduction": "engourdi, apathique",
+      "pinyin": "mámù",
+      "nature": "adj."
+    },
+    {
+      "mot": "狼吞虎咽",
+      "traduction": "dévorer, engloutir",
+      "pinyin": "lángtūn-hǔyàn",
+      "nature": "id."
+    },
+    {
+      "mot": "伺候",
+      "traduction": "servir, s'occuper de",
+      "pinyin": "cìhou",
+      "nature": "v."
+    },
+    {
+      "mot": "眨",
+      "traduction": "cligner, faire un clin d'œil",
+      "pinyin": "zhǎ",
+      "nature": "v."
+    },
+    {
+      "mot": "索性",
+      "traduction": "autant, simplement",
+      "pinyin": "suǒxìng",
+      "nature": "adv."
+    },
+    {
+      "mot": "作息",
+      "traduction": "travailler et se reposer (routine)",
+      "pinyin": "zuòxī",
+      "nature": "v."
+    },
+    {
+      "mot": "着手",
+      "traduction": "se mettre à, commencer",
+      "pinyin": "zhuóshǒu",
+      "nature": "v."
+    },
+    {
+      "mot": "安置",
+      "traduction": "trouver une place pour, arranger",
+      "pinyin": "ānzhì",
+      "nature": "v."
+    },
+    {
+      "mot": "防止",
+      "traduction": "empêcher, prévenir",
+      "pinyin": "fángzhǐ",
+      "nature": "v."
+    },
+    {
+      "mot": "薄弱",
+      "traduction": "faible, frêle",
+      "pinyin": "bóruò",
+      "nature": "adj."
+    },
+    {
+      "mot": "精致",
+      "traduction": "fin, exquis, délicat",
+      "pinyin": "jīngzhì",
+      "nature": "adj."
+    },
+    {
+      "mot": "庄重",
+      "traduction": "solennel, grave",
+      "pinyin": "zhuāngzhòng",
+      "nature": "adj."
+    },
+    {
+      "mot": "分散",
+      "traduction": "divertir, distraire",
+      "pinyin": "fēnsàn",
+      "nature": "v."
+    },
+    {
+      "mot": "僵硬",
+      "traduction": "raide, durci",
+      "pinyin": "jiāngyìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "四肢",
+      "traduction": "les quatre membres",
+      "pinyin": "sìzhī",
+      "nature": "n."
+    },
+    {
+      "mot": "特长",
+      "traduction": "point fort, spécialité",
+      "pinyin": "tècháng",
+      "nature": "n."
+    },
+    {
+      "mot": "兴高采烈",
+      "traduction": "fou de joie, enjoué",
+      "pinyin": "xìnggāo-cǎiliè",
+      "nature": "id."
+    },
+    {
+      "mot": "摇滚",
+      "traduction": "rock and roll",
+      "pinyin": "yáogǔn",
+      "nature": "n."
+    },
+    {
+      "mot": "一举两得",
+      "traduction": "faire d'une pierre deux coups, servir deux objectifs à la fois",
+      "pinyin": "yìjǔ-liǎngdé",
+      "nature": "id."
+    },
+    {
+      "mot": "冷落",
+      "traduction": "traiter froidement, ignorer",
+      "pinyin": "lěngluò",
+      "nature": "v."
+    },
+    {
+      "mot": "踏实",
+      "traduction": "tranquille, serein",
+      "pinyin": "tāshi",
+      "nature": "adj."
+    },
+    {
+      "mot": "空虚",
+      "traduction": "vide, vain",
+      "pinyin": "kōngxū",
+      "nature": "adj."
+    },
+    {
+      "mot": "要命",
+      "traduction": "à l'extrême, extrêmement",
+      "pinyin": "yàomìng",
+      "nature": "v."
+    },
+    {
+      "mot": "粥",
+      "traduction": "bouillie, congee",
+      "pinyin": "zhōu",
+      "nature": "n."
+    },
+    {
+      "mot": "消耗",
+      "traduction": "consommer, dépenser",
+      "pinyin": "xiāohào",
+      "nature": "v."
+    },
+    {
+      "mot": "弥补",
+      "traduction": "compenser, réparer, pallier",
+      "pinyin": "míbǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "沸腾",
+      "traduction": "bouillir, bouillonner",
+      "pinyin": "fèiténg",
+      "nature": "v."
+    },
+    {
+      "mot": "弥漫",
+      "traduction": "se répandre partout, imprégner",
+      "pinyin": "mímàn",
+      "nature": "v."
+    },
+    {
+      "mot": "往常",
+      "traduction": "d'habitude, d'ordinaire",
+      "pinyin": "wǎngcháng",
+      "nature": "n."
+    },
+    {
+      "mot": "侦探",
+      "traduction": "détective",
+      "pinyin": "zhēntàn",
+      "nature": "n."
+    },
+    {
+      "mot": "案件",
+      "traduction": "affaire (juridique), cas",
+      "pinyin": "ànjiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "突破",
+      "traduction": "franchir, réaliser une percée",
+      "pinyin": "tūpò",
+      "nature": "v."
+    },
+    {
+      "mot": "震惊",
+      "traduction": "choquer, stupéfier",
+      "pinyin": "zhènjīng",
+      "nature": "v."
+    },
+    {
+      "mot": "彩票",
+      "traduction": "billet de loterie",
+      "pinyin": "cǎipiào",
+      "nature": "n."
+    },
+    {
+      "mot": "恐怖",
+      "traduction": "terrible, horrible",
+      "pinyin": "kǒngbù",
+      "nature": "adj."
+    },
+    {
+      "mot": "袭击",
+      "traduction": "attaquer, assaillir",
+      "pinyin": "xíjī",
+      "nature": "v."
+    },
+    {
+      "mot": "干扰",
+      "traduction": "perturber, interférer",
+      "pinyin": "gānrǎo",
+      "nature": "v."
+    },
+    {
+      "mot": "安宁",
+      "traduction": "paisible, tranquille",
+      "pinyin": "ānníng",
+      "nature": "adj."
+    },
+    {
+      "mot": "无知",
+      "traduction": "ignorant, ignorance",
+      "pinyin": "wúzhī",
+      "nature": "adj."
+    },
+    {
+      "mot": "登陆",
+      "traduction": "débarquer, atterrir, se connecter",
+      "pinyin": "dēnglù",
+      "nature": "v."
+    },
+    {
+      "mot": "破例",
+      "traduction": "faire une exception, déroger à la règle",
+      "pinyin": "pòlì",
+      "nature": "v."
+    },
+    {
+      "mot": "失踪",
+      "traduction": "disparaître, être porté disparu",
+      "pinyin": "shīzōng",
+      "nature": "v."
+    },
+    {
+      "mot": "盛产",
+      "traduction": "produire en abondance, être riche en",
+      "pinyin": "shèngchǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "散布",
+      "traduction": "répandre, diffuser, semer",
+      "pinyin": "sànbù",
+      "nature": "v."
+    },
+    {
+      "mot": "额外",
+      "traduction": "supplémentaire, additionnel, en plus",
+      "pinyin": "éwài",
+      "nature": "adj./adv."
+    },
+    {
+      "mot": "密封",
+      "traduction": "sceller hermétiquement, cacheter",
+      "pinyin": "mìfēng",
+      "nature": "v."
+    },
+    {
+      "mot": "埋没",
+      "traduction": "enterrer, enfouir, laisser dans l'oubli",
+      "pinyin": "máimò",
+      "nature": "v."
+    },
+    {
+      "mot": "密度",
+      "traduction": "densité",
+      "pinyin": "mìdù",
+      "nature": "n."
+    },
+    {
+      "mot": "扩散",
+      "traduction": "se propager, se diffuser, se répandre",
+      "pinyin": "kuòsàn",
+      "nature": "v."
+    },
+    {
+      "mot": "废墟",
+      "traduction": "ruines, décombres",
+      "pinyin": "fèixū",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 通红 », « 雪白 » sont des adjectifs de statut, décrivant une chose entièrement rouge ou blanche comme la neige. Fonctionnellement, ils sont principalement descriptifs, indiquant l'état des choses, l'accent étant mis sur le deuxième caractère. Ces adjectifs impliquent généralement un degré profond, ils peuvent donc être précédés d'adverbes de degré tels que « 很 », « 非常 », « 特别 », mais ne peuvent pas être suivis de compléments de degré tels que « 极了 », « 得很 ». La forme redoublée est de type « ABAB ».",
+      "sous_points": [
+        {
+          "structure": "Adjectifs de statut (状态形容词)",
+          "description": null,
+          "exemples": [
+            {
+              "texte": "我脸憋得通红。",
+              "traduction": "Mon visage est devenu tout rouge.",
+              "pinyin": "Wǒ liǎn biē de tōnghóng."
+            },
+            {
+              "texte": "雪白的米在沸腾的水中翻滚，屋子里渐渐弥漫着粥的香气。",
+              "traduction": "Le riz blanc comme neige roule dans l'eau bouillante, l'odeur de la bouillie s'est peu à peu répandue dans la pièce.",
+              "pinyin": "Xuěbái de mǐ zài fèiténg de shuǐ zhōng fāngǔn, wūzi lǐ jiànjiàn mímàn zhe zhōu de xiāngqì."
+            },
+            {
+              "texte": "那几只还没断奶的小猫幸福地躺在妈妈的怀里，肚子都吃得滚圆滚圆的。",
+              "traduction": "Ces chatons, qui n'étaient pas encore sevrés, étaient couchés avec bonheur dans les bras de leur mère, le ventre tout rond à force d'avoir mangé.",
+              "pinyin": "Nà jǐ zhī hái méi duàn nǎi de xiǎomāo xìngfú de tǎng zài māma de huái lǐ, dùzi dōu chī de gǔnyuán-gǔnyuán de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 说A就A » est un format oral courant, indiquant qu'une chose se produit ou progresse très rapidement. Le « A » avant et après peut être le même verbe, groupe verbal ou adjectif.",
+      "sous_points": [
+        {
+          "structure": "说A就A (Shuō A jiù A)",
+          "description": null,
+          "exemples": [
+            {
+              "texte": "说干就干，索性这礼拜就开始。",
+              "traduction": "Sitôt dit, sitôt fait, je vais commencer dès cette semaine.",
+              "pinyin": "Shuō gàn jiù gàn, suǒxìng zhè lǐbài jiù kāishǐ."
+            },
+            {
+              "texte": "他辞了职去旅游，可把爸妈气坏了，天天在家劈叨：“挺好的工作，一点儿都不珍惜，说不干就不干了。”",
+              "traduction": "Il a démissionné pour voyager, ce qui a rendu ses parents fous de colère, ils râlaient tous les jours à la maison : « Un si bon travail, il n'en profite pas du tout, il a dit qu'il ne le ferait plus et il ne l'a plus fait. »",
+              "pinyin": "Tā cí le zhí qù lǚyóu, kě bǎ bàmā qì huài le, tiāntiān zài jiā pīdao: “Tǐng hǎo de gōngzuò, yī diǎnr dōu bù zhēnxī, shuō bù gàn jiù bù gàn le.”"
+            },
+            {
+              "texte": "六月下旬，天气说热就热了，人们争先恐后地往商店跑，去买电扇，去买空调。",
+              "traduction": "Fin juin, il a fait chaud d'un coup, les gens se sont précipités vers les magasins, pour acheter des ventilateurs, pour acheter des climatiseurs.",
+              "pinyin": "Liù yuè xiàxún, tiānqì shuō rè jiù rè le, rénmen zhēngxiān-kǒnghòu de wǎng shāngdiàn pǎo, qù mǎi diànshàn, qù mǎi kōngtiáo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« adj./v. + 得 + 要命 » indique un degré extrême.",
+      "sous_points": [
+        {
+          "structure": "adj./v. + 得 + 要命 (de yàomìng)",
+          "description": null,
+          "exemples": [
+            {
+              "texte": "五个小时没碰它，我空虚得要命。",
+              "traduction": "Cinq heures sans y toucher, mon cœur était extrêmement vide.",
+              "pinyin": "Wǔ ge xiǎoshí méi pèng tā, wǒ kōngxū de yàomìng."
+            },
+            {
+              "texte": "每次考试之前，不少同学都紧张得要命，吃不好，睡不着，有的还生病。",
+              "traduction": "Avant chaque examen, de nombreux élèves sont extrêmement nerveux, ne mangent pas bien, ne dorment pas, et certains tombent même malades.",
+              "pinyin": "Měi cì kǎoshì zhīqián, bù shǎo tóngxué dōu jǐnzhāng de yàomìng, chī bù hǎo, shuì bu zháo, yǒu de hái shēngbìng."
+            },
+            {
+              "texte": "他风趣地说，自从那次让蛇咬了一口，就害怕所有的爬行动物、虫子，见了麻绳都吓得要命。",
+              "traduction": "Il a dit avec humour que depuis qu'il avait été mordu par un serpent, il avait peur de tous les reptiles et insectes, et était terrifié même en voyant une corde de chanvre.",
+              "pinyin": "Tā fēngqù de shuō, zìcóng nà cì ràng shé yǎo le yī kǒu, jiù hàipà suǒyǒu de páxíng dòngwù, chóngzi, jiàn le máshéng dōu xià de yàomìng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Discrimination des mots : 索性 (suǒxìng) – 干脆 (gāncuì)",
+      "sous_points": []
+    },
+    {
+      "point": 5,
+      "description_globale": "« 搭配不当 » désigne l'inadéquation de la combinaison des mots dans une phrase, qui ne correspond pas aux habitudes linguistiques ou aux règles grammaticales, résultant en une association forcée. Les situations d'inadéquation sont diverses : des erreurs de collocation peuvent survenir entre le sujet et le prédicat, le sujet et le complément, le verbe et le complément, la préposition et le complément, les conjonctions de coordination, ainsi qu'entre les adverbes de temps et les particules d'aspect. Les erreurs de collocation entre le déterminant et l'élément central, ou l'adverbe et l'élément central, sont également des types de phrases fautives à ne pas négliger.",
+      "sous_points": []
+    }
+  ]
+}

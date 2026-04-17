@@ -1,0 +1,445 @@
+{
+  "leçon": 10,
+  "titre": "全球化视野中的中国饮食",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "任何一个民族的饮食都不仅仅为饮食，它蕴藏着这个民族的精神与特征，传达着这个民族的文化传统。中国的饮食文化历经数千年，始终具有魅力，是因为它不仅民族特性鲜明，而且善于吸收不同国家、不同区域、不同民族的优异之处，以至辉煌至今。",
+          "traduction": "L'alimentation de n'importe quelle nation n'est pas seulement de la nourriture ; elle contient l'esprit et les caractéristiques de cette nation, et transmet les traditions culturelles de cette nation. La culture culinaire chinoise, après des milliers d'années, a toujours conservé son charme, non seulement parce que ses caractéristiques nationales sont distinctes, mais aussi parce qu'elle est douée pour absorber les excellences de différents pays, régions et nations, au point d'être glorieuse jusqu'à aujourd'hui.",
+          "pinyin": "Rènhé yī gè mínzú de yǐnshí dōu bù jǐnjǐn wèi yǐnshí, tā yùncáng zhe zhè ge mínzú de jīngshén yǔ tèzhēng, chuándá zhe zhè ge mínzú de wénhuà chuántǒng. Zhōngguó de yǐnshí wénhuà lìjīng shù qiān nián, shǐzhōng jùyǒu mèilì, shì yīnwèi tā bùjǐn mínzú tèxìng xiānmíng, érqiě shànyú xīshōu bùtóng guójiā, bùtóng qūyù, bùtóng mínzú de yōuyì zhī chù, yǐzhì huīhuáng zhìjīn."
+        },
+        {
+          "personnage": null,
+          "texte": "中国文化的核心是一个“和”字。“和”包含“中和”“和谐”之意。“中和”的意思就是折中、调和性质不同的事物。",
+          "traduction": "Le cœur de la culture chinoise est le caractère « 和 » (harmonie). « 和 » (hé) inclut les significations de « 中和 » (neutralité/équilibre) et « 和谐 » (harmonie). « 中和 » (zhōnghé) signifie compromis, conciliation entre des choses de natures différentes.",
+          "pinyin": "Zhōngguó wénhuà de héxīn shì yī ge “hé” zì. “Hé” bāohán “zhōnghé” “héxié” zhī yì. “Zhōnghé” de yìsi jiùshì zhézhōng, tiáohé xìngzhì bùtóng de shìwù."
+        },
+        {
+          "personnage": null,
+          "texte": "原本中华饮食中的大量食物来自辽阔的土地，高山上的飞禽走兽，湖泊、小溪中的一条鱼，丘陵上种植的一样茶，经过精心构思，巧妙烹饪，即便仅为一餐素食，也可以让你尽享人间美味。汉唐以后，中亚及东南亚的食物进入了中华饮食体系，极大地丰富了中国食物的品种；近代，西方饮食思想与方式得到认可，具有现代特征的中华饮食形态逐渐形成。",
+          "traduction": "À l'origine, une grande quantité d'aliments dans la cuisine chinoise provenait des vastes terres : oiseaux et bêtes des hautes montagnes, un poisson des lacs et petits ruisseaux, un type de thé cultivé sur les collines, après une conception méticuleuse et une cuisson habile, même s'il ne s'agit que d'un repas végétarien, cela peut vous faire profiter pleinement des délices du monde. Après les dynasties Han et Tang, les aliments d'Asie centrale et d'Asie du Sud-Est sont entrés dans le système alimentaire chinois, enrichissant considérablement la variété des aliments chinois ; à l'époque moderne, les idées et les méthodes alimentaires occidentales ont été reconnues, et une forme d'alimentation chinoise aux caractéristiques modernes s'est progressivement formée.",
+          "pinyin": "Yuánběn Zhōnghuá yǐnshí zhōng de dàliàng shíwù láizì liáokuò de tǔdì, gāoshān shàng de fēiqín zǒushòu, húbó, xiǎoxī zhōng de yī tiáo yú, qiūlíng shàng zhòngzhí de yīyàng chá, jīngguò jīngxīn gòusī, qiǎomiào pēngrèn, jíbiàn jǐn wèi yī cān sùshí, yě kěyǐ ràng nǐ jìn xiǎng rénjiān měiwèi. Hàntáng yǐhòu, Zhōngyà jí Dōngnányà de shíwù jìnrù le Zhōnghuá yǐnshí tǐxì, jí dà de fēngfù le Zhōngguó shíwù de pǐnzhǒng; jìndài, Xīfāng yǐnshí sīxiǎng yǔ fāngshì dédào rènkě, jùyǒu xiàndài tèzhēng de Zhōnghuá yǐnshí xíngtài zhújiàn xíngchéng."
+        },
+        {
+          "personnage": null,
+          "texte": "在食材栽培方面，中华饮食坚持以本国物产为基本原料，同时合理引进、培育外来品种，比如咖啡、柠檬、芒果等，凡是历史不够悠久的外来食品，人们一般从食物名称上就能立即清晰地分辨出它的洋身份。至于中餐中使用频率最高的葱、姜、蒜等调料，因其进入中华饮食年代久远，许多中国人甚至把它当成了正宗的中国食材。在加工过程中，中国人照样可以用中国方式烹饪外来食材，使它美味诱人。而这一切得力于中国人能够充分认识异域食物的内在价值，以开放性的思维和灵感，创新式地把外来食物改变为中国饮食成分。",
+          "traduction": "En ce qui concerne la culture des ingrédients, la cuisine chinoise insiste sur l'utilisation des produits nationaux comme matières premières de base, tout en introduisant et en cultivant raisonnablement des variétés étrangères, comme le café, le citron, la mangue, etc. Pour tous les aliments étrangers dont l'histoire n'est pas assez longue, les gens peuvent généralement immédiatement distinguer clairement leur « identité étrangère » d'après le nom de l'aliment. Quant aux condiments les plus fréquemment utilisés dans la cuisine chinoise, tels que les oignons verts, le gingembre et l'ail, en raison de leur longue présence dans la cuisine chinoise, de nombreux Chinois les considèrent même comme des ingrédients chinois authentiques. Pendant le processus de transformation, les Chinois peuvent toujours cuisiner des ingrédients étrangers à la chinoise, les rendant délicieux et appétissants. Tout cela est dû à la capacité des Chinois à reconnaître pleinement la valeur intrinsèque des aliments étrangers, et à les transformer de manière innovante en composants de la cuisine chinoise avec une pensée ouverte et de l'inspiration.",
+          "pinyin": "Zài shícái cáipéi fāngmiàn, Zhōnghuá yǐnshí jiānchí yǐ běnguó wùchǎn wèi jīběn yuánliào, tóngshí hélǐ yǐnjìn, péiyù wàilái pǐnzhǒng, bǐrú kāfēi, níngméng, mángguǒ děng, fánshì lìshǐ bùgòu yōujiǔ de wàilái shípǐn, rénmen yīnbān cóng shíwù míngchēng shàng jiù néng lìjí qīngxī de fēnbiàn chū tā de yáng shēnfèn. Zhìyú Zhōngcān zhōng shǐyòng pínlǜ zuì gāo de cōng, jiāng, suàn děng tiáoliào, yīn qí jìnrù Zhōnghuá yǐnshí niándài jiǔyuǎn, xǔduō Zhōngguórén shènzhì bǎ tā dàngchéng le zhèngzōng de Zhōngguó shícái. Zài jiāgōng guòchéng zhōng, Zhōngguórén zhàoyàng kěyǐ yòng Zhōngguó fāngshì pēngrèn wàilái shícái, shǐ tā měiwèi yòurén. Ér zhè yīqiè délì yú Zhōngguórén nénggòu chōngfèn rènshí yìyù shíwù de nèizài jiàzhí, yǐ kāifàngxìng de sīwéi hé línggǎn, chuàngxīn shì de bǎ wàilái shíwù gǎibiàn wèi Zhōngguó yǐnshí chéngfèn."
+        },
+        {
+          "personnage": null,
+          "texte": "在就餐方式上，中华饮食文化同样显示着不排斥异域文化的态度，比如中餐“合餐制”的形成。先秦至唐代，中国采用分餐式方式就餐。南北朝时期，一种可随意折起来、称作胡床的坐具和一种较大的餐桌开始在中原地区流行，这些器具的推广，打破了跪坐而食的局限，形成了围坐合餐的形式。当然，对“合餐制”的全面接受与文化认同，根本上与“和”文化是相通的。",
+          "traduction": "En ce qui concerne les modes de repas, la culture culinaire chinoise montre également une attitude de non-exclusion des cultures étrangères, par exemple la formation du « système de repas partagés » dans la cuisine chinoise. Du Qin pré-impérial jusqu'à la dynastie Tang, la Chine adoptait un système de repas individuels. Pendant la période des Dynasties du Nord et du Sud, un type de siège pliable à volonté, appelé « Húchuáng », et une plus grande table de repas commencèrent à devenir populaires dans la région des Plaines Centrales. La promotion de ces ustensiles a brisé la limitation de manger agenouillé, et a formé la pratique des repas partagés en cercle. Bien sûr, l'acceptation complète et l'identification culturelle du « système de repas partagés » sont fondamentalement liées à la culture de l'« harmonie ».",
+          "pinyin": "Zài jiùcān fāngshì shàng, Zhōnghuá yǐnshí wénhuà tóngyàng xiǎnshì zhe bù páichì yìyù wénhuà de tàidù, bǐrú Zhōngcān “hécānzhì” de xíngchéng. Xiān Qín zhì Tángdài, Zhōngguó cǎiyòng fēncānshì fāngshì jiùcān. Nánběicháo shíqī, yī zhǒng kě suíyì zhé qǐlái, chēngzuò Húchuáng de zuòjù hé yī zhǒng jiàodà de cānzhuō kāishǐ zài Zhōngyuán dìqū liúxíng, zhèxiē qìjù de tuīguǎng, dǎpò le guìzuò ér shí de júxiàn, xíngchéng le wéizuò hécān de xíngshì. Dāngrán, duì “hécānzhì” de quánmiàn jiēshòu yǔ wénhuà rèntóng, gēnběn shàng yǔ “hé” wénhuà shì xiāngtōng de."
+        },
+        {
+          "personnage": null,
+          "texte": "可以说，中华饮食文化自诞生之日起，就面向世界，边继承，边改革，不断引进新元素，这也是其充满活力的奥秘所在。",
+          "traduction": "On peut dire que depuis sa naissance, la culture culinaire chinoise s'est tournée vers le monde, héritant et réformant, introduisant constamment de nouveaux éléments, ce qui est aussi le secret de sa vitalité.",
+          "pinyin": "Kěyǐ shuō, Zhōnghuá yǐnshí wénhuà zì dànshēng zhī rì qǐ, jiù miànxiàng shìjiè, biān jìchéng, biān gǎigé, bùduàn yǐnjìn xīn yuánsù, zhè yě shì qí chōngmǎn huólì de àomì suǒzài."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "视野",
+      "traduction": "champ de vision, vue",
+      "pinyin": "shìyě",
+      "nature": "n."
+    },
+    {
+      "mot": "饮食",
+      "traduction": "nourriture et boisson, régime alimentaire",
+      "pinyin": "yǐnshí",
+      "nature": "n."
+    },
+    {
+      "mot": "蕴藏",
+      "traduction": "contenir, receler",
+      "pinyin": "yùncáng",
+      "nature": "v."
+    },
+    {
+      "mot": "传达",
+      "traduction": "transmettre, faire passer",
+      "pinyin": "chuándá",
+      "nature": "v."
+    },
+    {
+      "mot": "鲜明",
+      "traduction": "net, distinct, clair",
+      "pinyin": "xiānmíng",
+      "nature": "adj."
+    },
+    {
+      "mot": "区域",
+      "traduction": "région, zone",
+      "pinyin": "qūyù",
+      "nature": "n."
+    },
+    {
+      "mot": "优异",
+      "traduction": "superbe, excellent, remarquable",
+      "pinyin": "yōuyì",
+      "nature": "adj."
+    },
+    {
+      "mot": "以至",
+      "traduction": "à tel point que, au point de",
+      "pinyin": "yǐzhì",
+      "nature": "conj."
+    },
+    {
+      "mot": "辉煌",
+      "traduction": "glorieux, splendide",
+      "pinyin": "huīhuáng",
+      "nature": "adj."
+    },
+    {
+      "mot": "和谐",
+      "traduction": "harmonieux",
+      "pinyin": "héxié",
+      "nature": "adj."
+    },
+    {
+      "mot": "调和",
+      "traduction": "être en proportion harmonieuse, harmoniser",
+      "pinyin": "tiáohé",
+      "nature": "v."
+    },
+    {
+      "mot": "辽阔",
+      "traduction": "vaste, étendu",
+      "pinyin": "liáokuò",
+      "nature": "adj."
+    },
+    {
+      "mot": "飞禽走兽",
+      "traduction": "oiseaux et bêtes (sauvages)",
+      "pinyin": "fēiqín zǒushòu",
+      "nature": "id."
+    },
+    {
+      "mot": "湖泊",
+      "traduction": "lac",
+      "pinyin": "húpǒ",
+      "nature": "n."
+    },
+    {
+      "mot": "溪",
+      "traduction": "petit ruisseau, ruisselet",
+      "pinyin": "xī",
+      "nature": "n."
+    },
+    {
+      "mot": "丘陵",
+      "traduction": "collines, coteaux",
+      "pinyin": "qiūlíng",
+      "nature": "n."
+    },
+    {
+      "mot": "种植",
+      "traduction": "planter, cultiver",
+      "pinyin": "zhòngzhí",
+      "nature": "v."
+    },
+    {
+      "mot": "精心",
+      "traduction": "méticuleux, élaboré",
+      "pinyin": "jīngxīn",
+      "nature": "adj."
+    },
+    {
+      "mot": "构思",
+      "traduction": "concevoir, élaborer (une idée)",
+      "pinyin": "gòusī",
+      "nature": "v."
+    },
+    {
+      "mot": "折中",
+      "traduction": "faire un compromis, concilier",
+      "pinyin": "zhézhōng",
+      "nature": "v."
+    },
+    {
+      "mot": "巧妙",
+      "traduction": "ingénieux, astucieux",
+      "pinyin": "qiǎomiào",
+      "nature": "adj."
+    },
+    {
+      "mot": "烹饪",
+      "traduction": "cuisiner; cuisine",
+      "pinyin": "pēngrèn",
+      "nature": "v."
+    },
+    {
+      "mot": "素食",
+      "traduction": "nourriture végétarienne",
+      "pinyin": "sùshí",
+      "nature": "n."
+    },
+    {
+      "mot": "品种",
+      "traduction": "variété, espèce",
+      "pinyin": "pǐnzhǒng",
+      "nature": "n."
+    },
+    {
+      "mot": "栽培",
+      "traduction": "cultiver, faire pousser",
+      "pinyin": "záipéi",
+      "nature": "v."
+    },
+    {
+      "mot": "物产",
+      "traduction": "produits (naturels), richesses (d'un pays)",
+      "pinyin": "wùchǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "原料",
+      "traduction": "matière première",
+      "pinyin": "yuánliào",
+      "nature": "n."
+    },
+    {
+      "mot": "培育",
+      "traduction": "cultiver, éduquer, former",
+      "pinyin": "péiyù",
+      "nature": "v."
+    },
+    {
+      "mot": "分辨",
+      "traduction": "distinguer, différencier",
+      "pinyin": "fēnbiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "洋身份",
+      "traduction": "identité étrangère/occidentale",
+      "pinyin": "yáng shēnfèn",
+      "nature": "n."
+    },
+    {
+      "mot": "葱",
+      "traduction": "oignon vert, ciboule",
+      "pinyin": "cōng",
+      "nature": "n."
+    },
+    {
+      "mot": "姜",
+      "traduction": "gingembre",
+      "pinyin": "jiāng",
+      "nature": "n."
+    },
+    {
+      "mot": "蒜",
+      "traduction": "ail",
+      "pinyin": "suàn",
+      "nature": "n."
+    },
+    {
+      "mot": "诱人",
+      "traduction": "tentant, séduisant",
+      "pinyin": "yòurén",
+      "nature": "adj."
+    },
+    {
+      "mot": "得力于",
+      "traduction": "bénéficier de, être redevable à",
+      "pinyin": "délìyú",
+      "nature": "v."
+    },
+    {
+      "mot": "异域",
+      "traduction": "pays étranger, région exotique",
+      "pinyin": "yìyù",
+      "nature": "n."
+    },
+    {
+      "mot": "灵感",
+      "traduction": "inspiration",
+      "pinyin": "línggǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "排斥",
+      "traduction": "exclure, rejeter",
+      "pinyin": "páichì",
+      "nature": "v."
+    },
+    {
+      "mot": "合餐制",
+      "traduction": "système de repas partagés (en Chine)",
+      "pinyin": "hécānzhì",
+      "nature": "n."
+    },
+    {
+      "mot": "分餐式",
+      "traduction": "style de repas individuel",
+      "pinyin": "fēncānshì",
+      "nature": "n."
+    },
+    {
+      "mot": "胡床",
+      "traduction": "(anc.) chaise pliante, lit pliant (type Huchuang)",
+      "pinyin": "húchuáng",
+      "nature": "n."
+    },
+    {
+      "mot": "坐具",
+      "traduction": "siège, meuble pour s'asseoir",
+      "pinyin": "zuòjù",
+      "nature": "n."
+    },
+    {
+      "mot": "餐桌",
+      "traduction": "table à manger",
+      "pinyin": "cānzhuō",
+      "nature": "n."
+    },
+    {
+      "mot": "推广",
+      "traduction": "populariser, promouvoir",
+      "pinyin": "tuīguǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "跪坐",
+      "traduction": "s'agenouiller et s'asseoir",
+      "pinyin": "guìzuò",
+      "nature": "v."
+    },
+    {
+      "mot": "局限",
+      "traduction": "limitation, contrainte",
+      "pinyin": "júxiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "围坐",
+      "traduction": "s'asseoir en cercle",
+      "pinyin": "wéizuò",
+      "nature": "v."
+    },
+    {
+      "mot": "认同",
+      "traduction": "s'identifier à, approuver",
+      "pinyin": "rèntóng",
+      "nature": "v."
+    },
+    {
+      "mot": "诞生",
+      "traduction": "naître, voir le jour",
+      "pinyin": "dànshēng",
+      "nature": "v."
+    },
+    {
+      "mot": "改革",
+      "traduction": "réformer; réforme",
+      "pinyin": "gǎigé",
+      "nature": "v."
+    },
+    {
+      "mot": "元素",
+      "traduction": "élément",
+      "pinyin": "yuánsù",
+      "nature": "n."
+    },
+    {
+      "mot": "奥秘",
+      "traduction": "mystère, secret",
+      "pinyin": "àomì",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 以至 », conjonction, utilisée au début de la deuxième proposition, indique qu'une certaine conséquence est produite par le degré élevé de la situation de la première proposition. On peut aussi dire « 以至于 ».",
+      "sous_points": [
+        {
+          "structure": "以至 (yǐzhì)",
+          "description": "Conjonction indiquant une conséquence extrême due à la première clause.",
+          "exemples": [
+            {
+              "texte": "中国的饮食文化历经数千年，始终具有魅力，是因为它不仅民族特性鲜明，而且善于吸收不同国家、不同区域、不同民族的优异之处，以至辉煌至今。",
+              "traduction": "La culture culinaire chinoise, après des milliers d'années, a toujours conservé son charme, non seulement parce que ses caractéristiques nationales sont distinctes, mais aussi parce qu'elle est douée pour absorber les excellences de différents pays, régions et nations, au point d'être glorieuse jusqu'à aujourd'hui.",
+              "pinyin": "Zhōngguó de yǐnshí wénhuà lìjīng shù qiān nián, shǐzhōng jùyǒu mèilì, shì yīnwèi tā bùjǐn mínzú tèxìng xiānmíng, érqiě shànyú xīshōu bùtóng guójiā, bùtóng qūyù, bùtóng mínzú de yōuyì zhī chù, yǐzhì huīhuáng zhìjīn."
+            },
+            {
+              "texte": "那个电影她看了十来遍，以至许多台词都能背诵下来。",
+              "traduction": "Elle a regardé ce film une dizaine de fois, à tel point qu'elle peut réciter de nombreuses lignes par cœur.",
+              "pinyin": "Nà ge diànyǐng tā kàn le shí lái biàn, yǐzhì xǔduō táicí dōu néng bèisòng xiàlái."
+            },
+            {
+              "texte": "著名作家纪伯伦 (Kahlil Gibran) 曾说：“我们已经走得太远，以至于忘了为什么出发。”",
+              "traduction": "Le célèbre écrivain Kahlil Gibran a dit un jour : « Nous sommes allés trop loin, au point d'oublier pourquoi nous sommes partis. »",
+              "pinyin": "Zhùmíng zuòjiā Jìbólún (Kahlil Gibran) céng shuō: “Wǒmen yǐjīng zǒu de tài yuǎn, yǐzhìyú wàng le wèishénme chūfā.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 即便 », conjonction, exprime une hypothèse et une concession, signifiant « même si ».",
+      "sous_points": [
+        {
+          "structure": "即便 (jíbiàn)",
+          "description": "Conjonction exprimant une hypothèse et une concession (même si).",
+          "exemples": [
+            {
+              "texte": "她最近心情不好，即便有些不讲理，你也要原谅她。",
+              "traduction": "Elle n'est pas de bonne humeur ces derniers temps, même si elle est un peu déraisonnable, tu dois lui pardonner.",
+              "pinyin": "Tā zuìjìn xīnqíng bù hǎo, jíbiàn yǒuxiē bù jiǎnglǐ, nǐ yě yào yuánliàng tā."
+            },
+            {
+              "texte": "我喜欢那个工作，即便薪水低，我还是要去。",
+              "traduction": "J'aime ce travail, même si le salaire est bas, j'irai quand même.",
+              "pinyin": "Wǒ xǐhuān nà ge gōngzuò, jíbiàn xīnzhuǐ dī, wǒ háishì yào qù."
+            },
+            {
+              "texte": "原本中华饮食中的大量食物来自辽阔的土地，高山上的飞禽走兽，湖泊、小溪中的一条鱼，丘陵上种植的一棵菜，经过精心构思，巧妙烹饪，即便仅为一餐素食，也可以让你尽享人间美味。",
+              "traduction": "À l'origine, une grande quantité d'aliments dans la cuisine chinoise provenait des vastes terres : oiseaux et bêtes des hautes montagnes, un poisson des lacs et petits ruisseaux, une plante potagère cultivée sur les collines, après une conception méticuleuse et une cuisson habile, même s'il ne s'agit que d'un repas végétarien, cela peut vous faire profiter pleinement des délices du monde.",
+              "pinyin": "Yuánběn Zhōnghuá yǐnshí zhōng de dàliàng shíwù láizì liáokuò de tǔdì, gāoshān shàng de fēiqín zǒushòu, húbó, xiǎoxī zhōng de yī tiáo yú, qiūlíng shàng zhòngzhí de yī kē cài, jīngguò jīngxīn gòusī, qiǎomiào pēngrèn, jíbiàn jǐn wèi yī cān sùshí, yě kěyǐ ràng nǐ jìn xiǎng rénjiān měiwèi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 所在 », nom, indique un lieu, un endroit où quelque chose existe. Utilisé dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "所在 (suǒzài)",
+          "description": "Nom indiquant un lieu ou un endroit où quelque chose existe, utilisé dans le langage écrit. Souvent utilisé pour exprimer le cœur ou l'essence de quelque chose (e.g., \"la raison fondamentale\", \"le secret\").",
+          "exemples": [
+            {
+              "texte": "他选择了风景秀美、气候宜人的所在，盖了房子，安下了家。",
+              "traduction": "Il a choisi un endroit au paysage magnifique et au climat agréable, y a construit une maison et s'y est installé.",
+              "pinyin": "Tā xuǎnzé le fēngjǐng xiùměi, qìhòu yírén de suǒzài, gài le fángzi, ān xià le jiā."
+            },
+            {
+              "texte": "培养人是教育的立足点，是教育价值的根本所在，是教育的本体功能。",
+              "traduction": "Éduquer les gens est le point d'ancrage de l'éducation, c'est l'essence même de la valeur de l'éducation, c'est la fonction fondamentale de l'éducation.",
+              "pinyin": "Péiyǎng rén shì jiàoyù de lìzúdiǎn, shì jiàoyù jiàzhí de gēnběn suǒzài, shì jiàoyù de běntǐ gōngnéng."
+            },
+            {
+              "texte": "可以说，中华饮食文化自诞生之日起，就面向世界，边继承，边改革，不断引进新元素，这也是其充满活力的奥秘所在。",
+              "traduction": "On peut dire que depuis sa naissance, la culture culinaire chinoise s'est tournée vers le monde, héritant et réformant, introduisant constamment de nouveaux éléments, ce qui est aussi le secret de sa vitalité.",
+              "pinyin": "Kěyǐ shuō, Zhōnghuá yǐnshí wénhuà zì dànshēng zhī rì qǐ, jiù miànxiàng shìjiè, biān jìchéng, biān gǎigé, bùduàn yǐnjìn xīn yuánsù, zhè yě shì qí chōngmǎn huólì de àomì suǒzài."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

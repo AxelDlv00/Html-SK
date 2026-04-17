@@ -1,0 +1,326 @@
+{
+  "leçon": 5,
+  "titre": "我最近越来越胖了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "我听说你身体不舒服，怎么了？",
+          "traduction": "J'ai entendu dire que tu ne te sentais pas bien, qu'est-ce qui t'arrive ?",
+          "pinyin": "Péngyou: Wǒ tīngshuō nǐ shēntǐ bù shūfu, zěnme le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "前几天有点儿发烧，现在好多了。",
+          "traduction": "Il y a quelques jours, j'avais un peu de fièvre, maintenant ça va beaucoup mieux.",
+          "pinyin": "Xiǎolì: Qián jǐ tiān yǒudiǎnr fāshāo, xiànzài hǎo duō le."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "喝杯茶吧，这是我为你买的绿茶，很不错。",
+          "traduction": "Bois une tasse de thé, c'est le thé vert que j'ai acheté pour toi, il est très bon.",
+          "pinyin": "Péngyou: Hē bēi chá ba, zhè shì wǒ wèi nǐ mǎi de lǜchá, hěn búcuò."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "谢谢，我要吃药，不喝茶了。",
+          "traduction": "Merci, je dois prendre des médicaments, je ne bois plus de thé.",
+          "pinyin": "Xiǎolì: Xièxie, wǒ yào chī yào, bù hē chá le."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "那喝杯水吧。",
+          "traduction": "Alors bois un verre d'eau.",
+          "pinyin": "Péngyou: Nà hē bēi shuǐ ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好的。",
+          "traduction": "D'accord.",
+          "pinyin": "Xiǎolì: Hǎo de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "发烧",
+          "traduction": "avoir de la fièvre",
+          "pinyin": "fā shāo",
+          "nature": "v."
+        },
+        {
+          "mot": "为",
+          "traduction": "pour",
+          "pinyin": "wèi",
+          "nature": "prep."
+        },
+        {
+          "mot": "不舒服",
+          "traduction": "ne pas se sentir bien",
+          "pinyin": "bù shūfu",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "对不起，我明天不能和你们出去玩儿了。",
+          "traduction": "Désolée, je ne peux pas sortir jouer avec vous demain.",
+          "pinyin": "Zhōu tàitai: Duìbuqǐ, wǒ míngtiān bù néng hé nǐmen chūqu wánr le."
+        },
+        {
+          "personnage": "张太太",
+          "texte": "为什么？怎么了？",
+          "traduction": "Pourquoi ? Qu'est-ce qui s'est passé ?",
+          "pinyin": "Zhāng tàitai: Wèishénme? Zěnme le?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "我儿子生病了，我要在家照顾他。",
+          "traduction": "Mon fils est malade, je dois rester à la maison pour m'occuper de lui.",
+          "pinyin": "Zhōu tàitai: Wǒ érzi shēngbìng le, wǒ yào zài jiā zhàogù tā."
+        },
+        {
+          "personnage": "张太太",
+          "texte": "他吃药了吗？要不要去医院？",
+          "traduction": "A-t-il pris des médicaments ? Doit-il aller à l'hôpital ?",
+          "pinyin": "Zhāng tàitai: Tā chī yào le ma? Yào bu yào qù yīyuàn?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "不用去医院，昨天吃了感冒药，现在好一些了。",
+          "traduction": "Pas besoin d'aller à l'hôpital, il a pris des médicaments contre le rhume hier, il va un peu mieux maintenant.",
+          "pinyin": "Zhōu tàitai: Bú yòng qù yīyuàn, zuótiān chī le gǎnmào yào, xiànzài hǎo yìxiē le."
+        },
+        {
+          "personnage": "张太太",
+          "texte": "那我们下次再一起出去玩儿吧。",
+          "traduction": "Alors sortons ensemble la prochaine fois.",
+          "pinyin": "Zhāng tàitai: Nà wǒmen xià cì zài yìqǐ chūqu wánr ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "照顾",
+          "traduction": "s'occuper de, prendre soin de",
+          "pinyin": "zhàogù",
+          "nature": "v."
+        },
+        {
+          "mot": "用",
+          "traduction": "avoir besoin",
+          "pinyin": "yòng",
+          "nature": "v."
+        },
+        {
+          "mot": "感冒",
+          "traduction": "attraper un rhume",
+          "pinyin": "gǎnmào",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "你最喜欢哪个季节？",
+          "traduction": "Quelle saison aimes-tu le plus ?",
+          "pinyin": "Xiǎolì: Nǐ zuì xǐhuān nǎge jìjié?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "当然是春天，天气不那么冷了，草和树都绿了，花也开了。",
+          "traduction": "Bien sûr, c'est le printemps, le temps n'est plus si froid, l'herbe et les arbres sont tous verts, et les fleurs sont aussi écloses.",
+          "pinyin": "Xiǎogāng: Dāngrán shì chūntiān, tiānqì bù nàme lěng le, cǎo hé shù dōu lǜ le, huā yě kāi le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我最喜欢夏天，因为我可以穿漂亮的裙子了。",
+          "traduction": "J'aime le plus l'été, parce que je peux porter de jolies jupes.",
+          "pinyin": "Xiǎolì: Wǒ zuì xǐhuān xiàtiān, yīnwèi wǒ kěyǐ chuān piàoliang de qúnzi le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "那我也喜欢夏天了。",
+          "traduction": "Alors j'aime aussi l'été maintenant.",
+          "pinyin": "Xiǎogāng: Nà wǒ yě xǐhuān xiàtiān le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "怎么？你也有漂亮的裙子？",
+          "traduction": "Comment ça ? Tu as aussi de jolies jupes ?",
+          "pinyin": "Xiǎolì: Zěnme? Nǐ yě yǒu piàoliang de qúnzi?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不，我喜欢看你穿漂亮的裙子。",
+          "traduction": "Non, j'aime te voir porter de jolies jupes.",
+          "pinyin": "Xiǎogāng: Bù, wǒ xǐhuān kàn nǐ chuān piàoliang de qúnzi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "季节",
+          "traduction": "saison",
+          "pinyin": "jìjié",
+          "nature": "n."
+        },
+        {
+          "mot": "当然",
+          "traduction": "bien sûr",
+          "pinyin": "dāngrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "春(天)",
+          "traduction": "printemps",
+          "pinyin": "chūn (tiān)",
+          "nature": "n."
+        },
+        {
+          "mot": "草",
+          "traduction": "herbe",
+          "pinyin": "cǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "夏(天)",
+          "traduction": "été",
+          "pinyin": "xià (tiān)",
+          "nature": "n."
+        },
+        {
+          "mot": "裙子",
+          "traduction": "jupe, robe",
+          "pinyin": "qúnzi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "我最近越来越胖了。",
+          "traduction": "Je suis devenue de plus en plus grosse récemment.",
+          "pinyin": "Xiǎolì: Wǒ zuìjìn yuè lái yuè pàng le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "谁说的？我觉得你越来越漂亮了。",
+          "traduction": "Qui a dit ça ? Je trouve que tu es de plus en plus belle.",
+          "pinyin": "Xiǎogāng: Shéi shuō de? Wǒ juéde nǐ yuè lái yuè piàoliang le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你看，这条裙子是去年买的，今年就不能穿了。",
+          "traduction": "Regarde, cette jupe, je l'ai achetée l'année dernière, cette année je ne peux plus la porter.",
+          "pinyin": "Xiǎolì: Nǐ kàn, zhè tiáo qúnzi shì qùnián mǎi de, jīnnián jiù bù néng chuān le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "那是因为你吃得太多了，少吃点儿吧。",
+          "traduction": "C'est parce que tu manges trop, mange un peu moins.",
+          "pinyin": "Xiǎogāng: Nà shì yīnwèi nǐ chī de tài duō le, shǎo chī diǎnr ba."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我做的饭越来越好吃，我能少吃吗？",
+          "traduction": "La nourriture que je prépare est de plus en plus délicieuse, comment pourrais-je manger moins ?",
+          "pinyin": "Xiǎolì: Wǒ zuò de fàn yuè lái yuè hǎochī, wǒ néng shǎo chī ma?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "最近",
+          "traduction": "récemment, dernièrement",
+          "pinyin": "zuìjìn",
+          "nature": "adv."
+        },
+        {
+          "mot": "越",
+          "traduction": "plus, de plus en plus (dans la structure 越来越)",
+          "pinyin": "yuè",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La particule modale \"了\" à la fin d'une phrase déclarative indique un changement de situation ou l'apparition d'une nouvelle situation. Par exemple, \"我现在没钱了\" signifie \"J'avais de l'argent avant, mais maintenant je n'en ai plus\", impliquant un changement.",
+      "sous_points": [
+        {
+          "structure": "了 (particule modale)",
+          "description": "Indique un changement ou une nouvelle situation.",
+          "exemples": [
+            {
+              "texte": "上个月很冷，现在天气不那么冷了。",
+              "traduction": "Le mois dernier il faisait très froid, maintenant le temps n'est plus si froid.",
+              "pinyin": "Shàng ge yuè hěn lěng, xiànzài tiānqì bù nàme lěng le."
+            },
+            {
+              "texte": "我前几天有点儿发烧，现在好多了。",
+              "traduction": "Il y a quelques jours, j'avais un peu de fièvre, maintenant ça va beaucoup mieux.",
+              "pinyin": "Wǒ qián jǐ tiān yǒudiǎnr fāshāo, xiànzài hǎo duō le."
+            },
+            {
+              "texte": "我现在喜欢夏天了。",
+              "traduction": "Maintenant j'aime l'été.",
+              "pinyin": "Wǒ xiànzài xǐhuān xiàtiān le."
+            },
+            {
+              "texte": "这条裙子是去年买的，今年就不能穿了。",
+              "traduction": "Cette jupe a été achetée l'année dernière, cette année je ne peux plus la porter.",
+              "pinyin": "Zhè tiáo qúnzi shì qùnián mǎi de, jīnnián jiù bù néng chuān le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure \"越来越\" suivie d'un adjectif ou d'un verbe mental, comme \"越来越冷\" (de plus en plus froid) et \"越来越喜欢\" (aimer de plus en plus), indique que le degré de changement se produit au fur et à mesure que le temps passe. Notez qu'aucun adverbe de degré n'est utilisé avant l'adjectif ou le verbe mental, ainsi des expressions comme \"越来越很热\" et \"越来越非常想\" sont inacceptables.",
+      "sous_points": [
+        {
+          "structure": "越来越 + Adjectif / Verbe mental",
+          "description": "Indique un changement progressif dans le degré au fil du temps.",
+          "exemples": [
+            {
+              "texte": "我认识的汉字越来越多。",
+              "traduction": "Les caractères chinois que je connais sont de plus en plus nombreux.",
+              "pinyin": "Wǒ rènshi de Hànzì yuè lái yuè duō."
+            },
+            {
+              "texte": "你越来越漂亮。",
+              "traduction": "Tu es de plus en plus belle.",
+              "pinyin": "Nǐ yuè lái yuè piàoliang."
+            },
+            {
+              "texte": "我越来越喜欢运动。",
+              "traduction": "J'aime de plus en plus le sport.",
+              "pinyin": "Wǒ yuè lái yuè xǐhuān yùndòng."
+            },
+            {
+              "texte": "我做的饭越来越好吃。",
+              "traduction": "La nourriture que je prépare est de plus en plus délicieuse.",
+              "pinyin": "Wǒ zuò de fàn yuè lái yuè hǎochī."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

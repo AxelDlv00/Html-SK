@@ -1,0 +1,974 @@
+{
+  "leçon": 17,
+  "titre": "人与自然",
+  "textes": [
+    {
+      "texte_numero": "17-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小夏",
+          "texte": "最近天气越来越凉快了，风一刮，草地上就会有一层厚厚的黄叶，看来秋天已经到了。",
+          "traduction": "Le temps est devenu de plus en plus frais récemment. Dès que le vent souffle, il y a une épaisse couche de feuilles jaunes sur la pelouse. Il semble que l'automne soit déjà arrivé.",
+          "pinyin": "Zuìjìn tiānqì yuè lái yuè liángkuài le, fēng yī guā, cǎodì shang jiù huì yǒu yì céng hòuhou de huángyè, kànlái qiūtiān yǐjīng dào le."
+        },
+        {
+          "personnage": "安娜",
+          "texte": "这几天香山特别热闹，随着气温的降低，那里许多植物的叶子都由绿变黄或者变红，吸引了很多游客参观，咱们今天也去看看吧。",
+          "traduction": "Ces jours-ci, la Montagne Parfumée est particulièrement animée. Avec la baisse de la température, les feuilles de nombreuses plantes là-bas sont passées du vert au jaune ou au rouge, attirant de nombreux touristes. Allons y jeter un coup d'œil aujourd'hui.",
+          "pinyin": "Zhè jǐ tiān Xiāng Shān tèbié rènào, suízhe qìwēn de jiàngdī, nàli xǔduō zhíwù de yèzi dōu yóu lǜ biàn huáng huòzhě biàn hóng, xīyǐnle hěn duō yóukè cānguān, zánmen jīntiān yě qù kànkan ba."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "你看天上的云，今天肯定有大雨。再说，香山上看红叶的人太多了。咱们改天去长城吧，广播里说那里也有不少专门看红叶的好地方。",
+          "traduction": "Regarde les nuages dans le ciel, il va sûrement pleuvoir beaucoup aujourd'hui. D'ailleurs, il y a trop de monde à la Montagne Parfumée pour voir les feuilles rouges. Allons à la Grande Muraille un autre jour, la radio a dit qu'il y a aussi pas mal de bons endroits là-bas spécialement pour voir les feuilles rouges.",
+          "pinyin": "Nǐ kàn tiānshang de yún, jīntiān kěndìng yǒu dàyǔ. Zàishuō, Xiāng Shān shang kàn hóngyè de rén tài duō le. Zánmen gǎitiān qù Chángchéng ba, guǎngbō lǐ shuō nàli yě yǒu bù shǎo zhuānmén kàn hóngyè de hǎo dìfang."
+        },
+        {
+          "personnage": "安娜",
+          "texte": "真可惜，我还想多照点儿香山的照片呢。去长城倒是一个好主意，那我们明天去吧。",
+          "traduction": "Quel dommage, je voulais prendre plus de photos de la Montagne Parfumée. Aller à la Grande Muraille est une bonne idée, alors allons-y demain.",
+          "pinyin": "Zhēn kěxī, wǒ hái xiǎng duō zhào diǎnr Xiāng Shān de zhàopiàn ne. Qù Chángchéng dào shì yí ge hǎo zhǔyì, nà wǒmen míngtiān qù ba."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "明天恐怕也不行，明天是我爸的生日。",
+          "traduction": "Demain, ce ne sera probablement pas possible non plus, c'est l'anniversaire de mon père demain.",
+          "pinyin": "Míngtiān kǒngpà yě bù xíng, míngtiān shì wǒ bà de shēngrì."
+        },
+        {
+          "personnage": "安娜",
+          "texte": "没关系，那我们再约时间。",
+          "traduction": "Pas de problème, on se fixera un autre rendez-vous.",
+          "pinyin": "Méiguānxi, nà wǒmen zài yuē shíjiān."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "凉快",
+          "traduction": "agréablement frais",
+          "pinyin": "liángkuài",
+          "nature": "adj."
+        },
+        {
+          "mot": "热闹",
+          "traduction": "animé, bruyant",
+          "pinyin": "rènào",
+          "nature": "adj."
+        },
+        {
+          "mot": "云",
+          "traduction": "nuage",
+          "pinyin": "yún",
+          "nature": "n."
+        },
+        {
+          "mot": "广播",
+          "traduction": "émission radio, radiodiffusion",
+          "pinyin": "guǎngbō",
+          "nature": "n."
+        },
+        {
+          "mot": "照",
+          "traduction": "prendre en photo",
+          "pinyin": "zhào",
+          "nature": "v."
+        },
+        {
+          "mot": "倒",
+          "traduction": "(indique un contraste) mais, au contraire, en fait",
+          "pinyin": "dào",
+          "nature": "adv."
+        },
+        {
+          "mot": "安娜",
+          "traduction": "Anna (nom propre)",
+          "pinyin": "Ānnà",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "香山",
+          "traduction": "Montagne Parfumée (à Pékin)",
+          "pinyin": "Xiāng Shān",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "长城",
+          "traduction": "Grande Muraille",
+          "pinyin": "Chángchéng",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "活泼",
+          "traduction": "vif, animé",
+          "pinyin": "huópǒ",
+          "nature": "adj."
+        },
+        {
+          "mot": "森林",
+          "traduction": "forêt",
+          "pinyin": "sēnlín",
+          "nature": "n."
+        },
+        {
+          "mot": "海洋",
+          "traduction": "océan",
+          "pinyin": "hǎiyáng",
+          "nature": "n."
+        },
+        {
+          "mot": "老虎",
+          "traduction": "tigre",
+          "pinyin": "lǎohǔ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "17-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "你的这只大黑狗毛真漂亮，而且这么聪明，每次见了都想抱一抱它。",
+          "traduction": "Les poils de ton grand chien noir sont vraiment beaux, et il est si intelligent, chaque fois que je le vois, j'ai envie de le prendre dans mes bras.",
+          "pinyin": "Nǐ de zhè zhī dà hēigǒu máo zhēn piàoliang, érqiě zhème cōngmíng, měi cì jiànle dōu xiǎng bào yí bào tā."
+        },
+        {
+          "personnage": "小李",
+          "texte": "狗是很聪明的动物，只要稍微花点儿时间教教它，它就能学会很多东西。",
+          "traduction": "Les chiens sont des animaux très intelligents, tant que tu passes un peu de temps à leur apprendre, ils peuvent apprendre beaucoup de choses.",
+          "pinyin": "Gǒu shì hěn cōngmíng de dòngwù, zhīyào shāowēi huā diǎnr shíjiān jiāojiāo tā, tā jiù néng xuéhuì hěn duō dōngxi."
+        },
+        {
+          "personnage": "小林",
+          "texte": "听你这么一说，我现在也想养一只狗了。每次你让它干什么，它就像能听懂你的话一样去做。你教它是不是用了什么特别的方法？",
+          "traduction": "En t'entendant dire ça, maintenant j'ai aussi envie d'adopter un chien. Chaque fois que tu lui demandes de faire quelque chose, il le fait comme s'il comprenait ce que tu dis. Tu as utilisé une méthode spéciale pour l'enseigner ?",
+          "pinyin": "Tīng nǐ zhème yī shuō, wǒ xiànzài yě xiǎng yǎng yì zhī gǒu le. Měi cì nǐ ràng tā gàn shénme, tā jiù xiàng néng tīngdǒng nǐ de huà yíyàng qù zuò. Nǐ jiāo tā shì bu shì yòngle shénme tèbié de fāngfǎ?"
+        },
+        {
+          "personnage": "小李",
+          "texte": "要让它完成一些任务，只教一次是不够的，应该耐心地一遍一遍地教给它，使它熟悉，然后它就会严格按照你的要求做了。",
+          "traduction": "Pour qu'il accomplisse certaines tâches, lui enseigner une seule fois ne suffit pas. Il faut lui enseigner patiemment, encore et encore, pour qu'il s'y habitue, et ensuite il agira strictement selon tes exigences.",
+          "pinyin": "Yào ràng tā wánchéng yì xiē rènwu, zhǐ jiāo yí cì shì bù gòu de, yīnggāi nàixīn de yì biàn yì biàn de jiāo gěi tā, shǐ tā shúxī, ránhòu tā jiù huì yángé ànzhào nǐ de yāoqiú zuò le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "看来没有想的那么容易。",
+          "traduction": "Il semble que ce ne soit pas aussi facile qu'on le pensait.",
+          "pinyin": "Kànlái méiyǒu xiǎng de nàme róngyì."
+        },
+        {
+          "personnage": "小李",
+          "texte": "狗是我们的好朋友，它能听懂人的话，明白人的心情。在你心里难受的时候，它会一直陪着你。",
+          "traduction": "Les chiens sont nos bons amis, ils peuvent comprendre les paroles des gens et leurs émotions. Quand tu te sens mal, il restera toujours à tes côtés.",
+          "pinyin": "Gǒu shì wǒmen de hǎo péngyou, tā néng tīngdǒng rén de huà, míngbái rén de xīnqíng. Zài nǐ xīnlǐ nánshòu de shíhou, tā huì yìzhí péizhe nǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "毛",
+          "traduction": "poil, fourrure",
+          "pinyin": "máo",
+          "nature": "n."
+        },
+        {
+          "mot": "抱",
+          "traduction": "serrer dans les bras, étreindre",
+          "pinyin": "bào",
+          "nature": "v."
+        },
+        {
+          "mot": "干",
+          "traduction": "faire, travailler",
+          "pinyin": "gàn",
+          "nature": "v."
+        },
+        {
+          "mot": "严格",
+          "traduction": "strict, rigoureux",
+          "pinyin": "yángé",
+          "nature": "adj."
+        },
+        {
+          "mot": "难受",
+          "traduction": "triste, mal à l'aise, difficile à supporter",
+          "pinyin": "nánshòu",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "17-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "马克",
+          "texte": "上个月我去了趟北京动物园，那里约有500种动物，听导游说北京动物园是亚洲最大的动物园之一。",
+          "traduction": "Le mois dernier, je suis allé au Zoo de Pékin. Il y a environ 500 espèces d'animaux là-bas. Le guide a dit que le Zoo de Pékin est l'un des plus grands zoos d'Asie.",
+          "pinyin": "Shàng gè yuè wǒ qùle tàng Běijīng Dòngwùyuán, nàli yuē yǒu wǔbǎi zhǒng dòngwù, tīng dǎoyóu shuō Běijīng Dòngwùyuán shì Yàzhōu zuì dà de dòngwùyuán zhī yī."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "去年放暑假的时候，我也去过一次，我在那儿看了马、熊猫、老虎等动物。我特别喜欢熊猫，可惜它们当时大多在睡觉。",
+          "traduction": "L'année dernière, pendant les vacances d'été, j'y suis aussi allée une fois. J'y ai vu des chevaux, des pandas, des tigres, etc. J'aime particulièrement les pandas, mais malheureusement, la plupart d'entre eux dormaient à ce moment-là.",
+          "pinyin": "Qùnián fàng shǔjià de shíhou, wǒ yě qù guò yí cì, wǒ zài nàr kànle mǎ, xióngmào, lǎohǔ děng dòngwù. Wǒ tèbié xǐhuan xióngmào, kěxī tāmen dāngshí dàduō zài shuì jiào."
+        },
+        {
+          "personnage": "马克",
+          "texte": "我去的那天正赶上六一儿童节，许多父母带着孩子去动物园。入口处排队的人很多，动物园里热闹极了。熊猫们也变得特别活泼，我还给它们照了不少照片呢。",
+          "traduction": "Le jour où j'y suis allé, c'était la Journée des Enfants du 1er juin. De nombreux parents amenaient leurs enfants au zoo. Il y avait beaucoup de monde qui faisait la queue à l'entrée, et le zoo était extrêmement animé. Les pandas sont aussi devenus très vifs, et je leur ai même pris beaucoup de photos.",
+          "pinyin": "Wǒ qù de nà tiān zhèng gǎn shàng Liùyī Értóngjié, xǔduō fùmǔ dàizhe háizi qù dòngwùyuán. Rùkǒu chù pái duì de rén hěn duō, dòngwùyuán lǐ rènào jíle. Xióngmàomen yě biànde tèbié huópō, wǒ hái gěi tāmen zhào le bù shǎo zhàopiàn ne."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "大熊猫身子胖胖的，样子可爱极了。",
+          "traduction": "Les grands pandas ont un corps potelé, et ils sont extrêmement mignons.",
+          "pinyin": "Dà xióngmāo shēnzi pàngpàng de, yàngzi kě'ài jíle."
+        },
+        {
+          "personnage": "马克",
+          "texte": "不过，它们数量不多，现在全世界一共才有一千多只吧。",
+          "traduction": "Cependant, leur nombre n'est pas grand. Il n'y en a qu'un peu plus de mille dans le monde entier maintenant.",
+          "pinyin": "Bùguò, tāmen shùliàng bù duō, xiànzài quán shìjié yígòng cái yǒu yīqiān duō zhī ba."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "以前只有中国有大熊猫，为了表示友好，从1957年开始，中国把大熊猫作为礼物送给其他一些国家。现在，很多国家的人们在本国都能看到大熊猫了。",
+          "traduction": "Avant, seuls la Chine avait des pandas géants. Pour montrer son amitié, à partir de 1957, la Chine a offert des pandas géants en cadeau à d'autres pays. Maintenant, les gens de nombreux pays peuvent voir des pandas géants dans leur propre pays.",
+          "pinyin": "Yǐqián zhīyǒu Zhōngguó yǒu dà xióngmāo, wèile biǎoshì yǒuhǎo, cóng yījiǔwǔqī nián kāishǐ, Zhōngguó bǎ dà xióngmāo zuòwéi lǐwù sòng gěi qítā yīxiē guójiā. Xiànzài, hěn duō guójiā de rénmen zài běnguó dōu néng kàndào dà xióngmāo le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "趟",
+          "traduction": "fois (pour un aller-retour)",
+          "pinyin": "tàng",
+          "nature": "q."
+        },
+        {
+          "mot": "导游",
+          "traduction": "guide touristique",
+          "pinyin": "dǎoyóu",
+          "nature": "n."
+        },
+        {
+          "mot": "约",
+          "traduction": "environ, à peu près",
+          "pinyin": "yuē",
+          "nature": "adv."
+        },
+        {
+          "mot": "种",
+          "traduction": "espèce, sorte (classificateur)",
+          "pinyin": "zhǒng",
+          "nature": "q."
+        },
+        {
+          "mot": "熊猫",
+          "traduction": "panda",
+          "pinyin": "xióngmāo",
+          "nature": "n."
+        },
+        {
+          "mot": "可爱",
+          "traduction": "mignon, adorable",
+          "pinyin": "kě'ài",
+          "nature": "adj."
+        },
+        {
+          "mot": "数量",
+          "traduction": "quantité, nombre",
+          "pinyin": "shùliàng",
+          "nature": "n."
+        },
+        {
+          "mot": "表示",
+          "traduction": "exprimer, montrer",
+          "pinyin": "biǎoshì",
+          "nature": "v."
+        },
+        {
+          "mot": "友好",
+          "traduction": "amical, d'amitié",
+          "pinyin": "yǒuhǎo",
+          "nature": "adj."
+        },
+        {
+          "mot": "作为",
+          "traduction": "servir de, agir comme",
+          "pinyin": "zuòwéi",
+          "nature": "v."
+        },
+        {
+          "mot": "礼物",
+          "traduction": "cadeau",
+          "pinyin": "lǐwù",
+          "nature": "n."
+        },
+        {
+          "mot": "北京动物园",
+          "traduction": "Zoo de Pékin",
+          "pinyin": "Běijīng Dòngwùyuán",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "亚洲",
+          "traduction": "Asie",
+          "pinyin": "Yàzhōu",
+          "nature": "n.pr."
+        },
+        {
+          "mot": "六一儿童节",
+          "traduction": "Journée des enfants du 1er juin",
+          "pinyin": "Liùyī Értóngjié",
+          "nature": "n.pr."
+        }
+      ]
+    },
+    {
+      "texte_numero": "17-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "不仅社会上的人与人之间有竞争，森林里的各种植物之间也有竞争，这一点儿也不奇怪。植物会为了阳光、空气和水而竞争。一些高大的植物往往能获得更多的阳光、空气和水，而剩下的一些比较低矮的植物就只能长在这些高大植物的下面。由于气候条件不同，世界各地植物叶子的样子也很不相同。在暖和、水分比较多的地方，叶子往往长得又大又厚；在阳光特别厉害、水分少的地方，叶子就会长得又细又长。",
+          "traduction": "Non seulement il y a de la compétition entre les gens dans la société, mais il y en a aussi entre les diverses plantes de la forêt, ce n'est pas étrange du tout. Les plantes rivalisent pour la lumière du soleil, l'air et l'eau. Certaines grandes plantes peuvent souvent obtenir plus de lumière du soleil, d'air et d'eau, tandis que les plantes plus petites restantes ne peuvent pousser que sous ces grandes plantes. En raison des différentes conditions climatiques, l'apparence des feuilles des plantes varie également beaucoup à travers le monde. Dans les endroits chauds et humides, les feuilles sont souvent grandes et épaisses ; dans les endroits où le soleil est particulièrement fort et l'eau est rare, les feuilles deviennent fines et longues.",
+          "pinyin": "Bùjīn shèhuì shang de rén yǔ rén zhījiān yǒu jìngzhēng, sēnlín lǐ de gè zhǒng zhíwù zhījiān yě yǒu jìngzhēng, zhè yìdiǎnr yě bù qíguài. Zhíwù huì wèile yángguāng, kōngqì hé shuǐ ér jìngzhēng. Yīxiē gāodà de zhíwù wǎngwǎng néng huòdé gèng duō de yángguāng, kōngqì hé shuǐ, ér shèngxià de yīxiē bǐjiào dǐ'ài de zhíwù jiù zhǐ néng zhǎng zài zhè xiē gāodà zhíwù de xiàmiàn. Yóuyú qìhòu tiáojiàn bù tóng, shìjiè gè dì zhíwù yèzi de yàngzi yě hěn bù xiāngtóng. Zài nuǎnhuo, shuǐfèn bǐjiào duō de dìfang, yèzi wǎngwǎng zhǎng de yòu dà yòu hòu; zài yángguāng tèbié lìhai, shuǐfèn shǎo de dìfang, yèzi jiù huì zhǎng de yòu xì yòu cháng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "竞争",
+          "traduction": "concourir, concurrence",
+          "pinyin": "jìngzhēng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "奇怪",
+          "traduction": "étrange, bizarre",
+          "pinyin": "qíguài",
+          "nature": "adj."
+        },
+        {
+          "mot": "获得",
+          "traduction": "obtenir, acquérir",
+          "pinyin": "huòdé",
+          "nature": "v."
+        },
+        {
+          "mot": "剩",
+          "traduction": "rester, le reste",
+          "pinyin": "shèng",
+          "nature": "v."
+        },
+        {
+          "mot": "气候",
+          "traduction": "climat",
+          "pinyin": "qìhòu",
+          "nature": "n."
+        },
+        {
+          "mot": "水分",
+          "traduction": "humidité, teneur en eau",
+          "pinyin": "shuǐfèn",
+          "nature": "n."
+        },
+        {
+          "mot": "叶子",
+          "traduction": "feuille",
+          "pinyin": "yèzi",
+          "nature": "n."
+        },
+        {
+          "mot": "厚",
+          "traduction": "épais",
+          "pinyin": "hòu",
+          "nature": "adj."
+        },
+        {
+          "mot": "细",
+          "traduction": "fin, mince",
+          "pinyin": "xì",
+          "nature": "adj."
+        },
+        {
+          "mot": "暖和",
+          "traduction": "chaud, doux",
+          "pinyin": "nuǎnhuo",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "17-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "地球上大约 71% 的地方是蓝色的海洋，在美丽的海底世界里，生活着各种各样的植物和动物。我们小时候都听过美人鱼的故事，其实真正的海底世界比故事里写的更美。科学研究发现，海洋底部看上去非常安静，然而却不是一点儿声音也没有，海底的动物们一直在“说话”，只不过人的耳朵是听不到的。另外，就算在几公里深的海底也仍然能看到东西，许多鱼会发出各种颜色的亮光，像一个个排列起来的灯，美极了，就像在梦里一样。",
+          "traduction": "Environ 71% de la Terre est un océan bleu. Dans le magnifique monde sous-marin, vivent toutes sortes de plantes et d'animaux. Quand nous étions petits, nous avons tous entendu parler de l'histoire de la sirène, mais en réalité, le véritable monde sous-marin est encore plus beau que ce qui est écrit dans l'histoire. Des recherches scientifiques ont découvert que le fond de l'océan semble très calme, mais il n'est pas sans aucun bruit ; les animaux sous-marins \"parlent\" tout le temps, c'est juste que les oreilles humaines ne peuvent pas les entendre. De plus, même à plusieurs kilomètres de profondeur sous la mer, on peut toujours voir des choses ; de nombreux poissons émettent des lumières de différentes couleurs, comme des lampes alignées, c'est magnifique, comme dans un rêve.",
+          "pinyin": "Dìqiú shang dàyuē bǎifēnzhī qīshíyī de dìfang shì lánsè de hǎiyáng, zài měilì de hǎidǐ shìjiè lǐ, shēnghuózhe gè zhǒng gè yàng de zhíwù hé dòngwù. Wǒmen xiǎoshíhou dōu tīngguò Měirényú de gùshi, qíshí zhēnzhèng de hǎidǐ shìjiè bǐ gùshi lǐ xiě de gèng měi. Kēxué yánjiū fāxiàn, hǎiyáng dǐbù kàn shàngqù fēicháng ānjìng, rán'ér què bú shì yìdiǎnr shēngyīn yě méiyǒu, hǎidǐ de dòngwùmen yìzhí zài “shuō huà”, zhǐ bú guò rén de ěrduō shì tīng bú dào de. Lìngwài, jiùsuàn zài jǐ gōnglǐ shēn de hǎidǐ yě réngrán néng kàndào dōngxi, xǔduō yú huì fāchū gè zhǒng yánsè de liàngguāng, xiàng yí ge ge pàiliè qǐlái de dēng, měi jíle, jiù xiàng zài mèng lǐ yíyàng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "地球",
+          "traduction": "Terre, globe",
+          "pinyin": "dìqiú",
+          "nature": "n."
+        },
+        {
+          "mot": "美人鱼",
+          "traduction": "sirène",
+          "pinyin": "Měirényú",
+          "nature": "n."
+        },
+        {
+          "mot": "故事",
+          "traduction": "histoire, conte",
+          "pinyin": "gùshi",
+          "nature": "n."
+        },
+        {
+          "mot": "科学",
+          "traduction": "science",
+          "pinyin": "kēxué",
+          "nature": "n."
+        },
+        {
+          "mot": "发现",
+          "traduction": "découvrir",
+          "pinyin": "fāxiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "声音",
+          "traduction": "son, voix",
+          "pinyin": "shēngyīn",
+          "nature": "n."
+        },
+        {
+          "mot": "亮光",
+          "traduction": "lumière, éclat",
+          "pinyin": "liàngguāng",
+          "nature": "n."
+        },
+        {
+          "mot": "排列",
+          "traduction": "arranger, aligner",
+          "pinyin": "páiliè",
+          "nature": "v."
+        },
+        {
+          "mot": "梦",
+          "traduction": "rêve",
+          "pinyin": "mèng",
+          "nature": "n."
+        },
+        {
+          "mot": "大衣",
+          "traduction": "manteau",
+          "pinyin": "dàyī",
+          "nature": "n."
+        },
+        {
+          "mot": "脱",
+          "traduction": "enlever, retirer",
+          "pinyin": "tuō",
+          "nature": "v."
+        },
+        {
+          "mot": "赢",
+          "traduction": "gagner",
+          "pinyin": "yíng",
+          "nature": "v."
+        },
+        {
+          "mot": "自然界",
+          "traduction": "nature",
+          "pinyin": "zìránjiè",
+          "nature": "n."
+        },
+        {
+          "mot": "保护",
+          "traduction": "protéger",
+          "pinyin": "bǎohù",
+          "nature": "v."
+        },
+        {
+          "mot": "周围",
+          "traduction": "alentours, environnement",
+          "pinyin": "zhōuwéi",
+          "nature": "n."
+        },
+        {
+          "mot": "环境",
+          "traduction": "environnement",
+          "pinyin": "huánjìng",
+          "nature": "n."
+        },
+        {
+          "mot": "值得",
+          "traduction": "valoir la peine de",
+          "pinyin": "zhíde",
+          "nature": "v."
+        },
+        {
+          "mot": "决赛",
+          "traduction": "finale",
+          "pinyin": "juésài",
+          "nature": "n."
+        },
+        {
+          "mot": "按照",
+          "traduction": "selon, conformément à",
+          "pinyin": "ànzhào",
+          "nature": "prép."
+        },
+        {
+          "mot": "规定",
+          "traduction": "règle, règlement",
+          "pinyin": "guīdìng",
+          "nature": "n."
+        },
+        {
+          "mot": "加时赛",
+          "traduction": "prolongation (sport)",
+          "pinyin": "jiāshísài",
+          "nature": "n."
+        },
+        {
+          "mot": "输",
+          "traduction": "perdre",
+          "pinyin": "shū",
+          "nature": "v."
+        },
+        {
+          "mot": "仍然",
+          "traduction": "encore, toujours",
+          "pinyin": "réngrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "既然",
+          "traduction": "puisque, étant donné que",
+          "pinyin": "jìrán",
+          "nature": "conj."
+        },
+        {
+          "mot": "主动",
+          "traduction": "actif, de sa propre initiative",
+          "pinyin": "zhǔdòng",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "道歉",
+          "traduction": "s'excuser, présenter des excuses",
+          "pinyin": "dàoqiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "吃惊",
+          "traduction": "être surpris, choqué",
+          "pinyin": "chījīng",
+          "nature": "v."
+        },
+        {
+          "mot": "作者",
+          "traduction": "auteur",
+          "pinyin": "zuòzhě",
+          "nature": "n."
+        },
+        {
+          "mot": "竟然",
+          "traduction": "de manière inattendue, étonnamment",
+          "pinyin": "jìngrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "高中",
+          "traduction": "lycée",
+          "pinyin": "gāozhōng",
+          "nature": "n."
+        },
+        {
+          "mot": "回忆",
+          "traduction": "se souvenir, souvenir",
+          "pinyin": "huíyì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "愉快",
+          "traduction": "joyeux, agréable",
+          "pinyin": "yúkuài",
+          "nature": "adj."
+        },
+        {
+          "mot": "难忘",
+          "traduction": "inoubliable",
+          "pinyin": "nánwàng",
+          "nature": "adj."
+        },
+        {
+          "mot": "突然",
+          "traduction": "soudain, brusque",
+          "pinyin": "tūrán",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "故意",
+          "traduction": "exprès, délibérément",
+          "pinyin": "gùyì",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": "17-6",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "大熊猫是中国国家一级保护动物。它的身体只有黑色和白色两种颜色，它有着圆圆的脸，大大的黑眼圈，胖胖的身体，非常可爱。大熊猫已经在地球上生活了至少800万年，人们叫它“活化石”和“中国国宝”。大熊猫最开始是吃肉的，经过进化，现在它们的食物99%是竹子了。野外大熊猫现在主要生活在中国四川、陕西和甘肃的山区，一般能活到18~20岁；圈养的大熊猫可以超过30岁。大熊猫每天有一半的时间用来吃东西，剩下的一半时间多数是在睡觉。在野外，大熊猫在每两次吃东西的中间睡2~4个小时，即使在睡觉的时候，大熊猫看起来也很可爱。",
+          "traduction": "Le panda géant est un animal protégé de première classe en Chine. Son corps n'a que deux couleurs, le noir et le blanc. Il a un visage rond, de grands cernes noirs, un corps potelé, très mignon. Le panda géant vit sur Terre depuis au moins 8 millions d'années, les gens l'appellent le \"fossile vivant\" et le \"trésor national de Chine\". Au début, les pandas géants étaient carnivores, mais après l'évolution, 99% de leur nourriture est maintenant du bambou. Les pandas géants sauvages vivent principalement dans les régions montagneuses du Sichuan, du Shaanxi et du Gansu en Chine et peuvent généralement vivre de 18 à 20 ans ; les pandas géants en captivité peuvent dépasser 30 ans. Chaque jour, les pandas géants passent la moitié de leur temps à manger, et la majeure partie de l'autre moitié à dormir. Dans la nature, les pandas géants dorment 2 à 4 heures entre deux repas ; même en dormant, les pandas géants ont l'air très mignons.",
+          "pinyin": "Dà xióngmāo shì Zhōngguó guójiā yī jí bǎohù dòngwù. Tā de shēntǐ zhīyǒu hēisè hé báisè liǎng zhǒng yánsè, tā yǒuzhe yuányuán de liǎn, dàdà de hēiyǎnquān, pàngpàng de shēntǐ, fēicháng kě'ài. Dà xióngmāo yǐjīng zài dìqiú shang shēnghuóle zhìshǎo bābǎi wàn nián, rénmen jiào tā “huóhuàshí” hé “Zhōngguó guóbǎo”. Dà xióngmāo zuì kāishǐ shì chī ròu de, jīngguò jìnhuà, xiànzài tāmen de shíwù bǎi fēnzhī jiǔshíjiǔ shì zhúzi le. Yěwài dà xióngmāo xiànzài zhǔyào shēnghuó zài Zhōngguó Sìchuān, Shǎnxī hé Gānsù de shānqū, yìbān néng huó dào shíbā dào èrshí suì; quānyǎng de dà xióngmāo kěyǐ chāoguò sānshí suì. Dà xióngmāo měi tiān yǒu yíbàn de shíjiān yònglái chī dōngxi, shèngxià de yíbàn shíjiān duōshù shì zài shuìjiào. Zài yěwài, dà xióngmāo zài měi liǎng cì chī dōngxi de zhōngjiān shuì liǎng dào sì ge xiǎoshí, jíshǐ zài shuìjiào de shíhou, dà xióngmāo kàn qǐlái yě hěn kě'ài."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "进化",
+          "traduction": "évoluer, évolution",
+          "pinyin": "jìnhuà",
+          "nature": "v./n."
+        },
+        {
+          "mot": "竹子",
+          "traduction": "bambou",
+          "pinyin": "zhúzi",
+          "nature": "n."
+        },
+        {
+          "mot": "野外",
+          "traduction": "nature, en plein air",
+          "pinyin": "yěwài",
+          "nature": "n."
+        },
+        {
+          "mot": "圈养",
+          "traduction": "élever en captivité",
+          "pinyin": "quānyǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "至少",
+          "traduction": "au moins",
+          "pinyin": "zhìshǎo",
+          "nature": "adv."
+        },
+        {
+          "mot": "超过",
+          "traduction": "dépasser, excéder",
+          "pinyin": "chāoguò",
+          "nature": "v."
+        },
+        {
+          "mot": "黑眼圈",
+          "traduction": "cernes (sous les yeux)",
+          "pinyin": "hēiyǎnquān",
+          "nature": "n."
+        },
+        {
+          "mot": "活化石",
+          "traduction": "fossile vivant",
+          "pinyin": "huóhuàshí",
+          "nature": "n."
+        },
+        {
+          "mot": "国宝",
+          "traduction": "trésor national",
+          "pinyin": "guóbǎo",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les usages de “倒” (dào)",
+      "sous_points": [
+        {
+          "structure": "倒 (dào) - Verbe",
+          "description": "Le verbe “倒” (dào) signifie \"verser quelque chose d'un récipient\" ou \"pencher un récipient pour en faire sortir le contenu\".",
+          "exemples": [
+            {
+              "texte": "麻烦你给我倒杯咖啡吧，困死我了。",
+              "traduction": "Pourrais-tu me verser une tasse de café, s'il te plaît ? Je suis mort de fatigue.",
+              "pinyin": "Máfán nǐ gěi wǒ dào bēi kāfēi ba, kùn sǐ wǒ le."
+            },
+            {
+              "texte": "你怎么咳嗽得这么厉害？我给你倒杯水吧。",
+              "traduction": "Pourquoi tousses-tu si fort ? Laisse-moi te verser un verre d'eau.",
+              "pinyin": "Nǐ zěnme késou dé zhème lìhai? Wǒ gěi nǐ dào bēi shuǐ ba."
+            }
+          ]
+        },
+        {
+          "structure": "倒 (dào) - Adverbe",
+          "description": "L'adverbe “倒” (dào) est utilisé pour indiquer un contraste, une tournure inattendue, un blâme implicite ou une concession. Parfois “倒是” (dàoshì) est utilisé à la place de “倒”.",
+          "exemples": [
+            {
+              "texte": "去长城倒是一个好主意，那我们明天去吧。",
+              "traduction": "Aller à la Grande Muraille est une bonne idée, alors allons-y demain.",
+              "pinyin": "Qù Chángchéng dào shì yí ge hǎo zhǔyì, nà wǒmen míngtiān qù ba."
+            },
+            {
+              "texte": "你倒说说，我们应该怎么办？",
+              "traduction": "Dis-nous donc, que devrions-nous faire ?",
+              "pinyin": "Nǐ dào shuōshuo, wǒmen yīnggāi zěnme bàn?"
+            },
+            {
+              "texte": "我以为他不会来，他倒来了。",
+              "traduction": "Je pensais qu'il ne viendrait pas, mais en fait il est venu.",
+              "pinyin": "Wǒ yǐwéi tā bú huì lái, tā dào lái le."
+            },
+            {
+              "texte": "我以为坐出租车会快些，没想到倒比骑车还慢。",
+              "traduction": "Je pensais que prendre un taxi serait plus rapide, mais je ne m'attendais pas à ce que ce soit en fait plus lent que de faire du vélo.",
+              "pinyin": "Wǒ yǐwéi zuò chūzūchē huì kuài xiē, méi xiǎngdào dào bǐ qí chē hái màn."
+            },
+            {
+              "texte": "你说得倒是容易，做起来可就难了！",
+              "traduction": "C'est facile à dire pour toi, mais le faire est difficile !",
+              "pinyin": "Nǐ shuō de dào shì róngyì, zuò qǐlái kě jiù nán le!"
+            },
+            {
+              "texte": "去长城倒是一个好主意，就是太远了。",
+              "traduction": "Aller à la Grande Muraille est une bonne idée, mais c'est juste trop loin.",
+              "pinyin": "Qù Chángchéng dào shì yí ge hǎo zhǔyì, jiù shì tài yuǎn le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Les usages de “干” (gàn/gān)",
+      "sous_points": [
+        {
+          "structure": "干 (gàn) - Verbe",
+          "description": "Le verbe “干” (gàn) signifie \"faire\" ou \"travailler\", indiquant l'engagement dans une activité, un travail ou une carrière.",
+          "exemples": [
+            {
+              "texte": "每次你让它干什么，它就像能听懂你的话一样去做。",
+              "traduction": "Chaque fois que tu lui demandes de faire quelque chose, il le fait comme s'il comprenait tes paroles.",
+              "pinyin": "Měi cì nǐ ràng tā gàn shénme, tā jiù xiàng néng tīngdǒng nǐ de huà yíyàng qù zuò."
+            },
+            {
+              "texte": "你这篇报道写得很好，以后要继续努力。谢谢您，我一定会好好儿干的。",
+              "traduction": "Ton reportage est très bien écrit, tu dois continuer à t'efforcer. Merci, je ferai certainement du bon travail.",
+              "pinyin": "Nǐ zhè piān bàodào xiě de hěn hǎo, yǐhòu yào jìxù nǔlì. Xièxie nín, wǒ yídìng huì hǎohāor gàn de."
+            },
+            {
+              "texte": "干工作的时候一定要认真、仔细，要注意到计划上的每一个地方，否则就很容易出问题。",
+              "traduction": "Quand on travaille, il faut être sérieux et méticuleux, et prêter attention à chaque détail du plan, sinon des problèmes peuvent facilement survenir.",
+              "pinyin": "Gàn gōngzuò de shíhou yídìng yào rènzhēn, zǐxì, yào zhùyì dào jìhuà shang de měi yí ge dìfang, fǒuzé jiù hěn róngyì chū wèntí."
+            }
+          ]
+        },
+        {
+          "structure": "干 (gān) - Adjectif / 干 (gànr) - Nom",
+          "description": "L'adjectif “干” (gān) signifie \"sec\" ou \"très peu d'eau\". Le nom “干（儿）” (gànr) signifie \"aliments séchés\" (aliments dont l'humidité a été enlevée par transformation).",
+          "exemples": [
+            {
+              "texte": "妈，帮我拿条毛巾，外面雨真大啊！又忘记带伞了吧？头发都湿了，光把头发擦干，别感冒了。",
+              "traduction": "Maman, donne-moi une serviette, il pleut très fort dehors ! Tu as encore oublié ton parapluie, n'est-ce pas ? Tes cheveux sont tout mouillés, sèche juste tes cheveux, ne prends pas froid.",
+              "pinyin": "Mā, bāng wǒ ná tiáo máojīn, wàimian yǔ zhēn dà a! Yòu wàngjì dài sǎn le ba? Tóufà dōu shī le, guāng bǎ tóufà cā gān, bié gǎnmào le."
+            },
+            {
+              "texte": "这牛肉干味道真不错，在哪儿买的？不是我买的，是我男朋友从老家寄过来的。",
+              "traduction": "Ce bœuf séché est vraiment bon, où l'as-tu acheté ? Ce n'est pas moi qui l'ai acheté, c'est mon petit ami qui me l'a envoyé de sa ville natale.",
+              "pinyin": "Zhè niúròugān wèidào zhēn búcuò, zài nǎr mǎi de? Bú shì wǒ mǎi de, shì wǒ nánpéngyou cóng lǎojiā jì guòlái de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le classificateur “趟” (tàng) et sa comparaison avec “次” (cì)",
+      "sous_points": [
+        {
+          "structure": "趟 (tàng) - Classificateur",
+          "description": "Le classificateur “趟” (tàng) indique le nombre de fois qu'un aller-retour est effectué.",
+          "exemples": [
+            {
+              "texte": "上个月我去了趟北京动物园，那里约有500多种动物。",
+              "traduction": "Le mois dernier, je suis allé au Zoo de Pékin. Il y a environ 500 espèces d'animaux là-bas.",
+              "pinyin": "Shàng gè yuè wǒ qùle tàng Běijīng Dòngwùyuán, nàlì yuē yǒu wǔbǎi duō zhǒng dòngwù."
+            },
+            {
+              "texte": "我要出趟差，你能帮我照顾一下我的小狗吗？",
+              "traduction": "Je dois faire un voyage d'affaires, peux-tu m'aider à prendre soin de mon chien ?",
+              "pinyin": "Wǒ yào chū tàng chāi, nǐ néng bāng wǒ zhàogù yíxià wǒ de xiǎogǒu ma?"
+            },
+            {
+              "texte": "我打算先回一趟家，看看我奶奶，然后回学校准备研究生考试。",
+              "traduction": "Je prévois d'abord de rentrer chez moi une fois pour voir ma grand-mère, puis de retourner à l'école pour préparer l'examen d'entrée en master.",
+              "pinyin": "Wǒ dǎsuàn xiān huí yí tàng jiā, kànkan wǒ nǎinai, ránhòu huí xuéxiào zhǔnbèi yánjiūshēng kǎoshì."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison : 趟 (tàng) vs 次 (cì)",
+          "description": "Les deux classificateurs, 趟 et 次, expriment la quantité d'une action, mais avec des nuances distinctes.",
+          "exemples": [
+            {
+              "texte": "今年寒假我去广东玩儿了一趟/次。",
+              "traduction": "Cet hiver, je suis allé à Guangdong une fois.",
+              "pinyin": "Jīnnián hánjià wǒ qù Guǎngdōng wánr le yí tàng/cì."
+            }
+          ],
+          "sous_points": [
+            {
+              "structure": "Similitude",
+              "description": "Les deux indiquent la quantité d'un mouvement d'aller-retour et sont souvent interchangeables avec des verbes comme '来' (venir), '去' (aller), '走' (marcher), '跑' (courir), '接' (accueillir), '送' (raccompagner)."
+            },
+            {
+              "structure": "Différence 1",
+              "description": "趟 indique spécifiquement un aller-retour et n'est utilisé que pour les actions impliquant un mouvement de va-et-vient. 次 indique le nombre de répétitions d'une action et n'implique pas nécessairement un aller-retour.",
+              "exemples": [
+                {
+                  "texte": "回来的路上我顺便去了趟银行。",
+                  "traduction": "Sur le chemin du retour, je suis passé à la banque en chemin.",
+                  "pinyin": "Huílái de lù shang wǒ shùnbiàn qùle tàng yínháng."
+                },
+                {
+                  "texte": "小时候，爷爷差不多每个月都带我去看一次京剧。",
+                  "traduction": "Quand j'étais petit, mon grand-père m'emmenait voir l'opéra de Pékin presque tous les mois.",
+                  "pinyin": "Xiǎoshíhou, yéye chàbuduō měi ge yuè dōu dài wǒ qù kàn yí cì Jīngjù."
+                }
+              ]
+            },
+            {
+              "structure": "Différence 2",
+              "description": "次 peut également être utilisé pour d'autres actions ou comportements (comme '问' (demander), '说' (dire), '看' (regarder), '讨论' (discuter)), ce qui n'est pas le cas pour 趟.",
+              "exemples": [
+                {
+                  "texte": "你这么着急去哪儿啊？我刚才叫了你两次，你都没听到。",
+                  "traduction": "Où vas-tu si vite ? Je t'ai appelé deux fois tout à l'heure, mais tu n'as rien entendu.",
+                  "pinyin": "Nǐ zhème zháojí qù nǎr a? Wǒ gāngcái jiàole nǐ liǎng cì, nǐ dōu méi tīng dào."
+                }
+              ]
+            },
+            {
+              "structure": "Différence 3",
+              "description": "趟 peut être utilisé pour les bus ou les trains qui suivent un horaire et un itinéraire fixe, équivalant à '辆' (pour les véhicules) ou '列' (pour les trains). 次 n'a pas cet usage.",
+              "exemples": [
+                {
+                  "texte": "附近有好几趟公共汽车都能到我工作的公司。",
+                  "traduction": "Il y a plusieurs bus près d'ici qui peuvent aller à l'entreprise où je travaille.",
+                  "pinyin": "Fùjìn yǒu hǎo jǐ tàng gōnggòng qìchē dōu néng dào wǒ gōngzuò de gōngsī."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La structure “为了……而……” (wèile…ér…)",
+      "sous_points": [
+        {
+          "structure": "为了……而……",
+          "description": "La structure “为了……而……” (wèile…ér…) est utilisée pour indiquer le but d'une action ou d'un comportement. La première partie exprime le but, et la deuxième l'action. “为了” est suivi d'un mot ou d'une expression.",
+          "exemples": [
+            {
+              "texte": "植物会为了阳光、空气和水而竞争。",
+              "traduction": "Les plantes rivalisent pour la lumière du soleil, l'air et l'eau.",
+              "pinyin": "Zhíwù huì wèile yángguāng, kōngqì hé shuǐ ér jìngzhēng."
+            },
+            {
+              "texte": "北风与南风为了比谁更有能力而吵了起来。它们决定，谁能把人们身上的大衣脱掉，谁就赢了。",
+              "traduction": "Le vent du Nord et le vent du Sud se sont disputés pour savoir qui était le plus capable. Ils ont décidé que celui qui réussirait à enlever les manteaux des gens gagnerait.",
+              "pinyin": "Běifēng yǔ Nánfēng wèile bǐ shuí gèng yǒu nénglì ér chǎo le qǐlái. Tāmen juédìng, shuí néng bǎ rénmen shēnshang de dàyī tuō diào, shuí jiù yíng le."
+            },
+            {
+              "texte": "自然界中，不少动物和植物为了保护自己而改变身体的颜色或样子，使自己成为周围环境的一部分。",
+              "traduction": "Dans la nature, de nombreux animaux et plantes, pour se protéger, changent la couleur ou l'apparence de leur corps, afin de faire partie de l'environnement qui les entoure.",
+              "pinyin": "Zìránjiè zhōng, bù shǎo dòngwù hé zhíwù wèile bǎohù zìjǐ ér gǎibiàn shēntǐ de yánsè huò yàngzi, shǐ zìjǐ chéngwéi zhōuwéi huánjìng de yí bùfèn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "L'adverbe “仍然” (réngrán)",
+      "sous_points": [
+        {
+          "structure": "仍然 (réngrán) - Adverbe",
+          "description": "L'adverbe “仍然” (réngrán) indique que la situation est la même qu'auparavant, sans changement. Il signifie \"encore\", \"toujours\".",
+          "exemples": [
+            {
+              "texte": "就算在几公里深的海底也仍然能看到东西。",
+              "traduction": "Même à plusieurs kilomètres de profondeur sous la mer, on peut toujours voir des choses.",
+              "pinyin": "Jiùsuàn zài jǐ gōnglǐ shēn de hǎidǐ yě réngrán néng kàndào dōngxi."
+            },
+            {
+              "texte": "人比动物聪明，但动物仍然有很多值得人学习的地方。",
+              "traduction": "Les êtres humains sont plus intelligents que les animaux, mais les animaux ont encore beaucoup de choses qui méritent d'être apprises par les humains.",
+              "pinyin": "Rén bǐ dòngwù cōngmíng, dàn dòngwù réngrán yǒu hěn duō zhíde rén xuéxí de dìfang."
+            },
+            {
+              "texte": "足球决赛时，如果90分钟后仍然是0比0，按照规定，可以进行加时赛来决定输赢。",
+              "traduction": "Lors de la finale de football, si après 90 minutes le score est toujours de 0 à 0, selon les règles, une prolongation peut être jouée pour décider du vainqueur.",
+              "pinyin": "Zúqiú juésài shí, rúguǒ jiǔshí fēnzhōng hòu réngrán shì líng bǐ líng, ànzhào guīdìng, kěyǐ jìnxíng jiāshísài lái juédìng shūyíng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Mots courants contenant le caractère “然” (rán)",
+      "sous_points": [
+        {
+          "structure": "既然 (jìrán)",
+          "description": "Conjonction, introduisant une prémisse ou une situation déjà connue, souvent suivie de “那”, “就”, ou “那么” pour indiquer une conclusion ou une suggestion logique. Signifie \"puisque\", \"étant donné que\".",
+          "exemples": [
+            {
+              "texte": "既然知道是你错了，那你就该主动向他道歉。",
+              "traduction": "Puisque tu sais que tu t'es trompé, tu devrais t'excuser auprès de lui de ta propre initiative.",
+              "pinyin": "Jìrán zhīdào shì nǐ cuò le, nà nǐ jiù gāi zhǔdòng xiàng tā dàoxiè."
+            }
+          ]
+        },
+        {
+          "structure": "竟然 (jìngrán)",
+          "description": "Adverbe, exprime l'étonnement ou l'incrédulité face à un fait inattendu, souvent traduit par \"étonnamment\", \"en fait\", \"contre toute attente\".",
+          "exemples": [
+            {
+              "texte": "让人吃惊的是，这本小说的作者竟然是个十几岁的中学生，他写这本书时才上高中二年级。",
+              "traduction": "Ce qui est surprenant, c'est que l'auteur de ce roman est en fait un collégien d'une dizaine d'années ; il n'était qu'en deuxième année de lycée quand il a écrit ce livre.",
+              "pinyin": "Ràng rén chī jīng de shì, zhè běn xiǎoshuō de zuòzhě jìngrán shì ge shí jǐ suì de zhōngxuésheng, tā xiě zhè běn shū shí cái shàng gāozhōng èr niánjí."
+            }
+          ]
+        },
+        {
+          "structure": "突然 (tūrán)",
+          "description": "Adjectif ou adverbe, signifie \"soudain\", \"brusque\", \"tout d'un coup\". Décrit un événement inattendu qui se produit rapidement.",
+          "exemples": [
+            {
+              "texte": "那天的事情太突然了，李先生也没想到会变成这个样子，他当时并不是故意的。",
+              "traduction": "Ce jour-là, les choses se sont passées trop soudainement. Monsieur Li ne s'attendait pas à ce que cela se passe comme ça, il ne l'a pas fait exprès à ce moment-là.",
+              "pinyin": "Nà tiān de shìqing tài tūrán le, Lǐ xiānsheng yě méi xiǎngdào huì biàn chéng zhè ge yàngzi, tā dāngshí bìng bú shì gùyì de."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

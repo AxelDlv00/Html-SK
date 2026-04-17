@@ -1,0 +1,498 @@
+{
+  "leçon": 31,
+  "titre": "登门槛效应",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "一个朋友在报社当编辑。",
+          "traduction": "Un ami est éditeur dans un journal.",
+          "pinyin": "Yī gè péngyǒu zài bàoshè dāng biānjí."
+        },
+        {
+          "personnage": null,
+          "texte": "一天他去请假，他先问领导：“您今天心情好吗？”",
+          "traduction": "Un jour, il est allé demander un congé, il a d'abord demandé à son chef : « Êtes-vous de bonne humeur aujourd'hui ? »",
+          "pinyin": "Yī tiān tā qù qǐngjià, tā xiān wèn lǐngdǎo: “Nín jīntiān xīnqíng hǎo ma?”"
+        },
+        {
+          "personnage": null,
+          "texte": "领导说：“怎么了？”",
+          "traduction": "Le chef a dit : « Qu'est-ce qui se passe ? »",
+          "pinyin": "Lǐngdǎo shuō: “Zěnme le?”"
+        },
+        {
+          "personnage": null,
+          "texte": "朋友答：“嗯，如果您心情好，我就说件事；心情不好就改天再说。”",
+          "traduction": "L'ami a répondu : « Hmm, si vous êtes de bonne humeur, je vous dirai quelque chose ; si vous ne l'êtes pas, j'en reparlerai un autre jour. »",
+          "pinyin": "ǹg, rúguǒ nín xīnqíng hǎo, wǒ jiù shuō jiàn shì; xīnqíng bù hǎo jiù gǎitiān zàishuō."
+        },
+        {
+          "personnage": null,
+          "texte": "领导有了兴趣，假，就这样轻易地请好了。",
+          "traduction": "Le chef a été intrigué, et le congé a été accordé si facilement.",
+          "pinyin": "Lǐngdǎo yǒu le xìngqù, jiǎ, jiù zhèyàng qīngyì de qǐng hǎo le."
+        },
+        {
+          "personnage": null,
+          "texte": "不得不说，这位朋友很会利用“登门槛效应”来处理问题。",
+          "traduction": "Il faut dire que cet ami est très doué pour utiliser « l'effet de la porte au nez » pour résoudre les problèmes.",
+          "pinyin": "Bù dé bù shuō, zhè wèi péngyǒu hěn huì lìyòng “dēng ménkǎn xiàoyìng” lái chǔlǐ wèntí."
+        },
+        {
+          "personnage": null,
+          "texte": "心理学家曾做过“登门槛技术”的现场实验。",
+          "traduction": "Des psychologues ont mené une expérience sur le terrain avec la « technique du pied dans la porte ».",
+          "pinyin": "Xīnlǐ xuéjiā céng zuòguò “dēng ménkǎn jìshù” de xiànchǎng shíyàn."
+        },
+        {
+          "personnage": null,
+          "texte": "他们派人到两个社区，劝人们在屋前立一块“小心驾驶”的圆形标志。",
+          "traduction": "Ils ont envoyé des gens dans deux communautés pour persuader les habitants de placer un panneau rond « Attention à la conduite » devant leurs maisons.",
+          "pinyin": "Tāmen pài rén dào liǎng gè shèqū, quàn rénmen zài wū qián lì yī kuài “xiǎoxīn jiàshǐ” de yuánxíng biāozhì."
+        },
+        {
+          "personnage": null,
+          "texte": "在第一个社区，研究人员直接向人们提出要求，结果很多人表示拒绝，接受率仅为 17%。",
+          "traduction": "Dans la première communauté, les chercheurs ont directement formulé leur demande aux gens, et beaucoup ont refusé, le taux d'acceptation n'étant que de 17%.",
+          "pinyin": "Zài dì yī gè shèqū, yánjiū rényuán zhíjiē xiàng rénmen tíchū yāoqiú, jiéguǒ hěn duō rén biǎoshì jùjué, jiēshòulǜ jǐn wèi 17%."
+        },
+        {
+          "personnage": null,
+          "texte": "在第二个社区，研究人员把同样的事情分成两个步骤：先向大家出示一份赞成安全驾驶的请愿书，请求他们在上面签字，几周后再提出立牌要求，这次接受者竟然达到了 55%。",
+          "traduction": "Dans la deuxième communauté, les chercheurs ont divisé la même tâche en deux étapes : ils ont d'abord montré à tous une pétition en faveur de la conduite sécuritaire, leur demandant de la signer, puis quelques semaines plus tard, ils ont formulé la demande d'installer le panneau. Cette fois, le taux d'acceptation a étonnamment atteint 55%.",
+          "pinyin": "Zài dì èr gè shèqū, yánjiū rényuán bǎ tóngyàng de shìqíng fēnchéng liǎng gè bùzhòu: xiān xiàng dàjiā chūshì yī fèn zànchéng ānquán jiàshǐ de qǐngyuànshū, qǐngqiú tāmen zài shàngmiàn qiānzì, jǐ zhōu hòu zài tíchū lì pái yāoqiú, zhè cì jiēshòuzhě jìngrán dádào le 55%."
+        },
+        {
+          "personnage": null,
+          "texte": "第一个步骤的签字是很容易的，几乎所有人都照做了，大家可能都没意识到，这个小小的“登门槛行为”对接下来的决定产生了重要影响。",
+          "traduction": "La signature de la première étape était très facile, presque tout le monde l'a faite, et la plupart des gens n'ont probablement pas réalisé que ce petit « comportement de pied dans la porte » a eu une influence importante sur la décision suivante.",
+          "pinyin": "Dì yī gè bùzhòu de qiānzì shì hěn róngyì de, jīhū suǒyǒu rén dōu zhào zuò le, dàjiā kěnéng dōu méi yìshídào, zhège xiǎo xiǎo de “dēng ménkǎn xíngwéi” duì jiē xiàlái de juédìng chǎnshēng le zhòngyào yǐngxiǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "日常生活中也是这样。",
+          "traduction": "C'est aussi le cas dans la vie quotidienne.",
+          "pinyin": "Rìcháng shēnghuó zhōng yě shì zhèyàng."
+        },
+        {
+          "personnage": null,
+          "texte": "当你想要求某人做某件较大的事情，又担心对方不愿意做时，可以先向他/她提出做一件同类型的、比较容易的事。",
+          "traduction": "Lorsque vous voulez demander à quelqu'un de faire quelque chose d'important, et que vous craignez qu'il/elle ne veuille pas le faire, vous pouvez d'abord lui demander de faire quelque chose du même genre, mais de plus facile.",
+          "pinyin": "Dāng nǐ xiǎng yāoqiú mǒu rén zuò mǒu jiàn jiàodà de shìqíng, yòu dānxīn duìfāng bù yuànyì zuò shí, kěyǐ xiān xiàng tā/tā tíchū zuò yī jiàn tóng lèixíng de, bǐjiào róngyì de shì."
+        },
+        {
+          "personnage": null,
+          "texte": "比如你想与一个女孩谈恋爱，如果一开始就迫切地提出要跟她约会，女孩可能会犹豫，甚至表现得很冷淡；",
+          "traduction": "Par exemple, si vous voulez sortir avec une fille, si dès le début vous lui proposez avec insistance de sortir avec vous, elle pourrait hésiter, voire se montrer très froide.",
+          "pinyin": "Bǐrú nǐ xiǎng yǔ yī gè nǚhái tán liàn'ài, rúguǒ yī kāishǐ jiù pòqiè de tíchū yào gēn tā yuēhuì, nǚhái kěnéng huì yóuyù, shènzhì biǎoxiàn dé hěn lěngdàn;"
+        },
+        {
+          "personnage": null,
+          "texte": "如果你说“饭总是要吃的吧，一起吃饭吧”，她答应了，那接下来是去看电影还是泡酒吧都无所谓了。",
+          "traduction": "Si vous dites « Il faut bien manger, non ? Mangeons ensemble », et qu'elle accepte, alors peu importe que la prochaine étape soit d'aller au cinéma ou dans un bar.",
+          "pinyin": "Rúguǒ nǐ shuō “fàn zǒng shì yào chī de ba, yīqǐ chīfàn ba”, tā dāyìng le, nà jiē xiàlái shì qù kàn diànyǐng háishì pào jiǔbā dōu wúsuǒwèi le."
+        },
+        {
+          "personnage": null,
+          "texte": "你想让同事帮你值班或写报告什么的，直接说八成儿会被拒绝，把事情模糊化，“能不能帮个小忙”，“不会占用你很多时间”，台阶一铺，事情就容易多了……",
+          "traduction": "Si vous voulez que votre collègue vous aide à faire un quart de travail ou à écrire un rapport, le dire directement serait probablement refusé. Rendez la chose vague : « Pourrais-tu me rendre un petit service ? », « Ça ne prendra pas beaucoup de ton temps. » Une fois le terrain préparé, les choses sont beaucoup plus faciles...",
+          "pinyin": "Nǐ xiǎng ràng tóngshì bāng nǐ zhí bān huò xiě bàogào shénme de, zhíjiē shuō bāchéng ér huì bèi jùjué, bǎ shìqíng móhuà, “néng bù néng bāng gè xiǎo máng”, “bù huì zhànyòng nǐ hěn duō shíjiān”, táijiē yī pù, shìqíng jiù róngyì duō le……"
+        },
+        {
+          "personnage": null,
+          "texte": "你可能会说，这些小动作会让人觉得你很狡猾。",
+          "traduction": "Vous pourriez dire que ces petits gestes peuvent faire penser aux gens que vous êtes très rusé.",
+          "pinyin": "Nǐ kěnéng huì shuō, zhè xiē xiǎo dòngzuò huì ràng rén juéde nǐ hěn jiǎohuá."
+        },
+        {
+          "personnage": null,
+          "texte": "但是不得不承认，有了这些小动作的帮助，别人的确更愿意接受你的请求。",
+          "traduction": "Mais il faut admettre qu'avec l'aide de ces petits gestes, les autres sont effectivement plus disposés à accepter vos requêtes.",
+          "pinyin": "Dànshì bù dé bù chéngrèn, yǒu le zhè xiē xiǎo dòngzuò de bāngzhù, biéren díquè gèng yuànyì jiēshòu nǐ de qǐngqiú."
+        },
+        {
+          "personnage": null,
+          "texte": "有时候，当你自认为了不起时，别人通常觉得你这人不过如此；",
+          "traduction": "Parfois, quand vous vous croyez extraordinaire, les autres pensent généralement que vous n'êtes pas grand-chose ;",
+          "pinyin": "Yǒushíhou, dāng nǐ zìrènwéi le bù qǐ shí, biéren tōngcháng juéde nǐ zhè rén bùguò rúcǐ;"
+        },
+        {
+          "personnage": null,
+          "texte": "可是当你放低身段时，会缩短与人的距离，别人并不会看不起你，反而会觉得你为人谦虚。",
+          "traduction": "Mais quand vous baissez votre garde, cela raccourcit la distance avec les gens, et les autres ne vous mépriseront pas, au contraire, ils trouveront que vous êtes humble.",
+          "pinyin": "Kěshì dāng nǐ fàng dī shēnduàn shí, huì suōduǎn yǔ rén de jùlí, biéren bìng bù huì kàn bù qǐ nǐ, fǎn'ér huì juéde nǐ wéirén qiānxū."
+        },
+        {
+          "personnage": null,
+          "texte": "实践证明，第二种人得到的总是比第一种人更多。",
+          "traduction": "La pratique prouve que la deuxième catégorie de personnes reçoit toujours plus que la première.",
+          "pinyin": "Shíjiàn zhèngmíng, dì èr zhǒng rén dédào de zǒng shì bǐ dì yī zhǒng rén gèng duō."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "门槛",
+          "traduction": "seuil",
+          "pinyin": "ménkǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "报社",
+          "traduction": "rédaction de journal, siège d'un journal",
+          "pinyin": "bàoshè",
+          "nature": "n."
+        },
+        {
+          "mot": "编辑",
+          "traduction": "éditeur",
+          "pinyin": "biānjí",
+          "nature": "n."
+        },
+        {
+          "mot": "嗯",
+          "traduction": "interjection pour indiquer une réponse positive",
+          "pinyin": "ǹg",
+          "nature": "int."
+        },
+        {
+          "mot": "轻易",
+          "traduction": "facile, sans effort",
+          "pinyin": "qīngyì",
+          "nature": "adj."
+        },
+        {
+          "mot": "处理",
+          "traduction": "gérer, s'occuper de",
+          "pinyin": "chǔlǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "社区",
+          "traduction": "communauté",
+          "pinyin": "shèqū",
+          "nature": "n."
+        },
+        {
+          "mot": "劝",
+          "traduction": "essayer de persuader",
+          "pinyin": "quàn",
+          "nature": "v."
+        },
+        {
+          "mot": "圆",
+          "traduction": "rond, circulaire",
+          "pinyin": "yuán",
+          "nature": "adj."
+        },
+        {
+          "mot": "标志",
+          "traduction": "signe, marque",
+          "pinyin": "biāozhì",
+          "nature": "n."
+        },
+        {
+          "mot": "出示",
+          "traduction": "montrer, présenter",
+          "pinyin": "chūshì",
+          "nature": "v."
+        },
+        {
+          "mot": "赞成",
+          "traduction": "être d'accord avec, approuver",
+          "pinyin": "zànchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "请愿书",
+          "traduction": "pétition",
+          "pinyin": "qǐngyuànshū",
+          "nature": "n."
+        },
+        {
+          "mot": "恋爱",
+          "traduction": "amour (romantique)",
+          "pinyin": "liàn'ài",
+          "nature": "n."
+        },
+        {
+          "mot": "迫切",
+          "traduction": "urgent, pressant, désireux",
+          "pinyin": "pòqiè",
+          "nature": "adj."
+        },
+        {
+          "mot": "犹豫",
+          "traduction": "hésitant",
+          "pinyin": "yóuyù",
+          "nature": "adj."
+        },
+        {
+          "mot": "冷淡",
+          "traduction": "froid, indifférent",
+          "pinyin": "lěngdàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "无所谓",
+          "traduction": "s'en moquer, ne pas y prêter attention, ne pas prendre au sérieux",
+          "pinyin": "wúsuǒwèi",
+          "nature": "v."
+        },
+        {
+          "mot": "值班",
+          "traduction": "être de service ou de quart",
+          "pinyin": "zhí bān",
+          "nature": "v."
+        },
+        {
+          "mot": "报告",
+          "traduction": "rapport",
+          "pinyin": "bàogào",
+          "nature": "n."
+        },
+        {
+          "mot": "八成(儿)",
+          "traduction": "très probablement, très probablement ; quatre-vingts pour cent",
+          "pinyin": "bāchéng (r)",
+          "nature": "adv."
+        },
+        {
+          "mot": "模糊",
+          "traduction": "flou, indistinct, vague",
+          "pinyin": "móhu",
+          "nature": "adj."
+        },
+        {
+          "mot": "狡猾",
+          "traduction": "rusé, astucieux",
+          "pinyin": "jiǎohuá",
+          "nature": "adj."
+        },
+        {
+          "mot": "的确",
+          "traduction": "en effet, vraiment",
+          "pinyin": "díquè",
+          "nature": "adv."
+        },
+        {
+          "mot": "自认",
+          "traduction": "se croire, se considérer comme",
+          "pinyin": "zìrèn",
+          "nature": "v."
+        },
+        {
+          "mot": "了不起",
+          "traduction": "extraordinaire, formidable",
+          "pinyin": "liǎobuqǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "不过如此",
+          "traduction": "pas plus que ça, rien d'extraordinaire",
+          "pinyin": "bùguò rúcǐ",
+          "nature": "adv."
+        },
+        {
+          "mot": "放低",
+          "traduction": "abaisser, baisser",
+          "pinyin": "fàng dī",
+          "nature": "v."
+        },
+        {
+          "mot": "身段",
+          "traduction": "posture, attitude",
+          "pinyin": "shēnduàn",
+          "nature": "n."
+        },
+        {
+          "mot": "缩短",
+          "traduction": "raccourcir",
+          "pinyin": "suōduǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "看不起",
+          "traduction": "mépriser, dédaigner",
+          "pinyin": "kàn bù qǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "反而",
+          "traduction": "au contraire, en revanche",
+          "pinyin": "fǎn'ér",
+          "nature": "conj."
+        },
+        {
+          "mot": "谦虚",
+          "traduction": "modeste, humble",
+          "pinyin": "qiānxū",
+          "nature": "adj."
+        },
+        {
+          "mot": "实践",
+          "traduction": "pratique",
+          "pinyin": "shíjiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "证明",
+          "traduction": "prouver, attester",
+          "pinyin": "zhèngmíng",
+          "nature": "v."
+        },
+        {
+          "mot": "胜利",
+          "traduction": "victoire",
+          "pinyin": "shènglì",
+          "nature": "n."
+        },
+        {
+          "mot": "艰辛",
+          "traduction": "ardu, pénible",
+          "pinyin": "jiānxīn",
+          "nature": "adj."
+        },
+        {
+          "mot": "努力",
+          "traduction": "effort, faire des efforts",
+          "pinyin": "nǔlì",
+          "nature": "n./v."
+        },
+        {
+          "mot": "特点",
+          "traduction": "caractéristique, particularité",
+          "pinyin": "tèdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "决定",
+          "traduction": "décider, décision",
+          "pinyin": "juédìng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "转变",
+          "traduction": "changer, transformation",
+          "pinyin": "zhuǎnbiàn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "好强",
+          "traduction": "ambitieux, exigeant, compétitif",
+          "pinyin": "hàoqiáng",
+          "nature": "adj."
+        },
+        {
+          "mot": "求",
+          "traduction": "demander, implorer",
+          "pinyin": "qiú",
+          "nature": "v."
+        },
+        {
+          "mot": "借钱",
+          "traduction": "emprunter de l'argent",
+          "pinyin": "jiè qián",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 嗯 » est une interjection.",
+      "sous_points": [
+        {
+          "structure": "读 ng，表示疑问。",
+          "description": "Lu 'ng', exprime le doute.",
+          "exemples": [
+            {
+              "texte": "嗯？不是28号，难道是我记错了？",
+              "traduction": "Hmm ? Ce n'est pas le 28, est-ce que je me suis trompé de date ?",
+              "pinyin": "ǹg? Bú shì èrshíbā hào, nándào shì wǒ jì cuò le?"
+            },
+            {
+              "texte": "嗯？人都去哪儿了？",
+              "traduction": "Hmm ? Où sont passés tous les gens ?",
+              "pinyin": "ǹg? Rén dōu qù nǎr le?"
+            }
+          ]
+        },
+        {
+          "structure": "读 ng，表示感觉意外或认为不该是这样。",
+          "description": "Lu 'ng', exprime la surprise ou l'idée que ce ne devrait pas être ainsi.",
+          "exemples": [
+            {
+              "texte": "嗯！你的房间为什么这么冷？",
+              "traduction": "Hmm ! Pourquoi ta chambre est-elle si froide ?",
+              "pinyin": "ǹg! Nǐ de fángjiān wèishénme zhème lěng?"
+            },
+            {
+              "texte": "嗯！你怎么还没走啊？",
+              "traduction": "Hmm ! Comment ça se fait que tu n'es pas encore parti ?",
+              "pinyin": "ǹg! Nǐ zěnme hái méi zǒu a?"
+            }
+          ]
+        },
+        {
+          "structure": "读 ng，表示答应或认同。",
+          "description": "Lu 'ng', exprime l'accord ou l'approbation.",
+          "exemples": [
+            {
+              "texte": "嗯，如果您心情好，我就说件事；心情不好就改天再说。",
+              "traduction": "Hmm, si vous êtes de bonne humeur, je vous dirai quelque chose ; si vous ne l'êtes pas, j'en reparlerai un autre jour.",
+              "pinyin": "ǹg, rúguǒ nín xīnqíng hǎo, wǒ jiù shuō jiàn shì; xīnqíng bù hǎo jiù gǎitiān zàishuō."
+            },
+            {
+              "texte": "嗯，没问题，我这就给她送去。",
+              "traduction": "Hmm, pas de problème, je vais le lui apporter tout de suite.",
+              "pinyin": "ǹg, méi wèntí, wǒ jiù zhè gěi tā sòng qù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 轻易 » peut être un adjectif ou un adverbe.",
+      "sous_points": [
+        {
+          "structure": "用作形容词，意思是“简单容易”。",
+          "description": "Utilisé comme adjectif, signifie \"simple et facile\". Généralement utilisé comme complément adverbial.",
+          "exemples": [
+            {
+              "texte": "领导有了兴趣，假，就这样轻易地请好了。",
+              "traduction": "Le chef a été intrigué, et le congé a été accordé si facilement.",
+              "pinyin": "Lǐngdǎo yǒu le xìngqù, jiǎ, jiù zhèyàng qīngyì de qǐng hǎo le."
+            },
+            {
+              "texte": "任何胜利都不是轻易得到的，背后都要付出艰辛的努力。",
+              "traduction": "Aucune victoire n'est obtenue facilement, il faut y consacrer des efforts ardus.",
+              "pinyin": "Rènhé shènglì dōu bú shì qīngyì dédào de, bèihòu dōu yào fùchū jiānxīn de nǔlì."
+            }
+          ]
+        },
+        {
+          "structure": "用作副词，表示处理事情态度不慎重，随随便便。",
+          "description": "Utilisé comme adverbe, indique une attitude négligente ou désinvolte dans le traitement des choses. Souvent utilisé dans des phrases négatives sous la forme \"轻易不...\", signifiant \"rarement (faire...)\".",
+          "exemples": [
+            {
+              "texte": "他这个人的特点，是从不轻易决定，也不轻易转变。",
+              "traduction": "La particularité de cette personne est qu'il ne prend jamais de décisions à la légère, et ne change pas facilement d'avis.",
+              "pinyin": "Tā zhè gè rén de tèdiǎn, shì cóng bù qīngyì juédìng, yě bù qīngyì zhuǎnbiàn."
+            },
+            {
+              "texte": "他为人好强，轻易不求人，这次向咱们借钱，一定是遇到什么难事了。",
+              "traduction": "Il est très exigeant avec lui-même, il ne demande jamais facilement de l'aide aux autres ; cette fois, s'il nous a demandé de l'argent, il a sûrement rencontré des difficultés.",
+              "pinyin": "Tā wéirén hàoqiáng, qīngyì bù qiú rén, zhè cì xiàng zánmen jiè qián, yīdìng shì yùdào shénme nánshì le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

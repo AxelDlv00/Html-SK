@@ -1,0 +1,330 @@
+{
+  "leçon": 4,
+  "titre": "子路背米",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "从前，大概在距今两千五百多年前的春秋时期，有一个人叫子路，他是孔子最年长的学生。流传至今的“百里背米”讲的就是他孝敬父母的故事。",
+          "traduction": "Autrefois, il y a environ deux mille cinq cents ans, pendant la période des Printemps et Automnes, il y avait un homme nommé Zilu, il était le plus âgé des étudiants de Confucius. L'histoire du « portage de riz sur cent li », transmise jusqu'à nos jours, raconte comment il montrait son respect filial à ses parents.",
+          "pinyin": "Cóngqián, dàgài zài jù jīn liǎngqiān wǔbǎi duō nián qián de Chūnqiū shíqī, yǒu yīgèrén jiào Zǐlù, tā shì Kǒngzǐ zuì niánzhǎng de xuésheng. Liúchuán zhìjīn de “Bǎilǐ Bēimǐ” jiǎng de jiùshì tā xiàojìng fùmǔ de gùshi."
+        },
+        {
+          "personnage": null,
+          "texte": "子路的父母都是农民。由于连年的战争，家里生活非常困难。一天，子路从外面回来，听到父母在屋里说话：“活了大半辈子了，别说鱼肉，只要能饱饱地吃上一顿米饭，也就满足啦！”子路听了，心里觉得十分惭愧。他暗下决心：“一定要让父母吃上米饭，不能再委屈他们了！”",
+          "traduction": "Les parents de Zilu étaient tous des paysans. En raison des années de guerre consécutives, la vie de la famille était très difficile. Un jour, Zilu revint de l'extérieur et entendit ses parents parler dans la maison : « Nous avons vécu la majeure partie de notre vie, sans parler de la viande de poisson, si seulement nous pouvions manger un bon repas de riz, nous serions satisfaits ! » En entendant cela, Zilu se sentit très honteux. Il prit secrètement la résolution : « Je dois absolument faire en sorte que mes parents mangent du riz, je ne peux plus les laisser souffrir ! »",
+          "pinyin": "Zǐlù de fùmǔ dōu shì nóngmín. Yóuyú liánnián de zhànzhēng, jiālǐ shēnghuó fēicháng kùnnan. Yī tiān, Zǐlù cóng wàimiàn huílái, tīngdào fùmǔ zài wūlǐ shuōhuà: “Huó le dà bànbèizi le, bié shuō yúròu, zhǐyào néng bǎobǎo de chī shàng yī dùn mǐfàn, yě jiù mǎnzú la!” Zǐlù tīngle, xīnlǐ juéde shífēn cánkuì. Tā àn xià juéxīn: “Yīdìng yào ràng fùmǔ chī shàng mǐfàn, bù néng zài wěiqū tāmen le!”"
+        },
+        {
+          "personnage": null,
+          "texte": "子路打听到百里之外有个有钱人，家里缺干活儿的人，决定去试一试。那家主人见他身体结实，就留下了他。子路干起活来十分勤奋，主人很喜欢这个小伙子。半年后，当子路要回家时，发现主人给的银子比他应该得到的多了许多，子路老老实实地告诉了主人。主人笑着说：“孩子，工钱没算错，你做事勤快，这是我给你加的奖金。”",
+          "traduction": "Zilu apprit qu'à cent li de là, il y avait un homme riche qui manquait de main-d'œuvre, et décida d'aller essayer. Le maître de maison, voyant qu'il était robuste, le garda. Zilu travaillait très diligemment, et le maître aimait beaucoup ce jeune homme. Six mois plus tard, lorsque Zilu voulut rentrer chez lui, il découvrit que l'argent que le maître lui avait donné était bien plus que ce qu'il aurait dû recevoir. Zilu le dit honnêtement au maître. Le maître sourit et dit : « Mon enfant, le salaire n'est pas faux, tu travailles avec diligence, c'est un bonus que je te donne. »",
+          "pinyin": "Zǐlù dǎtīng dào bǎilǐ zhī wài yǒu gè yǒuqiánrén, jiālǐ quē gànhuó er de rén, juédìng qù shì yī shì. Nà jiā zhǔrén jiàn tā shēntǐ jiēshi, jiù liúxià le tā. Zǐlù gàn qǐ huó lái shífēn qínfèn, zhǔrén hěn xǐhuān zhège xiǎohuǒzi. Bànián hòu, dāng Zǐlù yào huí jiā shí, fāxiàn zhǔrén gěi de yínzi bǐ tā yīnggāi dédào de duō le xǔduō, Zǐlù lǎolǎoshíshí de gàosu le zhǔrén. Zhǔrén xiàozhe shuō: “Háizi, gōngqián méi suàn cuò, nǐ zuòshì qínkuài, zhè shì wǒ gěi nǐ jiā de jiǎngjīn.”"
+        },
+        {
+          "personnage": null,
+          "texte": "谢过主人，子路高兴地上路了。路过镇上，他买了一袋米、一块肉、两条鱼，背在后背上。天气非常寒冷，雪地很滑，子路不小心滑了一下，背上的米袋差点儿被甩出去。他顶着大雪往前走，扶着米袋的双手冻得不行，就停下来暖暖，再继续赶路。终于到家了，见到父母，子路把给他们买的东西及剩下的工钱都交给了他们。一家人高高兴兴地生火做饭，饱饱地吃了顿团圆饭。",
+          "traduction": "Après avoir remercié le maître, Zilu prit la route joyeusement. En passant par la ville, il acheta un sac de riz, un morceau de viande, deux poissons, et les porta sur son dos. Le temps était très froid, le sol enneigé très glissant, Zilu glissa par inadvertance, et le sac de riz sur son dos faillit être projeté. Il avança face à la grosse neige, ses mains tenant le sac de riz étaient si gelées qu'il ne pouvait plus, alors il s'arrêta pour se réchauffer, puis continua son chemin. Finalement arrivé à la maison, voyant ses parents, Zilu leur remit tout ce qu'il avait acheté pour eux et l'argent qu'il lui restait. La famille alluma joyeusement le feu et prépara à manger, et mangea à sa faim un repas de retrouvailles.",
+          "pinyin": "Xiè guò zhǔrén, Zǐlù gāoxìng de shànglù le. Lùguò zhèn shàng, tā mǎile yī dài mǐ, yī kuài ròu, liǎng tiáo yú, bèi zài hòubèi shàng. Tiānqì fēicháng hánlěng, xuědì hěn huá, Zǐlù bù xiǎoxīn huá le yī xià, bèi shàng de mǐdài chàdiǎn er bèi shuǎi chūqù. Tā dǐngzhe dàxuě wǎng qián zǒu, fúzhe mǐdài de shuāng shǒu dòng de bùxíng, jiù tíng xiàlái nuǎn nuǎn, zài jìxù gǎnlù. Zhōngyú dàojiā le, jiàndào fùmǔ, Zǐlù bǎ gěi tāmen mǎi de dōngxi jí shèng xià de gōngqián dōu jiāo gěi le tāmen. Yī jiārén gāogāoxìngxìng de shēnghuǒ zuòfàn, bǎobǎo de chīle dùn tuányuán fàn."
+        },
+        {
+          "personnage": null,
+          "texte": "后来子路的父母去世了，他也南下到了楚国。楚国国君觉得他很有本领，是个人才，就留他做了官，并给他很优厚的待遇。但他并没有因为物质条件好而感到欢喜，反而常常诚恳地说：“多么希望父母能和我一起过好日子！我现在有了一点儿成就，可他们已经不在了，即使再想背米百里去孝敬双亲，也不可能了。”",
+          "traduction": "Plus tard, les parents de Zilu sont décédés, et il est allé au sud jusqu'au royaume de Chu. Le roi du royaume de Chu a pensé qu'il avait de grandes capacités et qu'il était un talent, alors il l'a gardé comme fonctionnaire, et lui a offert un traitement très généreux. Mais il ne se sentait pas joyeux pour autant, malgré ses bonnes conditions matérielles. Au contraire, il disait souvent sincèrement : « Comme j'aurais souhaité que mes parents puissent vivre de bons jours avec moi ! J'ai maintenant un peu de succès, mais ils ne sont plus là. Même si je voulais à nouveau porter du riz sur cent li pour montrer ma piété filiale à mes parents, ce ne serait plus possible. »",
+          "pinyin": "Hòulái Zǐlù de fùmǔ qùshì le, tā yě nánxià dào le Chǔguó. Chǔguó guójūn juéde tā hěn yǒu běnlǐng, shì gè réncái, jiù liú tā zuòle guān, bìng gěi tā hěn yōuhòu de dàiyù. Dàn tā bìng méiyǒu yīnwèi wùzhì tiáojiàn hǎo ér gǎndào huānxǐ, fǎn'ér chángcháng chéngkěn de shuō: “Duōme xīwàng fùmǔ néng hé wǒ yīqǐ guò hǎo rìzi! Wǒ xiànzài yǒu le yīdiǎnr chéngjiù, kě tāmen yǐjīng bù zài le, jíshǐ zài xiǎng bèi mǐ bǎilǐ qù xiàojìng shuāngqīn, yě bù kěnéng le.”"
+        },
+        {
+          "personnage": null,
+          "texte": "中国古代有句话叫“百善孝为先”，意思是说，孝顺父母是各种美德中占第一位的。子路为了让父母吃到较好的食物，不怕辛苦，这种做法确实值得我们学习。",
+          "traduction": "Il y a un vieux dicton en Chine ancienne : « Parmi cent vertus, la piété filiale vient en premier », ce qui signifie que la piété filiale envers les parents occupe la première place parmi toutes les vertus. Pour que ses parents mangent de meilleurs aliments, Zilu n'a pas craint les difficultés, cette façon de faire est vraiment digne d'être apprise.",
+          "pinyin": "Zhōngguó gǔdài yǒu jù huà jiào “bǎi shàn xiào wèi xiān”, yìsi shì shuō, xiàoshùn fùmǔ shì gèzhǒng měidé zhōng zhàn dì yī wèi de. Zǐlù wèile ràng fùmǔ chī dào jiào hǎo de shíwù, bù pà xīnkǔ, zhè zhǒng zuòfǎ quèshí zhídé wǒmen xuéxí."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "背",
+          "traduction": "porter sur le dos",
+          "pinyin": "bèi",
+          "nature": "v."
+        },
+        {
+          "mot": "从前",
+          "traduction": "avant, autrefois",
+          "pinyin": "cóngqián",
+          "nature": "n."
+        },
+        {
+          "mot": "时期",
+          "traduction": "période, stade",
+          "pinyin": "shíqī",
+          "nature": "n."
+        },
+        {
+          "mot": "流传",
+          "traduction": "se répandre, se transmettre",
+          "pinyin": "liúchuán",
+          "nature": "v."
+        },
+        {
+          "mot": "至今",
+          "traduction": "jusqu'à présent",
+          "pinyin": "zhìjīn",
+          "nature": "adv."
+        },
+        {
+          "mot": "孝敬",
+          "traduction": "montrer du respect filial envers",
+          "pinyin": "xiàojìng",
+          "nature": "v."
+        },
+        {
+          "mot": "农民",
+          "traduction": "fermier, paysan",
+          "pinyin": "nóngmín",
+          "nature": "n."
+        },
+        {
+          "mot": "战争",
+          "traduction": "guerre",
+          "pinyin": "zhànzhēng",
+          "nature": "n."
+        },
+        {
+          "mot": "满足",
+          "traduction": "être satisfait",
+          "pinyin": "mǎnzú",
+          "nature": "v."
+        },
+        {
+          "mot": "物质",
+          "traduction": "matériel",
+          "pinyin": "wùzhì",
+          "nature": "n."
+        },
+        {
+          "mot": "反而",
+          "traduction": "au contraire, plutôt",
+          "pinyin": "fǎn'ér",
+          "nature": "adv."
+        },
+        {
+          "mot": "诚恳",
+          "traduction": "sincère, sérieux",
+          "pinyin": "chéngkěn",
+          "nature": "adj."
+        },
+        {
+          "mot": "成就",
+          "traduction": "réalisation, succès",
+          "pinyin": "chéngjiù",
+          "nature": "n."
+        },
+        {
+          "mot": "古代",
+          "traduction": "temps anciens",
+          "pinyin": "gǔdài",
+          "nature": "n."
+        },
+        {
+          "mot": "孝顺",
+          "traduction": "faire preuve de piété filiale ; obéissant et respectueux envers ses parents",
+          "pinyin": "xiàoshùn",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "美德",
+          "traduction": "vertu, bonté",
+          "pinyin": "měidé",
+          "nature": "n."
+        },
+        {
+          "mot": "占",
+          "traduction": "occuper, prendre, tenir, représenter",
+          "pinyin": "zhàn",
+          "nature": "v."
+        },
+        {
+          "mot": "食物",
+          "traduction": "nourriture",
+          "pinyin": "shíwù",
+          "nature": "n."
+        },
+        {
+          "mot": "子路",
+          "traduction": "Zilu (un disciple de Confucius)",
+          "pinyin": "Zǐlù",
+          "nature": "n."
+        },
+        {
+          "mot": "春秋",
+          "traduction": "Période des Printemps et Automnes (770 av. J.-C. — 476 av. J.-C.)",
+          "pinyin": "Chūnqiū",
+          "nature": "n."
+        },
+        {
+          "mot": "孔子",
+          "traduction": "Confucius (un ancien penseur et éducateur chinois)",
+          "pinyin": "Kǒngzǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "楚国",
+          "traduction": "Royaume de Chu",
+          "pinyin": "Chǔguó",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 至今 » (zhìjīn), adverbe, signifie \"jusqu'à maintenant\", souvent utilisé au début d'une petite phrase ou avant un verbe. Il peut aussi se combiner avec certains mots pour former des structures fixes, comme “从古至今” (cónggǔ zhìjīn - de l'Antiquité à nos jours), “流传至今” (liúchuán zhìjīn - transmis jusqu'à nos jours), etc.",
+      "sous_points": [
+        {
+          "structure": "至今 (副词)",
+          "description": "Indique un état ou une action qui continue jusqu'au moment présent.",
+          "exemples": [
+            {
+              "texte": "我在北京出生、长大，至今还没离开过呢。",
+              "traduction": "Je suis né et j'ai grandi à Pékin, et je ne l'ai pas encore quitté à ce jour.",
+              "pinyin": "Wǒ zài Běijīng chūshēng, zhǎngdà, zhìjīn hái méi líkāi guò ne."
+            },
+            {
+              "texte": "至今，很多国家并没有规定什么才是健康食品。",
+              "traduction": "À ce jour, de nombreux pays n'ont pas encore défini ce qu'est un aliment sain.",
+              "pinyin": "Zhìjīn, hěnduō guójiā bìng méiyǒu guīdìng shénme cái shì jiànkāng shípǐn."
+            },
+            {
+              "texte": "流传至今的“百里背米”讲的就是他孝敬父母的故事。",
+              "traduction": "L'histoire du « portage de riz sur cent li », transmise jusqu'à nos jours, raconte comment il montrait son respect filial à ses parents.",
+              "pinyin": "Liúchuán zhìjīn de “Bǎilǐ Bēimǐ” jiǎng de jiùshì tā xiàojìng fùmǔ de gùshi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 顶 » (dǐng) peut être un nom, un verbe ou un classificateur, avec des significations variées.",
+      "sous_points": [
+        {
+          "structure": "顶 (名词)",
+          "description": "Désigne la partie la plus haute du corps humain ou d'un objet (sommet, haut).",
+          "exemples": [
+            {
+              "texte": "请把手举过头顶。",
+              "traduction": "Veuillez lever les mains au-dessus de votre tête.",
+              "pinyin": "Qǐng bǎ shǒu jǔ guò tóudǐng."
+            },
+            {
+              "texte": "父亲的朋友画了张画儿送我，画上是一座山，山顶有一个人往下看，山下有一个人往上看。",
+              "traduction": "Un ami de mon père m'a offert un tableau, sur lequel il y a une montagne, au sommet de la montagne une personne regarde vers le bas, et au pied de la montagne une personne regarde vers le haut.",
+              "pinyin": "Fùqin de péngyou huà le zhāng huàr sòng wǒ, huà shàng shì yī zuò shān, shāndǐng yǒu yī gèrén wǎng xià kàn, shānxià yǒu yī gèrén wǎng shàng kàn."
+            }
+          ]
+        },
+        {
+          "structure": "顶 (动词-头部动作)",
+          "description": "Indique une action de la tête (pousser avec la tête, porter sur la tête).",
+          "exemples": [
+            {
+              "texte": "他能用头顶起20斤重的东西。",
+              "traduction": "Il peut soulever des choses de 20 jin avec sa tête.",
+              "pinyin": "Tā néng yòng tóu dǐng qǐ èrshí jīn zhòng de dōngxi."
+            },
+            {
+              "texte": "院子里有两只羊正在打架，它们头顶着头，角对着角，就像两个小孩儿一样，谁也不愿让谁。",
+              "traduction": "Dans la cour, deux moutons se battaient, ils se cognaient la tête, leurs cornes se faisaient face, comme deux enfants, aucun ne voulant céder à l'autre.",
+              "pinyin": "Yuànzi lǐ yǒu liǎng zhī yáng zhèngzài dǎjià, tāmen tóu dǐngzhe tóu, jiǎo duìzhe jiǎo, jiù xiàng liǎng gè xiǎoháir yīyàng, shuí yě bù yuàn ràng shuí."
+            }
+          ]
+        },
+        {
+          "structure": "顶 (动词-迎着/抵挡)",
+          "description": "En tant que verbe, il signifie aussi \"aller à l'encontre de\", \"résister\", \"faire face à\".",
+          "exemples": [
+            {
+              "texte": "天气非常寒冷，子路顶着大雪往前走。",
+              "traduction": "Le temps était très froid, Zilu avançait face à la grosse neige.",
+              "pinyin": "Tiānqì fēicháng hánlěng, Zǐlù dǐngzhe dàxuě wǎng qián zǒu."
+            },
+            {
+              "texte": "您为什么要顶着压力来做这件事呢？",
+              "traduction": "Pourquoi devez-vous faire cela en dépit de la pression ?",
+              "pinyin": "Nín wèishénme yào dǐngzhe yālì lái zuò zhè jiàn shì ne?"
+            }
+          ]
+        },
+        {
+          "structure": "顶 (量词)",
+          "description": "Utilisé pour les chapeaux, les grands parapluies ou les objets en forme de parapluie.",
+          "exemples": [
+            {
+              "texte": "我这顶新帽子怎么样？",
+              "traduction": "Comment est mon nouveau chapeau ?",
+              "pinyin": "Wǒ zhè dǐng xīn màozi zěnmeyàng?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« ……得+不行 » (…de bùxíng) exprime un degré (élevé). On peut également utiliser « ……得+很 » (…de hěn) ou « ……得+不得了 » (…de bùdéliǎo) pour exprimer un degré similaire.",
+      "sous_points": [
+        {
+          "structure": "…得不行 (structure)",
+          "description": "Indique un degré très élevé, souvent négatif ou extrême, signifiant 'tellement... que ce n'est plus possible' ou 'extrêmement...'.",
+          "exemples": [
+            {
+              "texte": "他顶着大雪往前走，扶着米袋的双手冻得不行，就停下来暖暖，再继续赶路。",
+              "traduction": "Il avançait face à la grosse neige, ses mains tenant le sac de riz étaient si gelées qu'il ne pouvait plus, alors il s'arrêta pour se réchauffer, puis continua son chemin.",
+              "pinyin": "Tā dǐngzhe dàxuě wǎng qián zǒu, fúzhe mǐdài de shuāng shǒu dòng de bùxíng, jiù tíng xiàlái nuǎn nuǎn, zài jìxù gǎnlù."
+            },
+            {
+              "texte": "这个地方这么热闹，孩子们高兴得不得了！",
+              "traduction": "Cet endroit est si animé, les enfants sont fous de joie !",
+              "pinyin": "Zhège dìfang zhème rènào, háizimen gāoxìng de bùdéliǎo!"
+            },
+            {
+              "texte": "他心里烦得很，自言自语地抱怨：“怎么还有那么远啊！”",
+              "traduction": "Il était très agacé, et se plaignait à voix haute : « Pourquoi c'est encore si loin ! »",
+              "pinyin": "Tā xīnlǐ fán dé hěn, zìyányǔyǔ de bàoyuàn: “Zěnme hái yǒu nàme yuǎn a!”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "« 反而 » (fǎn'ér), adverbe, est utilisé entre deux propositions pour exprimer que la situation est contraire à ce qui était initialement attendu.",
+      "sous_points": [
+        {
+          "structure": "反而 (副词)",
+          "description": "Indique un résultat inattendu, opposé à ce qui aurait dû se produire ou à ce qui était pensé.",
+          "exemples": [
+            {
+              "texte": "这样不但不能提高他们的阅读能力，反而有可能降低他们的阅读兴趣和热情。",
+              "traduction": "Cela non seulement ne peut pas améliorer leurs capacités de lecture, mais pourrait au contraire réduire leur intérêt et leur enthousiasme pour la lecture.",
+              "pinyin": "Zhèyàng bùdàn bù néng tígāo tāmen de yuèdú nénglì, fǎn'ér yǒu kěnéng jiàngdī tāmen de yuèdú xìngqù hé rèqíng."
+            },
+            {
+              "texte": "大城市的生活虽然很精彩，但一辈子生活在农村的父母反而会不适应。",
+              "traduction": "Bien que la vie dans les grandes villes soit très excitante, les parents qui ont vécu toute leur vie à la campagne pourraient au contraire ne pas s'y adapter.",
+              "pinyin": "Dà chéngshì de shēnghuó suīrán hěn jīngcǎi, dàn yī bèizi shēnghuó zài nóngcūn de fùmǔ fǎn'ér huì bù shìyìng."
+            },
+            {
+              "texte": "但他并没有因为物质条件好而感到欢喜，反而常常诚恳地说：“多么希望父母能和我一起过好日子！……”",
+              "traduction": "Mais il ne se sentait pas joyeux pour autant, malgré ses bonnes conditions matérielles. Au contraire, il disait souvent sincèrement : « Comme j'aurais souhaité que mes parents puissent vivre de bons jours avec moi !... »",
+              "pinyin": "Dàn tā bìng méiyǒu yīnwèi wùzhì tiáojiàn hǎo ér gǎndào huānxǐ, fǎn'ér chángcháng chéngkěn de shuō: “Duōme xīwàng fùmǔ néng hé wǒ yīqǐ guò hǎo rìzi!...”"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

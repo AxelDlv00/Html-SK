@@ -1,0 +1,432 @@
+{
+  "leçon": 15,
+  "titre": "其他都没什么问题",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "大山",
+          "texte": "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。",
+          "traduction": "Professeur, cela fait deux ans que je suis venu étudier en Chine, mais mon niveau de chinois ne s'améliore pas du tout rapidement.",
+          "pinyin": "Lǎoshī, wǒ lái Zhōngguó liúxué liǎng nián le, dànshì wǒ de Hànyǔ shuǐpíng tígāo de yìdiǎnr yě bù kuài a."
+        },
+        {
+          "personnage": "老师",
+          "texte": "你每天认真学习，做练习、完成作业，一直不错啊。",
+          "traduction": "Tu étudies sérieusement chaque jour, fais des exercices, termines tes devoirs, tu as toujours bien fait.",
+          "pinyin": "Nǐ měi tiān rènzhēn xuéxí, zuò liànxí, wánchéng zuòyè, yìzhí búcuò a."
+        },
+        {
+          "personnage": "大山",
+          "texte": "这是我昨天的作业，您帮我看看对不对。",
+          "traduction": "C'est mon devoir d'hier, pourriez-vous m'aider à vérifier s'il est correct ?",
+          "pinyin": "Zhè shì wǒ zuótiān de zuòyè, nín bāng wǒ kànkàn duì bu duì."
+        },
+        {
+          "personnage": "老师",
+          "texte": "写得不错，除了这个句子意思有些不清楚外，其他都没什么问题。",
+          "traduction": "C'est bien écrit, à part cette phrase dont le sens est un peu flou, il n'y a pas d'autres problèmes.",
+          "pinyin": "Xiě de búcuò, chúle zhège jùzi yìsi yǒuxiē bù qīngchu wài, qítā dōu méi shénme wèntí."
+        },
+        {
+          "personnage": "大山",
+          "texte": "谢谢老师！",
+          "traduction": "Merci Professeur !",
+          "pinyin": "Xièxie lǎoshī!"
+        },
+        {
+          "personnage": "老师",
+          "texte": "以后有什么不明白的地方，可以给我打电话或者发电子邮件。",
+          "traduction": "Si tu as des points que tu ne comprends pas à l'avenir, tu peux m'appeler ou m'envoyer un e-mail.",
+          "pinyin": "Yǐhòu yǒu shénme bù míngbai de dìfāng, kěyǐ gěi wǒ dǎ diànhua huòzhě fā diànzǐ yóujiàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "留学",
+          "traduction": "Étudier à l'étranger",
+          "pinyin": "liúxué",
+          "nature": "v."
+        },
+        {
+          "mot": "水平",
+          "traduction": "Niveau, standard",
+          "pinyin": "shuǐpíng",
+          "nature": "n."
+        },
+        {
+          "mot": "提高",
+          "traduction": "Améliorer",
+          "pinyin": "tígāo",
+          "nature": "v."
+        },
+        {
+          "mot": "练习",
+          "traduction": "Exercice",
+          "pinyin": "liànxí",
+          "nature": "n."
+        },
+        {
+          "mot": "完成",
+          "traduction": "Terminer, accomplir",
+          "pinyin": "wánchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "句子",
+          "traduction": "Phrase",
+          "pinyin": "jùzi",
+          "nature": "n."
+        },
+        {
+          "mot": "其他",
+          "traduction": "Le reste, les autres",
+          "pinyin": "qítā",
+          "nature": "pron."
+        },
+        {
+          "mot": "发",
+          "traduction": "Envoyer",
+          "pinyin": "fā",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "学生",
+          "texte": "老师，除了小云，其他人都来了。",
+          "traduction": "Professeur, tout le monde est venu, sauf Xiaoyun.",
+          "pinyin": "Lǎoshī, chúle Xiǎoyún, qítā rén dōu lái le."
+        },
+        {
+          "personnage": "老师",
+          "texte": "比赛马上就要开始了，小云怎么还没来？",
+          "traduction": "Le match est sur le point de commencer, pourquoi Xiaoyun n'est-elle pas encore venue ?",
+          "pinyin": "Bǐsài mǎshàng jiù yào kāishǐ le, Xiǎoyún zěnme hái méi lái?"
+        },
+        {
+          "personnage": "学生",
+          "texte": "刚才给她打电话了，她在路上呢。",
+          "traduction": "Je viens de l'appeler, elle est en route.",
+          "pinyin": "Gāngcái gěi tā dǎ diànhua le, tā zài lùshàng ne."
+        },
+        {
+          "personnage": "老师",
+          "texte": "不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。",
+          "traduction": "N'attendons plus. Je vais d'abord vous parler des exigences de cette compétition et de certains points à noter.",
+          "pinyin": "Bù děng tā le, wǒ xiān gěi dàjiā jiǎngjiang zhè cì bǐsài de yāoqiú hé yīxiē xūyào zhùyì de dìfāng."
+        },
+        {
+          "personnage": "学生",
+          "texte": "老师，您放心，今天的比赛我们一定能拿第一。",
+          "traduction": "Professeur, ne vous inquiétez pas, nous gagnerons certainement la première place au match d'aujourd'hui.",
+          "pinyin": "Lǎoshī, nín fàngxīn, jīntiān de bǐsài wǒmen yídìng néng ná dì yī."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "要求",
+          "traduction": "Exigence, demande",
+          "pinyin": "yāoqiú",
+          "nature": "n."
+        },
+        {
+          "mot": "注意",
+          "traduction": "Faire attention à",
+          "pinyin": "zhùyì",
+          "nature": "v."
+        },
+        {
+          "mot": "小云",
+          "traduction": "Xiaoyun (nom de personne)",
+          "pinyin": "Xiǎoyún",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "现在用电脑上网真方便啊！",
+          "traduction": "C'est vraiment pratique de surfer sur Internet avec un ordinateur maintenant !",
+          "pinyin": "Xiànzài yòng diànnǎo shàngwǎng zhēn fāngbiàn a!"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "是啊，除了看新闻，人们还可以在网上听歌、看电影、买东西。",
+          "traduction": "Oui, en plus de lire les actualités, les gens peuvent aussi écouter des chansons, regarder des films et faire des achats en ligne.",
+          "pinyin": "Shì a, chúle kàn xīnwén, rénmen hái kěyǐ zài wǎngshàng tīng gē, kàn diànyǐng, mǎi dōngxi."
+        },
+        {
+          "personnage": "同事",
+          "texte": "对了，你从网上买的那件衣服呢？怎么没见你穿？",
+          "traduction": "Au fait, où est le vêtement que tu as acheté en ligne ? Pourquoi ne t'ai-je pas vu le porter ?",
+          "pinyin": "Duìle, nǐ cóng wǎngshàng mǎi de nà jiàn yīfu ne? Zěnme méi jiàn nǐ chuān?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "那件衣服我穿着有点儿小，给我弟弟了。",
+          "traduction": "Ce vêtement était un peu petit pour moi, je l'ai donné à mon frère cadet.",
+          "pinyin": "Nà jiàn yīfu wǒ chuānzhe yǒudiǎnr xiǎo, gěi wǒ dìdì le."
+        },
+        {
+          "personnage": "同事",
+          "texte": "他满意吗？",
+          "traduction": "Est-il satisfait ?",
+          "pinyin": "Tā mǎnyì ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不用花钱，还有新衣服穿，他满意极了。",
+          "traduction": "Pas besoin de dépenser de l'argent, et il a de nouveaux vêtements à porter, il est extrêmement satisfait.",
+          "pinyin": "Búyòng huā qián, hái yǒu xīn yīfu chuān, tā mǎnyì jí le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "上网",
+          "traduction": "Surfer sur Internet",
+          "pinyin": "shàngwǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "除了",
+          "traduction": "À part, excepté, en plus de",
+          "pinyin": "chúle",
+          "nature": "prep."
+        },
+        {
+          "mot": "新闻",
+          "traduction": "Actualité, nouvelle",
+          "pinyin": "xīnwén",
+          "nature": "n."
+        },
+        {
+          "mot": "花",
+          "traduction": "Dépenser (argent/temps)",
+          "pinyin": "huā",
+          "nature": "v."
+        },
+        {
+          "mot": "极（了）",
+          "traduction": "Extrêmement",
+          "pinyin": "jí (le)",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。",
+          "traduction": "En plus du Festival du Printemps et du Festival de la Mi-Automne, la Fête de la Bière est aussi un festival très important ici. Cet endroit organise une Fête de la Bière chaque été. À la Fête de la Bière, vous pouvez boire de la bière de différentes parties du monde. En plus de boire de la bière, vous pouvez également voir des chants et des danses de différentes parties du monde des deux côtés de la rue. Voulez-vous connaître la culture de la bière des différentes régions du monde ? Venez visiter la Fête de la Bière ici.",
+          "pinyin": "Chúle Chūnjié, Zhōngqiū Jié yǐwài, píjiǔ jié yě shì zhèli hěn zhòngyào de yí ge jiérì. Zhège dìfāng měi nián xiàtiān dōu yào jǔxíng yí cì píjiǔ jié. Zài píjiǔ jié shàng, nǐ kěyǐ hēdào shìjiè shàng bùtóng dìfāng de píjiǔ. Chúle hē píjiǔ, nǐ hái kěyǐ zài jiēdào liǎng biān kàndào shìjiè shàng bùtóng dìfāng de gēwǔ. Nǐ xiǎng bù xiǎng liǎojiě shìjiè gègè dìfāng de píjiǔ wénhuà? Lái zhèli de píjiǔ jié kànkàn ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "节日",
+          "traduction": "Fête, festival",
+          "pinyin": "jiérì",
+          "nature": "n."
+        },
+        {
+          "mot": "世界",
+          "traduction": "Monde",
+          "pinyin": "shìjiè",
+          "nature": "n."
+        },
+        {
+          "mot": "街道",
+          "traduction": "Rue",
+          "pinyin": "jiēdào",
+          "nature": "n."
+        },
+        {
+          "mot": "啤酒节",
+          "traduction": "Fête de la bière",
+          "pinyin": "píjiǔ jié",
+          "nature": "n."
+        },
+        {
+          "mot": "举行",
+          "traduction": "Organiser, tenir (une réunion, cérémonie)",
+          "pinyin": "jǔxíng",
+          "nature": "v."
+        },
+        {
+          "mot": "歌舞",
+          "traduction": "Chant et danse",
+          "pinyin": "gēwǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "了解",
+          "traduction": "Comprendre, connaître",
+          "pinyin": "liǎojiě",
+          "nature": "v."
+        },
+        {
+          "mot": "文化",
+          "traduction": "Culture",
+          "pinyin": "wénhuà",
+          "nature": "n."
+        },
+        {
+          "mot": "春节",
+          "traduction": "Fête du Printemps, Nouvel An chinois",
+          "pinyin": "Chūnjié",
+          "nature": "n."
+        },
+        {
+          "mot": "中秋节",
+          "traduction": "Fête de la Mi-Automne",
+          "pinyin": "Zhōngqiū Jié",
+          "nature": "n."
+        },
+        {
+          "mot": "啤酒",
+          "traduction": "Bière",
+          "pinyin": "píjiǔ",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "The Structure “除了……以外，都/还/也……”",
+      "sous_points": [
+        {
+          "structure": "除了……以外，都……",
+          "description": "“除了……以外，都…… (all...except...)” indique qu'à l'exception de la partie mentionnée, toutes les autres dans un domaine spécifique sont les mêmes d'une certaine manière. “以外” peut être omis.",
+          "exemples": [
+            {
+              "texte": "除了这个汉字以外，别的汉字我都认识。",
+              "traduction": "Sauf ce caractère chinois, je connais tous les autres caractères chinois.",
+              "pinyin": "Chúle zhège Hànzì yǐwài, biéde Hànzì wǒ dōu rènshi."
+            },
+            {
+              "texte": "除了我以外，大家都听懂了。",
+              "traduction": "Tout le monde a compris sauf moi.",
+              "pinyin": "Chúle wǒ yǐwài, dàjiā dōu tīng dǒng le."
+            },
+            {
+              "texte": "除了这个句子意思有些不清楚外，其他都没什么问题。",
+              "traduction": "À part cette phrase dont le sens est un peu flou, il n'y a pas d'autres problèmes.",
+              "pinyin": "Chúle zhège jùzi yìsi yǒuxiē bù qīngchu wài, qítā dōu méi shénme wèntí."
+            },
+            {
+              "texte": "除了小云，其他人都来了。",
+              "traduction": "Tout le monde est venu sauf Xiaoyun.",
+              "pinyin": "Chúle Xiǎoyún, qítā rén dōu lái le."
+            }
+          ]
+        },
+        {
+          "structure": "除了……以外，还/也……",
+          "description": "“除了……以外，还/也……(besides...)” indique qu'il y a d'autres choses en plus de la partie mentionnée. Le sujet est placé au début de la phrase ou juste avant “还/也”.",
+          "exemples": [
+            {
+              "texte": "除了唱歌以外，他还喜欢跳舞。",
+              "traduction": "En plus de chanter, il aime aussi danser.",
+              "pinyin": "Chúle chànggē yǐwài, tā hái xǐhuan tiàowǔ."
+            },
+            {
+              "texte": "除了汉语以外，我还会说英语。",
+              "traduction": "En plus du chinois, je peux aussi parler anglais.",
+              "pinyin": "Chúle Hànyǔ yǐwài, wǒ hái huì shuō Yīngyǔ."
+            },
+            {
+              "texte": "上网除了看新闻，还可以听音乐。",
+              "traduction": "En ligne, en plus de lire les actualités, on peut aussi écouter de la musique.",
+              "pinyin": "Shàngwǎng chúle kàn xīnwén, hái kěyǐ tīng yīnyuè."
+            },
+            {
+              "texte": "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。",
+              "traduction": "En plus du Festival du Printemps et du Festival de la Mi-Automne, la Fête de la Bière est aussi un festival très important ici.",
+              "pinyin": "Chúle Chūnjié, Zhōngqiū Jié yǐwài, píjiǔ jié yě shì zhèli hěn zhòngyào de yí ge jiérì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Flexible Use of Interrogative Pronouns 2",
+      "sous_points": [
+        {
+          "structure": "疑问代词活用",
+          "description": "En chinois, “什么” peut servir de pronom indéfini pour remplacer des personnes ou des choses incertaines, exprimant un ton plus poli. Retirer “什么” ne change pas le sens de la phrase.",
+          "exemples": [
+            {
+              "texte": "这个饭馆有没有什么特别好吃的菜？",
+              "traduction": "Ce restaurant a-t-il des plats particulièrement bons ?",
+              "pinyin": "Zhège fànguǎn yǒu méiyǒu shénme tèbié hào chī de cài?"
+            },
+            {
+              "texte": "周末你有没有什么打算？",
+              "traduction": "As-tu des projets pour le week-end ?",
+              "pinyin": "Zhōumò nǐ yǒu méiyǒu shénme dǎsuàn?"
+            },
+            {
+              "texte": "你写得很好，没什么问题。",
+              "traduction": "Tu as très bien écrit, il n'y a pas de problème.",
+              "pinyin": "Nǐ xiě de hěn hǎo, méi shénme wèntí."
+            },
+            {
+              "texte": "以后有什么不明白的地方，可以给我打电话或者发电子邮件。",
+              "traduction": "Si tu as des points que tu ne comprends pas à l'avenir, tu peux m'appeler ou m'envoyer un e-mail.",
+              "pinyin": "Yǐhòu yǒu shénme bù míngbai de dìfāng, kěyǐ gěi wǒ dǎ diànhua huòzhě fā diànzǐ yóujiàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "The Degree Expression: 极了 \"极了\" Used to Indicate Degree",
+      "sous_points": [
+        {
+          "structure": "形容词/心理动词+极了",
+          "description": "En chinois, pour exprimer le degré superlatif, on peut utiliser “形容词/心理动词+极了”.",
+          "exemples": [
+            {
+              "texte": "我的小狗可爱极了。",
+              "traduction": "Mon petit chien est extrêmement mignon.",
+              "pinyin": "Wǒ de xiǎogǒu kě'ài jí le."
+            },
+            {
+              "texte": "今天天气冷极了。",
+              "traduction": "Il fait extrêmement froid aujourd'hui.",
+              "pinyin": "Jīntiān tiānqì lěng jí le."
+            },
+            {
+              "texte": "那件衣服我喜欢极了。",
+              "traduction": "J'aime énormément ce vêtement.",
+              "pinyin": "Nà jiàn yīfu wǒ xǐhuān jí le."
+            },
+            {
+              "texte": "他满意极了。",
+              "traduction": "Il est extrêmement satisfait.",
+              "pinyin": "Tā mǎnyì jí le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

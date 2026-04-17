@@ -1,0 +1,317 @@
+{
+  "leçon": 4,
+  "titre": "她是我的汉语老师",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "她是谁?",
+          "traduction": "Qui est-elle ?",
+          "pinyin": "Tā shì shéi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她是我汉语老师，她叫李月。",
+          "traduction": "Elle est ma professeur de chinois, elle s'appelle Li Yue.",
+          "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī, tā jiào Lǐ Yuè."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "她",
+          "traduction": "elle",
+          "pinyin": "tā",
+          "nature": "pron."
+        },
+        {
+          "mot": "谁",
+          "traduction": "qui",
+          "pinyin": "shéi",
+          "nature": "pron."
+        },
+        {
+          "mot": "的",
+          "traduction": "(particule d'attribution)",
+          "pinyin": "de",
+          "nature": "part."
+        },
+        {
+          "mot": "汉语",
+          "traduction": "chinois (langue)",
+          "pinyin": "Hànyǔ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你是哪国人？",
+          "traduction": "De quel pays êtes-vous ?",
+          "pinyin": "Nǐ shì nǎ guó rén?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我是美国人。你呢？",
+          "traduction": "Je suis américain. Et vous ?",
+          "pinyin": "Wǒ shì Měiguó rén. Nǐ ne?"
+        },
+        {
+          "personnage": "A",
+          "texte": "我是中国人。",
+          "traduction": "Je suis chinois.",
+          "pinyin": "Wǒ shì Zhōngguó rén."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "哪",
+          "traduction": "quel, quelle",
+          "pinyin": "nǎ",
+          "nature": "pron."
+        },
+        {
+          "mot": "国",
+          "traduction": "pays, nation",
+          "pinyin": "guó",
+          "nature": "n."
+        },
+        {
+          "mot": "呢",
+          "traduction": "(particule interrogative)",
+          "pinyin": "ne",
+          "nature": "part."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "他 Élève?",
+          "traduction": "Qui est-il ?",
+          "pinyin": "Tā shì shéi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他是我同学。",
+          "traduction": "C'est mon camarade de classe.",
+          "pinyin": "Tā shì wǒ tóngxué."
+        },
+        {
+          "personnage": "A",
+          "texte": "她呢？她是你同学吗？",
+          "traduction": "Et elle ? Est-elle ta camarade de classe ?",
+          "pinyin": "Tā ne? Tā shì nǐ tóngxué ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她不是我同学，她是我朋友。",
+          "traduction": "Non, elle n'est pas ma camarade de classe, elle est mon amie.",
+          "pinyin": "Tā bú shì wǒ tóngxué, tā shì wǒ péngyou."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "他",
+          "traduction": "il, lui",
+          "pinyin": "tā",
+          "nature": "pron."
+        },
+        {
+          "mot": "同学",
+          "traduction": "camarade de classe",
+          "pinyin": "tóngxué",
+          "nature": "n."
+        },
+        {
+          "mot": "朋友",
+          "traduction": "ami(e)",
+          "pinyin": "péngyou",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les pronoms interrogatifs “谁” et “哪”",
+      "sous_points": [
+        {
+          "structure": "谁",
+          "description": "Le pronom interrogatif \"谁\" est utilisé dans les phrases interrogatives pour demander le nom ou l'identité d'une personne.",
+          "exemples": []
+        },
+        {
+          "structure": "哪 + classificateur/nom + nom",
+          "description": "Lorsque le pronom interrogatif “哪” est utilisé dans une question, la structure est “哪 + classificateur/nom + nom”.",
+          "exemples": [
+            {
+              "texte": "哪本书?",
+              "traduction": "Quel livre ?",
+              "pinyin": "Nǎ běn shū?"
+            },
+            {
+              "texte": "哪个人?",
+              "traduction": "Quelle personne ?",
+              "pinyin": "Nǎ ge rén?"
+            },
+            {
+              "texte": "你是哪国人？",
+              "traduction": "De quel pays êtes-vous ?",
+              "pinyin": "Nǐ shì nǎ guó rén?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La particule structurelle “的”",
+      "sous_points": [
+        {
+          "structure": "nom/pronom + 的 + nom",
+          "description": "La structure \"nom/pronom + 的 + nom\" indique la possession. Lorsque le nom suivant \"的\" est un terme de parenté ou désigne une personne, \"的\" peut être omis.",
+          "exemples": [
+            {
+              "texte": "李月是我的老师。",
+              "traduction": "Li Yue est ma professeur.",
+              "pinyin": "Lǐ Yuè shì wǒ de lǎoshī."
+            },
+            {
+              "texte": "这是我的书。",
+              "traduction": "C'est mon livre.",
+              "pinyin": "Zhè shì wǒ de shū."
+            },
+            {
+              "texte": "她不是我同学，她是我朋友。",
+              "traduction": "Elle n'est pas ma camarade de classe, elle est mon amie.",
+              "pinyin": "Tā bú shì wǒ tóngxué, tā shì wǒ péngyou."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La particule interrogative “呢”（1）",
+      "sous_points": [
+        {
+          "structure": "A……。B呢？",
+          "description": "La particule interrogative \"呢\" est utilisée après un nom ou un pronom, formant une question sur la situation mentionnée précédemment. Le modèle de phrase couramment utilisé est \"A……。B呢 ?\" (A... Et B ?).",
+          "exemples": [
+            {
+              "texte": "我不是老师，我是学生。你呢？",
+              "traduction": "Je ne suis pas professeur, je suis étudiant. Et toi ?",
+              "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng. Nǐ ne?"
+            },
+            {
+              "texte": "她叫李月。他呢？",
+              "traduction": "Elle s'appelle Li Yue. Et lui ?",
+              "pinyin": "Tā jiào Lǐ Yuè. Tā ne?"
+            },
+            {
+              "texte": "我是美国人。你呢？",
+              "traduction": "Je suis américain. Et toi ?",
+              "pinyin": "Wǒ shì Měiguó rén. Nǐ ne?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Changement de ton de “一 (yī)”",
+      "sous_points": [
+        {
+          "structure": "“一” + syllabe de 1er, 2ème ou 3ème ton",
+          "description": "Quand “一” est suivi d'une syllabe au premier, deuxième ou troisième ton, il change en quatrième ton.",
+          "exemples": [
+            {
+              "texte": "",
+              "traduction": "une feuille/pièce",
+              "pinyin": "yì zhǎng"
+            },
+            {
+              "texte": "",
+              "traduction": "une pièce (longue)",
+              "pinyin": "yì tiáo"
+            },
+            {
+              "texte": "",
+              "traduction": "un type",
+              "pinyin": "yì zhǒng"
+            }
+          ]
+        },
+        {
+          "structure": "“一” + syllabe de 4ème ton",
+          "description": "Quand “一” est suivi d'une syllabe au quatrième ton, il change en deuxième ton.",
+          "exemples": [
+            {
+              "texte": "",
+              "traduction": "sûr, certainement",
+              "pinyin": "yídìng"
+            },
+            {
+              "texte": "",
+              "traduction": "une pièce",
+              "pinyin": "yí kuài"
+            }
+          ]
+        },
+        {
+          "structure": "“一” utilisé seul ou dans un nombre",
+          "description": "Quand “一” est utilisé seul ou dans un nombre, son ton ne change pas.",
+          "exemples": [
+            {
+              "texte": "第一",
+              "traduction": "premier",
+              "pinyin": "dì yī"
+            },
+            {
+              "texte": "一二三",
+              "traduction": "un, deux, trois",
+              "pinyin": "yī èr sān"
+            },
+            {
+              "texte": "星期一",
+              "traduction": "lundi",
+              "pinyin": "xīngqī yī"
+            },
+            {
+              "texte": "十一",
+              "traduction": "onze",
+              "pinyin": "shíyī"
+            },
+            {
+              "texte": "百分之一",
+              "traduction": "un pour cent",
+              "pinyin": "bǎifēnzhī yī"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Règles du Pinyin (3) : utilisation de y et w",
+      "sous_points": [
+        {
+          "structure": "Initiales i, u, ü",
+          "description": "Si une finale commençant par i, u ou ü n'a pas d'initiale devant elle, y ou w est utilisé dans la forme écrite.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

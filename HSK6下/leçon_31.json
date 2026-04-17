@@ -1,0 +1,332 @@
+{
+  "leçon": 31,
+  "titre": "运动的学问",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "记者",
+          "texte": "王老师，欢迎您到我们节目来做客。今天来的都是您的忠实观众，大家特别愿意和您这样的大专家进行交流。",
+          "traduction": "Professeur Wang, bienvenue dans notre émission. Tous ceux qui sont venus aujourd'hui sont vos fidèles spectateurs, et tout le monde est particulièrement désireux d'échanger avec un grand expert comme vous.",
+          "pinyin": "Wáng lǎoshī, huānyíng nín dào wǒmen jiémù lái zuòkè. Jīntiān lái de dōu shì nín de zhōngshí guānzhòng, dàjiā tèbié yuànyì hé nín zhèyàng de dà zhuānjiā jìnxíng jiāoliú."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "“专家”不敢当，有这样的机会，我也很高兴。",
+          "traduction": "«Expert», je n'ose l'être, mais j'apprécie beaucoup cette opportunité.",
+          "pinyin": "“Zhuānjiā” bù gǎndāng, yǒu zhèyàng de jīhuì, wǒ yě hěn gāoxìng."
+        },
+        {
+          "personnage": "记者",
+          "texte": "那天采访您，在公园走廊那儿，您和您徒弟是练气功还是练太极剑呢？",
+          "traduction": "Ce jour-là, quand je vous ai interviewé, dans le couloir du parc, vous et votre apprenti pratiquiez le Qigong ou l'épée de Tai-chi ?",
+          "pinyin": "Nà tiān cǎifǎng nín, zài gōngyuán zǒuláng nàr, nín hé nín túdì shì liàn qìgōng háishì liàn tàijíjiàn ne?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "哦，不是徒弟，是气功协会的气功爱好者。",
+          "traduction": "Oh, ce n'est pas un apprenti, ce sont des amateurs de Qigong de l'association de Qigong.",
+          "pinyin": "Ó, bù shì túdì, shì qìgōng xiéhuì de qìgōng àihàozhě."
+        },
+        {
+          "personnage": "记者",
+          "texte": "你们的气功不是那种力量一爆发，能瞬间把好几块砖就给劈开的啊？",
+          "traduction": "Votre Qigong n'est pas de ce genre qui, avec une explosion de force, peut fendre plusieurs briques en un instant, n'est-ce pas ?",
+          "pinyin": "Nǐmen de qìgōng bù shì nà zhǒng lìliàng yī bàofā, néng shùnjiān bǎ hǎo jǐ kuài zhuān jiù gěi pīkāi de a?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "那只是气功的一种。气功还是中国独特的健身方法之一，可以增强体质，促进慢性病康复，还可以辅助治疗某些疾病。",
+          "traduction": "Ce n'est qu'un type de Qigong. Le Qigong est aussi l'une des méthodes chinoises uniques de maintien en forme, il peut renforcer la constitution physique, favoriser le rétablissement des maladies chroniques et peut également aider au traitement de certaines maladies.",
+          "pinyin": "Nà zhǐ shì qìgōng de yī zhǒng. Qìgōng háishì Zhōngguó dútè de jiànshēn fāngfǎ zhī yī, kěyǐ zēngqiáng tǐzhì, cùjìn mànxìngbìng kāngfù, hái kěyǐ fǔzhù zhìliáo mǒuxiē jíbiàng."
+        },
+        {
+          "personnage": "记者",
+          "texte": "看来我是误解气功了。最近有个调查，广大群众的健身意识在逐年提升。对于健康，您能对我们说点儿什么吗？",
+          "traduction": "Il semble que j'aie mal compris le Qigong. Récemment, une enquête a montré que la conscience de la forme physique de la majorité des gens augmente d'année en année. Concernant la santé, pourriez-vous nous dire quelque chose ?",
+          "pinyin": "Kànlái wǒ shì wùjiě qìgōng le. Zuìjìn yǒu ge diàochá, guǎngdà qúnzhòng de jiànshēn yìshí zài zhúnián tíshēng. Duìyú jiànkāng, nín néng duì wǒmen shuō diǎnr shénme ma?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "健康的新概念不仅是不生病，还包括心理健康和社会交往方面的能力，甚至有人提出健康五要素，包括身体、情绪、智力、精神和社交，这五个方面共同构成健康的完美状态。有句名言：生命在于运动，其实健康也在于运动。当然要达到预期效果，怎样运动很重要。",
+          "traduction": "Le nouveau concept de santé ne consiste pas seulement à ne pas tomber malade, il inclut également la santé mentale et les capacités de communication sociale. Certains ont même proposé cinq éléments clés pour la santé, y compris le corps, les émotions, l'intellect, l'esprit et les relations sociales. Ces cinq aspects constituent ensemble un état de santé parfait. Il y a un dicton célèbre : la vie réside dans le mouvement, en fait la santé réside aussi dans le mouvement. Bien sûr, pour atteindre l'effet escompté, la manière de s'exercer est très importante.",
+          "pinyin": "Jiànkāng de xīn gàiniàn bùjǐn shì bù shēngbìng, hái bāokuò xīnlǐ jiànkāng hé shèhuì jiāowǎng fāngmiàn de nénglì, shènzhì yǒurén tíchū jiànkāng wǔ yàosù, bāokuò shēntǐ, qíngxù, zhìlì, jīngshén hé shèjiāo, zhè wǔ ge fāngmiàn gòngtóng gòuchéng jiànkāng de wánměi zhuàngtài. Yǒu jù míngyán: Shēngmìng zàiyú yùndòng, qíshí jiànkāng yě zàiyú yùndòng. Dāngrán yào dádào yùqī xiàoguǒ, zěnyàng yùndòng hěn zhòngyào."
+        },
+        {
+          "personnage": "记者",
+          "texte": "那您就着重跟我们谈谈运动的学问吧。",
+          "traduction": "Alors, veuillez nous parler spécifiquement de la sagesse de l'exercice.",
+          "pinyin": "Nà nín jiù zhuózhòng gēn wǒmen tántan yùndòng de xuéwen ba."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "要健康，首要问题是勤于运用大脑，人的大脑不用也会生锈。大家知道，人脑左半球主管抽象思维，右半球主管形象思维，二者有分工有联系。左右脑交替使用，思维常可以放射出新的火花。著名科学家钱学森的夫人是音乐家，钱学森的很多重要科学理论不是端端正正地坐在桌子前面想出来的，而是听过音乐之后冒出来的。科学运用左右脑，工作的高效和防止脑衰就成为了可能。大脑潜力巨大，它是人体衰退最慢的器官。一些养生著作中指出，人用脑越勤，大脑各神经细胞之间的联系越多，形成的条件反射也越多。",
+          "traduction": "Pour être en bonne santé, la première chose est d'utiliser activement son cerveau. Le cerveau humain, s'il n'est pas utilisé, rouillera aussi. Tout le monde sait que l'hémisphère gauche du cerveau humain gère la pensée abstraite, et l'hémisphère droit gère la pensée figurative. Les deux ont une division du travail et sont liés. L'utilisation alternée des hémisphères gauche et droit permet souvent à la pensée de rayonner de nouvelles étincelles. L'épouse du célèbre scientifique Qian Xuesen était musicienne. Beaucoup des théories scientifiques importantes de Qian Xuesen n'ont pas été conçues en étant assis sagement à une table, mais sont apparues après avoir écouté de la musique. L'utilisation scientifique des deux hémisphères du cerveau rend possible l'efficacité au travail et la prévention du vieillissement cérébral. Le potentiel du cerveau est énorme, c'est l'organe du corps humain qui décline le plus lentement. Certains ouvrages de santé soulignent que plus une personne utilise activement son cerveau, plus les connexions entre les cellules nerveuses du cerveau sont nombreuses, et plus les réflexes conditionnés formés sont nombreux.",
+          "pinyin": "Yào jiànkāng, shǒuyào wèntí shì qínyú yùnyòng dànǎo, rén de dànǎo bù yòng yě huì shēngxiù. Dàjiā zhīdào, rénnǎo zuǒ bànqiú zhǔguǎn chōuxiàng sīwéi, yòu bànqiú zhǔguǎn xíngxiàng sīwéi, èrzhě yǒu fēngōng yǒu liánxì. Zuǒyòu nǎo jiāotì shǐyòng, sīwéi cháng kěyǐ fàngshè chū xīn de huǒhuā. Zhùmíng kēxuéjiā Qián Xuésēn de fūrén shì yīnyuèjiā, Qián Xuésēn de hěn duō zhòngyào kēxué lǐlùn bù shì duānduānzhèngzhèng de zuò zài zhuōzi qiánmiàn xiǎng chūlái de, ér shì tīngguo yīnyuè zhīhòu mào chūlái de. Kēxué yùnyòng zuǒyòu nǎo, gōngzuò de gāoxiào hé fángzhǐ nǎo shuāi jiù chéngwéile kěnéng. Dànǎo qiánlì jùdà, tā shì réntǐ shuāituì zuì màn de qìguān. Yīxiē yǎngshēng zhùzuò zhōng zhǐchū, rén yòng nǎo yuè qín, dànǎo gè shénjīng xìbāo zhī jiān de liánxì yuè duō, xíngchéng de tiáojiàn fǎnshè yě yuè duō."
+        },
+        {
+          "personnage": "记者",
+          "texte": "大脑就像我们身体的指挥中心，大脑不健康，人就谈不上健康。",
+          "traduction": "Le cerveau est comme le centre de commande de notre corps. Si le cerveau n'est pas sain, on ne peut pas parler de santé.",
+          "pinyin": "Dànǎo jiù xiàng wǒmen shēntǐ de zhīhuī zhōngxīn, dànǎo bù jiànkāng, rén jiù tán bu shàng jiànkāng."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "对。其次呢，运动贵在坚持。懒惰是人天生的弱点，所以不要迁就自己，要以坚定的意志，坚韧的精神克服惰性，下狠心咬牙坚持，绝不能半途而废。",
+          "traduction": "C'est exact. Deuxièmement, la valeur de l'exercice réside dans la persévérance. La paresse est une faiblesse innée de l'homme, il ne faut donc pas se complaire. Il faut surmonter l'inertie avec une volonté ferme et un esprit tenace, prendre la décision de persévérer, et ne jamais abandonner à mi-chemin.",
+          "pinyin": "Duì. Qícì ne, yùndòng guì zài jiānchí. Lǎnduò shì rén tiānshēng de ruòdiǎn, suǒyǐ bùyào qiānjiù zìjǐ, yào yǐ jiāndìng de yìzhì, jiānrèn de jīngshén kèfú duòxìng, xià hěnxīn yǎoyá jiānchí, juébù néng bàntú ér fèi."
+        },
+        {
+          "personnage": "记者",
+          "texte": "王老师，您怎么好像在说我呢？我就不想虐待自己，所以很难坚持。",
+          "traduction": "Professeur Wang, on dirait que vous parlez de moi ! Je ne veux pas me maltraiter, donc c'est difficile de persévérer.",
+          "pinyin": "Wáng lǎoshī, nín zěnme hǎoxiàng zài shuō wǒ ne? Wǒ jiù bù xiǎng nüèdài zìjǐ, suǒyǐ hěn nán jiānchí."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "怎么会是虐待呢？你以后联系我，我带你锻炼。咱们有计划，有落实。运动健身归根到底是自己的事，胡乱对付其实是在骗自己，坚持运动也是培养人的意志力、完善人格的过程。",
+          "traduction": "Comment cela pourrait-il être de la maltraitance ? Contactez-me plus tard, je vous entraînerai. Nous avons un plan et nous le mettrons en œuvre. En fin de compte, l'exercice physique est une affaire personnelle. S'en sortir à la va-vite, c'est se tromper soi-même. Persévérer dans l'exercice est aussi un processus de développement de la volonté et de perfectionnement de la personnalité.",
+          "pinyin": "Zěnme huì shì nüèdài ne? Nǐ yǐhòu liánxì wǒ, wǒ dài nǐ duànliàn. Zánmen yǒu jìhuà, yǒu luòshí. Yùndòng jiànshēn guīgēndàodǐ shì zìjǐ de shì, húluàn duìfu qíshí shì zài piàn zìjǐ, jiānchí yùndòng yě shì péiyǎng rén de yìzhìlì, wánshàn réngé de guòchéng."
+        },
+        {
+          "personnage": "记者",
+          "texte": "看来运动真不是小事，还间接体现着我们的品行呢。",
+          "traduction": "Il semble que l'exercice ne soit vraiment pas une petite affaire, il reflète aussi indirectement notre conduite.",
+          "pinyin": "Kànlái yùndòng zhēn bù shì xiǎoshì, hái jiànjiē tǐxiànzhe wǒmen de pǐnxíng ne."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "另外，冬季健身好处很多，可以提高人的御寒能力；冬天阳光中的紫外线对人体有消毒作用，还能促进对钙的吸收；冬天空气中二氧化碳浓度比夏天低，所以冬天运动对身体更为有利；运动还可以使人心情舒畅。许多保健食品都宣扬能够促进健康，其实运动才是维护健康最好的方法。",
+          "traduction": "De plus, l'exercice hivernal présente de nombreux avantages : il peut améliorer la capacité de résistance au froid ; les rayons ultraviolets du soleil en hiver ont un effet désinfectant sur le corps et peuvent également favoriser l'absorption du calcium ; la concentration de dioxyde de carbone dans l'air en hiver est plus faible qu'en été, donc l'exercice en hiver est plus bénéfique pour le corps ; l'exercice peut également rendre les gens de bonne humeur. De nombreux compléments alimentaires prétendent promouvoir la santé, mais en réalité, l'exercice est la meilleure méthode pour maintenir la santé.",
+          "pinyin": "Lìngwài, dōngjì jiànshēn hǎochù hěnduō, kěyǐ tígāo rén de yùhán nénglì; dōngtiān yángguāng zhōng de zǐwàixiàn duì réntǐ yǒu xiāodú zuòyòng, hái néng cùjìn duì gài de xīshōu; dōngtiān kōngqì zhōng èryǎnghuàtàn nóngdù bǐ xiàtiān dī, suǒyǐ dōngtiān yùndòng duì shēntǐ gèng wéi yǒulì; yùndòng hái kěyǐ shǐ rén xīnqíng shūchàng. Xǔduō bǎojiàn shípǐn dōu xuānyáng nénggòu cùjìn jiànkāng, qíshí yùndòng cái shì wéihù jiànkāng zuì hǎo de fāngfǎ."
+        },
+        {
+          "personnage": "记者",
+          "texte": "运动对皮肤是不是也有好处？",
+          "traduction": "L'exercice est-il aussi bon pour la peau ?",
+          "pinyin": "Yùndòng duì pífū shì bu shì yě yǒu hǎochù?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "运动能令全身排汗，毛孔内的垃圾及多余油脂会被排走，皮肤自然会更好。",
+          "traduction": "L'exercice peut faire transpirer tout le corps, les déchets et l'excès de sébum dans les pores seront éliminés, la peau sera naturellement meilleure.",
+          "pinyin": "Yùndòng néng lìng quánshēn páihàn, máokǒng nèi de lājī jí duōyú yóuzhī huì bèi páizǒu, pífū zìrán huì gèng hǎo."
+        },
+        {
+          "personnage": "记者",
+          "texte": "运动是不是也要讲究科学？",
+          "traduction": "L'exercice doit-il aussi être scientifique ?",
+          "pinyin": "Yùndòng shì bu shì yě yào jiǎngjiù kēxué?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "当然。运动健身要循序渐进，不要急于求成；不适合自己身体状况的剧烈运动或大幅度动作尽量别勉强。",
+          "traduction": "Bien sûr. L'exercice physique doit être progressif, il ne faut pas vouloir atteindre le succès trop rapidement ; les exercices intenses ou les mouvements de grande amplitude qui ne conviennent pas à votre condition physique doivent autant que possible être évités.",
+          "pinyin": "Dāngrán. Yùndòng jiànshēn yào xúnxùjiànjìn, bùyào jíyúqiúchéng; bù shìhé zìjǐ shēntǐ zhuàngkuàng de jùliè yùndòng huò dàfúdù dòngzuò jǐnliàng bié miǎnqiáng."
+        },
+        {
+          "personnage": "记者",
+          "texte": "运动之后，我们常常觉得又渴又饿，运动和饮食之间有什么讲究吗？",
+          "traduction": "Après l'exercice, nous avons souvent soif et faim. Y a-t-il des choses spécifiques à savoir entre l'exercice et l'alimentation ?",
+          "pinyin": "Yùndòng zhīhòu, wǒmen chángcháng juédé yòu kě yòu è, yùndòng hé yǐnshí zhī jiān yǒu shénme jiǎngjiu ma?"
+        },
+        {
+          "personnage": "王老师",
+          "texte": "锻炼后是肌肉细胞的“进食时间”，它们渴望得到足够的蛋白质、水和维生素。运动后的两小时，是补充营养的最佳时机。",
+          "traduction": "Après l'entraînement, c'est le «moment de manger» pour les cellules musculaires ; elles ont soif de suffisamment de protéines, d'eau et de vitamines. Les deux heures suivant l'exercice sont le meilleur moment pour compléter les nutriments.",
+          "pinyin": "Duànliàn hòu shì jīròu xìbāo de “jìnshí shíjiān”, tāmen kěwàng dédào zúgòu de dàn báizhì, shuǐ hé wéishēngsù. Yùndòng hòu de liǎng xiǎoshí, shì bǔchōng yíngyǎng de zuì jiā shí jī."
+        },
+        {
+          "personnage": "记者",
+          "texte": "王老师，您真不愧是这方面的专家，以后要是能定期和您做些交流就好了。",
+          "traduction": "Professeur Wang, vous êtes vraiment un expert dans ce domaine. Ce serait formidable si nous pouvions échanger avec vous régulièrement à l'avenir.",
+          "pinyin": "Wáng lǎoshī, nín zhēn bù kuì shì zhè fāngmiàn de zhuānjiā, yǐhòu yàoshi néng dìngqī hé nín zuò xiē jiāoliú jiù hǎo le."
+        },
+        {
+          "personnage": "王老师",
+          "texte": "这是我的联系方式，以后我们可以多联络。希望大家回去以后坚持锻炼，多多保重。",
+          "traduction": "Voici mes coordonnées, nous pourrons nous contacter davantage à l'avenir. J'espère que tout le monde continuera à s'entraîner après être rentré, et prenez bien soin de vous.",
+          "pinyin": "Zhè shì wǒ de liánxì fāngshì, yǐhòu wǒmen kěyǐ duō liánluò. Xīwàng dàjiā huíqù yǐhòu jiānchí duànliàn, duōduō bǎozhòng."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "«逐» (zhú), préposition, signifie «un par un», «à tour de rôle», «successivement», «progressivement».",
+      "sous_points": [
+        {
+          "structure": "逐 + N / V",
+          "description": "Utilisé comme préposition pour indiquer une action ou un état qui se déroule successivement, élément par élément, ou progressivement dans le temps ou l'ordre.",
+          "exemples": [
+            {
+              "texte": "最近有个调查，广大群众的健身意识在逐年提升。对于健康，您能对我们说点儿什么吗？",
+              "traduction": "Récemment, une enquête a montré que la conscience de la forme physique de la majorité des gens augmente d'année en année. Concernant la santé, pourriez-vous nous dire quelque chose ?",
+              "pinyin": "Zuìjìn yǒu ge diàochá, guǎngdà qúnzhòng de jiànshēn yìshí zài zhúnián tíshēng. Duìyú jiànkāng, nín néng duì wǒmen shuō diǎnr shénme ma?",
+              "vocabulaire": [
+                {
+                  "mot": "逐年",
+                  "traduction": "année après année",
+                  "pinyin": "zhúnián",
+                  "nature": "adv"
+                }
+              ]
+            },
+            {
+              "texte": "雨季快到了，对大大小小的水库，要逐个检查，以排除安全隐患。",
+              "traduction": "La saison des pluies approche, il faut vérifier un par un tous les réservoirs, grands et petits, pour éliminer les risques de sécurité.",
+              "pinyin": "Yǔjì kuài dào le, duì dàdàxiǎoxiǎo de shuǐkù, yào zhúgè jiǎnchá, yǐ páichú ānquán yǐnhuàn.",
+              "vocabulaire": [
+                {
+                  "mot": "逐个",
+                  "traduction": "un par un",
+                  "pinyin": "zhúgè",
+                  "nature": "adv"
+                }
+              ]
+            },
+            {
+              "texte": "他花了一年多时间，逐字逐句地反复推敲，再三修改，终于完成了整套书的翻译工作。",
+              "traduction": "Il a passé plus d'un an à peaufiner mot par mot et phrase par phrase, à modifier à plusieurs reprises, et a finalement terminé la traduction de l'ensemble du livre.",
+              "pinyin": "Tā huā le yī nián duō shíjiān, zhúzì zhújù de fǎnfù tuīqiāo, zàisān xiūgǎi, zhōngyú wánchéng le zhěngtào shū de fānyì gōngzuò.",
+              "vocabulaire": [
+                {
+                  "mot": "逐字逐句",
+                  "traduction": "mot par mot et phrase par phrase",
+                  "pinyin": "zhúzì zhújù",
+                  "nature": "adv"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "«归根到底» (guīgēndàodǐ), interjection, signifie «en fin de compte», «fondamentalement parlant». Peut aussi être remplacé par «归根结底» (guīgēnjiédǐ).",
+      "sous_points": [
+        {
+          "structure": "..., 归根到底/归根结底, ...",
+          "description": "Utilisé comme une locution adverbiale pour exprimer le fond du problème, la nature essentielle d'une situation ou d'une chose. Des expressions similaires incluent 说到底 (shuōdàodǐ), 从根本上说 (cóng gēnběnshàng shuō), 一句话 (yījùhuà), 说白了 (shuōbáile), 说穿了 (shuōchuānle).",
+          "exemples": [
+            {
+              "texte": "运动健身归根到底是自己的事，胡乱对付其实是在骗自己，坚持运动也是培养人的意志力、完善人格的过程。",
+              "traduction": "En fin de compte, l'exercice physique est une affaire personnelle. S'en sortir à la va-vite, c'est se tromper soi-même. Persévérer dans l'exercice est aussi un processus de développement de la volonté et de perfectionnement de la personnalité.",
+              "pinyin": "Yùndòng jiànshēn guīgēndàodǐ shì zìjǐ de shì, húluàn duìfu qíshí shì zài piàn zìjǐ, jiānchí yùndòng yě shì péiyǎng rén de yìzhìlì, wánshàn réngé de guòchéng.",
+              "vocabulaire": [
+                {
+                  "mot": "归根到底",
+                  "traduction": "en fin de compte, fondamentalement",
+                  "pinyin": "guīgēndàodǐ",
+                  "nature": "adv"
+                }
+              ]
+            },
+            {
+              "texte": "年轻人在成长过程中会有很多不如意，归根结底都是因为和别人相比造成的。不看别人，只看自己是否有收获，那么幸福感每天都是满满的。",
+              "traduction": "Les jeunes rencontrent beaucoup de frustrations au cours de leur croissance, qui, en dernière analyse, sont toutes causées par la comparaison avec les autres. Si l'on ne regarde pas les autres mais seulement si l'on a soi-même fait des progrès, alors le sentiment de bonheur sera plein chaque jour.",
+              "pinyin": "Niánqīngrén zài chéngzhǎng guòchéng zhōng huì yǒu hěn duō bùrúyì, guīgēnjiédǐ dōu shì yīnwèi hé biérén xiāngbǐ zàochéng de. Bù kàn biérén, zhǐ kàn zìjǐ shì fǒu yǒu shōuhuò, nàme xìngfúgǎn měitiān dōu shì mǎnmǎn de.",
+              "vocabulaire": [
+                {
+                  "mot": "归根结底",
+                  "traduction": "en dernière analyse, fondamentalement",
+                  "pinyin": "guīgēnjiédǐ",
+                  "nature": "adv"
+                }
+              ]
+            },
+            {
+              "texte": "地区差别、城乡差别、贫富差别等问题，从根本上说，都是经济社会发展不平衡的问题。",
+              "traduction": "Les problèmes de différences régionales, de différences urbaines-rurales, de différences entre riches et pauvres, etc., fondamentalement parlant, sont tous des problèmes de développement socio-économique déséquilibré.",
+              "pinyin": "Dìqū chābié, chéngxiāng chābié, pínfù chābié děng wèntí, cóng gēnběnshàng shuō, dōu shì jīngjì shèhuì fāzhǎn bù pínghéng de wèntí.",
+              "vocabulaire": [
+                {
+                  "mot": "从根本上说",
+                  "traduction": "fondamentalement parlant",
+                  "pinyin": "cóng gēnběnshàng shuō",
+                  "nature": "loc. adv"
+                }
+              ]
+            },
+            {
+              "texte": "据说国外很多街头艺人都是技艺超群，完全可以到音乐厅去演奏。但为什么他们会在街头或地铁站里表演呢？说白了就是一种生活方式。",
+              "traduction": "On dit que de nombreux artistes de rue à l'étranger sont d'une habileté exceptionnelle et pourraient tout à fait jouer dans des salles de concert. Mais pourquoi se produisent-ils dans la rue ou dans les stations de métro ? Pour le dire clairement, c'est juste un style de vie.",
+              "pinyin": "Jùshuō guówài hěn duō jiētóu yìrén dōu shì jìyì chāoqún, wánquán kěyǐ dào yīnyuètīng qù yǎnzòu. Dàn wèishénme tāmen huì zài jiētóu huò dìtiězhàn lǐ biǎoyǎn ne? Shuōbáile jiù shì yī zhǒng shēnghuó fāngshì.",
+              "vocabulaire": [
+                {
+                  "mot": "说白了",
+                  "traduction": "pour le dire clairement",
+                  "pinyin": "shuōbáile",
+                  "nature": "loc. adv"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "«大词小用» (dàcíxiǎoyòng), locution, est une figure de style qui consiste à utiliser un mot ou une expression de portée large ou conceptuelle pour un objet ou une situation de portée plus restreinte, afin de mettre en évidence, d'exagérer ou de renforcer l'impression du lecteur.",
+      "sous_points": [
+        {
+          "structure": "大词小用 (Hyperbole/Understatement par décalage lexical)",
+          "description": "Cette figure de style, décrite comme «大词小用», applique un terme au sens large à un sujet plus limité ou insignifiant, créant souvent un effet humoristique, ironique ou emphatique.",
+          "exemples": [
+            {
+              "texte": "王老师，您怎么好像在说我呢？我就不想虐待自己，所以很难坚持。",
+              "traduction": "Professeur Wang, on dirait que vous parlez de moi ! Je ne veux pas me maltraiter, donc c'est difficile de persévérer.",
+              "pinyin": "Wáng lǎoshī, nín zěnme hǎoxiàng zài shuō wǒ ne? Wǒ jiù bù xiǎng nüèdài zìjǐ, suǒyǐ hěn nán jiānchí.",
+              "vocabulaire": [
+                {
+                  "mot": "虐待",
+                  "traduction": "maltraiter (normalement utilisé pour des traitements cruels et violents)",
+                  "pinyin": "nüèdài",
+                  "nature": "v"
+                }
+              ]
+            },
+            {
+              "texte": "和朋友冷战了两周后，我们终于在老师的斡旋下恢复了邦交正常化。",
+              "traduction": "Après deux semaines de «guerre froide» avec mon ami, nous avons finalement normalisé nos relations diplomatiques grâce à la médiation de l'enseignant.",
+              "pinyin": "Hé péngyǒu lěngzhàn le liǎng zhōu hòu, wǒmen zhōngyú zài lǎoshī de wòxuán xià huīfù le bāngjiāo zhèngchánghuà.",
+              "vocabulaire": [
+                {
+                  "mot": "邦交正常化",
+                  "traduction": "normalisation des relations diplomatiques (normalement entre pays)",
+                  "pinyin": "bāngjiāo zhèngchánghuà",
+                  "nature": "n"
+                }
+              ]
+            },
+            {
+              "texte": "忽听一声门响，原来是妈妈大人光临了。",
+              "traduction": "Soudain, j'entendis la porte s'ouvrir, c'était Maman Adulte qui avait fait l'honneur de sa visite !",
+              "pinyin": "Hū tīng yī shēng mén xiǎng, yuánlái shì māma dàrén guānglín le.",
+              "vocabulaire": [
+                {
+                  "mot": "大人",
+                  "traduction": "adulte, seigneur, grande personne (terme de respect ou d'ironie)",
+                  "pinyin": "dàrén",
+                  "nature": "n"
+                },
+                {
+                  "mot": "光临",
+                  "traduction": "honorer de sa présence (normalement pour un invité de marque)",
+                  "pinyin": "guānglín",
+                  "nature": "v"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

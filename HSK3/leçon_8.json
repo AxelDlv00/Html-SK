@@ -1,0 +1,351 @@
+{
+  "leçon": 8,
+  "titre": "你去哪儿我就去哪儿",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "听说你最近打算买房子？",
+          "traduction": "J'ai entendu dire que tu avais l'intention d'acheter une maison récemment ?",
+          "pinyin": "Tīngshuō nǐ zuìjìn dǎsuan mǎi fángzi?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "是，昨天去看了看，今天又去看了看，明天还要再去看看。",
+          "traduction": "Oui, hier je suis allée voir, aujourd'hui je suis encore allée voir, et demain j'irai encore voir.",
+          "pinyin": "Shì, zuótiān qù kànle kàn, jīntiān yòu qù kànle kàn, míngtiān hái yào zài qù kànkàn."
+        },
+        {
+          "personnage": "同事",
+          "texte": "都不满意吗？",
+          "traduction": "Tu n'es satisfaite d'aucun d'eux ?",
+          "pinyin": "Dōu bù mǎnyì ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "一个没有电梯，不方便。一个有电梯，但是在二十层。",
+          "traduction": "L'un n'a pas d'ascenseur, ce n'est pas pratique. L'autre a un ascenseur, mais il est au vingtième étage.",
+          "pinyin": "Yí ge méiyǒu diàntī, bù fāngbiàn. Yí ge yǒu diàntī, dànshì zài èrshí céng."
+        },
+        {
+          "personnage": "同事",
+          "texte": "二十层怎么了？",
+          "traduction": "Qu'est-ce qu'il y a avec le vingtième étage ?",
+          "pinyin": "Èrshí céng zěnme le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "太高了，往下看多害怕啊！",
+          "traduction": "C'est trop haut, ça fait si peur de regarder en bas !",
+          "pinyin": "Tài gāo le, wǎng xià kàn duō hàipà a!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "又",
+          "traduction": "encore, de nouveau (pour une action passée)",
+          "pinyin": "yòu",
+          "nature": "adv."
+        },
+        {
+          "mot": "满意",
+          "traduction": "être satisfait",
+          "pinyin": "mǎnyì",
+          "nature": "v."
+        },
+        {
+          "mot": "电梯",
+          "traduction": "ascenseur",
+          "pinyin": "diàntī",
+          "nature": "n."
+        },
+        {
+          "mot": "层",
+          "traduction": "étage",
+          "pinyin": "céng",
+          "nature": "m."
+        },
+        {
+          "mot": "害怕",
+          "traduction": "avoir peur, être effrayé",
+          "pinyin": "hàipà",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "听说你下个星期就要回国了？",
+          "traduction": "J'ai entendu dire que tu allais rentrer dans ton pays la semaine prochaine ?",
+          "pinyin": "Tīngshuō nǐ xià ge xīngqī jiù yào huí guó le?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "是啊，真不想离开北京。",
+          "traduction": "Oui, je ne veux vraiment pas quitter Pékin.",
+          "pinyin": "Shì a, zhēn bù xiǎng líkāi Běijīng."
+        },
+        {
+          "personnage": "小明",
+          "texte": "我下星期不在北京，不能去机场送你了。",
+          "traduction": "Je ne serai pas à Pékin la semaine prochaine, je ne pourrai pas t'accompagner à l'aéroport.",
+          "pinyin": "Wǒ xià xīngqī bú zài Běijīng, bù néng qù jīchǎng sòng nǐ le."
+        },
+        {
+          "personnage": "马可",
+          "texte": "没关系，你忙吧。",
+          "traduction": "Ce n'est pas grave, tu as du travail.",
+          "pinyin": "Méi guānxi, nǐ máng ba."
+        },
+        {
+          "personnage": "小明",
+          "texte": "这个小熊猫送给你，欢迎你以后再到中国来。",
+          "traduction": "Je t'offre ce petit panda, sois le bienvenu de revenir en Chine plus tard.",
+          "pinyin": "Zhège xiǎo xióngmāo sòng gěi nǐ, huānyíng nǐ yǐhòu zài dào Zhōngguó lái."
+        },
+        {
+          "personnage": "马可",
+          "texte": "谢谢。希望以后能再见面。",
+          "traduction": "Merci. J'espère qu'on pourra se revoir plus tard.",
+          "pinyin": "Xièxie. Xīwàng yǐhòu néng zài jiàn miàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "熊猫",
+          "traduction": "panda",
+          "pinyin": "xióngmāo",
+          "nature": "n."
+        },
+        {
+          "mot": "见面",
+          "traduction": "se rencontrer, se voir",
+          "pinyin": "jiàn miàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "小刚，我们坐哪儿？",
+          "traduction": "Xiaogang, où nous asseyons-nous ?",
+          "pinyin": "Xiǎolì: Xiǎogāng, wǒmen zuò nǎr?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你坐哪儿我就坐哪儿。",
+          "traduction": "Où tu t'assois, je m'assois.",
+          "pinyin": "Xiǎogāng: Nǐ zuò nǎr wǒ jiù zuò nǎr."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "坐这儿吧，这儿安静。你想喝什么饮料？",
+          "traduction": "Asseyons-nous ici, c'est calme ici. Que veux-tu boire comme boisson ?",
+          "pinyin": "Xiǎolì: Zuò zhèr ba, zhèr ānjìng. Nǐ xiǎng hē shénme yǐnliào?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你喝什么我就喝什么。",
+          "traduction": "Ce que tu bois, je le bois.",
+          "pinyin": "Xiǎogāng: Nǐ hē shénme wǒ jiù hē shénme."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "喝可乐吧。你等我一会儿，我马上回来。",
+          "traduction": "Bois du Coca. Attends-moi un instant, je reviens tout de suite.",
+          "pinyin": "Xiǎolì: Hē kělè ba. Nǐ děng wǒ yíhuìr, wǒ mǎshàng huílai."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "小丽，你去哪儿？你去哪儿我就去哪儿。",
+          "traduction": "Xiaoli, où vas-tu ? Où tu vas, j'y vais.",
+          "pinyin": "Xiǎogāng: Xiǎolì, nǐ qù nǎr? Nǐ qù nǎr wǒ jiù qù nǎr."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我去洗手间。",
+          "traduction": "Je vais aux toilettes.",
+          "pinyin": "Xiǎolì: Wǒ qù xīshǒujiān."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "安静",
+          "traduction": "calme, tranquille",
+          "pinyin": "ānjìng",
+          "nature": "adj."
+        },
+        {
+          "mot": "可乐",
+          "traduction": "cola",
+          "pinyin": "kělè",
+          "nature": "n."
+        },
+        {
+          "mot": "一会儿",
+          "traduction": "un instant, un moment",
+          "pinyin": "yíhuìr",
+          "nature": "n."
+        },
+        {
+          "mot": "马上",
+          "traduction": "immédiatement, tout de suite",
+          "pinyin": "mǎshàng",
+          "nature": "adv."
+        },
+        {
+          "mot": "洗手间",
+          "traduction": "toilettes, salle de bain",
+          "pinyin": "xǐshǒujiān",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "老同学",
+          "texte": "快五年了，你几乎没变化。",
+          "traduction": "Près de cinq ans se sont écoulés, tu n'as presque pas changé.",
+          "pinyin": "Lǎo tóngxué: Kuài wǔ nián le, nǐ jīhū méi biànhuà."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "谁说的？我胖了，以前的衣服都不能穿了。",
+          "traduction": "Qui a dit ça ? J'ai grossi, mes anciens vêtements ne me vont plus.",
+          "pinyin": "Zhōu tàitai: Shéi shuō de? Wǒ pàng le, yǐqián de yīfu dōu bù néng chuān le."
+        },
+        {
+          "personnage": "老同学",
+          "texte": "健康最重要，胖瘦没关系。",
+          "traduction": "La santé est le plus important, être gros ou mince n'a pas d'importance.",
+          "pinyin": "Lǎo tóngxué: Jiànkāng zuì zhòngyào, pàng shòu méi guānxi."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "是呀，想吃什么就吃什么。",
+          "traduction": "C'est ça, je mange ce que j'ai envie de manger.",
+          "pinyin": "Zhōu tàitai: Shì ya, xiǎng chī shénme jiù chī shénme."
+        },
+        {
+          "personnage": "老同学",
+          "texte": "你做饭还是周明做饭？",
+          "traduction": "C'est toi qui fais la cuisine ou Zhou Ming ?",
+          "pinyin": "Lǎo tóngxué: Nǐ zuò fàn háishì Zhōu Míng zuò fàn?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "我做，我想吃什么就做什么，想吃多少就做多少。",
+          "traduction": "C'est moi qui cuisine, je fais ce que j'ai envie de manger, et j'en fais autant que j'ai envie de manger.",
+          "pinyin": "Zhōu tàitai: Wǒ zuò, wǒ xiǎng chī shénme jiù zuò shénme, xiǎng chī duōshao jiù zuò duōshao."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les adverbes “又” et “再” peuvent tous deux être placés devant un verbe pour indiquer la répétition d'une action ou d'une situation. “又 + V” indique généralement une répétition qui a déjà eu lieu, tandis que “再 + V” indique une répétition qui n'a pas encore eu lieu.",
+      "sous_points": [
+        {
+          "structure": "又 + V",
+          "description": "Indique une action ou une situation de répétition qui s'est déjà produite.",
+          "exemples": [
+            {
+              "texte": "上个星期我买了一条裤子，昨天又买了一条。",
+              "traduction": "La semaine dernière, j'ai acheté un pantalon, hier j'en ai encore acheté un.",
+              "pinyin": "Shàng ge xīngqī wǒ mǎile yì tiáo kùzi, zuótiān yòu mǎile yì tiáo."
+            },
+            {
+              "texte": "你上午已经喝了一杯咖啡，下午怎么又喝了一杯？",
+              "traduction": "Tu as déjà bu une tasse de café ce matin, comment se fait-il que tu en aies encore bu une cet après-midi ?",
+              "pinyin": "Nǐ shàngwǔ yǐjīng hēle yì bēi kāfēi, xiàwǔ zěnme yòu hēle yì bēi?"
+            },
+            {
+              "texte": "小刚，你前天迟到，昨天迟到，今天怎么又迟到了？",
+              "traduction": "Xiaogang, tu étais en retard avant-hier, tu étais en retard hier, comment se fait-il que tu sois encore en retard aujourd'hui ?",
+              "pinyin": "Xiǎogāng, nǐ qiántiān chídào, zuótiān chídào, jīntiān zěnme yòu chídào le?"
+            },
+            {
+              "texte": "我昨天看了一个电影，今天又看了一个。",
+              "traduction": "J'ai regardé un film hier, et j'en ai encore regardé un aujourd'hui.",
+              "pinyin": "Wǒ zuótiān kànle yí ge diànyǐng, jīntiān yòu kànle yí ge."
+            }
+          ]
+        },
+        {
+          "structure": "再 + V",
+          "description": "Indique une action ou une situation de répétition qui ne s'est pas encore produite.",
+          "exemples": [
+            {
+              "texte": "你只吃了一点儿饭，再吃一点儿吧。",
+              "traduction": "Tu n'as mangé qu'un peu de riz, manges-en encore un peu.",
+              "pinyin": "Nǐ zhǐ chīle yì diǎnr fàn, zài chī yì diǎnr ba."
+            },
+            {
+              "texte": "家里只有一个面包了，我们再买一些吧。",
+              "traduction": "Il n'y a plus qu'un seul pain à la maison, achetons-en encore.",
+              "pinyin": "Jiālǐ zhǐ yǒu yí ge miànbāo le, wǒmen zài mǎi yì xiē ba."
+            },
+            {
+              "texte": "那个饭馆我昨天去了一次，明天还想再去一次。",
+              "traduction": "Je suis allé une fois à ce restaurant hier, demain je veux encore y aller une fois.",
+              "pinyin": "Nà ge fànguǎn wǒ zuótiān qùle yí cì, míngtiān hái xiǎng zài qù yí cì."
+            },
+            {
+              "texte": "昨天去看了看，今天又去看了看，明天还要再去看看。",
+              "traduction": "Hier, je suis allé voir, aujourd'hui je suis encore allé voir, demain j'irai encore voir.",
+              "pinyin": "Zuótiān qù kànle kàn, jīntiān yòu qù kànle kàn, míngtiān hái yào zài qù kànkàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "En chinois, le mot “就” est utilisé pour connecter deux pronoms interrogatifs identiques, exprimant une personne, une chose ou une manière indéfinie. Le pronom interrogatif apparaît deux fois dans la phrase, faisant référence à la même chose. Lorsque les deux clauses d'une phrase partagent le même sujet, le sujet de la deuxième clause peut être omis. Lorsque les deux clauses ont des sujets différents, le deuxième sujet est placé juste avant “就”.",
+      "sous_points": [
+        {
+          "structure": "[Pronom Interrogatif] + ... + 就 + [Pronom Interrogatif] + ...",
+          "description": "Utilise deux pronoms interrogatifs identiques connectés par “就” pour exprimer \"peu importe qui/quoi/où/quand...\". Si les sujets des deux clauses sont les mêmes, le sujet de la deuxième clause peut être omis. Si les sujets sont différents, le deuxième sujet est placé avant “就”.",
+          "exemples": [
+            {
+              "texte": "什么东西便宜我就买什么。",
+              "traduction": "J'achète ce qui est bon marché.",
+              "pinyin": "Shénme dōngxi piányi wǒ jiù mǎi shénme."
+            },
+            {
+              "texte": "你哪天有时间就哪天来我家吧。",
+              "traduction": "Viens chez moi le jour où tu as le temps.",
+              "pinyin": "Nǐ nǎ tiān yǒu shíjiān jiù nǎ tiān lái wǒ jiā ba."
+            },
+            {
+              "texte": "谁喜欢他他就喜欢谁。",
+              "traduction": "Il aime celui qui l'aime.",
+              "pinyin": "Shéi xǐhuan tā tā jiù xǐhuan shéi."
+            },
+            {
+              "texte": "你坐哪儿我就坐哪儿。",
+              "traduction": "Où tu t'assois, je m'assois.",
+              "pinyin": "Nǐ zuò nǎr wǒ jiù zuò nǎr."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

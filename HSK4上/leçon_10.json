@@ -1,0 +1,1399 @@
+{
+  "leçon": 10,
+  "titre": "幸福的标准",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "礼拜天有空儿吗？陪我去逛街怎么样？我想去给丈夫买个生日礼物。",
+          "traduction": "Tu es libre dimanche ? Et si tu m'accompagnais faire du shopping ? Je veux acheter un cadeau d'anniversaire pour mon mari.",
+          "pinyin": "Lǐbàitiān yǒu kòngr ma? Péi wǒ qù guàngjiē zěnmeyàng? Wǒ xiǎng qù gěi zhàngfu mǎi ge shēngrì lǐwù."
+        },
+        {
+          "personnage": "王静",
+          "texte": "我可能去不了，最近事情多。",
+          "traduction": "Je ne pourrai peut-être pas y aller, j'ai beaucoup de choses à faire récemment.",
+          "pinyin": "Wǒ kěnéng qù bù liǎo, zuìjìn shìqing duō."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "你最近是不是工作特别忙？",
+          "traduction": "Tu es particulièrement occupée au travail ces derniers temps, n'est-ce pas ?",
+          "pinyin": "Nǐ zuìjìn shì bu shì gōngzuò tèbié máng?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。",
+          "traduction": "Maintenant, j'ai mes aînés et mes cadets. En plus du travail, j'ai aussi ma mère et mon fils à m'occuper à la maison.",
+          "pinyin": "Wǒ xiànzài shàng yǒu lǎo, xià yǒu xiǎo. Chúle gōngzuò yǐwài, jiā li hái yǒu mǔqīn hé érzi xūyào zhàogù."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "真是辛苦啊！你最近脸色不太好，是不是哪儿不舒服？要注意身体啊。",
+          "traduction": "C'est vraiment difficile ! Ton teint n'est pas très bon ces derniers temps, tu ne te sens pas bien quelque part ? Fais attention à ta santé.",
+          "pinyin": "Zhēn shì xīnkǔ a! Nǐ zuìjìn liǎnsè bú tài hǎo, shì bu shì nǎr bù shūfu? Yào zhùyì shēntǐ a."
+        },
+        {
+          "personnage": "王静",
+          "texte": "没事儿，谢谢！不过现在我很幸福，因为在母亲面前我可以做一个永远长不大的孩子；在孩子面前我又是个能照顾他的母亲，这让我有了努力的方向。",
+          "traduction": "Rien, merci ! Mais je suis très heureuse maintenant, car devant ma mère, je peux être une enfant qui ne grandira jamais ; et devant mon enfant, je suis à nouveau une mère qui peut prendre soin de lui, cela me donne une direction pour mes efforts.",
+          "pinyin": "Méi shìr, xièxie! Búguò xiànzài wǒ hěn xìngfú, yīnwèi zài mǔqīn miànqián wǒ kěyǐ zuò yí ge yǒngyuǎn zhǎng bu dà de háizi; zài háizi miànqián wǒ yòu shì ge néng zhàogù tā de mǔqīn, zhè ràng wǒ yǒule nǔlì de fāngxiàng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "礼拜天",
+          "traduction": "dimanche",
+          "pinyin": "lǐbàitiān",
+          "nature": "nom"
+        },
+        {
+          "mot": "空儿",
+          "traduction": "temps libre",
+          "pinyin": "kòngr",
+          "nature": "nom"
+        },
+        {
+          "mot": "母亲",
+          "traduction": "mère",
+          "pinyin": "mǔqīn",
+          "nature": "nom"
+        },
+        {
+          "mot": "不过",
+          "traduction": "mais, cependant",
+          "pinyin": "búguò",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "永远",
+          "traduction": "pour toujours, éternellement",
+          "pinyin": "yǒngyuǎn",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "方向",
+          "traduction": "direction",
+          "pinyin": "fāngxiàng",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "高老师",
+          "texte": "你有人家王老师，刚来这儿工作三年就当了教授，还有个好妻子，真让人羡慕！",
+          "traduction": "Regarde le professeur Wang, il est arrivé ici il y a seulement trois ans et est déjà professeur, et il a une bonne épouse, c'est vraiment enviable !",
+          "pinyin": "Nǐ kàn rénjiā Wáng lǎoshī, gāng lái zhèr gōngzuò sān nián jiù dāngle jiàoshòu, hái yǒu ge hǎo qīzi, zhēn ràng rén xiànmù!"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "其实，你在别人眼中也是很幸福的，只是你自己没有发现。",
+          "traduction": "En fait, aux yeux des autres, tu es aussi très heureux, c'est juste que tu ne l'as pas remarqué toi-même.",
+          "pinyin": "Qíshí, nǐ zài biérén yǎn zhōng yě shì hěn xìngfú de, zhǐshì nǐ zìjǐ méi yǒu fāxiàn."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "是吗？我哪能跟王老师比啊？",
+          "traduction": "Ah oui ? Comment pourrais-je me comparer au professeur Wang ?",
+          "pinyin": "Shì ma? Wǒ nǎ néng gēn Wáng lǎoshī bǐ a?"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "你有一个漂亮的女儿，还那么优秀，硕士毕业后就当了翻译。",
+          "traduction": "Tu as une belle fille, et elle est si excellente, elle est devenue traductrice après avoir obtenu son master.",
+          "pinyin": "Nǐ yǒu yí ge piàoliang de nǚ'ér, hái nàme yōuxiù, shuòshì bìyè hòu jiù dāngle fānyì."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！",
+          "traduction": "Ma fille est effectivement bien, je me souviens que lorsqu'elle a reçu son premier salaire, elle nous a emmenés, moi et son père, au centre commercial avec enthousiasme pour nous acheter des cadeaux. À ce moment-là, son père et moi étions si heureux, on ne peut même pas l'exprimer !",
+          "pinyin": "Wǒ nǚ'ér quèshí búcuò, jìde tā gāng nádào dì yī ge yuè gōngzī shí, jiù xīngfèn de lāzhe wǒ hé tā bà liǎ qù shāngchǎng, gěi wǒmen mǎi lǐwù, nà shí wǒ hé tā bà xīn li biétí duō měi le!"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "所以说每个人有每个人的生活，不用羡慕别人。你羡慕别人的时候，他们可能也正在羡慕你呢。",
+          "traduction": "C'est pourquoi chacun a sa propre vie, pas besoin d'envier les autres. Quand tu envies les autres, ils t'envient peut-être aussi.",
+          "pinyin": "Suǒyǐ shuō měi ge rén yǒu měi ge rén de shēnghuó, bú yòng xiànmù biérén. Nǐ xiànmù biérén de shíhou, tāmen kěnéng yě zhèngzài xiànmù nǐ ne."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "优秀",
+          "traduction": "excellent, remarquable",
+          "pinyin": "yōuxiù",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "硕士",
+          "traduction": "master, personne titulaire d'un master",
+          "pinyin": "shuòshì",
+          "nature": "nom"
+        },
+        {
+          "mot": "翻译",
+          "traduction": "traducteur, interprète",
+          "pinyin": "fānyì",
+          "nature": "nom"
+        },
+        {
+          "mot": "确实",
+          "traduction": "vraiment, en effet",
+          "pinyin": "quèshí",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "兴奋",
+          "traduction": "excité",
+          "pinyin": "xīngfèn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "拉",
+          "traduction": "tirer, traîner",
+          "pinyin": "lā",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小雨",
+          "texte": "时间过得真快，马上就要毕业了。毕业后你打算做什么？",
+          "traduction": "Le temps passe si vite, je vais bientôt obtenir mon diplôme. Qu'est-ce que tu as l'intention de faire après l'obtention de ton diplôme ?",
+          "pinyin": "Shíjiān guò de zhēn kuài, mǎshàng jiù yào bìyè le. Bìyè hòu nǐ dǎsuàn zuò shénme?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "我还没想好呢，正想听听你的建议。你觉得在选择职业时，收入重要吗？",
+          "traduction": "Je n'ai pas encore décidé, j'aimerais entendre tes conseils. Penses-tu que le revenu est important lors du choix d'une profession ?",
+          "pinyin": "Wǒ hái méi xiǎnghǎo ne, zhèng xiǎng tīngting nǐ de jiànyì. Nǐ juéde zài xuǎnzé zhíyè shí, shōurù zhòngyào ma?"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "在我看来，赚钱多少不是最重要的，兴趣才是关键。只有做自己喜欢的事，才会觉得幸福，将来也会有更好的发展。",
+          "traduction": "À mon avis, gagner beaucoup ou peu d'argent n'est pas le plus important, l'intérêt est la clé. Ce n'est qu'en faisant ce que l'on aime qu'on se sent heureux, et à l'avenir, on aura aussi un meilleur développement.",
+          "pinyin": "Zài wǒ kàn lái, zhuàn qián duō shǎo bú shì zuì zhòngyào de, xìngqù cái shì guānjiàn. Zhǐyǒu zuò zìjǐ xǐhuan de shì, cái huì juéde xìngfú, jiānglái yě huì yǒu gèng hǎo de fāzhǎn."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "我也这么想。如果我带着热情去做自己喜欢的工作，就不会感到累。不过，现在什么东西都那么贵，生活压力太大了，没有钱也不会过得幸福啊！",
+          "traduction": "Je pense aussi la même chose. Si je fais un travail que j'aime avec passion, je ne me sentirai pas fatiguée. Mais, maintenant tout est si cher, la pression de la vie est trop grande, sans argent on ne peut pas vivre heureux !",
+          "pinyin": "Wǒ yě zhème xiǎng. Rúguǒ wǒ dàizhe rèqíng qù zuò zìjǐ xǐhuan de gōngzuò, jiù bú huì gǎndào lèi. Búguò, xiànzài shénme dōngxi dōu nàme guì, shēnghuó yālì tài dà le, méiyǒu qián yě bú huì guò de xìngfú a!"
+        },
+        {
+          "personnage": "小雨",
+          "texte": "幸福其实很简单，它不是只要有钱就能买到的。我觉得工作结束回家后，洗个热水澡，然后躺在床上看看书、听听音乐，困了睡睡觉，就很幸福。",
+          "traduction": "Le bonheur est en fait très simple, ce n'est pas quelque chose que l'on peut acheter juste avec de l'argent. Je pense qu'après le travail, rentrer à la maison, prendre une douche chaude, puis s'allonger sur le lit pour lire un livre, écouter de la musique, et dormir quand on est fatigué, c'est très heureux.",
+          "pinyin": "Xìngfú qíshí hěn jiǎndàn, tā bú shì zhǐyào yǒu qián jiù néng mǎidào de. Wǒ juéde gōngzuò jiéshù huí jiā hòu, xǐ ge rè shuǐ zǎo, ránhòu tǎng zài chuáng shàng kànkàn shū, tīngting yīnyuè, kùnle shuì shuì jiào, jiù hěn xìngfú."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "你说的也对。如果能找到一份自己既感兴趣，收入又不错的工作，那就最好了。",
+          "traduction": "Ce que tu dis est juste. Si on peut trouver un travail pour lequel on a à la fois de l'intérêt et un bon revenu, alors ce serait le mieux.",
+          "pinyin": "Nǐ shuō de yě duì. Rúguǒ néng zhǎodào yí fèn zìjǐ jì gǎn xìngqù, shōurù yòu búcuò de gōngzuò, nà jiù zuì hǎo le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "建议",
+          "traduction": "suggestion, conseil",
+          "pinyin": "jiànyì",
+          "nature": "nom"
+        },
+        {
+          "mot": "职业",
+          "traduction": "profession, occupation",
+          "pinyin": "zhíyè",
+          "nature": "nom"
+        },
+        {
+          "mot": "关键",
+          "traduction": "charnière, point crucial",
+          "pinyin": "guānjiàn",
+          "nature": "nom"
+        },
+        {
+          "mot": "将来",
+          "traduction": "futur",
+          "pinyin": "jiānglái",
+          "nature": "nom"
+        },
+        {
+          "mot": "发展",
+          "traduction": "développer, promouvoir",
+          "pinyin": "fāzhǎn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "躺",
+          "traduction": "s'allonger (sur le dos)",
+          "pinyin": "tǎng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "困",
+          "traduction": "somnolent, fatigué",
+          "pinyin": "kùn",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "有的人希望穿得再好一些，房子再大一些，认为经济条件越好人就越幸福。其实有很多富人过得并不愉快，而有些穷人却过得很快乐。有钱不一定幸福，因为很多东西都是不能用钱买到的，例如时间、感情、生活经历等。但是，从另外一个方面看，如果没钱，也很难过得幸福。当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。",
+          "traduction": "Certaines personnes espèrent s'habiller mieux, avoir une maison plus grande, pensant que meilleures sont les conditions économiques, plus on est heureux. En fait, beaucoup de riches ne sont pas joyeux, tandis que certains pauvres sont très heureux. L'argent ne garantit pas le bonheur, car beaucoup de choses ne peuvent pas être achetées avec de l'argent, par exemple le temps, les sentiments, les expériences de vie, etc. Cependant, d'un autre point de vue, si on n'a pas d'argent, il est aussi difficile d'être heureux. Quand tu tombes malade, si par manque d'argent tu ne peux pas aller voir un médecin à temps, ta santé est difficile à garantir, alors ne parlons même pas du bonheur.",
+          "pinyin": "Yǒude rén xīwàng chuān de zài hǎo yīxiē, fángzi zài dà yīxiē, rènwéi jīngjì tiáojiàn yuè hǎo rén jiù yuè xìngfú. Qíshí yǒu hěn duō fùrén guò de bìng bù yúkuài, ér yǒuxiē qióngrén què guò de hěn kuàilè. Yǒu qián bù yídìng xìngfú, yīnwéi hěn duō dōngxi dōu shì bù néng yòng qián mǎidào de, lìrú shíjiān, gǎnqíng, shēnghuó jīnglì děng. Dànshì, cóng lìngwài yí ge fāngmiàn kàn, rúguǒ méi qián, yě hěn nán guò de xìngfú. Dāng nǐ shēngbìng le, rúguǒ yóuyú quē qián ér bù néng jíshí qù kàn yīshēng, nǐ de jiànkāng dōu hěn nán dédào bǎozhèng, jiù gèng biéshuō xìngfú le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "经济条件",
+          "traduction": "conditions économiques",
+          "pinyin": "jīngjì tiáojiàn",
+          "nature": "nom"
+        },
+        {
+          "mot": "富人",
+          "traduction": "personne riche, riche",
+          "pinyin": "fùrén",
+          "nature": "nom"
+        },
+        {
+          "mot": "愉快",
+          "traduction": "joyeux, agréable",
+          "pinyin": "yúkuài",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "穷人",
+          "traduction": "personne pauvre, pauvre",
+          "pinyin": "qióngrén",
+          "nature": "nom"
+        },
+        {
+          "mot": "感情",
+          "traduction": "sentiment, émotion",
+          "pinyin": "gǎnqíng",
+          "nature": "nom"
+        },
+        {
+          "mot": "经历",
+          "traduction": "expérience",
+          "pinyin": "jīnglì",
+          "nature": "nom"
+        },
+        {
+          "mot": "缺",
+          "traduction": "manquer de",
+          "pinyin": "quē",
+          "nature": "verbe"
+        },
+        {
+          "mot": "及时",
+          "traduction": "à temps, opportunément",
+          "pinyin": "jíshí",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "保证",
+          "traduction": "garantir, assurance",
+          "pinyin": "bǎozhèng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "更别说",
+          "traduction": "sans parler de, encore moins",
+          "pinyin": "gèng biéshuō",
+          "nature": "expression"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "什么是幸福？有的人认为，工资高、能赚钱就是幸福；有的人认为，心情放松、身体健康才是幸福；也有人认为，能帮助别人就是一种幸福。还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福；长大后幸福是一种态度，生活的态度决定了我们幸福感的高低。那怎样才算是真正的幸福？其实，幸福并没有一个标准答案，每个人对幸福都有不同的理解。不管你认为幸福是什么，只要你用心去找，就一定能发现它。",
+          "traduction": "Qu'est-ce que le bonheur ? Certaines personnes pensent qu'un salaire élevé et la capacité de gagner de l'argent, c'est le bonheur ; d'autres pensent qu'un esprit détendu et une bonne santé, c'est le bonheur ; il y a aussi ceux qui pensent qu'aider les autres est une forme de bonheur. D'autres disent aussi que dans l'enfance, le bonheur est une chose, comme une gomme, un bonbon, et qu'obtenir cela rend très heureux ; en grandissant, le bonheur est une attitude, l'attitude envers la vie détermine le niveau de notre sentiment de bonheur. Alors, qu'est-ce qui est considéré comme le vrai bonheur ? En fait, le bonheur n'a pas de réponse standard, chacun a une compréhension différente du bonheur. Peu importe ce que tu considères comme le bonheur, tant que tu cherches avec ton cœur, tu le trouveras certainement.",
+          "pinyin": "Shénme shì xìngfú? Yǒude rén rènwéi, gōngzī gāo, néng zhuàn qián jiù shì xìngfú; yǒude rén rènwéi, xīnqíng fàngsōng, shēntǐ jiànkāng cái shì xìngfú; yě yǒu rén rènwéi, néng bāngzhù biérén jiù shì yī zhǒng xìngfú. Hái yǒu rén shuō, xiǎoshíhou xìngfú shì yī jiàn dōngxi, bǐrú yī kuài xiàngpí, yī kuài táng, dédàole jiù hěn xìngfú; zhǎngdà hòu xìngfú shì yī zhǒng tàidù, shēnghuó de tàidù juédìngle wǒmen xìngfúgǎn de gāodī. Nà zěnyàng cái suàn shì zhēnzhèng de xìngfú? Qíshí, xìngfú bìng méiyǒu yī ge biāozhǔn dá'àn, měi ge rén duì xìngfú dōu yǒu bù tóng de lǐjiě. Bùguǎn nǐ rènwéi xìngfú shì shénme, zhǐyào nǐ yòng xīn qù zhǎo, jiù yídìng néng fāxiàn tā."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "工资",
+          "traduction": "salaire",
+          "pinyin": "gōngzī",
+          "nature": "nom"
+        },
+        {
+          "mot": "放松",
+          "traduction": "se détendre, relaxer",
+          "pinyin": "fàngsōng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "橡皮",
+          "traduction": "gomme",
+          "pinyin": "xiàngpí",
+          "nature": "nom"
+        },
+        {
+          "mot": "糖",
+          "traduction": "sucre, bonbon",
+          "pinyin": "táng",
+          "nature": "nom"
+        },
+        {
+          "mot": "态度",
+          "traduction": "attitude",
+          "pinyin": "tàidù",
+          "nature": "nom"
+        },
+        {
+          "mot": "决定",
+          "traduction": "décider, décision",
+          "pinyin": "juédìng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "真正",
+          "traduction": "vrai, véritable",
+          "pinyin": "zhēnzhèng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "标准",
+          "traduction": "standard, norme",
+          "pinyin": "biāozhǔn",
+          "nature": "nom"
+        },
+        {
+          "mot": "答案",
+          "traduction": "réponse",
+          "pinyin": "dá'àn",
+          "nature": "nom"
+        },
+        {
+          "mot": "理解",
+          "traduction": "comprendre, compréhension",
+          "pinyin": "lǐjiě",
+          "nature": "verbe"
+        },
+        {
+          "mot": "不管",
+          "traduction": "peu importe, quel que soit",
+          "pinyin": "bùguǎn",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "用心",
+          "traduction": "avec attention, attentivement",
+          "pinyin": "yòngxīn",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 6,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国有个成语叫“知足常乐”。简单地说就是知道满足，才会快乐。人生的最高境界是心情愉快，金钱并不是唯一追求的目标，还有其他更重要的东西。比如，你有一个健康的身体、一个知心的爱人、一个温暖幸福的家庭、一份自己喜爱的工作，这些都不是用金钱能买到的。知足常乐，可以使你的生活每天都阳光灿烂，春暖花开。",
+          "traduction": "En Chine, il y a une expression idiomatique appelée « Savoir être content, c'est le bonheur ». Pour le dire simplement, c'est seulement en sachant être content qu'on peut être heureux. Le plus haut état de la vie est d'avoir une humeur joyeuse ; l'argent n'est pas le seul objectif à poursuivre, il y a d'autres choses plus importantes. Par exemple, avoir un corps sain, un(e) conjoint(e) compréhensif(ve), une famille chaleureuse et heureuse, un travail que l'on aime ; tout cela ne peut pas être acheté avec de l'argent. Le fait de savoir être content peut faire en sorte que chaque jour de ta vie soit ensoleillé et rempli de fleurs du printemps.",
+          "pinyin": "Zhōngguó yǒu ge chéngyǔ jiào “zhīzúchánglè”. Jiǎndān de shuō jiù shì zhīdào mǎnzú, cái huì kuàilè. Rénshēng de zuìgāo jìngjiè shì xīnqíng yúkuài, jīnqián bìng bú shì wéiyī zhuīqiú de mùbiāo, hái yǒu qítā gèng zhòngyào de dōngxi. Bǐrú, nǐ yǒu yí ge jiànkāng de shēntǐ, yí ge zhīxīn de àirén, yí ge wēnnuǎn xìngfú de jiātíng, yí fèn zìjǐ xǐ'ài de gōngzuò, zhè xiē dōu bú shì yòng jīnqián néng mǎidào de. Zhīzúchánglè, kěyǐ shǐ nǐ de shēnghuó měi tiān dōu yángguāng cànlàn, chūnnuǎnhuākāī."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "成语",
+          "traduction": "expression idiomatique",
+          "pinyin": "chéngyǔ",
+          "nature": "nom"
+        },
+        {
+          "mot": "知足常乐",
+          "traduction": "le contentement est le bonheur",
+          "pinyin": "zhīzúchánglè",
+          "nature": "expression"
+        },
+        {
+          "mot": "简单",
+          "traduction": "simple",
+          "pinyin": "jiǎndān",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "满足",
+          "traduction": "satisfaire, être satisfait",
+          "pinyin": "mǎnzú",
+          "nature": "verbe"
+        },
+        {
+          "mot": "境界",
+          "traduction": "état, royaume",
+          "pinyin": "jìngjiè",
+          "nature": "nom"
+        },
+        {
+          "mot": "金钱",
+          "traduction": "argent",
+          "pinyin": "jīnqián",
+          "nature": "nom"
+        },
+        {
+          "mot": "唯一",
+          "traduction": "unique, le seul",
+          "pinyin": "wéiyī",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "追求",
+          "traduction": "poursuivre, rechercher",
+          "pinyin": "zhuīqiú",
+          "nature": "verbe"
+        },
+        {
+          "mot": "目标",
+          "traduction": "objectif, but",
+          "pinyin": "mùbiāo",
+          "nature": "nom"
+        },
+        {
+          "mot": "健康",
+          "traduction": "santé, sain",
+          "pinyin": "jiànkāng",
+          "nature": "nom/adjectif"
+        },
+        {
+          "mot": "知心",
+          "traduction": "intime, confident",
+          "pinyin": "zhīxīn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "爱人",
+          "traduction": "conjoint(e)",
+          "pinyin": "àirén",
+          "nature": "nom"
+        },
+        {
+          "mot": "温暖",
+          "traduction": "chaud, chaleureux",
+          "pinyin": "wēnnuǎn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "家庭",
+          "traduction": "famille",
+          "pinyin": "jiātíng",
+          "nature": "nom"
+        },
+        {
+          "mot": "喜爱",
+          "traduction": "aimer, adorer",
+          "pinyin": "xǐ'ài",
+          "nature": "verbe"
+        },
+        {
+          "mot": "阳光",
+          "traduction": "soleil, rayons du soleil",
+          "pinyin": "yángguāng",
+          "nature": "nom"
+        },
+        {
+          "mot": "灿烂",
+          "traduction": "brillant, splendide",
+          "pinyin": "cànlàn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "春暖花开",
+          "traduction": "le printemps est chaud et les fleurs s'épanouissent",
+          "pinyin": "chūnnuǎnhuākāi",
+          "nature": "expression"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "礼拜天",
+      "traduction": "dimanche",
+      "pinyin": "lǐbàitiān",
+      "nature": "nom"
+    },
+    {
+      "mot": "空儿",
+      "traduction": "temps libre",
+      "pinyin": "kòngr",
+      "nature": "nom"
+    },
+    {
+      "mot": "母亲",
+      "traduction": "mère",
+      "pinyin": "mǔqīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "不过",
+      "traduction": "mais, cependant",
+      "pinyin": "búguò",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "永远",
+      "traduction": "pour toujours, éternellement",
+      "pinyin": "yǒngyuǎn",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "方向",
+      "traduction": "direction",
+      "pinyin": "fāngxiàng",
+      "nature": "nom"
+    },
+    {
+      "mot": "优秀",
+      "traduction": "excellent, remarquable",
+      "pinyin": "yōuxiù",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "硕士",
+      "traduction": "master, personne titulaire d'un master",
+      "pinyin": "shuòshì",
+      "nature": "nom"
+    },
+    {
+      "mot": "翻译",
+      "traduction": "traducteur, interprète",
+      "pinyin": "fānyì",
+      "nature": "nom"
+    },
+    {
+      "mot": "确实",
+      "traduction": "vraiment, en effet",
+      "pinyin": "quèshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "兴奋",
+      "traduction": "excité",
+      "pinyin": "xīngfèn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "拉",
+      "traduction": "tirer, traîner",
+      "pinyin": "lā",
+      "nature": "verbe"
+    },
+    {
+      "mot": "建议",
+      "traduction": "suggestion, conseil",
+      "pinyin": "jiànyì",
+      "nature": "nom"
+    },
+    {
+      "mot": "职业",
+      "traduction": "profession, occupation",
+      "pinyin": "zhíyè",
+      "nature": "nom"
+    },
+    {
+      "mot": "关键",
+      "traduction": "charnière, point crucial",
+      "pinyin": "guānjiàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "将来",
+      "traduction": "futur",
+      "pinyin": "jiānglái",
+      "nature": "nom"
+    },
+    {
+      "mot": "发展",
+      "traduction": "développer, promouvoir",
+      "pinyin": "fāzhǎn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "躺",
+      "traduction": "s'allonger (sur le dos)",
+      "pinyin": "tǎng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "困",
+      "traduction": "somnolent, fatigué",
+      "pinyin": "kùn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "羡慕",
+      "traduction": "envier, jalouser",
+      "pinyin": "xiànmù",
+      "nature": "verbe"
+    },
+    {
+      "mot": "教授",
+      "traduction": "professeur (d'université)",
+      "pinyin": "jiàoshòu",
+      "nature": "nom"
+    },
+    {
+      "mot": "妻子",
+      "traduction": "épouse",
+      "pinyin": "qīzi",
+      "nature": "nom"
+    },
+    {
+      "mot": "收入",
+      "traduction": "revenu",
+      "pinyin": "shōurù",
+      "nature": "nom"
+    },
+    {
+      "mot": "热情",
+      "traduction": "enthousiasme, passion",
+      "pinyin": "rèqíng",
+      "nature": "nom"
+    },
+    {
+      "mot": "压力",
+      "traduction": "pression",
+      "pinyin": "yālì",
+      "nature": "nom"
+    },
+    {
+      "mot": "洗澡",
+      "traduction": "prendre une douche/un bain",
+      "pinyin": "xǐzǎo",
+      "nature": "verbe"
+    },
+    {
+      "mot": "不错",
+      "traduction": "pas mal, bon",
+      "pinyin": "búcuò",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "喂",
+      "traduction": "allo (au téléphone)",
+      "pinyin": "wèi",
+      "nature": "interjection"
+    },
+    {
+      "mot": "出发",
+      "traduction": "partir, se mettre en route",
+      "pinyin": "chūfā",
+      "nature": "verbe"
+    },
+    {
+      "mot": "经理",
+      "traduction": "manager, directeur",
+      "pinyin": "jīnglǐ",
+      "nature": "nom"
+    },
+    {
+      "mot": "印象",
+      "traduction": "impression",
+      "pinyin": "yìnxiàng",
+      "nature": "nom"
+    },
+    {
+      "mot": "正式",
+      "traduction": "officiellement",
+      "pinyin": "zhèngshì",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "按时",
+      "traduction": "à temps, ponctuellement",
+      "pinyin": "ànshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "任务",
+      "traduction": "tâche, mission",
+      "pinyin": "rènwu",
+      "nature": "nom"
+    },
+    {
+      "mot": "客气",
+      "traduction": "poli, courtois",
+      "pinyin": "kèqi",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "加班",
+      "traduction": "faire des heures supplémentaires",
+      "pinyin": "jiābān",
+      "nature": "verbe"
+    },
+    {
+      "mot": "了解",
+      "traduction": "comprendre, connaître",
+      "pinyin": "liǎojiě",
+      "nature": "verbe"
+    },
+    {
+      "mot": "节目",
+      "traduction": "émission, programme",
+      "pinyin": "jiémù",
+      "nature": "nom"
+    },
+    {
+      "mot": "知识",
+      "traduction": "connaissance",
+      "pinyin": "zhīshi",
+      "nature": "nom"
+    },
+    {
+      "mot": "步行",
+      "traduction": "marcher à pied",
+      "pinyin": "bùxíng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "西红柿",
+      "traduction": "tomate",
+      "pinyin": "xīhóngshì",
+      "nature": "nom"
+    },
+    {
+      "mot": "鸡蛋面",
+      "traduction": "nouilles aux œufs",
+      "pinyin": "jīdànmiàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "附近",
+      "traduction": "alentours, proximité",
+      "pinyin": "fùjìn",
+      "nature": "nom"
+    },
+    {
+      "mot": "熟悉",
+      "traduction": "familier, connaître bien",
+      "pinyin": "shúxi",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "蛋糕",
+      "traduction": "gâteau",
+      "pinyin": "dàngāo",
+      "nature": "nom"
+    },
+    {
+      "mot": "卖完",
+      "traduction": "être épuisé, vendu",
+      "pinyin": "màiwán",
+      "nature": "verbe"
+    },
+    {
+      "mot": "尝",
+      "traduction": "goûter",
+      "pinyin": "cháng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "有效",
+      "traduction": "efficace",
+      "pinyin": "yǒuxiào",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "适合",
+      "traduction": "convenir, être adapté",
+      "pinyin": "shìhé",
+      "nature": "verbe"
+    },
+    {
+      "mot": "去年",
+      "traduction": "année dernière",
+      "pinyin": "qùnián",
+      "nature": "nom"
+    },
+    {
+      "mot": "公斤",
+      "traduction": "kilogramme",
+      "pinyin": "gōngjīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "胖",
+      "traduction": "gros",
+      "pinyin": "pàng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "经济条件",
+      "traduction": "conditions économiques",
+      "pinyin": "jīngjì tiáojiàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "富人",
+      "traduction": "personne riche, riche",
+      "pinyin": "fùrén",
+      "nature": "nom"
+    },
+    {
+      "mot": "愉快",
+      "traduction": "joyeux, agréable",
+      "pinyin": "yúkuài",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "穷人",
+      "traduction": "personne pauvre, pauvre",
+      "pinyin": "qióngrén",
+      "nature": "nom"
+    },
+    {
+      "mot": "感情",
+      "traduction": "sentiment, émotion",
+      "pinyin": "gǎnqíng",
+      "nature": "nom"
+    },
+    {
+      "mot": "经历",
+      "traduction": "expérience",
+      "pinyin": "jīnglì",
+      "nature": "nom"
+    },
+    {
+      "mot": "缺",
+      "traduction": "manquer de",
+      "pinyin": "quē",
+      "nature": "verbe"
+    },
+    {
+      "mot": "及时",
+      "traduction": "à temps, opportunément",
+      "pinyin": "jíshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "保证",
+      "traduction": "garantir, assurance",
+      "pinyin": "bǎozhèng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "更别说",
+      "traduction": "sans parler de, encore moins",
+      "pinyin": "gèng biéshuō",
+      "nature": "expression"
+    },
+    {
+      "mot": "工资",
+      "traduction": "salaire",
+      "pinyin": "gōngzī",
+      "nature": "nom"
+    },
+    {
+      "mot": "放松",
+      "traduction": "se détendre, relaxer",
+      "pinyin": "fàngsōng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "橡皮",
+      "traduction": "gomme",
+      "pinyin": "xiàngpí",
+      "nature": "nom"
+    },
+    {
+      "mot": "糖",
+      "traduction": "sucre, bonbon",
+      "pinyin": "táng",
+      "nature": "nom"
+    },
+    {
+      "mot": "态度",
+      "traduction": "attitude",
+      "pinyin": "tàidù",
+      "nature": "nom"
+    },
+    {
+      "mot": "决定",
+      "traduction": "décider, décision",
+      "pinyin": "juédìng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "真正",
+      "traduction": "vrai, véritable",
+      "pinyin": "zhēnzhèng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "标准",
+      "traduction": "standard, norme",
+      "pinyin": "biāozhǔn",
+      "nature": "nom"
+    },
+    {
+      "mot": "答案",
+      "traduction": "réponse",
+      "pinyin": "dá'àn",
+      "nature": "nom"
+    },
+    {
+      "mot": "理解",
+      "traduction": "comprendre, compréhension",
+      "pinyin": "lǐjiě",
+      "nature": "verbe"
+    },
+    {
+      "mot": "不管",
+      "traduction": "peu importe, quel que soit",
+      "pinyin": "bùguǎn",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "用心",
+      "traduction": "avec attention, attentivement",
+      "pinyin": "yòngxīn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "由于",
+      "traduction": "en raison de, à cause de",
+      "pinyin": "yóuyú",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "比如",
+      "traduction": "par exemple",
+      "pinyin": "bǐrú",
+      "nature": "verbe"
+    },
+    {
+      "mot": "经济",
+      "traduction": "économie, économique",
+      "pinyin": "jīngjì",
+      "nature": "nom"
+    },
+    {
+      "mot": "经验",
+      "traduction": "expérience",
+      "pinyin": "jīngyàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "成语",
+      "traduction": "expression idiomatique",
+      "pinyin": "chéngyǔ",
+      "nature": "nom"
+    },
+    {
+      "mot": "知足常乐",
+      "traduction": "le contentement est le bonheur",
+      "pinyin": "zhīzúchánglè",
+      "nature": "expression"
+    },
+    {
+      "mot": "简单",
+      "traduction": "simple",
+      "pinyin": "jiǎndān",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "满足",
+      "traduction": "satisfaire, être satisfait",
+      "pinyin": "mǎnzú",
+      "nature": "verbe"
+    },
+    {
+      "mot": "境界",
+      "traduction": "état, royaume",
+      "pinyin": "jìngjiè",
+      "nature": "nom"
+    },
+    {
+      "mot": "金钱",
+      "traduction": "argent",
+      "pinyin": "jīnqián",
+      "nature": "nom"
+    },
+    {
+      "mot": "唯一",
+      "traduction": "unique, le seul",
+      "pinyin": "wéiyī",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "追求",
+      "traduction": "poursuivre, rechercher",
+      "pinyin": "zhuīqiú",
+      "nature": "verbe"
+    },
+    {
+      "mot": "目标",
+      "traduction": "objectif, but",
+      "pinyin": "mùbiāo",
+      "nature": "nom"
+    },
+    {
+      "mot": "健康",
+      "traduction": "santé, sain",
+      "pinyin": "jiànkāng",
+      "nature": "nom/adjectif"
+    },
+    {
+      "mot": "知心",
+      "traduction": "intime, confident",
+      "pinyin": "zhīxīn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "爱人",
+      "traduction": "conjoint(e)",
+      "pinyin": "àirén",
+      "nature": "nom"
+    },
+    {
+      "mot": "温暖",
+      "traduction": "chaud, chaleureux",
+      "pinyin": "wēnnuǎn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "家庭",
+      "traduction": "famille",
+      "pinyin": "jiātíng",
+      "nature": "nom"
+    },
+    {
+      "mot": "喜爱",
+      "traduction": "aimer, adorer",
+      "pinyin": "xǐ'ài",
+      "nature": "verbe"
+    },
+    {
+      "mot": "阳光",
+      "traduction": "soleil, rayons du soleil",
+      "pinyin": "yángguāng",
+      "nature": "nom"
+    },
+    {
+      "mot": "灿烂",
+      "traduction": "brillant, splendide",
+      "pinyin": "cànlàn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "春暖花开",
+      "traduction": "le printemps est chaud et les fleurs s'épanouissent",
+      "pinyin": "chūnnuǎnhuākāi",
+      "nature": "expression"
+    },
+    {
+      "mot": "减压",
+      "traduction": "réduire le stress",
+      "pinyin": "jiǎnyā",
+      "nature": "verbe"
+    },
+    {
+      "mot": "招聘",
+      "traduction": "recruter",
+      "pinyin": "zhāopìn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "高级",
+      "traduction": "de haut niveau",
+      "pinyin": "gāojí",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "专业",
+      "traduction": "spécialité, professionnel",
+      "pinyin": "zhuānyè",
+      "nature": "nom"
+    },
+    {
+      "mot": "挺",
+      "traduction": "très (informel)",
+      "pinyin": "tǐng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "伤心",
+      "traduction": "triste, avoir le cœur brisé",
+      "pinyin": "shāngxīn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "普通人",
+      "traduction": "personne ordinaire",
+      "pinyin": "pǔtōngrén",
+      "nature": "nom"
+    },
+    {
+      "mot": "区别",
+      "traduction": "différence",
+      "pinyin": "qūbié",
+      "nature": "nom"
+    },
+    {
+      "mot": "坚持",
+      "traduction": "persévérer",
+      "pinyin": "jiānchí",
+      "nature": "verbe"
+    },
+    {
+      "mot": "走向",
+      "traduction": "aller vers, se diriger vers",
+      "pinyin": "zǒuxiàng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "研究生",
+      "traduction": "étudiant en master de recherche",
+      "pinyin": "yánjiūshēng",
+      "nature": "nom"
+    },
+    {
+      "mot": "信心",
+      "traduction": "confiance",
+      "pinyin": "xìnxīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "积累",
+      "traduction": "accumuler",
+      "pinyin": "jīlěi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "脾气",
+      "traduction": "tempérament",
+      "pinyin": "píqi",
+      "nature": "nom"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“不过” (búguò) peut être une conjonction ou un adverbe, avec des significations différentes. En tant que conjonction, il introduit une transition ou une correction. En tant qu'adverbe, il signifie 'seulement', 'juste'.",
+      "sous_points": [
+        {
+          "structure": "不过 (conjonction)",
+          "description": "Utilisé comme conjonction au début de la deuxième proposition, “不过” (búguò) indique une transition ou un contraste, complétant ou modifiant le sens de la première proposition.",
+          "exemples": [
+            {
+              "texte": "我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。不过现在我很幸福。",
+              "traduction": "J'ai maintenant des aînés et des cadets. En plus du travail, j'ai aussi ma mère et mon fils à m'occuper à la maison. Cependant, je suis très heureuse maintenant.",
+              "pinyin": "Wǒ xiànzài shàng yǒu lǎo, xià yǒu xiǎo. Chúle gōngzuò yǐwài, jiā li hái yǒu mǔqīn hé érzi xūyào zhàogù. Búguò xiànzài wǒ hěn xìngfú."
+            },
+            {
+              "texte": "你再早来一会儿就好了，那辆车刚开走，你只能等下一辆了。不过也不用多长时间，估计十几分钟就来了。",
+              "traduction": "Si tu étais venu un peu plus tôt, ça aurait été bien, cette voiture vient de partir, tu ne peux qu'attendre la prochaine. Mais ça ne prendra pas beaucoup de temps, elle arrivera probablement dans une dizaine de minutes.",
+              "pinyin": "Nǐ zài zǎo lái yìhuǐr jiù hǎo le, nà liàng chē gāng kāi zǒu, nǐ zhǐ néng děng xià yí liàng le. Búguò yě bú yòng duō cháng shíjiān, gūjì shí jǐ fēnzhōng jiù lái le."
+            }
+          ]
+        },
+        {
+          "structure": "不过 (adverbe)",
+          "description": "Utilisé comme adverbe, “不过” (búguò) signifie « seulement », « juste », soulignant une quantité ou une échelle relativement petite.",
+          "exemples": [
+            {
+              "texte": "我们不过谈了点儿工作方面的问题，别的都没谈。",
+              "traduction": "Nous n'avons fait que discuter de quelques problèmes liés au travail, nous n'avons pas discuté d'autre chose.",
+              "pinyin": "Wǒmen búguò tán le diǎnr gōngzuò fāngmiàn de wèntí, bié de dōu méi tán."
+            },
+            {
+              "texte": "A: 没有你的帮助，我们肯定不能按时完成任务，真是太谢谢你了。\nB: 你太客气了，我不过是给了些建议，这一切都是你们辛苦努力的结果。",
+              "traduction": "A: Sans ton aide, nous n'aurions certainement pas pu terminer la tâche à temps, merci beaucoup.\nB: Tu es trop poli, je n'ai fait que donner quelques conseils, tout cela est le résultat de vos efforts acharnés.",
+              "pinyin": "A: Méiyǒu nǐ de bāngzhù, wǒmen kěndìng bù néng ànshí wánchéng rènwu, zhēn shì tài xièxie nǐ le. B: Nǐ tài kèqi le, wǒ búguò shì gěi le xiē jiànyì, zhè yìqiè dōu shì nǐmen xīnkǔ nǔlì de jiéguǒ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Comparaison de “不过” (búguò) et “但是” (dànshì). Les deux peuvent exprimer une transition, mais avec des nuances de ton différentes.",
+      "sous_points": [
+        {
+          "structure": "Similarités",
+          "description": "Les deux conjonctions, “不过” et “但是”, peuvent être utilisées au début de la deuxième proposition pour indiquer une transition de sens.",
+          "exemples": [
+            {
+              "texte": "我本来想当律师，不过/但是后来我发现自己对新闻史感兴趣。",
+              "traduction": "J'avais initialement l'intention de devenir avocat, mais plus tard j'ai découvert que j'étais intéressé par l'histoire du journalisme.",
+              "pinyin": "Wǒ běnlái xiǎng dāng lǜshī, búguò/dànshì hòulái wǒ fāxiàn zìjǐ duì xīnwénshǐ gǎnxìngqù."
+            }
+          ]
+        },
+        {
+          "structure": "Différences (1)",
+          "description": "“不过” est souvent utilisé dans le langage parlé pour donner poliment une suggestion ou exprimer un refus, avec un ton plus doux. “但是” exprime un ton de transition ou d'opposition plus fort.",
+          "exemples": [
+            {
+              "texte": "对不起，先生，那种蛋糕已经卖完了，不过，您可以尝一下这种饼干，味道也很不错。",
+              "traduction": "Désolé, Monsieur, ce genre de gâteau est déjà épuisé, mais vous pouvez essayer ce type de biscuit, le goût est également très bon.",
+              "pinyin": "Duìbuqǐ, xiānsheng, nà zhǒng dàngāo yǐjīng mài wán le, búguò, nín kěyǐ cháng yí xià zhè zhǒng bǐnggān, wèidào yě hěn búcuò."
+            },
+            {
+              "texte": "别人的方法也许很有效，但是并不一定适合你。",
+              "traduction": "Les méthodes des autres sont peut-être très efficaces, mais elles ne sont pas forcément adaptées à toi.",
+              "pinyin": "Biérén de fāngfǎ yěxǔ hěn yǒuxiào, dànshì bìng bù yídìng shìhé nǐ."
+            }
+          ]
+        },
+        {
+          "structure": "Différences (2)",
+          "description": "“不过” peut également être utilisé comme adverbe, signifiant « seulement », « juste », et est souvent suivi d'un numéral. “但是” n'a pas cet usage.",
+          "exemples": [
+            {
+              "texte": "去年我不过50公斤，今年怎么这么胖了？",
+              "traduction": "L'année dernière, je ne pesais que 50 kilogrammes, comment se fait-il que je sois si gros cette année ?",
+              "pinyin": "Qùnián wǒ búguò wǔshí gōngjīn, jīnnián zěnme zhème pàng le?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe “确实” confirme la véracité d'une condition objective.",
+      "sous_points": [
+        {
+          "structure": "确实 (adverbe)",
+          "description": "“确实” est un adverbe qui exprime l'affirmation de la vérité d'une situation objective.",
+          "exemples": [
+            {
+              "texte": "爱情确实是结婚的重要原因，但仅有爱情是不够的。",
+              "traduction": "L'amour est effectivement une raison importante pour le mariage, mais l'amour seul ne suffit pas.",
+              "pinyin": "Àiqíng quèshí shì jiéhūn de zhòngyào yuányīn, dàn jǐn yǒu àiqíng shì búgòu de."
+            },
+            {
+              "texte": "A: 好几年没见，你还是这么爱开玩笑，我哪儿有你说的那么年轻。\nB: 我说的是真的，你确实比以前更年轻、更漂亮了。",
+              "traduction": "A: Ça fait plusieurs années qu'on ne s'est pas vus, tu aimes toujours autant plaisanter, je ne suis pas aussi jeune que tu le dis. B: Ce que je dis est vrai, tu es vraiment plus jeune et plus jolie qu'avant.",
+              "pinyin": "A: Hǎo jǐ nián méi jiàn, nǐ hái shì zhème ài kāiwánxiào, wǒ nǎr yǒu nǐ shuō de nàme niánqīng. B: Wǒ shuō de shì zhēn de, nǐ quèshí bǐ yǐqián gèng niánqīng, gèng piàoliang le."
+            },
+            {
+              "texte": "我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！",
+              "traduction": "Ma fille est effectivement bien, je me souviens que lorsqu'elle a reçu son premier salaire, elle nous a emmenés, moi et son père, au centre commercial avec enthousiasme pour nous acheter des cadeaux. À ce moment-là, son père et moi étions si heureux, on ne peut même pas l'exprimer !",
+              "pinyin": "Wǒ nǚ'ér quèshí búcuò, jìde tā gāng nádào dì yī ge yuè gōngzī shí, jiù xīngfèn de lāzhe wǒ hé tā bà liǎ qù shāngchǎng, gěi wǒmen mǎi lǐwù, nà shí wǒ hé tā bà xīn li biétí duō měi le!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "“在……看来” (à l'avis de quelqu'un) est une incise, indiquant que ce qui suit est une opinion ou une idée.",
+      "sous_points": [
+        {
+          "structure": "在……看来",
+          "description": "Introduit l'opinion ou le point de vue de quelqu'un.",
+          "exemples": [
+            {
+              "texte": "在很多人看来，听流行音乐仅仅是年轻人的爱好，其实现在不少中老年人对流行歌曲也很感兴趣。",
+              "traduction": "Aux yeux de beaucoup de gens, écouter de la musique pop n'est qu'un passe-temps pour les jeunes, mais en fait, de nombreux adultes d'âge moyen et personnes âgées sont également très intéressés par les chansons pop.",
+              "pinyin": "Zài hěn duō rén kànlái, tīng liúxíng yīnyuè jǐnjǐn shì niánqīngrén de àihào, qíshí xiànzài bù shǎo zhōnglǎonián rén duì liúxíng gēqǔ yě hěn gǎnxìngqù."
+            },
+            {
+              "texte": "在我看来，比赛结果并不是最重要的，在参加比赛的过程中使自己获得提高更重要。",
+              "traduction": "À mon avis, le résultat du match n'est pas le plus important, il est plus important de s'améliorer au cours de la participation au match.",
+              "pinyin": "Zài wǒ kànlái, bǐsài jiéguǒ bìng bú shì zuì zhòngyào de, zài cānjiā bǐsài de guòchéng zhōng shǐ zìjǐ huòdé tígāo gèng zhòngyào."
+            },
+            {
+              "texte": "A: 你觉得在选择职业时，收入重要吗？\nB: 在我看来，赚钱多少不是最重要的，兴趣才是关键。",
+              "traduction": "A: Penses-tu que le revenu est important lors du choix d'une profession ? B: À mon avis, gagner beaucoup ou peu d'argent n'est pas le plus important, l'intérêt est la clé.",
+              "pinyin": "A: Nǐ juéde zài xuǎnzé zhíyè shí, shōurù zhòngyào ma? B: Zài wǒ kàn lái, zhuàn qián duō shǎo bú shì zuì zhòngyào de, xìngqù cái shì guānjiàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "“由于” peut être utilisé comme conjonction pour indiquer la raison de quelque chose, généralement suivi d'une phrase et utilisé dans la première proposition d'une phrase complexe. “由于” peut également être utilisé comme préposition indiquant une raison ; il est suivi d'un syntagme nominal.",
+      "sous_points": [
+        {
+          "structure": "由于 (conjonction)",
+          "description": "Utilisé comme conjonction, “由于” introduit la cause dans la première proposition d'une phrase complexe.",
+          "exemples": [
+            {
+              "texte": "今年春节他们本来打算出国去逛逛，但是由于家里的老人突然生病了，所以他们只好放弃了这个计划。",
+              "traduction": "Ce Nouvel An chinois, ils avaient initialement prévu de voyager à l'étranger, mais comme un parent âgé à la maison est tombé soudainement malade, ils ont dû abandonner ce plan.",
+              "pinyin": "Jīnnián Chūnjié tāmen běnlái dǎsuàn chūguó qù guàngguang, dànshì yóuyú jiālǐ de lǎorén túrán shēngbìng le, suǒyǐ tāmen zhǐhǎo fàngqì le zhège jìhuà."
+            },
+            {
+              "texte": "当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。",
+              "traduction": "Quand tu tombes malade, si par manque d'argent tu ne peux pas aller voir un médecin à temps, ta santé est difficile à garantir, alors ne parlons même pas du bonheur.",
+              "pinyin": "Dāng nǐ shēngbìng le, rúguǒ yóuyú quē qián ér bù néng jíshí qù kàn yīshēng, nǐ de jiànkāng dōu hěn nán dédào bǎozhèng, jiù gèng biéshuō xìngfú le."
+            }
+          ]
+        },
+        {
+          "structure": "由于 (préposition)",
+          "description": "Utilisé comme préposition, “由于” indique une raison et est suivi d'un syntagme nominal.",
+          "exemples": [
+            {
+              "texte": "由于种种原因，我们不得不改变原来的计划。",
+              "traduction": "Pour diverses raisons, nous avons dû changer le plan initial.",
+              "pinyin": "Yóuyú zhǒngzhǒng yuányīn, wǒmen bù dé bù gǎibiàn yuánlái de jìhuà."
+            },
+            {
+              "texte": "由于工作的需要，我去年十月去了趟上海，跟一家公司去谈生意。",
+              "traduction": "En raison des besoins du travail, je suis allé à Shanghai en octobre dernier pour discuter affaires avec une entreprise.",
+              "pinyin": "Yóuyú gōngzuò de xūyào, wǒ qùnián shí yuè qù le tàng Shànghǎi, gēn yì jiā gōngsī qù tán shēngyì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Le verbe “比如” introduit des exemples pour expliquer quelque chose ou une situation.",
+      "sous_points": [
+        {
+          "structure": "比如 (verbe)",
+          "description": "Utilisé comme verbe, \"比如\" introduit des exemples pour illustrer un point ou une situation.",
+          "exemples": [
+            {
+              "texte": "还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福。",
+              "traduction": "D'autres disent aussi que dans l'enfance, le bonheur est une chose, comme une gomme, un bonbon, et qu'obtenir cela rend très heureux.",
+              "pinyin": "Hái yǒu rén shuō, xiǎoshíhou xìngfú shì yī jiàn dōngxi, bǐrú yī kuài xiàngpí, yī kuài táng, dédàole jiù hěn xìngfú."
+            },
+            {
+              "texte": "每个人都有自己特别感兴趣的东西，比如，作家爱写小说，画家爱画画儿。我们只有了解了自己的兴趣爱好后，才能更好地发展自己。",
+              "traduction": "Chacun a des choses qui l'intéressent particulièrement, par exemple, les écrivains aiment écrire des romans, les peintres aiment peindre. Ce n'est qu'après avoir compris nos propres intérêts et passe-temps que nous pourrons mieux nous développer.",
+              "pinyin": "Měi ge rén dōu yǒu zìjǐ tèbié gǎnxìngqù de dōngxi, bǐrú, zuòjiā ài xiě xiǎoshuō, huàjiā ài huà huàr. Wǒmen zhǐyǒu liǎojiě le zìjǐ de xìngqù àihào hòu, cái néng gèng hǎo de fāzhǎn zìjǐ."
+            },
+            {
+              "texte": "旅游前最好做个计划，比如要去几个地方，怎么坐车，带哪些东西，一共要玩儿多少天等。把这些都提前想好，旅游时才会更轻松。",
+              "traduction": "Avant de voyager, il est préférable de faire un plan, par exemple, combien d'endroits visiter, comment prendre le bus, quels objets emporter, combien de jours jouer au total, etc. Une fois tout cela pensé à l'avance, le voyage sera plus relaxant.",
+              "pinyin": "Lǚyóu qián zuì hǎo zuò ge jìhuà, bǐrú yào qù jǐ ge dìfang, zěnme zuò chē, dài nǎ xiē dōngxi, yīgòng yào wánr duōshǎo tiān děng. Bǎ zhè xiē dōu tíqián xiǎng hǎo, lǚyóu shí cái huì gèng qīngsōng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "leçon": 8,
+  "titre": "我想喝茶",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你想喝什么?",
+          "traduction": "Que veux-tu boire ?",
+          "pinyin": "Nǐ xiǎng hē shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我想喝茶。",
+          "traduction": "Je veux boire du thé.",
+          "pinyin": "Wǒ xiǎng hē chá."
+        },
+        {
+          "personnage": "A",
+          "texte": "你想吃什么?",
+          "traduction": "Que veux-tu manger ?",
+          "pinyin": "Nǐ xiǎng chī shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我想吃米饭。",
+          "traduction": "Je veux manger du riz.",
+          "pinyin": "Wǒ xiǎng chī mǐfàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "想",
+          "traduction": "vouloir, penser",
+          "pinyin": "xiǎng",
+          "nature": "mod."
+        },
+        {
+          "mot": "喝",
+          "traduction": "boire",
+          "pinyin": "hē",
+          "nature": "v."
+        },
+        {
+          "mot": "茶",
+          "traduction": "thé",
+          "pinyin": "chá",
+          "nature": "n."
+        },
+        {
+          "mot": "吃",
+          "traduction": "manger",
+          "pinyin": "chī",
+          "nature": "v."
+        },
+        {
+          "mot": "米饭",
+          "traduction": "riz cuit",
+          "pinyin": "mǐfàn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "下午你想做什么？",
+          "traduction": "Que veux-tu faire cet après-midi ?",
+          "pinyin": "Xiàwǔ nǐ xiǎng zuò shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "下午我想去商店。",
+          "traduction": "Cet après-midi, je veux aller au magasin.",
+          "pinyin": "Xiàwǔ wǒ xiǎng qù shāngdiàn."
+        },
+        {
+          "personnage": "A",
+          "texte": "你想买什么？",
+          "traduction": "Que veux-tu acheter ?",
+          "pinyin": "Nǐ xiǎng mǎi shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我想买一个杯子。",
+          "traduction": "Je veux acheter une tasse.",
+          "pinyin": "Wǒ xiǎng mǎi yí ge bēizi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "下午",
+          "traduction": "après-midi",
+          "pinyin": "xiàwǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "商店",
+          "traduction": "magasin",
+          "pinyin": "shāngdiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "买",
+          "traduction": "acheter",
+          "pinyin": "mǎi",
+          "nature": "v."
+        },
+        {
+          "mot": "个",
+          "traduction": "classificateur général",
+          "pinyin": "gè",
+          "nature": "m."
+        },
+        {
+          "mot": "杯子",
+          "traduction": "tasse, verre",
+          "pinyin": "bēizi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你好！这个杯子多少钱？",
+          "traduction": "Bonjour ! Combien coûte cette tasse ?",
+          "pinyin": "Nǐ hǎo! Zhège bēizi duōshǎo qián?"
+        },
+        {
+          "personnage": "B",
+          "texte": "28 块。",
+          "traduction": "28 yuans.",
+          "pinyin": "Èrshíbā kuài."
+        },
+        {
+          "personnage": "A",
+          "texte": "那个杯子多少钱？",
+          "traduction": "Combien coûte cette tasse-là ?",
+          "pinyin": "Nàge bēizi duōshǎo qián?"
+        },
+        {
+          "personnage": "B",
+          "texte": "那个杯子18块钱。",
+          "traduction": "Cette tasse-là coûte 18 yuans.",
+          "pinyin": "Nàge bēizi shíbā kuài qián."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "这",
+          "traduction": "ceci, ce",
+          "pinyin": "zhè",
+          "nature": "pron."
+        },
+        {
+          "mot": "多少",
+          "traduction": "combien",
+          "pinyin": "duōshǎo",
+          "nature": "pron."
+        },
+        {
+          "mot": "钱",
+          "traduction": "argent",
+          "pinyin": "qián",
+          "nature": "n."
+        },
+        {
+          "mot": "块",
+          "traduction": "unité monétaire (yuan)",
+          "pinyin": "kuài",
+          "nature": "m."
+        },
+        {
+          "mot": "那",
+          "traduction": "cela, ce, cette (loin)",
+          "pinyin": "nà",
+          "nature": "pron."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "小猫在哪儿?",
+          "traduction": "Où est le petit chat ?",
+          "pinyin": "Xiǎo māo zài nǎr?"
+        },
+        {
+          "personnage": "B",
+          "texte": "小猫在那儿。",
+          "traduction": "Le petit chat est là-bas.",
+          "pinyin": "Xiǎo māo zài nàr."
+        },
+        {
+          "personnage": "A",
+          "texte": "小狗在哪儿?",
+          "traduction": "Où est le petit chien ?",
+          "pinyin": "Xiǎo gǒu zài nǎr?"
+        },
+        {
+          "personnage": "B",
+          "texte": "小狗在椅子下面。",
+          "traduction": "Le petit chien est sous la chaise.",
+          "pinyin": "Xiǎo gǒu zài yīzi xiàmiàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "小",
+          "traduction": "petit",
+          "pinyin": "xiǎo",
+          "nature": "adj."
+        },
+        {
+          "mot": "猫",
+          "traduction": "chat",
+          "pinyin": "māo",
+          "nature": "n."
+        },
+        {
+          "mot": "在",
+          "traduction": "être à/dans/sur",
+          "pinyin": "zài",
+          "nature": "v."
+        },
+        {
+          "mot": "那儿",
+          "traduction": "là-bas",
+          "pinyin": "nàr",
+          "nature": "pron."
+        },
+        {
+          "mot": "狗",
+          "traduction": "chien",
+          "pinyin": "gǒu",
+          "nature": "n."
+        },
+        {
+          "mot": "椅子",
+          "traduction": "chaise",
+          "pinyin": "yǐzi",
+          "nature": "n."
+        },
+        {
+          "mot": "下面",
+          "traduction": "sous, en dessous",
+          "pinyin": "xiàmiàn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你在哪儿工作？",
+          "traduction": "Où travailles-tu ?",
+          "pinyin": "Nǐ zài nǎr gōngzuò?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我在学校工作。",
+          "traduction": "Je travaille à l'école.",
+          "pinyin": "Wǒ zài xuéxiào gōngzuò."
+        },
+        {
+          "personnage": "A",
+          "texte": "你儿子在哪儿工作？",
+          "traduction": "Où travaille ton fils ?",
+          "pinyin": "Nǐ érzi zài nǎr gōngzuò?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我儿子在医院工作，他是医生。",
+          "traduction": "Mon fils travaille à l'hôpital, il est médecin.",
+          "pinyin": "Wǒ érzi zài yīyuàn gōngzuò, tā shì yīshēng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "在",
+          "traduction": "à/dans/sur",
+          "pinyin": "zài",
+          "nature": "prep."
+        },
+        {
+          "mot": "哪儿",
+          "traduction": "où",
+          "pinyin": "nǎr",
+          "nature": "pron."
+        },
+        {
+          "mot": "工作",
+          "traduction": "travailler; travail",
+          "pinyin": "gōngzuò",
+          "nature": "v./n."
+        },
+        {
+          "mot": "儿子",
+          "traduction": "fils",
+          "pinyin": "érzi",
+          "nature": "n."
+        },
+        {
+          "mot": "医院",
+          "traduction": "hôpital",
+          "pinyin": "yīyuàn",
+          "nature": "n."
+        },
+        {
+          "mot": "医生",
+          "traduction": "médecin",
+          "pinyin": "yīshēng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 6,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你爸爸在家吗？",
+          "traduction": "Ton père est-il à la maison ?",
+          "pinyin": "Nǐ bàba zài jiā ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不在家。",
+          "traduction": "Non, il n'est pas à la maison.",
+          "pinyin": "Bù zài jiā."
+        },
+        {
+          "personnage": "A",
+          "texte": "他在哪儿呢？",
+          "traduction": "Où est-il donc ?",
+          "pinyin": "Tā zài nǎr ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他在医院。",
+          "traduction": "Il est à l'hôpital.",
+          "pinyin": "Tā zài yīyuàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "爸爸",
+          "traduction": "père",
+          "pinyin": "bàba",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "想",
+      "traduction": "vouloir, penser",
+      "pinyin": "xiǎng",
+      "nature": "mod."
+    },
+    {
+      "mot": "喝",
+      "traduction": "boire",
+      "pinyin": "hē",
+      "nature": "v."
+    },
+    {
+      "mot": "茶",
+      "traduction": "thé",
+      "pinyin": "chá",
+      "nature": "n."
+    },
+    {
+      "mot": "吃",
+      "traduction": "manger",
+      "pinyin": "chī",
+      "nature": "v."
+    },
+    {
+      "mot": "米饭",
+      "traduction": "riz cuit",
+      "pinyin": "mǐfàn",
+      "nature": "n."
+    },
+    {
+      "mot": "下午",
+      "traduction": "après-midi",
+      "pinyin": "xiàwǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "商店",
+      "traduction": "magasin",
+      "pinyin": "shāngdiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "买",
+      "traduction": "acheter",
+      "pinyin": "mǎi",
+      "nature": "v."
+    },
+    {
+      "mot": "个",
+      "traduction": "classificateur général",
+      "pinyin": "gè",
+      "nature": "m."
+    },
+    {
+      "mot": "杯子",
+      "traduction": "tasse, verre",
+      "pinyin": "bēizi",
+      "nature": "n."
+    },
+    {
+      "mot": "这",
+      "traduction": "ceci, ce",
+      "pinyin": "zhè",
+      "nature": "pron."
+    },
+    {
+      "mot": "多少",
+      "traduction": "combien",
+      "pinyin": "duōshǎo",
+      "nature": "pron."
+    },
+    {
+      "mot": "钱",
+      "traduction": "argent",
+      "pinyin": "qián",
+      "nature": "n."
+    },
+    {
+      "mot": "块",
+      "traduction": "unité monétaire (yuan)",
+      "pinyin": "kuài",
+      "nature": "m."
+    },
+    {
+      "mot": "那",
+      "traduction": "cela, ce, cette (loin)",
+      "pinyin": "nà",
+      "nature": "pron."
+    },
+    {
+      "mot": "小",
+      "traduction": "petit",
+      "pinyin": "xiǎo",
+      "nature": "adj."
+    },
+    {
+      "mot": "猫",
+      "traduction": "chat",
+      "pinyin": "māo",
+      "nature": "n."
+    },
+    {
+      "mot": "在",
+      "traduction": "être à/dans/sur",
+      "pinyin": "zài",
+      "nature": "v."
+    },
+    {
+      "mot": "那儿",
+      "traduction": "là-bas",
+      "pinyin": "nàr",
+      "nature": "pron."
+    },
+    {
+      "mot": "狗",
+      "traduction": "chien",
+      "pinyin": "gǒu",
+      "nature": "n."
+    },
+    {
+      "mot": "椅子",
+      "traduction": "chaise",
+      "pinyin": "yǐzi",
+      "nature": "n."
+    },
+    {
+      "mot": "下面",
+      "traduction": "sous, en dessous",
+      "pinyin": "xiàmiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "在",
+      "traduction": "à/dans/sur",
+      "pinyin": "zài",
+      "nature": "prep."
+    },
+    {
+      "mot": "哪儿",
+      "traduction": "où",
+      "pinyin": "nǎr",
+      "nature": "pron."
+    },
+    {
+      "mot": "工作",
+      "traduction": "travailler; travail",
+      "pinyin": "gōngzuò",
+      "nature": "v./n."
+    },
+    {
+      "mot": "儿子",
+      "traduction": "fils",
+      "pinyin": "érzi",
+      "nature": "n."
+    },
+    {
+      "mot": "医院",
+      "traduction": "hôpital",
+      "pinyin": "yīyuàn",
+      "nature": "n."
+    },
+    {
+      "mot": "医生",
+      "traduction": "médecin",
+      "pinyin": "yīshēng",
+      "nature": "n."
+    },
+    {
+      "mot": "爸爸",
+      "traduction": "père",
+      "pinyin": "bàba",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le verbe modal '想' est généralement utilisé avant un verbe pour exprimer un espoir ou une intention.",
+      "sous_points": [
+        {
+          "structure": "想 + Verbe",
+          "description": "Exprime un désir, une intention ou une planification de faire quelque chose.",
+          "exemples": [
+            {
+              "texte": "我想学汉语。",
+              "traduction": "Je veux apprendre le chinois.",
+              "pinyin": "Wǒ xiǎng xué Hànyǔ."
+            },
+            {
+              "texte": "明天我想去学校看书。",
+              "traduction": "Demain, je veux aller à l'école pour lire des livres.",
+              "pinyin": "Míngtiān wǒ xiǎng qù xuéxiào kànshū."
+            },
+            {
+              "texte": "我想买一个杯子。",
+              "traduction": "Je veux acheter une tasse.",
+              "pinyin": "Wǒ xiǎng mǎi yí ge bēizi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le pronom interrogatif '多少' est utilisé pour demander des quantités supérieures à dix. Le classificateur suivant '多少' peut être omis. '多少' est également utilisé pour demander les prix, l'expression courante étant '……多少钱?'.",
+      "sous_points": [
+        {
+          "structure": "多少 (+ Classificateur) + Nom",
+          "description": "Utilisé pour demander une quantité lorsque le nombre est supposé être supérieur à dix.",
+          "exemples": [
+            {
+              "texte": "你们学校有多少（个）学生？",
+              "traduction": "Combien d'élèves y a-t-il dans votre école ?",
+              "pinyin": "Nǐmen xuéxiào yǒu duōshǎo (ge) xuésheng?"
+            },
+            {
+              "texte": "你有多少（个）汉语老师？",
+              "traduction": "Combien de professeurs de chinois as-tu ?",
+              "pinyin": "Nǐ yǒu duōshǎo (ge) Hànyǔ lǎoshī?"
+            }
+          ]
+        },
+        {
+          "structure": "...多少钱?",
+          "description": "Utilisé pour demander le prix.",
+          "exemples": [
+            {
+              "texte": "这个杯子多少钱？",
+              "traduction": "Combien coûte cette tasse ?",
+              "pinyin": "Zhège bēizi duōshǎo qián?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Les classificateurs '个' et '口'.",
+      "sous_points": [
+        {
+          "structure": "个",
+          "description": "'个' est le classificateur le plus courant en chinois, généralement utilisé avant un nom qui n'a pas de classificateur spécifique.",
+          "exemples": [
+            {
+              "texte": "三个老师",
+              "traduction": "Trois professeurs",
+              "pinyin": "Sān ge lǎoshī"
+            },
+            {
+              "texte": "五个学生",
+              "traduction": "Cinq élèves",
+              "pinyin": "Wǔ ge xuésheng"
+            },
+            {
+              "texte": "一个杯子",
+              "traduction": "Une tasse",
+              "pinyin": "Yí ge bēizi"
+            }
+          ]
+        },
+        {
+          "structure": "口",
+          "description": "'口' est un classificateur, généralement utilisé pour décrire le nombre de membres d'une famille (voir Leçon 5).",
+          "exemples": [
+            {
+              "texte": "李老师家有六口人。",
+              "traduction": "La famille du professeur Li compte six personnes.",
+              "pinyin": "Lǐ lǎoshī jiā yǒu liù kǒu rén."
+            },
+            {
+              "texte": "你家有几口人？",
+              "traduction": "Combien de personnes y a-t-il dans ta famille ?",
+              "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?"
+            },
+            {
+              "texte": "我家有三口人。",
+              "traduction": "Ma famille compte trois personnes.",
+              "pinyin": "Wǒ jiā yǒu sān kǒu rén."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'unité de base du Renminbi (monnaie chinoise) est '元', lue '块' dans le langage parlé.",
+      "sous_points": [
+        {
+          "structure": "元 / 块",
+          "description": "元 est l'unité formelle, 块 est l'unité utilisée dans le langage courant.",
+          "exemples": [
+            {
+              "texte": "一元（块）",
+              "traduction": "Un yuan",
+              "pinyin": "Yī yuán (kuài)"
+            },
+            {
+              "texte": "五元（块）",
+              "traduction": "Cinq yuans",
+              "pinyin": "Wǔ yuán (kuài)"
+            },
+            {
+              "texte": "十元（块）",
+              "traduction": "Dix yuans",
+              "pinyin": "Shí yuán (kuài)"
+            },
+            {
+              "texte": "五十元（块）",
+              "traduction": "Cinquante yuans",
+              "pinyin": "Wǔshí yuán (kuài)"
+            },
+            {
+              "texte": "一百元（块）",
+              "traduction": "Cent yuans",
+              "pinyin": "Yībǎi yuán (kuài)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "\"在\" est un verbe. Il est suivi d'un mot de lieu pour former le prédicat d'une phrase, indiquant la localisation d'une personne ou d'une chose.",
+      "sous_points": [
+        {
+          "structure": "在 + Lieu",
+          "description": "Indique la localisation d'une personne ou d'un objet.",
+          "exemples": [
+            {
+              "texte": "Exemples non disponibles (contenu manquant: tbl-1.md)",
+              "traduction": "Les exemples ne sont pas disponibles dans le contenu fourni.",
+              "pinyin": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Le pronom interrogatif \"哪儿\" est utilisé dans les phrases interrogatives pour demander la localisation d'une personne ou d'une chose.",
+      "sous_points": [
+        {
+          "structure": "哪儿",
+          "description": "Utilisé pour demander \"où\".",
+          "exemples": [
+            {
+              "texte": "我的杯子在哪儿？",
+              "traduction": "Où est ma tasse ?",
+              "pinyin": "Wǒ de bēizi zài nǎr?"
+            },
+            {
+              "texte": "你的中国朋友在哪儿？",
+              "traduction": "Où est ton ami chinois ?",
+              "pinyin": "Nǐ de Zhōngguó péngyou zài nǎr?"
+            },
+            {
+              "texte": "小猫在哪儿？",
+              "traduction": "Où est le petit chat ?",
+              "pinyin": "Xiǎo māo zài nǎr?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "\"在\" peut aussi agir comme une préposition. Il est placé avant un mot de lieu pour introduire l'endroit où une action ou un comportement a lieu.",
+      "sous_points": [
+        {
+          "structure": "在 + Lieu + Verbe",
+          "description": "Introduit le lieu où se déroule une action.",
+          "exemples": [
+            {
+              "texte": "Exemples non disponibles (contenu manquant: tbl-2.md)",
+              "traduction": "Les exemples ne sont pas disponibles dans le contenu fourni.",
+              "pinyin": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 8,
+      "description_globale": "La particule interrogative \"呢\" est utilisée en fin de phrase pour exprimer une question, généralement pour demander la localisation d'une personne ou d'une chose lorsque le contexte est déjà établi (par exemple, \"Et [X] ?\").",
+      "sous_points": [
+        {
+          "structure": "...呢?",
+          "description": "Utilisé en fin de phrase pour demander la localisation de quelque chose ou de quelqu'un, souvent par une question rhétorique ou après avoir déjà mentionné le sujet.",
+          "exemples": [
+            {
+              "texte": "我的小猫呢？",
+              "traduction": "Et mon petit chat ? / Où est mon petit chat ?",
+              "pinyin": "Wǒ de xiǎo māo ne?"
+            },
+            {
+              "texte": "我的杯子呢？",
+              "traduction": "Et ma tasse ? / Où est ma tasse ?",
+              "pinyin": "Wǒ de bēizi ne?"
+            },
+            {
+              "texte": "他在哪儿呢？",
+              "traduction": "Où est-il donc ?",
+              "pinyin": "Tā zài nǎr ne?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

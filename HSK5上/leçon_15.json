@@ -1,0 +1,409 @@
+{
+  "leçon": 15,
+  "titre": "纸上谈兵",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "两千七百多年前的战国末期，赵国名将赵奢有个儿子叫赵括，他从小读了不少兵书，跟别人谈论起军事来，没有人说得过他，就是父亲赵奢也难不住他。赵括因此很骄傲，自以为天下无敌，连父亲也不放在眼里。",
+          "traduction": "Il y a plus de deux mille sept cents ans, à la fin de la période des Royaumes combattants, le célèbre général de l'État de Zhao, Zhao She, avait un fils nommé Zhao Kuo. Dès son plus jeune âge, il avait lu de nombreux traités militaires et, lorsqu'il discutait d'affaires militaires avec d'autres, personne ne pouvait le surpasser, pas même son père Zhao She ne pouvait le mettre en difficulté. Zhao Kuo était donc très fier, se considérant invincible, et ne mettait même pas son père dans ses yeux.",
+          "pinyin": "Liǎngqiān qībǎi duō nián qián de Zhànguó mòqī, Zhàoguó míngjiàng Zhào Shě yǒu gè érzi jiào Zhào Kuò, tā cóngxiǎo dú le bù shǎo bīngshū, gēn biérén tánlùn qǐ jūnshì lái, méiyǒu rén shuō de guò tā, jiù shì fùqīn Zhào Shě yě nán bù zhù tā. Zhào Kuò yīncǐ hěn jiāo'ào, zìyǐwéi tiānxià wú dí, lián fùqīn yě bù fàng zài yǎnlǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "但是赵奢心里明白，自己的儿子虽然对军事理论都很了解，但是没有实际作战的经验，想法很不符合实际。他曾经偷偷对妻子说：“儿子的毛病是只会讲大道理，缺乏实际锻炼，不能当大将。如果让他当了大将，迟早会害了赵国。”",
+          "traduction": "Mais Zhao She savait bien au fond de lui que bien que son fils connaissait très bien la théorie militaire, il n'avait aucune expérience de combat réelle, et ses idées n'étaient pas du tout conformes à la réalité. Il avait un jour dit secrètement à sa femme : « Le défaut de notre fils est qu'il ne sait que donner de grands principes, qu'il manque d'expérience pratique et qu'il ne peut pas être un grand général. Si on le laisse devenir grand général, tôt ou tard, il portera préjudice à l'État de Zhao. »",
+          "pinyin": "Dànshì Zhào Shě xīnlǐ míngbai, zìjǐ de érzi suīrán duì jūnshì lǐlùn dōu hěn liǎojiě, dànshì méiyǒu shíjì zuòzhàn de jīngyàn, xiǎngfǎ hěn bù fúhé shíjì. Tā céngjīng tōutōu duì qīzi shuō: “Érzi de máobing shì zhǐ huì jiǎng dà dàoli, quēfá shíjì duànliàn, bù néng dāng dàjiàng. Rúguǒ ràng tā dāng le dàjiàng, chízǎo huì hài le Zhàoguó.”"
+        },
+        {
+          "personnage": null,
+          "texte": "几年后，赵奢去世了。这一年正好秦国军队来打赵国，赵国派老将廉颇带20万大军迎战。廉颇根据敌强我弱的形势，命令士兵们坚守阵地，绝对不可主动出战。秦军多次挑战，骂他是胆小鬼，他还是不出兵。这个办法果然非常有效，成功地把秦军捏在了国门之外。渐渐地，秦军无法快速取得胜利，粮食也快没了，有些坚持不住了。",
+          "traduction": "Quelques années plus tard, Zhao She décéda. Cette année-là, l'armée de l'État de Qin vint attaquer l'État de Zhao. L'État de Zhao envoya le vieux général Lian Po avec 200 000 soldats pour faire face à l'ennemi. Lian Po, se basant sur la situation où l'ennemi était fort et eux étaient faibles, ordonna aux soldats de tenir fermement leurs positions et de ne jamais prendre l'initiative d'attaquer. L'armée de Qin le défia plusieurs fois, le traitant de lâche, mais il ne sortit toujours pas. Cette méthode s'avéra très efficace, réussissant à contenir l'armée de Qin en dehors des frontières du pays. Petit à petit, l'armée de Qin ne put obtenir une victoire rapide, et les provisions s'épuisaient, certains ne purent plus tenir.",
+          "pinyin": "Jǐ nián hòu, Zhào Shě qùshì le. Zhè yī nián zhènghǎo Qínguó jūnduì lái dǎ Zhàoguó, Zhàoguó pài lǎojiàng Lián Pō dài èrshí wàn dàjūn yíngzhàn. Lián Pō gēnjù dí qiáng wǒ ruò de xíngshì, mìnglìng shìbīngmen jiānshǒu zhèndì, juéduì bù kě zhǔdòng chūzhàn. Qínjūn duōcì tiǎozhàn, mà tā shì dànxiǎoguǐ, tā háishì bù chūbīng. Zhège bànfǎ guǒrán fēicháng yǒuxiào, chénggōng de bǎ Qínjūn niē zài le guómén zhī wài. Jiànjiàn de, Qínjūn wúfǎ kuàisù qǔdé shènglì, liángshi yě kuài méi le, yǒuxiē jiānchí bù zhù le."
+        },
+        {
+          "personnage": null,
+          "texte": "秦人深知廉颇善于用兵，如果想在短期内打败赵国，必须想办法叫赵国把廉颇调回去。于是，他们在赵国四处散布谣言，说秦军最怕赵括，别的人都不放在眼里。",
+          "traduction": "Les gens de Qin savaient bien que Lian Po était doué pour la stratégie militaire. S'ils voulaient vaincre l'État de Zhao à court terme, ils devaient trouver un moyen de faire rappeler Lian Po par l'État de Zhao. Alors, ils répandirent des rumeurs partout dans l'État de Zhao, disant que l'armée de Qin craignait le plus Zhao Kuo et ne mettait personne d'autre dans leurs yeux.",
+          "pinyin": "Qínrén shēn zhī Lián Pō shànyú yòngbīng, rúguǒ xiǎng zài duǎnqī nèi dǎbài Zhàoguó, bìxū xiǎng bànfǎ jiào Zhàoguó bǎ Lián Pō diào huíqù. Yúshì, tāmen zài Zhàoguó sìchù sànbù yáoyán, shuō Qínjūn zuì pà Zhào Kuò, bié de rén dōu bù fàng zài yǎnlǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "这时，赵王正因廉颇闭门不战而生气呢，听到外面的那些谣言，果然上当了，他派赵括去换回廉颇。赵括的母亲再三阻止赵王任命儿子为大将。说他还没有独立带兵作战的资格。可是，糊涂的赵王哪里听得进去！",
+          "traduction": "À ce moment-là, le roi de Zhao était en colère parce que Lian Po s'enfermait sans combattre. En entendant ces rumeurs extérieures, il tomba effectivement dans le piège. Il envoya Zhao Kuo remplacer Lian Po. La mère de Zhao Kuo tenta à plusieurs reprises d'empêcher le roi de Zhao de nommer son fils général en chef, disant qu'il n'avait pas encore les qualifications pour commander des troupes de manière indépendante. Mais, le roi confus de Zhao n'écouta rien !",
+          "pinyin": "Zhè shí, Zhào Wáng zhèng yīn Lián Pō bìmén bù zhàn ér shēngqì ne, tīngdào wàimiàn de nàxiē yáoyán, guǒrán shàngdàng le, tā pài Zhào Kuò qù huàn huí Lián Pō. Zhào Kuò de mǔqīn zàisān zǔzhǐ Zhào Wáng rènmìng érzi wèi dàjiàng, shuō tā hái méiyǒu dúlì dàibīng zuòzhàn de zīgé. Kěshì, hútú de Zhào Wáng nǎlǐ tīng de jìnqù!"
+        },
+        {
+          "personnage": null,
+          "texte": "公元前260年，赵括带兵出战。一直盲目自信、轻视秦军的他完全改变了廉颇的作战方案，死搬兵书上的理论，主动进攻秦军，结果数十万赵军全部被杀，丢掉了宝贵的生命。",
+          "traduction": "En 260 av. J.-C., Zhao Kuo mena ses troupes au combat. Toujours aveuglément confiant et méprisant l'armée de Qin, il modifia complètement le plan de bataille de Lian Po, appliquant rigidement les théories des traités militaires, et attaqua activement l'armée de Qin. En conséquence, des centaines de milliers de soldats de Zhao furent tous tués, perdant leurs précieuses vies.",
+          "pinyin": "Gōngyuán qián èr bǎi liùshí nián, Zhào Kuò dàibīng chūzhàn. Yīzhí mángmù zìxìn, qīngshì Qínjūn de tā wánquán gǎibiàn le Lián Pō de zuòzhàn fāng'àn, sǐbān bīngshū shàng de lǐlùn, zhǔdòng jìngōng Qínjūn, jiéguǒ shù shí wàn Zhào Jūn quánbù bèi shā, diūdiào le bǎoguì de shēngmìng."
+        },
+        {
+          "personnage": null,
+          "texte": "这就是成语“纸上谈兵”的故事。现在常用这个成语讽刺那些只会空谈理论的人，提醒大家做事一定要灵活，要注意理论联系实际。",
+          "traduction": "C'est l'histoire derrière l'expression idiomatique \"zhǐshàng tánbīng\" (être un stratège en chambre). Cet idiome est maintenant couramment utilisé pour satiriser ceux qui ne savent que parler de théorie, rappelant à tous qu'il faut être flexible dans ce que l'on fait et prêter attention à la combinaison de la théorie et de la pratique.",
+          "pinyin": "Zhè jiù shì chéngyǔ “zhǐshàng tánbīng” de gùshi. Xiànzài chángyòng zhège chéngyǔ fēngcì nàxiē zhǐ huì kōngtán lǐlùn de rén, tíxǐng dàjiā zuòshì yīdìng yào línghuó, yào zhùyì lǐlùn liánxì shíjì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "纸上谈兵",
+          "traduction": "être un stratège en chambre (lit. discuter de tactiques militaires sur papier)",
+          "pinyin": "zhǐshàng tánbīng",
+          "nature": "idm."
+        },
+        {
+          "mot": "军事",
+          "traduction": "affaires militaires",
+          "pinyin": "jūnshì",
+          "nature": "n."
+        },
+        {
+          "mot": "敌人",
+          "traduction": "ennemi",
+          "pinyin": "dírén",
+          "nature": "n."
+        },
+        {
+          "mot": "理论",
+          "traduction": "théorie",
+          "pinyin": "lǐlùn",
+          "nature": "n."
+        },
+        {
+          "mot": "作战",
+          "traduction": "combattre une bataille",
+          "pinyin": "zuòzhàn",
+          "nature": "v."
+        },
+        {
+          "mot": "毛病",
+          "traduction": "défaut, faiblesse",
+          "pinyin": "máobing",
+          "nature": "n."
+        },
+        {
+          "mot": "道理",
+          "traduction": "principe, raison",
+          "pinyin": "dàoli",
+          "nature": "n."
+        },
+        {
+          "mot": "迟早",
+          "traduction": "tôt ou tard",
+          "pinyin": "chízǎo",
+          "nature": "adv."
+        },
+        {
+          "mot": "军队",
+          "traduction": "armée",
+          "pinyin": "jūnduì",
+          "nature": "n."
+        },
+        {
+          "mot": "派",
+          "traduction": "envoyer, assigner, nommer",
+          "pinyin": "pài",
+          "nature": "v."
+        },
+        {
+          "mot": "弱",
+          "traduction": "faible",
+          "pinyin": "ruò",
+          "nature": "adj."
+        },
+        {
+          "mot": "形势",
+          "traduction": "situation, état des affaires",
+          "pinyin": "xíngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "命令",
+          "traduction": "commander; ordre",
+          "pinyin": "mìnglìng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "守",
+          "traduction": "garder, défendre",
+          "pinyin": "shǒu",
+          "nature": "v."
+        },
+        {
+          "mot": "阵地",
+          "traduction": "position, front",
+          "pinyin": "zhèndì",
+          "nature": "n."
+        },
+        {
+          "mot": "绝对",
+          "traduction": "absolu; absolument, définitivement",
+          "pinyin": "juéduì",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "主动",
+          "traduction": "de sa propre initiative",
+          "pinyin": "zhǔdòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "挑战",
+          "traduction": "défier; défi",
+          "pinyin": "tiāozhàn",
+          "nature": "v./n."
+        },
+        {
+          "mot": "骂",
+          "traduction": "maudire, insulter",
+          "pinyin": "mà",
+          "nature": "v."
+        },
+        {
+          "mot": "胆小鬼",
+          "traduction": "lâche",
+          "pinyin": "dànxiǎoguǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "胜利",
+          "traduction": "remporter une victoire",
+          "pinyin": "shènglì",
+          "nature": "v."
+        },
+        {
+          "mot": "调",
+          "traduction": "transférer, déplacer",
+          "pinyin": "diào",
+          "nature": "v."
+        },
+        {
+          "mot": "散布",
+          "traduction": "répandre, diffuser",
+          "pinyin": "sànbù",
+          "nature": "v."
+        },
+        {
+          "mot": "谣言",
+          "traduction": "rumeur",
+          "pinyin": "yáoyán",
+          "nature": "n."
+        },
+        {
+          "mot": "上当",
+          "traduction": "être dupé, se faire avoir",
+          "pinyin": "shàng dàng",
+          "nature": "v.p."
+        },
+        {
+          "mot": "再三",
+          "traduction": "à plusieurs reprises, encore et encore",
+          "pinyin": "zàisān",
+          "nature": "adv."
+        },
+        {
+          "mot": "阻止",
+          "traduction": "arrêter, empêcher",
+          "pinyin": "zǔzhǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "任命",
+          "traduction": "nommer",
+          "pinyin": "rènmìng",
+          "nature": "v."
+        },
+        {
+          "mot": "独立",
+          "traduction": "être autonome, indépendant",
+          "pinyin": "dúlì",
+          "nature": "v."
+        },
+        {
+          "mot": "资格",
+          "traduction": "qualification",
+          "pinyin": "zīgé",
+          "nature": "n."
+        },
+        {
+          "mot": "糊涂",
+          "traduction": "confus, embrouillé",
+          "pinyin": "hútu",
+          "nature": "adj."
+        },
+        {
+          "mot": "公元",
+          "traduction": "ère chrétienne (apr. J.-C.)",
+          "pinyin": "gōngyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "盲目",
+          "traduction": "aveugle, ignorant",
+          "pinyin": "mángmù",
+          "nature": "adj."
+        },
+        {
+          "mot": "轻视",
+          "traduction": "mépriser, déprécier",
+          "pinyin": "qīngshì",
+          "nature": "v."
+        },
+        {
+          "mot": "方案",
+          "traduction": "plan, schéma",
+          "pinyin": "fāng'àn",
+          "nature": "n."
+        },
+        {
+          "mot": "进攻",
+          "traduction": "attaquer, assaillir",
+          "pinyin": "jìngōng",
+          "nature": "v."
+        },
+        {
+          "mot": "宝贵",
+          "traduction": "précieux, de valeur",
+          "pinyin": "bǎoguì",
+          "nature": "adj."
+        },
+        {
+          "mot": "讽刺",
+          "traduction": "satiriser",
+          "pinyin": "fēngcì",
+          "nature": "v."
+        },
+        {
+          "mot": "灵活",
+          "traduction": "flexible, élastique",
+          "pinyin": "línghuó",
+          "nature": "adj."
+        },
+        {
+          "mot": "战国",
+          "traduction": "Période des Royaumes combattants (475 av. J.-C. — 221 av. J.-C.)",
+          "pinyin": "Zhànguó",
+          "nature": "n.p."
+        },
+        {
+          "mot": "赵国",
+          "traduction": "État de Zhao",
+          "pinyin": "Zhàoguó",
+          "nature": "n.p."
+        },
+        {
+          "mot": "赵奢",
+          "traduction": "Zhao She, un célèbre général",
+          "pinyin": "Zhào Shě",
+          "nature": "n.p."
+        },
+        {
+          "mot": "赵括",
+          "traduction": "Zhao Kuo, fils de Zhao She",
+          "pinyin": "Zhào Kuò",
+          "nature": "n.p."
+        },
+        {
+          "mot": "秦国",
+          "traduction": "État de Qin",
+          "pinyin": "Qínguó",
+          "nature": "n.p."
+        },
+        {
+          "mot": "廉颇",
+          "traduction": "Lian Po, un célèbre général",
+          "pinyin": "Lián Pō",
+          "nature": "n.p."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le caractère \"过\" (guò), utilisé comme complément de résultat après un verbe et précédé de \"得\" ou \"不\", exprime l'idée de \"surpasser\", \"dépasser\" ou \"être capable de faire mieux que quelqu'un/quelque chose\".",
+      "sous_points": [
+        {
+          "structure": "V + 得/不 + 过",
+          "description": "Exprime la capacité de surpasser (得过) ou l'incapacité de surpasser (不过) quelqu'un ou quelque chose dans une action donnée. Il est souvent utilisé pour des comparaisons d'aptitudes ou de résultats.",
+          "exemples": [
+            {
+              "texte": "跟别人谈论起军事来，没有人说得过他。",
+              "traduction": "Quand il s'agissait de discuter d'affaires militaires avec d'autres, personne ne pouvait le surpasser (dans l'art de parler).",
+              "pinyin": "Gēn biérén tánlùn qǐ jūnshì lái, méiyǒu rén shuō de guò tā."
+            },
+            {
+              "texte": "年轻人记忆力好，这一点我比不过你们。",
+              "traduction": "Les jeunes ont une bonne mémoire, sur ce point, je ne peux pas vous égaler.",
+              "pinyin": "Niánqīngrén jìyìlì hǎo, zhè yī diǎn wǒ bǐ bù guò nǐmen."
+            },
+            {
+              "texte": "我们的原材料贵，人工费用高，产品在价格上肯定竞争不过他们。",
+              "traduction": "Nos matières premières sont chères, et les coûts de main-d'œuvre sont élevés, nos produits ne peuvent certainement pas les concurrencer en termes de prix.",
+              "pinyin": "Wǒmen de yuáncáiliào guì, réngōng fèiyòng gāo, chǎnpǐn zài jiàgé shàng kěndìng jìngzhēng bù guò tāmen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 迟早 » (chízǎo), adverbe, est souvent suivi d'un verbe et exprime qu'une action ou un événement se produira tôt ou tard.",
+      "sous_points": [
+        {
+          "structure": "迟早 + (会/能) + V",
+          "description": "Utilisé pour indiquer qu'une action ou un événement est inévitable et se produira à un moment donné, que ce soit tôt ou tard.",
+          "exemples": [
+            {
+              "texte": "如果让他当了大将，迟早会害了赵国。",
+              "traduction": "Si on le laisse devenir grand général, tôt ou tard, il portera préjudice à l'État de Zhao.",
+              "pinyin": "Rúguǒ ràng tā dāng le dàjiàng, chízǎo huì hài le Zhàoguó."
+            },
+            {
+              "texte": "随着网络技术的发展，这些问题迟早都会得到解决。",
+              "traduction": "Avec le développement de la technologie Internet, ces problèmes seront résolus tôt ou tard.",
+              "pinyin": "Suízhe wǎngluò jìshù de fāzhǎn, zhèxiē wèntí chízǎo dōu huì dédào jiějué."
+            },
+            {
+              "texte": "如果不重视技术研究和产品开发，我们迟早会被别人挤出市场。",
+              "traduction": "Si nous ne prêtons pas attention à la recherche technologique et au développement de produits, nous serons tôt ou tard évincés du marché par d'autres.",
+              "pinyin": "Rúguǒ bù zhòngshì jìshù yánjiū hé chǎnpǐn kāifā, wǒmen chízǎo huì bèi biérén jǐ chū shìchǎng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 再三 » (zàisān), adverbe, signifie « à plusieurs reprises », « encore et encore ». Il est souvent suivi d'un verbe, et peut parfois être utilisé après un verbe sans objet.",
+      "sous_points": [
+        {
+          "structure": "再三 + V (+ O)",
+          "description": "Indique qu'une action est répétée de manière insistante ou que quelque chose est considéré à plusieurs reprises.",
+          "exemples": [
+            {
+              "texte": "赵括的母亲再三阻止赵王任命儿子为大将，……",
+              "traduction": "La mère de Zhao Kuo tenta à plusieurs reprises d'empêcher le roi de Zhao de nommer son fils général en chef,……",
+              "pinyin": "Zhào Kuò de mǔqīn zàisān zǔzhǐ Zhào Wáng rènmìng érzi wèi dàjiàng,……"
+            },
+            {
+              "texte": "我最近这段时间特别忙，实在没时间参加小王的活动，可他再三邀请，出于礼貌，我只好答应了。",
+              "traduction": "J'ai été très occupé ces derniers temps et je n'avais vraiment pas le temps de participer à l'activité de Xiao Wang, mais il a insisté à plusieurs reprises pour m'inviter, par courtoisie, j'ai dû accepter.",
+              "pinyin": "Wǒ zuìjìn zhè duàn shíjiān tèbié máng, shízài méi shíjiān cānjiā Xiǎo Wáng de huódòng, kě tā zàisān yāoqǐng, chūyú lǐmào, wǒ zhǐhǎo dāyìng le."
+            },
+            {
+              "texte": "朋友请他做公司的总经理，他考虑再三，最后还是客气地拒绝了。",
+              "traduction": "Un ami l'a invité à devenir directeur général de l'entreprise, il a réfléchi à plusieurs reprises et a finalement refusé poliment.",
+              "pinyin": "Péngyou qǐng tā zuò gōngsī de zǒngjīnglǐ, tā kǎolǜ zàisān, zuìhòu háishì kèqi de jùjué le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

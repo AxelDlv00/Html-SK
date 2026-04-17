@@ -1,0 +1,558 @@
+{
+  "leçon": 20,
+  "titre": "金鸡窝",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "姥姥住的村东池塘畔有一块椭圆形的大石头。那石头中间凹陷，像个鸡窝，村里人叫它金鸡窝。",
+          "traduction": "Sur la rive de l'étang à l'est du village où vivait ma grand-mère, il y avait une grande pierre ovale. Cette pierre était creusée au milieu, comme un poulailler, et les villageois l'appelaient le Nid d'or.",
+          "pinyin": "Lǎolao zhù de cūn dōng chítáng pàn yǒu yī kuài tuǒyuánxíng de dà shítou. Nà shítou zhōngjiān āoxiàn, xiàng gè jīwō, cūnlǐ rén jiào tā Jīnjīwō."
+        },
+        {
+          "personnage": null,
+          "texte": "金鸡窝外表有些古怪，红色的石头，上面镶嵌着些不同色彩、不同形状、或坚硬或不十分坚硬的小石头，像件工艺品，很是美观别致。",
+          "traduction": "L'extérieur du Nid d'or était un peu étrange, une pierre rouge incrustée de petites pierres de différentes couleurs, formes, dures ou moins dures, comme une œuvre d'art, très belle et originale.",
+          "pinyin": "Jīnjīwō wàibiǎo yǒuxiē gǔguài, hóngsè de shítou, shàngmiàn xiāngqiànzhe xiē bùtóng sècǎi, bùtóng xíngzhuàng, huò jiānyìng huò bù shífēn jiānyìng de xiǎo shítou, xiàng jiàn gōngyìpǐn, hěn shì měiguān biézhì."
+        },
+        {
+          "personnage": null,
+          "texte": "我们小时候都喜欢坐在石头上，把脚浸泡在水里。老人们见了，就会责怪：“嗨，坐在金鸡窝上，想干吗呀！”我被说得糊涂，就去问姥姥，这才得知那个久远的传说。",
+          "traduction": "Quand nous étions petits, nous aimions tous nous asseoir sur la pierre et plonger nos pieds dans l'eau. Quand les aînés nous voyaient, ils nous réprimandaient : \"Hé, qu'est-ce que vous faites assis sur le Nid d'or !\" J'étais confus par ce qu'ils disaient, alors j'ai demandé à ma grand-mère, et c'est ainsi que j'ai appris cette ancienne légende.",
+          "pinyin": "Wǒmen xiǎoshíhou dōu xǐhuan zuò zài shítou shàng, bǎ jiǎo jìnpào zài shuǐ lǐ. Lǎorénmen jiàn le, jiù huì zéguài: “Hēi, zuò zài Jīnjīwō shàng, xiǎng gànmá ya!” Wǒ bèi shuō dé hútú, jiù qù wèn lǎolao, zhè cái dézhī nàgè jiǔyuǎn de chuánshuō."
+        },
+        {
+          "personnage": null,
+          "texte": "姥爷祖父的祖父宋家有几兄弟，大家起早贪黑，废寝忘食，勤劳加勤俭，日子过得还算富裕。",
+          "traduction": "Le grand-père du grand-père de mon grand-père, la famille Song, avait plusieurs frères. Ils travaillaient du matin au soir, oubliant de manger et de dormir, travaillant dur et étant économes, et leurs jours étaient plutôt prospères.",
+          "pinyin": "Lǎoye zǔfù de zǔfù Sòngjiā yǒu jǐ xiōngdì, dàjiā qǐzǎo tānhēi, fèiqǐn-wàngshí, qínláo jiā qínjiǎn, rìzi guò dé hái suàn fùyù."
+        },
+        {
+          "personnage": null,
+          "texte": "农历年将近，宋家三祖爷早早下了地，突然看到了一窝小鸡。那小鸡仿佛刚出窝没几天，况且是乌黑乌黑的身子，可爱极了，跟随着母鸡，四处寻觅，像是在找食。",
+          "traduction": "Le Nouvel An lunaire approchait, et le troisième grand-père de la famille Song était descendu tôt aux champs quand il a soudainement vu une couvée de poussins. Ces poussins semblaient n'être sortis du nid que depuis quelques jours, et de plus, ils avaient un corps d'un noir de jais, si mignon, suivant la poule, cherchant partout, comme s'ils cherchaient à manger.",
+          "pinyin": "Nónglì nián jiāngjìn, Sòngjiā sān zǔyé zǎozǎo xià le dì, túrán kàn dào le yī wō xiǎo jī. Nà xiǎo jī fǎngfú gāng chū wō méi jǐ tiān, kuàngqiě shì wūhēi wūhēi de shēnzi, kě'ài jí le, gēnsuízhe mǔjī, sìchù xúnmì, xiàng shì zài zhǎoshí."
+        },
+        {
+          "personnage": null,
+          "texte": "三祖爷颇感诧异，大冬天的，这里离村子又远，分明不该有这么小的鸡仔呀！三祖爷去捉小鸡，小鸡想隐蔽自己，跑着往干草丛里扎。三祖爷顺手拣起一块砖撇过去，一下砸中了一只小鸡。小鸡就地打了个滚，瞬间变成了一块金子。这时候，老母鸡急了，跳起来在三祖爷膝盖下边就是一口，三祖爷疼得要命，哼哼着，路也走不动了，只好拣个树枝当拐杖拄着，一瘸一拐地回了家。",
+          "traduction": "Le troisième grand-père fut assez étonné : en plein hiver, cet endroit était loin du village, il ne devait manifestement pas y avoir d'aussi petits poussins ! Le troisième grand-père alla attraper les poussins, qui, voulant se cacher, coururent se fourrer dans les herbes sèches. Le troisième grand-père ramassa une brique d'un geste rapide et la lança, frappant un poussin. Le poussin roula sur place et se transforma instantanément en un morceau d'or. À ce moment-là, la vieille poule devint furieuse, sauta et mordit le troisième grand-père juste sous le genou. Le troisième grand-père souffrait horriblement, gémissait, ne pouvait plus marcher. Il dut ramasser une branche pour l'utiliser comme béquille et rentra chez lui en boitant.",
+          "pinyin": "Sān zǔyé pō gǎn chàyì, dà dōngtiān de, zhèlǐ lí cūnzi yòu yuǎn, fēnmíng bù gāi yǒu zhème xiǎo de jīzǎi ya! Sān zǔyé qù zhuō xiǎo jī, xiǎo jī xiǎng yǐnbì zìjǐ, pǎozhe wǎng gāncǎocóng lǐ zā. Sān zǔyé shùnshǒu jiǎn qǐ yī kuài zhuān piě guòqù, yī xià zá zhòng le yī zhī xiǎo jī. Xiǎo jī jiùdì dǎ le gè gǔn, shùnjiān biàn chéng le yī kuài jīnzi. Zhè shíhou, lǎo mǔjī jí le, tiào qǐlái zài sān zǔyé xīgài xiàbian jiù shì yī kǒu, sān zǔyé téng dé yàomìng, hēnghengzhe, lù yě zǒu bù dòng le, zhǐhǎo jiǎn gè shùzhī dāng guǎizhàng zhǔzhe, yīquéquǎiguǎi de huí le jiā."
+        },
+        {
+          "personnage": null,
+          "texte": "回到家，三祖爷把事情跟家里人一说，大家赶到地里，可怎么也找不着那窝鸡。大家开始在附近挖掘，挖了个大坑，结果还是没有看到鸡，只是挖出了那块像鸡窝一样的大石头。他们把那石头抬回村里，因为形状不规则，派不上什么用场，最后就扔在了池塘边。",
+          "traduction": "De retour à la maison, le troisième grand-père raconta l'histoire à sa famille. Tous se précipitèrent aux champs, mais ils ne purent retrouver la couvée de poussins. Ils commencèrent à creuser à proximité, creusèrent un grand trou, mais ne virent toujours pas de poussins, ils ne firent que déterrer la grande pierre qui ressemblait à un nid de poule. Ils ramenèrent la pierre au village, mais comme sa forme était irrégulière, elle ne pouvait servir à rien, alors ils la jetèrent finalement au bord de l'étang.",
+          "pinyin": "Huí dào jiā, sān zǔyé bǎ shìqing gēn jiālǐ rén yī shuō, dàjiā gǎndào dì lǐ, kě zěnme yě zhǎobuzháo nà wō jī. Dàjiā kāishǐ zài fùjìn wājué, wā le gè dà kēng, jiéguǒ háishì méiyǒu kàndào jī, zhǐshì wā chū le nà kuài xiàng jīwō yīyàng de dà shítou. Tāmen bǎ nà shítou tái huí cūnlǐ, yīnwèi xíngzhuàng bù guīzé, pài bù shàng shénme yòngchǎng, zuìhòu jiù rēng zài le chítáng biān."
+        },
+        {
+          "personnage": null,
+          "texte": "三祖爷受伤的腿一直发炎，疼得下不了床。一个身强力壮的小伙子，咋能光躺在床上呢？三祖爷只好用那金子换了钱去看病。还算侥幸，金子换来的钱用完了，三祖爷的腿也好了。三祖爷尝到了久病不愈的滋味，后来逢人就说，真是得不偿失，早知道这样，宁肯当初不搭理那窝小鸡。",
+          "traduction": "La jambe blessée du troisième grand-père était constamment enflammée, il avait tellement mal qu'il ne pouvait pas sortir du lit. Comment un jeune homme fort et robuste pouvait-il rester juste couché au lit ? Le troisième grand-père dut échanger l'or contre de l'argent pour se soigner. Heureusement, quand l'argent issu de l'or fut dépensé, la jambe du troisième grand-père était aussi guérie. Le troisième grand-père avait goûté à l'amertume d'une longue maladie non guérie, et plus tard, il disait à qui voulait l'entendre : c'était vraiment une perte sèche ; si j'avais su, j'aurais préféré ne pas m'occuper de cette couvée de poussins à l'époque.",
+          "pinyin": "Sān zǔyé shòushāng de tuǐ yīzhí fāyán, téng dé xià bù liǎo chuáng. Yīgè shēnqiánglìzhuàng de xiǎohuǒzi, zǎ néng guāng tǎng zài chuáng shàng ne? Sān zǔyé zhǐhǎo yòng nà jīnzi huàn le qián qù kànbìng. Hái suàn jiáoxìng, jīnzi huàn lái de qián yòng wán le, sān zǔyé de tuǐ yě hǎo le. Sān zǔyé cháng dào le jiǔ bìng bù yù de zīwèi, hòulái féng rén jiù shuō, zhēnshi débùchángshī, zǎo zhīdào zhèyàng, nìngkěn dāngchū bù dālǐ nà wō xiǎo jī."
+        },
+        {
+          "personnage": null,
+          "texte": "三祖爷的故事告诫后人，做人不要欲望太多，不要贪婪。东西不是你",
+          "traduction": "L'histoire du troisième grand-père avertit les générations futures : il ne faut pas avoir trop de désirs, ne pas être gourmand. Ce qui n'est pas à toi...",
+          "pinyin": "Sān zǔyé de gùshi gàojiè hòurén, zuòrén bù yào yùwàng tài duō, bù yào tānlán. Dōngxi bù shì nǐ"
+        },
+        {
+          "personnage": null,
+          "texte": "的就不要去争夺，就是争来，也守不住。倒不如付出一分努力，得到一分收获，过平稳和顺的日子。",
+          "traduction": "ce qui n'est pas à toi, ne va pas le disputer. Même si tu le disputes et l'obtiens, tu ne pourras pas le garder. Il vaut mieux faire un effort, obtenir une récolte, et vivre des jours calmes et paisibles.",
+          "pinyin": "de jiù bùyào qù zhēngduó, jiùshì zhēng lái, yě shǒubuzhù. Dàobùrú fùchū yī fēn nǔlì, dédào yī fēn shōuhuò, guò píngwěn héshùn de rìzi."
+        },
+        {
+          "personnage": null,
+          "texte": "后来，三祖爷的故事传了一代又一代，宋家的子孙也有做了官的，但没有人敢贪污、贿赂、不择手段，因为他们心里都有一个“金鸡窝”。",
+          "traduction": "Plus tard, l'histoire du troisième grand-père fut transmise de génération en génération. Certains descendants de la famille Song devinrent fonctionnaires, mais personne n'osait se livrer à la corruption, à la concussion ou à des moyens détournés, car ils avaient tous un \"Nid d'or\" dans leur cœur.",
+          "pinyin": "Hòulái, Sān zǔyé de gùshi chuán le yī dài yòu yī dài, Sòngjiā de zǐsūn yě yǒu zuò le guān de, dàn méiyǒu rén gǎn tānwū, huìlù, bùzé-shǒuduàn, yīnwèi tāmen xīnlǐ dōu yǒu yīgè “Jīnjīwō”."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "窝",
+      "traduction": "nid",
+      "pinyin": "wō",
+      "nature": "n."
+    },
+    {
+      "mot": "畔",
+      "traduction": "côté, rive",
+      "pinyin": "pàn",
+      "nature": "n."
+    },
+    {
+      "mot": "椭圆",
+      "traduction": "ellipse, ovale",
+      "pinyin": "tuǒyuán",
+      "nature": "n."
+    },
+    {
+      "mot": "外表",
+      "traduction": "apparence (extérieure), extérieur",
+      "pinyin": "wàibiǎo",
+      "nature": "n."
+    },
+    {
+      "mot": "镶嵌",
+      "traduction": "incruster, sertir, monter",
+      "pinyin": "xiāngqiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "坚硬",
+      "traduction": "dur, solide",
+      "pinyin": "jiānyìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "工艺品",
+      "traduction": "artisanat, œuvre d'art",
+      "pinyin": "gōngyìpǐn",
+      "nature": "n."
+    },
+    {
+      "mot": "美观",
+      "traduction": "beau, artistique, agréable à l'œil",
+      "pinyin": "měiguān",
+      "nature": "adj."
+    },
+    {
+      "mot": "别致",
+      "traduction": "original, nouveau, exquis",
+      "pinyin": "biézhì",
+      "nature": "adj."
+    },
+    {
+      "mot": "浸泡",
+      "traduction": "tremper, immerger",
+      "pinyin": "jìnpào",
+      "nature": "v."
+    },
+    {
+      "mot": "责怪",
+      "traduction": "blâmer",
+      "pinyin": "zéguài",
+      "nature": "v."
+    },
+    {
+      "mot": "嗨",
+      "traduction": "hé, salut (interjection)",
+      "pinyin": "hēi",
+      "nature": "int."
+    },
+    {
+      "mot": "祖父",
+      "traduction": "grand-père (paternel)",
+      "pinyin": "zǔfù",
+      "nature": "n."
+    },
+    {
+      "mot": "废寝忘食",
+      "traduction": "(être tellement absorbé ou occupé que) l'on en oublie de manger et de dormir",
+      "pinyin": "fèiqǐn-wàngshí",
+      "nature": "id."
+    },
+    {
+      "mot": "勤俭",
+      "traduction": "travailleur et économe",
+      "pinyin": "qínjiǎn",
+      "nature": "adj."
+    },
+    {
+      "mot": "富裕",
+      "traduction": "aisé, bien nanti",
+      "pinyin": "fùyù",
+      "nature": "adj."
+    },
+    {
+      "mot": "农历",
+      "traduction": "calendrier lunaire",
+      "pinyin": "nónglì",
+      "nature": "n."
+    },
+    {
+      "mot": "将近",
+      "traduction": "près de, presque, environ",
+      "pinyin": "jiāngjìn",
+      "nature": "adv."
+    },
+    {
+      "mot": "况且",
+      "traduction": "de plus, en outre, d'ailleurs",
+      "pinyin": "kuàngqiě",
+      "nature": "conj."
+    },
+    {
+      "mot": "乌黑",
+      "traduction": "noir de jais, d'un noir profond",
+      "pinyin": "wūhēi",
+      "nature": "adj."
+    },
+    {
+      "mot": "跟随",
+      "traduction": "suivre",
+      "pinyin": "gēnsuí",
+      "nature": "v."
+    },
+    {
+      "mot": "寻觅",
+      "traduction": "chercher, rechercher",
+      "pinyin": "xúnmì",
+      "nature": "v."
+    },
+    {
+      "mot": "鸡仔",
+      "traduction": "poussin",
+      "pinyin": "jīzǎi",
+      "nature": "n."
+    },
+    {
+      "mot": "隐蔽",
+      "traduction": "cacher, dissimuler",
+      "pinyin": "yǐnbì",
+      "nature": "v."
+    },
+    {
+      "mot": "撇",
+      "traduction": "lancer, jeter",
+      "pinyin": "piě",
+      "nature": "v."
+    },
+    {
+      "mot": "砸中",
+      "traduction": "frapper, atteindre",
+      "pinyin": "zá zhòng",
+      "nature": "v."
+    },
+    {
+      "mot": "就地",
+      "traduction": "sur place",
+      "pinyin": "jiùdì",
+      "nature": "adv."
+    },
+    {
+      "mot": "打滚",
+      "traduction": "rouler (sur le sol)",
+      "pinyin": "dǎgǔn",
+      "nature": "v."
+    },
+    {
+      "mot": "瞬间",
+      "traduction": "instant, en un instant",
+      "pinyin": "shùnjiān",
+      "nature": "n."
+    },
+    {
+      "mot": "膝盖",
+      "traduction": "genou",
+      "pinyin": "xīgài",
+      "nature": "n."
+    },
+    {
+      "mot": "要命",
+      "traduction": "extrêmement, terriblement; mortel",
+      "pinyin": "yàomìng",
+      "nature": "adj./adv."
+    },
+    {
+      "mot": "哼哼",
+      "traduction": "gémir, grogner",
+      "pinyin": "hēngheng",
+      "nature": "v."
+    },
+    {
+      "mot": "拐杖",
+      "traduction": "béquille, canne",
+      "pinyin": "guǎizhàng",
+      "nature": "n."
+    },
+    {
+      "mot": "拄",
+      "traduction": "s'appuyer (sur une canne)",
+      "pinyin": "zhǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "一瘸一拐",
+      "traduction": "boiter, claudiquer",
+      "pinyin": "yīquéquǎiguǎi",
+      "nature": "id."
+    },
+    {
+      "mot": "赶到",
+      "traduction": "se précipiter (vers un lieu)",
+      "pinyin": "gǎndào",
+      "nature": "v."
+    },
+    {
+      "mot": "找不着",
+      "traduction": "ne pas pouvoir trouver",
+      "pinyin": "zhǎobuzháo",
+      "nature": "v."
+    },
+    {
+      "mot": "挖掘",
+      "traduction": "creuser, excaver",
+      "pinyin": "wājué",
+      "nature": "v."
+    },
+    {
+      "mot": "坑",
+      "traduction": "fosse, trou",
+      "pinyin": "kēng",
+      "nature": "n."
+    },
+    {
+      "mot": "抬",
+      "traduction": "soulever, porter",
+      "pinyin": "tái",
+      "nature": "v."
+    },
+    {
+      "mot": "不规则",
+      "traduction": "irrégulier",
+      "pinyin": "bùguīzé",
+      "nature": "adj."
+    },
+    {
+      "mot": "派不上用场",
+      "traduction": "être inutile, ne servir à rien",
+      "pinyin": "pài bù shàng yòngchǎng",
+      "nature": "id."
+    },
+    {
+      "mot": "扔",
+      "traduction": "jeter, lancer",
+      "pinyin": "rēng",
+      "nature": "v."
+    },
+    {
+      "mot": "发炎",
+      "traduction": "s'enflammer, être inflammé",
+      "pinyin": "fāyán",
+      "nature": "v."
+    },
+    {
+      "mot": "身强力壮",
+      "traduction": "fort et robuste, en pleine santé",
+      "pinyin": "shēnqiánglìzhuàng",
+      "nature": "id."
+    },
+    {
+      "mot": "咋",
+      "traduction": "comment, pourquoi (familier)",
+      "pinyin": "zǎ",
+      "nature": "adv."
+    },
+    {
+      "mot": "光",
+      "traduction": "seulement, simplement",
+      "pinyin": "guāng",
+      "nature": "adv."
+    },
+    {
+      "mot": "侥幸",
+      "traduction": "heureusement, par chance",
+      "pinyin": "jiáoxìng",
+      "nature": "adv."
+    },
+    {
+      "mot": "久病不愈",
+      "traduction": "maladie de longue durée qui ne guérit pas",
+      "pinyin": "jiǔ bìng bù yù",
+      "nature": "id."
+    },
+    {
+      "mot": "滋味",
+      "traduction": "goût, saveur; sentiment, expérience",
+      "pinyin": "zīwèi",
+      "nature": "n."
+    },
+    {
+      "mot": "逢人",
+      "traduction": "rencontrer des gens, à chaque fois qu'on rencontre quelqu'un",
+      "pinyin": "féngrén",
+      "nature": "v."
+    },
+    {
+      "mot": "得不偿失",
+      "traduction": "le jeu n'en vaut pas la chandelle, les gains ne compensent pas les pertes",
+      "pinyin": "débùchángshī",
+      "nature": "id."
+    },
+    {
+      "mot": "宁肯",
+      "traduction": "préférer, plutôt que",
+      "pinyin": "nìngkěn",
+      "nature": "adv."
+    },
+    {
+      "mot": "搭理",
+      "traduction": "prêter attention à, s'occuper de",
+      "pinyin": "dālǐ",
+      "nature": "v."
+    },
+    {
+      "mot": "告诫",
+      "traduction": "avertir, admonter",
+      "pinyin": "gàojiè",
+      "nature": "v."
+    },
+    {
+      "mot": "后人",
+      "traduction": "générations futures",
+      "pinyin": "hòurén",
+      "nature": "n."
+    },
+    {
+      "mot": "欲望",
+      "traduction": "désir, envie",
+      "pinyin": "yùwàng",
+      "nature": "n."
+    },
+    {
+      "mot": "贪婪",
+      "traduction": "avide, cupide",
+      "pinyin": "tānlán",
+      "nature": "adj."
+    },
+    {
+      "mot": "争夺",
+      "traduction": "disputer, se battre pour",
+      "pinyin": "zhēngduó",
+      "nature": "v."
+    },
+    {
+      "mot": "贪污",
+      "traduction": "corrompre, détourner des fonds",
+      "pinyin": "tānwū",
+      "nature": "v."
+    },
+    {
+      "mot": "贿赂",
+      "traduction": "soudoyer",
+      "pinyin": "huìlù",
+      "nature": "v."
+    },
+    {
+      "mot": "不择手段",
+      "traduction": "par tous les moyens, sans scrupules",
+      "pinyin": "bùzé-shǒuduàn",
+      "nature": "id."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La conjonction \"况且\" est utilisée au début d'une deuxième proposition pour ajouter une nouvelle raison en plus des raisons existantes.",
+      "sous_points": [
+        {
+          "structure": "况且",
+          "description": "Utilisé pour ajouter une raison supplémentaire ou un fait pour renforcer un argument ou une explication.",
+          "exemples": [
+            {
+              "texte": "那小鸡仿佛刚出窝没几天，况且是乌黑乌黑的身子，可爱极了。",
+              "traduction": "Ces poussins semblaient n'être sortis du nid que depuis quelques jours, et de plus, ils avaient un corps d'un noir de jais, si mignon.",
+              "pinyin": "Nà xiǎo jī fǎngfú gāng chū wō méi jǐ tiān, kuàngqiě shì wūhēi wūhēi de shēnzi, kě'ài jí le."
+            },
+            {
+              "texte": "这套房子交通方便，附近有书店，况且房租又不贵，真是再合适不过了。",
+              "traduction": "Cet appartement est bien desservi par les transports, il y a une librairie à proximité, et en plus le loyer n'est pas cher, c'est vraiment parfait.",
+              "pinyin": "Zhè tào fángzi jiāotōng fāngbiàn, fùjìn yǒu shūdiàn, kuàngqiě fángzū yòu bù guì, zhēnshi zài héshì bùguò le."
+            },
+            {
+              "texte": "虽然这工作很苦，但我不想离开现在的岗位。原因很简单，我在石油行业工作了20多年，有份难舍的情感，况且我也热爱自己的专业，还想有所成就。",
+              "traduction": "Bien que ce travail soit très difficile, je ne veux pas quitter mon poste actuel. La raison est simple : je travaille dans l'industrie pétrolière depuis plus de 20 ans, j'y suis attaché émotionnellement, et de plus, j'aime ma profession et je souhaite encore réaliser des choses.",
+              "pinyin": "Suīrán zhè gōngzuò hěn kǔ, dàn wǒ bù xiǎng líkāi xiànzài de gǎngwèi. Yuányīn hěn jiǎndān, wǒ zài shíyóu hángyè gōngzuò le 20 duō nián, yǒu fèn nán shě de qínggǎn, kuàngqiě wǒ yě rè'ài zìjǐ de zhuānyè, hái xiǎng yǒu suǒ chéngjiù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adjectif \"大\" est utilisé devant certaines saisons, périodes ou fêtes pour exprimer l'emphase.",
+      "sous_points": [
+        {
+          "structure": "大 + (moment/saison/fête)",
+          "description": "Utilisé pour souligner la période ou l'événement, souvent pour exprimer un sentiment de pleine appréciation ou une légère exaspération.",
+          "exemples": [
+            {
+              "texte": "他一大清早就不知道忙什么去了。",
+              "traduction": "Tôt le matin, il est parti faire on ne sait quoi.",
+              "pinyin": "Tā yī dà qīngzǎo jiù bù zhīdào máng shénme qù le."
+            },
+            {
+              "texte": "大周末的，让人家多睡会吧。",
+              "traduction": "C'est un grand week-end, laisse-les dormir un peu plus.",
+              "pinyin": "Dà zhōumò de, ràng rénjiā duō shuì huì ba."
+            },
+            {
+              "texte": "三祖爷颇感诧异，大冬天的，这里离村子又远，分明不该有这么小的鸡仔呀！",
+              "traduction": "Le troisième grand-père fut assez étonné : en plein hiver, cet endroit était loin du village, il ne devait manifestement pas y avoir d'aussi petits poussins !",
+              "pinyin": "Sān zǔyé pō gǎn chàyì, dà dōngtiān de, zhèlǐ lí cūnzi yòu yuǎn, fēnmíng bù gāi yǒu zhème xiǎo de jīzǎi ya!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "\"倒不如\" exprime le choix d'une option après avoir comparé plusieurs aspects. Il est souvent utilisé en combinaison avec \"与其\".",
+      "sous_points": [
+        {
+          "structure": "[与其...], 倒不如...",
+          "description": "Signifie 'plutôt que de... il vaudrait mieux...'. Indique une préférence pour une action par rapport à une autre, souvent perçue comme moins bonne ou inefficace.",
+          "exemples": [
+            {
+              "texte": "假期所有的旅游景点都是人山人海，就算能买上车票，也玩儿不好，倒不如在家清清静静看看书，听听音乐。",
+              "traduction": "Pendant les vacances, tous les sites touristiques sont bondés de monde. Même si l'on arrive à acheter un billet, on ne s'amusera pas bien. Il vaut mieux rester tranquillement à la maison, lire des livres et écouter de la musique.",
+              "pinyin": "Jiàqī suǒyǒu de lǚyóu jǐngdiǎn dōu shì rénshānrénhǎi, jiùsuàn néng mǎi shàng chēpiào, yě wánr bù hǎo, dàobùrú zài jiā qīngqīngjìngjìng kàn kàn shū, tīng tīng yīnyuè."
+            },
+            {
+              "texte": "东西不是你的就不要去争夺。就是争来，也守不住。倒不如付出一分努力，得到一分收获，过平稳和顺的日子。",
+              "traduction": "Ce qui n'est pas à toi, ne va pas le disputer. Même si tu le disputes et l'obtiens, tu ne pourras pas le garder. Il vaut mieux faire un effort, obtenir une récolte, et vivre des jours calmes et paisibles.",
+              "pinyin": "Dōngxi bù shì nǐ de jiù bùyào qù zhēngduó. Jiùshì zhēng lái, yě shǒubuzhù. Dàobùrú fùchū yī fēn nǔlì, dédào yī fēn shōuhuò, guò píngwěn héshùn de rìzi."
+            },
+            {
+              "texte": "翻开相册，我不禁肃然起敬，与其说这是一本相册，倒不如说这是他大半生的历史。",
+              "traduction": "En ouvrant l'album photo, je n'ai pu m'empêcher de ressentir un respect profond. Plutôt que de dire que c'est un album photo, il vaudrait mieux dire que c'est l'histoire de la majeure partie de sa vie.",
+              "pinyin": "Fān kāi xiàngcè, wǒ bùjīn sùránqíjìng, yǔqí shuō zhè shì yī běn xiàngcè, dàobùrú shuō zhè shì tā dàbànsheng de lìshǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Différence entre \"将近\" et \"将要\".",
+      "sous_points": [
+        {
+          "structure": "将近 vs 将要",
+          "description": "Comparaison de deux adverbes exprimant l'approche d'un événement ou d'une quantité.",
+          "exemples": [
+            {
+              "texte": "将近 (adv.) : Derrière, il y a souvent un nom exprimant le temps ou la quantité. Indique l'approche d'un certain temps ou d'une certaine quantité. Exemples: 农历年将近，宋家三祖爷早早下了地。(Le Nouvel An lunaire approchait, et le troisième grand-père de la famille Song était descendu tôt aux champs.) 快到将近半夜了。(Il est presque minuit.) 将近五十岁的人了。(Une personne d'environ cinquante ans.)",
+              "traduction": "将近 (adv.) : Derrière, il y a souvent un nom exprimant le temps ou la quantité. Indique l'approche d'un certain temps ou d'une certaine quantité. Exemples: Le Nouvel An lunaire approchait, et le troisième grand-père de la famille Song était descendu tôt aux champs. Il est presque minuit. Une personne d'environ cinquante ans.",
+              "pinyin": "Jiāngjìn (fùcí) : Hòumiàn cháng gēn biǎoshì shíjiān, shùliàng de míngcí. Yǐnshì jí jiēzhìnán, shíjiān huò shùliàng. Lìrú: Nónglì nián jiāngjìn, Sòngjiā sān zǔyé zǎozǎo xià le dì. Kuài dào jiāngjìn bànyè le. Jiāngjìn wǔshí suì de rén le."
+            },
+            {
+              "texte": "将要 (adv.) : Derrière, il y a souvent un verbe ou un groupe verbal. Indique qu'une action est sur le point de se produire ou de commencer. Exemples: 如果经济状况不改善，不少工人将要面临失业。(Si la situation économique ne s'améliore pas, de nombreux travailleurs seront bientôt confrontés au chômage.) 飞机将要起飞。(L'avion est sur le point de décoller.) 他将要退休了。(Il va bientôt prendre sa retraite.)",
+              "traduction": "将要 (adv.) : Derrière, il y a souvent un verbe ou un groupe verbal. Indique qu'une action est sur le point de se produire ou de commencer. Exemples: Si la situation économique ne s'améliore pas, de nombreux travailleurs seront bientôt confrontés au chômage. L'avion est sur le point de décoller. Il va bientôt prendre sa retraite.",
+              "pinyin": "Jiāngyào (fùcí) : Hòumiàn cháng gēn dòngcí huò dòngcí duǎnyǔ. Yǐnshì kuàiyào fāshēng huò jìnxíng mǒugè dòngzuò. Lìrú: Rúguǒ jīngjì zhuàngkuàng bù gǎishàn, bù shǎo gōngrén jiāngyào miànlín shīyè. Fēijī jiāngyào qǐfēi. Tā jiāngyào tuìxiū le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

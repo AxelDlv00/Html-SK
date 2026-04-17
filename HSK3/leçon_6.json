@@ -1,0 +1,350 @@
+{
+  "leçon": 6,
+  "titre": "怎么突然找不到了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周明",
+          "texte": "我的眼镜呢？怎么突然找不到了？你看见了吗？",
+          "traduction": "Où sont mes lunettes ? Pourquoi sont-elles soudainement introuvables ? Tu les as vues ?",
+          "pinyin": "Zhōu Míng: Wǒ de yǎnjìng ne? Zěnme túrán zhǎo bu dào le? Nǐ kànjiàn le ma?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "我没看见啊。",
+          "traduction": "Non, je ne les ai pas vues.",
+          "pinyin": "Zhōu tàitai: Wǒ méi kànjiàn a."
+        },
+        {
+          "personnage": "周明",
+          "texte": "我离不开眼镜，没有眼镜，我一个字也看不清楚。",
+          "traduction": "Je ne peux pas me passer de mes lunettes, sans lunettes, je ne peux pas voir un seul mot clairement.",
+          "pinyin": "Zhōu Míng: Wǒ lí bu kāi yǎnjìng, méiyǒu yǎnjìng, wǒ yí ge zì yě kàn bu qīngchu."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "你去房间找找，是不是刚才放在桌子上了？",
+          "traduction": "Va chercher dans la pièce, peut-être que tu les as posées sur la table tout à l'heure ?",
+          "pinyin": "Zhōu tàitai: Nǐ qù fángjiān zhǎozhao, shì bu shì gāngcái fàng zài zhuōzi shang le?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "我怎么看得到啊？你快过来帮忙啊。",
+          "traduction": "Comment pourrais-je voir ? Viens vite m'aider !",
+          "pinyin": "Zhōu Míng: Wǒ zěnme kàn de dào a? Nǐ kuài guòlái bāng máng a."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "好吧，我帮你去找找。",
+          "traduction": "D'accord, je vais t'aider à chercher.",
+          "pinyin": "Zhōu tàitai: Hǎo ba, wǒ bāng nǐ qù zhǎozhao."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "眼镜",
+          "traduction": "lunettes",
+          "pinyin": "yǎnjìng",
+          "nature": "n."
+        },
+        {
+          "mot": "突然",
+          "traduction": "soudainement",
+          "pinyin": "túrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "离开",
+          "traduction": "quitter, se séparer de",
+          "pinyin": "líkāi",
+          "nature": "v."
+        },
+        {
+          "mot": "清楚",
+          "traduction": "clair, distinct",
+          "pinyin": "qīngchu",
+          "nature": "adj."
+        },
+        {
+          "mot": "刚才",
+          "traduction": "tout à l'heure",
+          "pinyin": "gāngcái",
+          "nature": "n."
+        },
+        {
+          "mot": "帮忙",
+          "traduction": "aider",
+          "pinyin": "bāng máng",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同学",
+          "texte": "今天的作业你做完了吗？",
+          "traduction": "As-tu fini les devoirs d'aujourd'hui ?",
+          "pinyin": "Tóngxué: Jīntiān de zuòyè nǐ zuòwán le ma?"
+        },
+        {
+          "personnage": "儿子",
+          "texte": "刚做完，你呢？",
+          "traduction": "Je viens juste de les finir, et toi ?",
+          "pinyin": "Érzi: Gāng zuòwán, nǐ ne?"
+        },
+        {
+          "personnage": "同学",
+          "texte": "今天这些题特别难，我看不懂，不会做，你能帮我吗？",
+          "traduction": "Les problèmes d'aujourd'hui sont particulièrement difficiles, je ne comprends pas, je ne sais pas comment les faire, peux-tu m'aider ?",
+          "pinyin": "Tóngxué: Jīntiān zhèxiē tí tèbié nán, wǒ kàn bu dǒng, bú huì zuò, nǐ néng bāng wǒ ma?"
+        },
+        {
+          "personnage": "儿子",
+          "texte": "电话里讲不明白，你来我家吧，我给你讲讲。",
+          "traduction": "Je ne peux pas t'expliquer clairement au téléphone, viens chez moi, je vais t'expliquer.",
+          "pinyin": "Érzi: Diànhua li jiǎng bu míngbai, nǐ lái wǒ jiā ba, wǒ gěi nǐ jiǎngjiang."
+        },
+        {
+          "personnage": "同学",
+          "texte": "好啊，我锻炼完了就过去。",
+          "traduction": "D'accord, j'irai une fois que j'aurai fini mon exercice.",
+          "pinyin": "Tóngxué: Hǎo a, wǒ duànliàn wán le jiù guòqu."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "特别",
+          "traduction": "extraordinairement",
+          "pinyin": "tèbié",
+          "nature": "adv."
+        },
+        {
+          "mot": "讲",
+          "traduction": "expliquer",
+          "pinyin": "jiǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "明白",
+          "traduction": "clair",
+          "pinyin": "míngbai",
+          "nature": "adj."
+        },
+        {
+          "mot": "锻炼",
+          "traduction": "faire de l'exercice physique",
+          "pinyin": "duànliàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "你怎么有点儿不高兴？",
+          "traduction": "Pourquoi es-tu un peu malheureux ?",
+          "pinyin": "Tóngshì: Nǐ zěnme yǒudiǎnr bù gāoxìng?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我想请小丽吃饭，但是找不到好饭馆。",
+          "traduction": "Je voulais inviter Xiaoli à manger, mais je ne trouve pas de bon restaurant.",
+          "pinyin": "Xiǎogāng: Wǒ xiǎng qǐng Xiǎolì chī fàn, dànshì zhǎo bu dào hǎo fànguǎn."
+        },
+        {
+          "personnage": "同事",
+          "texte": "那你请她听音乐会吧，她喜欢听音乐。",
+          "traduction": "Alors invite-la à un concert, elle aime écouter de la musique.",
+          "pinyin": "Tóngshì: Nà nǐ qǐng tā tīng yīnyuèhuì ba, tā xǐhuan tīng yīnyuè."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "音乐会人太多，买不到票。",
+          "traduction": "Il y a trop de monde aux concerts, je ne peux pas acheter de billets.",
+          "pinyin": "Xiǎogāng: Yīnyuèhuì rén tài duō, mǎi bu dào piào."
+        },
+        {
+          "personnage": "同事",
+          "texte": "那去公园走走，聊聊天儿吧。",
+          "traduction": "Alors va te promener au parc et discuter un peu.",
+          "pinyin": "Tóngshì: Nà qù gōngyuán zǒuzou, liáo liáo tiānr ba."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "公园太大，多累啊。",
+          "traduction": "Le parc est trop grand, comme c'est fatigant !",
+          "pinyin": "Xiǎogāng: Gōngyuán tài dà, duō lèi a."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "音乐",
+          "traduction": "musique",
+          "pinyin": "yīnyuè",
+          "nature": "n."
+        },
+        {
+          "mot": "公园",
+          "traduction": "parc",
+          "pinyin": "gōngyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "聊天（儿）",
+          "traduction": "discuter, bavarder",
+          "pinyin": "liáo tiān(r)",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "你怎么还喝咖啡？",
+          "traduction": "Pourquoi bois-tu encore du café ?",
+          "pinyin": "Zhōu tàitai: Nǐ zěnme hái hē kāfēi?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "怎么了？",
+          "traduction": "Qu'est-ce qui ne va pas ?",
+          "pinyin": "Zhōu Míng: Zěnme le?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "你不是说晚上睡不着觉吗？",
+          "traduction": "N'as-tu pas dit que tu ne pouvais pas dormir la nuit ?",
+          "pinyin": "Zhōu tàitai: Nǐ bú shì shuō wǎnshang shuì bu zháo jiào ma?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "没事，我只喝一杯。",
+          "traduction": "Ce n'est rien, je ne bois qu'une tasse.",
+          "pinyin": "Zhōu Míng: Méi shì, wǒ zhǐ hē yì bēi."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "你还是喝杯牛奶吧，可以睡得更好些。",
+          "traduction": "Tu ferais mieux de boire une tasse de lait, ça t'aidera à mieux dormir.",
+          "pinyin": "Zhōu tàitai: Nǐ háishi hē bēi niúnǎi ba, kěyǐ shuì de gèng hǎo xiē."
+        },
+        {
+          "personnage": "周明",
+          "texte": "好吧，牛奶呢？",
+          "traduction": "D'accord, où est le lait ?",
+          "pinyin": "Zhōu Míng: Hǎo ba, niúnǎi ne?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "还没买呢。",
+          "traduction": "Je ne l'ai pas encore acheté.",
+          "pinyin": "Zhōu tàitai: Hái méi mǎi ne."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "睡着",
+          "traduction": "s'endormir",
+          "pinyin": "shuì zháo",
+          "nature": "v."
+        },
+        {
+          "mot": "更",
+          "traduction": "plus, encore plus",
+          "pinyin": "gèng",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Les compléments de possibilité introduits par « V得/不 » (Complements of Possibility Introduced by “V得/不”). En chinois, « V得 + Complements » ou « V不 + Complements » est utilisé pour indiquer si un certain résultat peut être obtenu ou un objectif atteint. « V得 + Complements » est la forme affirmative, et « V不 + Complements » est la forme négative. Les compléments utilisés dans cette structure sont souvent des compléments de résultat, des compléments de direction, certains adjectifs ou verbes. La forme interrogative est « V得 + Complements V不 + Complements » ou « V得 + Complements 吗 ».",
+      "sous_points": [
+        {
+          "structure": "V得 + Complements / V不 + Complements",
+          "description": "Utilisé pour exprimer la possibilité ou l'impossibilité d'atteindre un résultat ou un objectif. '得' est utilisé pour la forme affirmative, '不' pour la forme négative. Les compléments peuvent être des compléments de résultat, de direction, des adjectifs ou des verbes.",
+          "exemples": [
+            {
+              "texte": "我看得清楚那个汉字。",
+              "traduction": "Je peux voir clairement ce caractère chinois.",
+              "pinyin": "Wǒ kàn de qīngchu nà ge hànzì."
+            },
+            {
+              "texte": "楼太高了，我上不去。",
+              "traduction": "Le bâtiment est trop haut, je ne peux pas monter.",
+              "pinyin": "Lóu tài gāo le, wǒ shàng bu qù."
+            },
+            {
+              "texte": "老师说的话你听得见听不见？",
+              "traduction": "Peux-tu entendre ce que le professeur a dit ?",
+              "pinyin": "Lǎoshī shuō de huà nǐ tīng de jiàn tīng bu jiàn?"
+            },
+            {
+              "texte": "我找不到好饭馆。",
+              "traduction": "Je ne trouve pas de bon restaurant.",
+              "pinyin": "Wǒ zhǎo bu dào hǎo fànguǎn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« N+呢 » utilisé pour demander un emplacement (“N+呢” Used to Ask about Location). En chinois, « nom + 呢 » est utilisé pour demander où se trouve une personne ou une chose. Par exemple, « 妈妈呢？ » signifie « où est maman ? », et « 小狗呢？ » signifie « où est le chien ? ».",
+      "sous_points": [
+        {
+          "structure": "N + 呢",
+          "description": "Utilisé pour s'enquérir de la localisation d'une personne ou d'une chose.",
+          "exemples": [
+            {
+              "texte": "A: 你的书呢？放在哪儿了？ B: 就在桌子上啊。",
+              "traduction": "A: Où est ton livre ? Où l'as-tu posé ? B: Il est juste sur la table.",
+              "pinyin": "A: Nǐ de shū ne? Fàng zài nǎr le? B: Jiù zài zhuōzi shang a."
+            },
+            {
+              "texte": "A: 我的眼镜呢？你看见了吗？ B: 我没看见啊。",
+              "traduction": "A: Où sont mes lunettes ? Tu les as vues ? B: Non, je ne les ai pas vues.",
+              "pinyin": "A: Wǒ de yǎnjìng ne? Nǐ kànjiàn le ma? B: Wǒ méi kànjiàn a."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Comparaison de « 刚 » et « 刚才 » (Comparison of “刚” and “刚才”). « 刚 » est un adverbe et « 刚才 » est un nom, tous deux indiquant que l'action s'est déroulée il n'y a pas longtemps. Cependant, « 刚才 » désigne généralement il y a quelques minutes, tandis que « 刚 » signifie une courte période de temps du point de vue de l'interlocuteur, qui peut être de quelques minutes, quelques jours, voire quelques mois. « 刚 » ne peut être utilisé qu'avant un verbe, tandis que « 刚才 » peut être utilisé avant un verbe ou au début de la phrase.",
+      "sous_points": [
+        {
+          "structure": "刚 (gāng)",
+          "description": "Adverbe. Indique que l'action s'est déroulée il n'y a pas longtemps, du point de vue de l'interlocuteur. La période peut être de quelques minutes, jours, voire des mois. S'utilise uniquement avant le verbe.",
+          "exemples": [
+            {
+              "texte": "我刚来中国两个月",
+              "traduction": "Je ne suis en Chine que depuis deux mois.",
+              "pinyin": "Wǒ gāng lái Zhōngguó liǎng ge yuè."
+            }
+          ]
+        },
+        {
+          "structure": "刚才 (gāngcái)",
+          "description": "Nom. Indique que l'action s'est déroulée il y a quelques minutes. Peut être utilisé avant le verbe ou au début de la phrase.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "leçon": 14,
+  "titre": "北京的四合院",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "四合院，是中国华北地区民居中的一种组合建筑形式。所谓四合，“四”指东、西、南、北四面，“合”就是四面房屋围在一起，中间形成一个方形的院子。四合院在中国汉族民居中历史最悠久，分布最广泛。不过，只要人们一提到四合院，便自然会想到北京四合院，这是因为传统的北京四合院都有一套固定的样式，十分具有代表性，在各种各样的四合院中，北京四合院可以代表其主要特点。",
+          "traduction": "Le siheyuan (cour carrée) est une forme de construction combinée typique des habitations civiles de la région de Huabei en Chine. Ce que l'on appelle \"sihe\" (\"quatre-combiné\"), \"quatre\" désigne les quatre côtés est, ouest, sud et nord, et \"he\" signifie que les maisons sont regroupées sur les quatre côtés, formant une cour carrée au milieu. Le siheyuan a la plus longue histoire et la plus large diffusion parmi les habitations civiles du peuple Han en Chine. Cependant, dès que l'on mentionne le siheyuan, on pense naturellement au siheyuan de Pékin, car les siheyuan traditionnels de Pékin ont un style fixe, très représentatif, et parmi les différents types de siheyuan, le siheyuan de Pékin peut représenter leurs caractéristiques principales.",
+          "pinyin": "Sìhéyuàn, shì Zhōngguó Huáběi dìqū mínjū zhōng de yī zhǒng zǔhé jiànzhù xíngshì. Suǒwèi sìhé, “sì” zhǐ dōng, xī, nán, běi sì miàn, “hé” jiù shì sì miàn fángwū wéi zài yīqǐ, zhōngjiān xíngchéng yī gè fāngxíng de yuànzi. Sìhéyuàn zài Zhōngguó Hànzú mínjū zhōng lìshǐ zuì yōujiǔ, fēnbù zuì guǎngfàn. Bùguò, zhǐyào rénmen yī tídào sìhéyuàn, biàn zìrán huì xiǎngdào Běijīng sìhéyuàn, zhè shì yīnwèi chuántǒng de Běijīng sìhéyuàn dōu yǒu yī tào gùdìng de yàngshì, shífēn jùyǒu dàibiǎoxìng, zài gè zhǒng gè yàng de sìhéyuàn zhōng, Běijīng sìhéyuàn kěyǐ dàibiǎo qí zhǔyào tèdiǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "北京有各种规模的四合院。最简单的四合院只有一个院子，比较复杂的有两三个，而有钱人家的，通常是由好几座四合院并列组成的。大门一般开在东南角或西北角，院中的北房是正房，比其他房屋的规模大，一般包括长辈的卧室和具备日常起居、接待客人等功能的客厅。院子的两边是东西厢房，是晚辈们生活的地方。在正房和厢房之间建有走廊，可以供人行走和休息。院子是十分理想的室外生活空间。有的人家喜欢种草、养花、种竹子，有的人家则喜欢用大盆养金鱼。院子不仅拉近了人与自然的关系，也让家里人在此得到了感情的交流，对创造生活情趣起了很大作用，因而最为人们所喜爱。",
+          "traduction": "Pékin compte des siheyuan de toutes tailles. Le plus simple n'a qu'une seule cour, les plus complexes en ont deux ou trois, et les familles riches ont généralement plusieurs siheyuan juxtaposés. La porte d'entrée s'ouvre généralement sur le coin sud-est ou nord-ouest. La maison du nord de la cour est la pièce principale (正房, zhèngfáng), plus grande que les autres maisons, et comprend généralement la chambre des aînés et le salon servant aux activités quotidiennes et à recevoir les invités. Des deux côtés de la cour se trouvent les maisons de l'est et de l'ouest (厢房, xiāngfáng), où vivent les cadets. Des couloirs sont construits entre la maison principale et les maisons latérales, permettant aux gens de marcher et de se reposer. La cour est un espace de vie extérieur très idéal. Certaines familles aiment planter de l'herbe, cultiver des fleurs, planter des bambous, tandis que d'autres préfèrent élever des poissons rouges dans de grands bassins. La cour ne fait pas seulement rapprocher les gens de la nature, elle permet aussi aux membres de la famille d'échanger leurs sentiments, jouant un grand rôle dans la création d'un plaisir de vivre, et est donc la plus appréciée des gens.",
+          "pinyin": "Běijīng yǒu gè zhǒng guīmó de sìhéyuàn. Zuì jiǎndān de sìhéyuàn zhǐyǒu yī gè yuànzi, bǐjiào fùzá de yǒu liǎng sān gè, ér yǒu qián rénjiā de, tōngcháng shì yóu hǎo jǐ zuò sìhéyuàn bìngliè zǔchéng de. Dàmén yībān kāi zài dōngnán jiǎo huò xīběi jiǎo, yuàn zhōng de běifáng shì zhèngfáng, bǐ qítā fángwū de guīmó dà, yībān bāokuò chángbèi de wòshì hé jùbèi rìcháng qǐjū, jiēdài kèrén děng gōngnéng de kètīng. Yuànzi de liǎngbiān shì dōngxī xiāngfáng, shì wǎnbèi men shēnghuó de dìfāng. Zài zhèngfáng hé xiāngfáng zhī jiān jiàn yǒu zǒuláng, kěyǐ gōng rén xíngzǒu hé xiūxī. Yuànzi shì shífēn lǐxiǎng de shìwài shēnghuó kōngjiān. Yǒu de rénjiā xǐhuān zhǒng cǎo, yǎng huā, zhǒng zhúzi, yǒu de rénjiā zé xǐhuān yòng dà pén yǎng jīnyú. Yuànzi bùjǐn lājìn le rén yǔ zìrán de guānxì, yě ràng jiālǐ rén zài cǐ dédào le gǎnqíng de jiāoliú, duì chuàngzào shēnghuó qíngqù qǐ le hěn dà zuòyòng, yīncǐ zuì wéi rénmen suǒ xǐ'ài."
+        },
+        {
+          "personnage": null,
+          "texte": "只要关闭起大门，四合院内便形成一个封闭式的小环境。住在四合院里的人不常与周围的邻居打交道。在小院里，一家人过着与世无争的日子，充分享受家庭的乐趣，自然有一种令人感到自在亲切的气氛。但也有多户合住一座四合院的情况，被称为“大杂院”，住户多为普通劳动人民。邻里之间有时虽然也有矛盾，但更多时候是互帮互助，不是亲人胜过亲人，这种浓浓的情感是许多老北京人无法忘记的。",
+          "traduction": "Tant que la grande porte est fermée, une petite ambiance fermée se forme à l'intérieur du siheyuan. Les gens qui vivent dans les siheyuan ne côtoient pas souvent leurs voisins. Dans la petite cour, la famille vit des jours paisibles, profitant pleinement du bonheur familial, et il y a naturellement une atmosphère de confort et de chaleur. Mais il y a aussi des situations où plusieurs familles partagent un siheyuan, appelé \"dazayuan\" (cour partagée), où les habitants sont pour la plupart des travailleurs ordinaires. Parfois, il y a des conflits entre voisins, mais le plus souvent, c'est l'entraide, plus que des proches, et cette émotion intense est quelque chose que beaucoup d'anciens Pékinois ne peuvent pas oublier.",
+          "pinyin": "Zhǐyào guānbì qǐ dàmén, sìhéyuàn nèi biàn xíngchéng yī gè fēngbìshì de xiǎo huánjìng. Zhù zài sìhéyuàn lǐ de rén bù cháng yǔ zhōuwéi de línjū dǎ jiāodao. Zài xiǎo yuàn lǐ, yī jiā rén guòzhe yǔ shì wú zhēng de rìzi, chōngfèn xiǎngshòu jiātíng de lèqù, zìrán yǒu yī zhǒng lìng rén gǎndào zìzài qīnqiè de qìfēn. Dàn yě yǒu duō hù hézhù yī zuò sìhéyuàn de qíngkuàng, bèi chēng wèi “dàzáyuàn”, zhùhù duō wèi pǔtōng láodòng rénmín. Línlǐ zhī jiān yǒushí suīrán yě yǒu máodùn, dàn gèng duō shíhou shì hùbāng hùzhù, bù shì qīnrén shèngguò qīnrén, zhè zhǒng nóngnóng de qínggǎn shì xǔduō lǎo Běijīngrén wúfǎ wàngjì de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "四合院",
+          "traduction": "cour carrée (siheyuan)",
+          "pinyin": "sìhéyuàn",
+          "nature": "n."
+        },
+        {
+          "mot": "民居",
+          "traduction": "habitation civile",
+          "pinyin": "mínjū",
+          "nature": "n."
+        },
+        {
+          "mot": "组合",
+          "traduction": "combiner; combinaison",
+          "pinyin": "zǔhé",
+          "nature": "v./n."
+        },
+        {
+          "mot": "建筑",
+          "traduction": "bâtiment, architecture",
+          "pinyin": "jiànzhù",
+          "nature": "n."
+        },
+        {
+          "mot": "形式",
+          "traduction": "forme, mode",
+          "pinyin": "xíngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "所谓",
+          "traduction": "soi-disant, appelé",
+          "pinyin": "suǒwèi",
+          "nature": "adj."
+        },
+        {
+          "mot": "方",
+          "traduction": "carré",
+          "pinyin": "fāng",
+          "nature": "adj."
+        },
+        {
+          "mot": "广泛",
+          "traduction": "large, étendu",
+          "pinyin": "guǎngfàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "样式",
+          "traduction": "style, modèle",
+          "pinyin": "yàngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "关闭",
+          "traduction": "fermer, clore",
+          "pinyin": "guānbì",
+          "nature": "v."
+        },
+        {
+          "mot": "封闭式",
+          "traduction": "fermé, en circuit fermé",
+          "pinyin": "fēngbìshì",
+          "nature": "adj."
+        },
+        {
+          "mot": "打交道",
+          "traduction": "avoir des relations avec",
+          "pinyin": "dǎ jiāodao",
+          "nature": "v.p."
+        },
+        {
+          "mot": "与世无争",
+          "traduction": "se tenir à l'écart des luttes mondaines, paisible",
+          "pinyin": "yǔ shì wú zhēng",
+          "nature": "idm."
+        },
+        {
+          "mot": "充分",
+          "traduction": "plein, suffisant; pleinement",
+          "pinyin": "chōngfèn",
+          "nature": "adj./adv."
+        },
+        {
+          "mot": "乐趣",
+          "traduction": "joie, plaisir",
+          "pinyin": "lèqù",
+          "nature": "n."
+        },
+        {
+          "mot": "自在",
+          "traduction": "à l'aise, confortable",
+          "pinyin": "zìzài",
+          "nature": "adj."
+        },
+        {
+          "mot": "亲切",
+          "traduction": "affable, aimable, chaleureux",
+          "pinyin": "qīnqiè",
+          "nature": "adj."
+        },
+        {
+          "mot": "合住",
+          "traduction": "cohabiter, vivre en colocation",
+          "pinyin": "hézhù",
+          "nature": "v."
+        },
+        {
+          "mot": "大杂院",
+          "traduction": "cour partagée, siheyuan à plusieurs familles",
+          "pinyin": "dàzáyuàn",
+          "nature": "n."
+        },
+        {
+          "mot": "住户",
+          "traduction": "résident, habitant",
+          "pinyin": "zhùhù",
+          "nature": "n."
+        },
+        {
+          "mot": "普通",
+          "traduction": "ordinaire, commun",
+          "pinyin": "pǔtōng",
+          "nature": "adj."
+        },
+        {
+          "mot": "劳动人民",
+          "traduction": "travailleurs, peuple travailleur",
+          "pinyin": "láodòng rénmín",
+          "nature": "n."
+        },
+        {
+          "mot": "邻里",
+          "traduction": "voisins, voisinage",
+          "pinyin": "línglǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "矛盾",
+          "traduction": "contradiction, conflit",
+          "pinyin": "máodùn",
+          "nature": "n."
+        },
+        {
+          "mot": "互帮互助",
+          "traduction": "s'entraider, aide mutuelle",
+          "pinyin": "hùbāng hùzhù",
+          "nature": "idm."
+        },
+        {
+          "mot": "亲人",
+          "traduction": "parent, proche",
+          "pinyin": "qīnrén",
+          "nature": "n."
+        },
+        {
+          "mot": "胜过",
+          "traduction": "surpasser, l'emporter sur",
+          "pinyin": "shèngguò",
+          "nature": "v."
+        },
+        {
+          "mot": "浓浓",
+          "traduction": "dense, fort (répétition de 浓 pour intensité)",
+          "pinyin": "nóngnóng",
+          "nature": "adj."
+        },
+        {
+          "mot": "情感",
+          "traduction": "émotion, sentiment",
+          "pinyin": "qínggǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "具备",
+          "traduction": "posséder, avoir, remplir les conditions",
+          "pinyin": "jùbèi",
+          "nature": "v."
+        },
+        {
+          "mot": "日常",
+          "traduction": "quotidien, de tous les jours",
+          "pinyin": "rìcháng",
+          "nature": "adj."
+        },
+        {
+          "mot": "组成",
+          "traduction": "composer, former",
+          "pinyin": "zǔchéng",
+          "nature": "v."
+        },
+        {
+          "mot": "因而",
+          "traduction": "par conséquent, de ce fait",
+          "pinyin": "yīn'ér",
+          "nature": "conj."
+        },
+        {
+          "mot": "反而",
+          "traduction": "au contraire, en revanche",
+          "pinyin": "fǎn'ér",
+          "nature": "adv."
+        },
+        {
+          "mot": "令",
+          "traduction": "faire, causer, ordonner",
+          "pinyin": "lìng",
+          "nature": "v."
+        },
+        {
+          "mot": "通常",
+          "traduction": "habituellement, normalement",
+          "pinyin": "tōngcháng",
+          "nature": "adv."
+        },
+        {
+          "mot": "常常",
+          "traduction": "souvent",
+          "pinyin": "chángcháng",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adjectif \"所谓\" (suǒwèi) peut signifier \"ce qu'on appelle communément\" ou \"ce que certaines personnes disent\" (avec une nuance de désaccord).",
+      "sous_points": [
+        {
+          "structure": "所谓 + N / phrase",
+          "description": "Exprime \"ce qu'on appelle communément\", souvent utilisé pour introduire un terme nécessitant une explication.",
+          "exemples": [
+            {
+              "texte": "很多时候，烦恼是自己找来的，这就是所谓的“自寻烦恼”。",
+              "traduction": "Souvent, les soucis sont auto-infligés, c'est ce qu'on appelle \"chercher des ennuis\".",
+              "pinyin": "Hěn duō shíhou, fánnǎo shì zìjǐ zhǎolái de, zhè jiù shì suǒwèi de “zìxúnfánnǎo”."
+            },
+            {
+              "texte": "所谓四合，“四”指东、西、南、北四面，“合”就是四面房屋围在一起，中间形成一个方形的院子。",
+              "traduction": "Ce qu'on appelle \"sihe\" (quatre-combiné), \"quatre\" désigne les quatre côtés est, ouest, sud, nord, et \"he\" signifie que les maisons sont regroupées sur les quatre côtés, formant une cour carrée au milieu.",
+              "pinyin": "Suǒwèi sìhé, “sì” zhǐ dōng, xī, nán, běi sì miàn, “hé” jiù shì sì miàn fángwū wéi zài yīqǐ, zhōngjiān xíngchéng yī gè fāngxíng de yuànzi."
+            }
+          ]
+        },
+        {
+          "structure": "S + 所谓的 + N / phrase",
+          "description": "Peut désigner \"ce que certaines personnes disent\", souvent pour exprimer un désaccord ou un refus de reconnaître.",
+          "exemples": [
+            {
+              "texte": "他所谓的“新闻”，其实我们早就知道了！",
+              "traduction": "Sa prétendue \"nouvelle\", en fait, nous la savions déjà !",
+              "pinyin": "Tā suǒwèi de “xīnwén”, qíshí wǒmen zǎojiù zhīdào le!"
+            },
+            {
+              "texte": "现在市场上所谓的“健康食品”其实没有统一的标准。",
+              "traduction": "Les prétendus \"aliments santé\" sur le marché n'ont en fait pas de norme unifiée.",
+              "pinyin": "Xiànzài shìchǎng shàng suǒwèi de “jiànkāng shípǐn” qíshí méiyǒu tǒngyī de biāozhǔn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le caractère \"则\" (zé) peut être un classificateur pour de courts textes ou une conjonction pour exprimer le contraste ou la cause-effet.",
+      "sous_points": [
+        {
+          "structure": "Numéral + 则 + N",
+          "description": "\"则\", classificateur, utilisé pour de courts textes entiers ou des articles (nouvelles, histoires, etc.).",
+          "exemples": [
+            {
+              "texte": "在第七课，我们学习了两则成语故事。",
+              "traduction": "Dans la septième leçon, nous avons étudié deux histoires d'idiomes.",
+              "pinyin": "Zài dì qī kè, wǒmen xuéxí le liǎng zé chéngyǔ gùshì."
+            },
+            {
+              "texte": "今天的报纸上有一则非常重要的新闻。",
+              "traduction": "Dans le journal d'aujourd'hui, il y a une nouvelle très importante.",
+              "pinyin": "Jīntiān de bàozhǐ shàng yǒu yī zé fēicháng zhòngyào de xīnwén."
+            }
+          ]
+        },
+        {
+          "structure": "A..., (而) B 则...",
+          "description": "\"则\", conjonction, la structure courante est \"A..., (而) B则...\", indiquant un contraste ou une comparaison entre les deux éléments A et B.",
+          "exemples": [
+            {
+              "texte": "猫享受独处的快乐，而狗则是希望和别人分享快乐。",
+              "traduction": "Les chats aiment le bonheur de la solitude, tandis que les chiens espèrent partager leur bonheur avec les autres.",
+              "pinyin": "Māo xiǎngshòu dúchǔ de kuàilè, ér gǒu zé shì xīwàng hé biérén fēnxiǎng kuàilè."
+            },
+            {
+              "texte": "有的人家喜欢种草、养花、种竹子，有的人家则喜欢用大盆养金鱼。",
+              "traduction": "Certaines familles aiment planter de l'herbe, cultiver des fleurs, planter des bambous, tandis que d'autres préfèrent élever des poissons rouges dans de grands bassins.",
+              "pinyin": "Yǒu de rénjiā xǐhuān zhǒng cǎo, yǎng huā, zhǒng zhúzi, yǒu de rénjiā zé xǐhuān yòng dà pén yǎng jīnyú."
+            }
+          ]
+        },
+        {
+          "structure": "Si A, 则 B",
+          "description": "\"则\" indique également une relation de cause à effet, souvent utilisée dans un langage écrit, équivalant au \"就\" de la langue parlée.",
+          "exemples": [
+            {
+              "texte": "北京的冬天，有风则寒，无风则暖。",
+              "traduction": "En hiver à Pékin, s'il y a du vent, il fait froid ; s'il n'y a pas de vent, il fait chaud.",
+              "pinyin": "Běijīng de dōngtiān, yǒu fēng zé hán, wú fēng zé nuǎn."
+            },
+            {
+              "texte": "“欲速则不达”，人生不能总是要求“快”，其实，“慢”也是一种生活的艺术。",
+              "traduction": "« Qui veut aller vite n'arrive pas ». Dans la vie, on ne peut pas toujours exiger la \"vitesse\", en fait, la \"lenteur\" est aussi un art de vivre.",
+              "pinyin": "“Yù sù zé bù dá”, rénshēng bù néng zǒng shì yāoqiú “kuài”, qíshí, “màn” yě shì yī zhǒng shēnghuó de yìshù."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "\"为……所……\" (wèi... suǒ...) est une structure fixe, souvent utilisée dans la langue écrite, où \"为\" signifie \"被\" (par), indiquant que le sujet est l'objet d'une action menée par un agent.",
+      "sous_points": [
+        {
+          "structure": "S + 为 + N (agent) + 所 + V",
+          "description": "Utilisé pour exprimer la voix passive de manière formelle, avec l'agent de l'action clairement mentionné ou implicite.",
+          "exemples": [
+            {
+              "texte": "认识他的人，没有人不为他认真的工作态度所感动。",
+              "traduction": "Parmi ceux qui le connaissent, personne n'a été indifférent à son attitude de travail sérieuse.",
+              "pinyin": "Rènshi tā de rén, méiyǒu rén bù wèi tā rènzhēn de gōngzuò tàidù suǒ gǎndòng."
+            },
+            {
+              "texte": "有了科学，大自然就可以更好地为人所用。",
+              "traduction": "Grâce à la science, la nature peut être mieux utilisée par l'homme.",
+              "pinyin": "Yǒu le kēxué, dà zìrán jiù kěyǐ gèng hǎo de wèi rén suǒ yòng."
+            },
+            {
+              "texte": "院子不仅拉近了人与自然的关系，也让家里人在此得到了感情的交流，对创造生活情趣起了很大作用，因而最为人们所喜爱。",
+              "traduction": "La cour non seulement rapproche les gens de la nature, mais elle permet aussi aux membres de la famille d'échanger leurs sentiments, jouant un grand rôle dans la création d'un plaisir de vivre, et est donc la plus appréciée des gens.",
+              "pinyin": "Yuànzi bùjǐn lājìn le rén yǔ zìrán de guānxì, yě ràng jiālǐ rén zài cǐ dédào le gǎnqíng de jiāoliú, duì chuàngzào shēnghuó qíngqù qǐ le hěn dà zuòyòng, yīncǐ zuì wéi rénmen suǒ xǐ'ài."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le suffixe verbal \"起\" (qǐ) après un verbe peut indiquer une action qui connecte, combine ou fixe quelque chose.",
+      "sous_points": [
+        {
+          "structure": "V + 起",
+          "description": "Exprime l'idée de se joindre, de se rassembler ou de fixer quelque chose par l'action du verbe.",
+          "exemples": [
+            {
+              "texte": "拉起手，我们就是好朋友。",
+              "traduction": "En nous tenant la main, nous sommes de bons amis.",
+              "pinyin": "Lā qǐ shǒu, wǒmen jiù shì hǎo péngyǒu."
+            },
+            {
+              "texte": "只要关闭起大门，四合院内便形成一个封闭式的小环境。",
+              "traduction": "Tant que la grande porte est fermée, une petite ambiance fermée se forme à l'intérieur du siheyuan.",
+              "pinyin": "Zhǐyào guānbì qǐ dàmén, sìhéyuàn nèi biàn xíngchéng yī gè fēngbìshì de xiǎo huánjìng."
+            },
+            {
+              "texte": "对公司来说，最重要的是建立起一套行之有效的制度。",
+              "traduction": "Pour une entreprise, le plus important est d'établir un système efficace.",
+              "pinyin": "Duì gōngsī lái shuō, zuì zhòngyào de shì jiànlì qǐ yī tào xíngzhīyǒuxiào de zhìdù."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

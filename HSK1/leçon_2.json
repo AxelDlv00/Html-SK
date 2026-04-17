@@ -1,0 +1,333 @@
+{
+  "leçon": 2,
+  "titre": "谢谢你",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "谢谢！",
+          "traduction": "Merci !",
+          "pinyin": "Xièxie!"
+        },
+        {
+          "personnage": "B",
+          "texte": "不谢！",
+          "traduction": "De rien !",
+          "pinyin": "Bú xiè!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "谢谢",
+          "traduction": "remercier",
+          "pinyin": "xièxie",
+          "nature": "v."
+        },
+        {
+          "mot": "不",
+          "traduction": "non, ne...pas",
+          "pinyin": "bù",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "谢谢你！",
+          "traduction": "Merci !",
+          "pinyin": "Xièxie nǐ!"
+        },
+        {
+          "personnage": "B",
+          "texte": "不客气！",
+          "traduction": "De rien !",
+          "pinyin": "Bú kèqi!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "不客气",
+          "traduction": "de rien, il n'y a pas de quoi",
+          "pinyin": "bú kèqi",
+          "nature": ""
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "再见！",
+          "traduction": "Au revoir !",
+          "pinyin": "Zàijiàn!"
+        },
+        {
+          "personnage": "B",
+          "texte": "再见！",
+          "traduction": "Au revoir !",
+          "pinyin": "Zàijiàn!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "再见",
+          "traduction": "au revoir",
+          "pinyin": "zàijiàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "打开书。",
+          "traduction": "Ouvrez votre livre.",
+          "pinyin": "Dǎkāi shū."
+        },
+        {
+          "personnage": null,
+          "texte": "请大声读。",
+          "traduction": "Lisez à voix haute.",
+          "pinyin": "Qǐng dàshēng dú."
+        },
+        {
+          "personnage": null,
+          "texte": "再读一遍。",
+          "traduction": "Lisez encore une fois. / Répétez.",
+          "pinyin": "Zài dú yí biàn."
+        },
+        {
+          "personnage": null,
+          "texte": "一起读。",
+          "traduction": "Lisez ensemble.",
+          "pinyin": "Yìqǐ dú."
+        },
+        {
+          "personnage": null,
+          "texte": "有问题吗？",
+          "traduction": "Avez-vous des questions ?",
+          "pinyin": "Yǒu wèntí ma?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "打开",
+          "traduction": "ouvrir",
+          "pinyin": "dǎkāi",
+          "nature": "v."
+        },
+        {
+          "mot": "书",
+          "traduction": "livre",
+          "pinyin": "shū",
+          "nature": "n."
+        },
+        {
+          "mot": "请",
+          "traduction": "s'il vous plaît",
+          "pinyin": "qǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "大声",
+          "traduction": "à voix haute",
+          "pinyin": "dàshēng",
+          "nature": "adv."
+        },
+        {
+          "mot": "再",
+          "traduction": "encore, de nouveau",
+          "pinyin": "zài",
+          "nature": "adv."
+        },
+        {
+          "mot": "一遍",
+          "traduction": "une fois",
+          "pinyin": "yíbiàn",
+          "nature": "quant."
+        },
+        {
+          "mot": "一起",
+          "traduction": "ensemble",
+          "pinyin": "yìqǐ",
+          "nature": "adv."
+        },
+        {
+          "mot": "有",
+          "traduction": "avoir",
+          "pinyin": "yǒu",
+          "nature": "v."
+        },
+        {
+          "mot": "问题",
+          "traduction": "question, problème",
+          "pinyin": "wèntí",
+          "nature": "n."
+        },
+        {
+          "mot": "吗",
+          "traduction": "(particule interrogative)",
+          "pinyin": "ma",
+          "nature": "part."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le ton neutre",
+      "sous_points": [
+        {
+          "structure": "Définition et exemples",
+          "description": "En plus des quatre tons fondamentaux, il existe un autre ton en chinois, prononcé court et léger, appelé le « ton neutre ».",
+          "exemples": [
+            {
+              "texte": "妈妈",
+              "traduction": "mère",
+              "pinyin": "māma"
+            },
+            {
+              "texte": "爷爷",
+              "traduction": "grand-père paternel",
+              "pinyin": "yéye"
+            },
+            {
+              "texte": "奶奶",
+              "traduction": "grand-mère paternelle",
+              "pinyin": "nǎinai"
+            },
+            {
+              "texte": "爸爸",
+              "traduction": "père",
+              "pinyin": "bàba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Règles du Pinyin (1) : Marquage des tons",
+      "sous_points": [
+        {
+          "structure": "Marquage des tons",
+          "description": "Les tons du Hanyu Pinyin doivent être marqués sur les voyelles. Lorsqu'une finale contient deux voyelles ou plus, la marque de ton est placée sur la voyelle qui a la plus grande ouverture buccale. L'ordre de priorité des voyelles pour le marquage est : a, o, e, i, u, ü. L'exception est 'iu' (forme abrégée de 'iou'), où le ton est marqué sur le 'u'. Les syllabes au ton neutre ne sont pas marquées.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Règles du Pinyin (2) : Abréviations des finales",
+      "sous_points": [
+        {
+          "structure": "Abréviations des finales",
+          "description": "Lorsque les finales 'iou', 'uei' ou 'uen' sont précédées d'une initiale, elles s'écrivent respectivement 'iu', 'ui' et 'un'.",
+          "exemples": [
+            {
+              "texte": "niu",
+              "traduction": "par exemple niu (abréviation de iou)",
+              "pinyin": "niu"
+            },
+            {
+              "texte": "gui",
+              "traduction": "par exemple gui (abréviation de uei)",
+              "pinyin": "gui"
+            },
+            {
+              "texte": "lun",
+              "traduction": "par exemple lun (abréviation de uen)",
+              "pinyin": "lun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Caractères chinois : 口",
+      "sous_points": [
+        {
+          "structure": "Le caractère 口",
+          "description": "Le sens de base de « 口 » est « bouche », et le caractère ressemble à une bouche ouverte.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Caractères chinois : 见",
+      "sous_points": [
+        {
+          "structure": "Le caractère 见",
+          "description": "La forme traditionnelle de « 见 » a un « 目 (œil) » en haut et un « 人 (personne) » en bas, signifiant « regarder avec les yeux ouverts ».",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Caractères chinois : 山",
+      "sous_points": [
+        {
+          "structure": "Le caractère 山",
+          "description": "Le caractère « 山 » signifie « montagne » et était à l'origine la forme de montagnes ondulantes.",
+          "exemples": [
+            {
+              "texte": "山",
+              "traduction": "montagne",
+              "pinyin": "shān"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 7,
+      "description_globale": "Caractères chinois : 小",
+      "sous_points": [
+        {
+          "structure": "Le caractère 小",
+          "description": "Le caractère « 小 » avait à l'origine la forme de minuscules grains de sable. Maintenant, il signifie « petit », à l'opposé de « 大 (grand) ».",
+          "exemples": [
+            {
+              "texte": "小",
+              "traduction": "petit",
+              "pinyin": "xiǎo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 8,
+      "description_globale": "Caractères chinois : 不",
+      "sous_points": [
+        {
+          "structure": "Le caractère 不",
+          "description": "Le caractère « 不 » désignait à l'origine un outil. Maintenant, il est lexicalisé en un adverbe négatif.",
+          "exemples": [
+            {
+              "texte": "不",
+              "traduction": "non, ne...pas",
+              "pinyin": "bù"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

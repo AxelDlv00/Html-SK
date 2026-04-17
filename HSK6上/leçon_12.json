@@ -1,0 +1,403 @@
+{
+  "leçon": 12,
+  "titre": "我们都爱白噪音",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "你有过这样的经验吗？会还没开始，屋子里一片嘈杂，突然房间里莫名其妙地一片寂静，有人说了句“好安静啊”，马上大家又聊了起来。这是什么现象？其实这是千万年自然选择的结果，没有学会在白噪音减退时闭嘴的人，在自然界早已被淘汰掉了。",
+          "traduction": "Avez-vous déjà eu une telle expérience ? La réunion n'avait pas encore commencé, la pièce était bruyante, puis soudainement, inexplicablement, un silence s'est fait dans la pièce. Quelqu'un a dit : « Comme c'est calme ! », et aussitôt tout le monde a recommencé à discuter. Quel est ce phénomène ? En fait, c'est le résultat de millions d'années de sélection naturelle. Ceux qui n'ont pas appris à se taire lorsque le bruit blanc diminue ont déjà été éliminés de la nature.",
+          "pinyin": "Nǐ yǒuguò zhèyàng de jīngyàn ma? Huì hái méi kāishǐ, wūzi lǐ yīpiàn cáozá, túrán fángjiān lǐ mòmíngqímiào de yīpiàn jìjìng, yǒu rén shuō le jù “hǎo ānjìng a”, mǎshàng dàjiā yòu liáo le qǐlái. Zhè shì shénme xiànxiàng? Qíshí zhè shì qiānwàn nián zìrán xuǎnzé de jiéguǒ, méiyǒu xuéhuì zài bái zàoyīn jiǎntuì shí bìzuǐ de rén, zài zìránjiè zǎoyǐ bèi táotài diào le."
+        },
+        {
+          "personnage": null,
+          "texte": "什么是白噪音？我们不妨形象地描绘一下：白噪音听上去像下雨的声音，或者像波浪拍打岩石的声音，或者像微风抚摸树叶时发出的沙沙声。",
+          "traduction": "Qu'est-ce que le bruit blanc ? Nous pourrions tout aussi bien le décrire de manière imagée : le bruit blanc ressemble au bruit de la pluie, ou au son des vagues qui frappent les rochers, ou au bruissement des feuilles lorsqu'une légère brise les caresse.",
+          "pinyin": "Shénme shì bái zàoyīn? Wǒmen bùfáng xíngxiàng de miáohuì yīxià: Bái zàoyīn tīng shàngqù xiàng xiàyǔ de shēngyīn, huòzhě xiàng bōlàng pāidǎ yánshí de shēngyīn, huòzhě xiàng wēifēng fǔmō shùyè shí fāchū de shāshā shēng."
+        },
+        {
+          "personnage": null,
+          "texte": "在森林里，鸟的叫声就是白噪音，也是天然的警报器。鸟在叫，说明没有危险，鸟叫停止，意味着有了险情，务必要提高警惕了，这时，所有动物都会静下来，只有当鸟叫重新开始时，警报才会解除。",
+          "traduction": "Dans la forêt, le chant des oiseaux est un bruit blanc, et c'est aussi une alarme naturelle. Si les oiseaux chantent, cela signifie qu'il n'y a pas de danger. Si le chant des oiseaux s'arrête, cela signifie qu'il y a un danger, il faut absolument être vigilant. À ce moment, tous les animaux se taisent, et ce n'est que lorsque le chant des oiseaux reprend que l'alame est levée.",
+          "pinyin": "Zài sēnlín lǐ, niǎo de jiào shēng jiùshì bái zàoyīn, yě shì tiānrán de jǐngbàoqì. Niǎo zài jiào, shuōmíng méiyǒu wéixiǎn, niǎo jiào tíngzhǐ, yìwèizhe yǒu le xiǎnqíng, wùbì yào tígāo jǐngtì le, zhè shí, suǒyǒu dòngwù dōu huì jìng xiàlái, zhǐyǒu dāng niǎo jiào chóngxīn kāishǐ shí, jǐngbào cái huì jiěchú."
+        },
+        {
+          "personnage": null,
+          "texte": "其实不论是鸟叫，还是虫叫，都是寻求异性时，不得已而采取的危险举动，因为叫声暴露了自己，很容易惹祸。倘若不叫，雌雄两性谁也发现不了对方，“婚事”就更谈不上了，那么，祖先遗留下的DNA怎么送给异性嘛。既要延续后代，又要保护自己，那就只有用最大的声音，拼命呼唤，同时竖起耳朵，提高警惕，有危险马上闭嘴。原始社会之前，我们的祖先还没有进化成人类，他们最喜欢的事情，可能就是在鸟叫声中无忧无虑地睡大觉。最焦虑的事情就是周围一片寂静，因为那说明危险正在靠拢。我们喜欢听鸟的叫声，因为那会让紧张的神经放松下来。经过数千万年的自然选择，对白噪音减弱越敏感的生物，存活和找到配偶的可能性越大，这种意识在DNA中保留下来，并且世代相传。",
+          "traduction": "En fait, que ce soit le chant des oiseaux ou celui des insectes, ce sont des actions dangereuses prises à contrecœur lorsqu'ils cherchent un partenaire, car le son les expose et il est facile d'attirer des ennuis. Si aucun son n'est émis, les sexes mâle et femelle ne peuvent pas se trouver l'un l'autre, et le « mariage » est hors de question. Alors, comment le DNA laissé par les ancêtres serait-il transmis à l'autre sexe ? Il faut à la fois perpétuer la descendance et se protéger, donc il n'y a qu'à utiliser le plus grand son, appeler désespérément, tout en dressant les oreilles, en étant vigilant, et en se taisant immédiatement s'il y a un danger. Avant la société primitive, nos ancêtres n'avaient pas encore évolué en humains. Leur chose préférée était probablement de dormir sans souci au milieu du chant des oiseaux. Leur plus grande anxiété était un silence complet autour d'eux, car cela signifiait que le danger approchait. Nous aimons entendre le chant des oiseaux, car cela détend les nerfs tendus. Après des dizaines de millions d'années de sélection naturelle, les créatures les plus sensibles à la diminution du bruit blanc ont une plus grande chance de survivre et de trouver un partenaire. Cette conscience s'est conservée dans l'ADN et se transmet de génération en génération.",
+          "pinyin": "Qíshí bùlùn shì niǎo jiào, háishì chóng jiào, dōu shì xúnqiú yìxìng shí, bùdéyǐ ér cǎiqǔ de wéixiǎn jǔdòng, yīnwèi jiào shēng bàolù le zìjǐ, hěn róngyì rě huò. Tǎngruò bù jiào, cíxióng liǎng xìng shuí yě fāxiàn bù liǎo duìfāng, “hūnshì” jiù gèng tán bu shàng le, nàme, zǔxiān yíliú xià de DNA zěnme sòng gěi yìxìng ma. Jì yào yánxù hòudài, yòu yào bǎohù zìjǐ, nà jiù zhǐyǒu yòng zuìdà de shēngyīn, pīnmìng hūhuàn, tóngshí shù qǐ ěrduo, tígāo jǐngtì, yǒu wéixiǎn mǎshàng bìzuǐ. Yuánshǐ shèhuì zhīqián, wǒmen de zǔxiān hái méiyǒu jìnhuà chéng rénlèi, tāmen zuì xǐhuān de shìqíng, kěnéng jiùshì zài niǎo jiào shēng zhōng wúyōuwúlǜ de shuì dà jiào. Zuì jiāolǜ de shìqíng jiùshì zhōuwéi yīpiàn jìjìng, yīnwèi nà shuōmíng wéixiǎn zhèngzài kàolǒng. Wǒmen xǐhuān tīng niǎo de jiào shēng, yīnwèi nà huì ràng jǐnzhāng de shénjīng fàngsōng xiàlái. Jīngguò shù qiān wàn nián de zìrán xuǎnzé, duì bái zàoyīn jiǎnruò yuè mǐngǎn de shēngwù, cún huó hé zhǎodào pèi'ǒu de kěnéngxìng yuè dà, zhè zhǒng yìshí zài DNA zhōng bǎoliú xiàlái, bìngqiě shìdài xiāngchuán."
+        },
+        {
+          "personnage": null,
+          "texte": "会议室里的嘈杂声就是白噪音，大量的白噪音暗示着安全。当嘈杂声减弱时，提示大家要警惕，然后闭嘴、观察，这是人类大脑深处的预警意识。当有人说“好安静啊”时，大家发现没有危险，于是，报警解除。",
+          "traduction": "Le bruit dans la salle de conférence est un bruit blanc, et une grande quantité de bruit blanc indique la sécurité. Lorsque le bruit diminue, cela avertit tout le monde d'être vigilant, puis de se taire et d'observer. C'est la conscience d'alerte précoce au plus profond du cerveau humain. Lorsque quelqu'un dit « Comme c'est calme ! », tout le monde constate qu'il n'y a pas de danger, et l'alerte est levée.",
+          "pinyin": "Huìyìshì lǐ de cáozá shēng jiùshì bái zàoyīn, dàliàng de bái zàoyīn ànshì zhe ānquán. Dāng cáozá shēng jiǎnruò shí, tíshì dàjiā yào jǐngtì, rán hòu bìzuǐ, guānchá, zhè shì rénlèi dànǎo shēnchù de yùjǐng yìshí. Dāng yǒu rén shuō “hǎo ānjìng a” shí, dàjiā fāxiàn méiyǒu wéixiǎn, yúshì, bàojǐng jiěchú."
+        },
+        {
+          "personnage": null,
+          "texte": "白噪音会让我们有安全感，从而放松身心。鉴于白噪音有这样的功效，它理所当然地成了医生的好帮手：人们利用它对神经系统疾病患者进行辅助性治疗，成功地减轻了病人的症状；用它治愈了一些多动症患儿的精神集中能力障碍；受到环境噪音污染的人群，也可用白噪音帮助恢复工作效率……",
+          "traduction": "Le bruit blanc nous procure un sentiment de sécurité, nous permettant ainsi de détendre notre corps et notre esprit. Compte tenu de son efficacité, il est naturellement devenu une aide précieuse pour les médecins : les gens l'utilisent pour des traitements auxiliaires chez les patients atteints de maladies du système nerveux, réussissant à soulager les symptômes des patients ; il a guéri certains enfants atteints de TDAH de leurs troubles de concentration ; les personnes souffrant de pollution sonore environnementale peuvent également utiliser le bruit blanc pour les aider à retrouver leur efficacité au travail…",
+          "pinyin": "Bái zàoyīn huì ràng wǒmen yǒu ānquángǎn, cóng'ér fàngsōng shēnxīn. Jiànyú bái zàoyīn yǒu zhèyàng de gōngxiào, tā lǐsuǒdāngrán de chéng le yīshēng de hǎo bāngshǒu: Rénmen lìyòng tā duì shénjīng xìtǒng jíhàng huànzhě jìnxíng fǔzhùxìng zhìliáo, chénggōng de jiǎnqīng le bìngrén de zhèngzhuàng; yòng tā zhìyù le yīxiē duōdòngzhèng huàn'ér de jīngshén jízhōng nénglì zhàng'ài; shòudào huánjìng zàoyīn wūrǎn de rénqún, yě kěyòng bái zàoyīn bāngzhù huīfù gōngzuò xiàolǜ…"
+        },
+        {
+          "personnage": null,
+          "texte": "白噪音实际上是大自然给予我们的声音暗示，它清晰地对我们说：“嘿，你可以放松精神，不必焦虑啦。”",
+          "traduction": "Le bruit blanc est en réalité un indice sonore que la nature nous donne, il nous dit clairement : « Hé, tu peux te détendre, pas besoin d'être anxieux. »",
+          "pinyin": "Bái zàoyīn shíjìshàng shì dàzìrán jǐyǔ wǒmen de shēngyīn ànshì, tā qīngxī de duì wǒmen shuō: “Hēi, nǐ kěyǐ fàngsōng jīngshén, bùbì jiāolǜ la.”"
+        },
+        {
+          "personnage": null,
+          "texte": "改编自《青年文摘》同名文章，作者：张英锋",
+          "traduction": "Adapté de l'article éponyme du « Youth Digest », auteur : Zhang Yingfeng.",
+          "pinyin": "Gǎibiān zì 《Qīngnián Wénzhāi》 tóngmíng wénzhāng, zuòzhě: Zhāng Yīngfēng"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "白噪音",
+      "traduction": "bruit blanc",
+      "pinyin": "bái zàoyīn",
+      "nature": "n."
+    },
+    {
+      "mot": "嘈杂",
+      "traduction": "bruyant",
+      "pinyin": "cáozá",
+      "nature": "adj."
+    },
+    {
+      "mot": "莫名其妙",
+      "traduction": "pour aucune raison apparente, inexplicable",
+      "pinyin": "mòmíngqímiào",
+      "nature": "id."
+    },
+    {
+      "mot": "淘汰",
+      "traduction": "éliminer par sélection ou compétition",
+      "pinyin": "tàotài",
+      "nature": "v."
+    },
+    {
+      "mot": "不妨",
+      "traduction": "il n'y a pas de mal à, autant",
+      "pinyin": "bùfáng",
+      "nature": "adv."
+    },
+    {
+      "mot": "描绘",
+      "traduction": "décrire, dépeindre",
+      "pinyin": "miáohuì",
+      "nature": "v."
+    },
+    {
+      "mot": "波浪",
+      "traduction": "vague",
+      "pinyin": "bōlàng",
+      "nature": "n."
+    },
+    {
+      "mot": "岩石",
+      "traduction": "roche",
+      "pinyin": "yánshí",
+      "nature": "n."
+    },
+    {
+      "mot": "抚摸",
+      "traduction": "caresser, effleurer",
+      "pinyin": "fǔmò",
+      "nature": "v."
+    },
+    {
+      "mot": "务必",
+      "traduction": "il faut absolument, être sûr de",
+      "pinyin": "wùbì",
+      "nature": "adv."
+    },
+    {
+      "mot": "警惕",
+      "traduction": "être vigilant, être sur ses gardes",
+      "pinyin": "jǐngtì",
+      "nature": "v."
+    },
+    {
+      "mot": "解除",
+      "traduction": "lever, annuler, dissiper",
+      "pinyin": "jiěchú",
+      "nature": "v."
+    },
+    {
+      "mot": "不得已",
+      "traduction": "agir contre sa volonté, n'avoir d'autre choix que (de faire qch.)",
+      "pinyin": "bùdéyǐ",
+      "nature": "adj."
+    },
+    {
+      "mot": "暴露",
+      "traduction": "exposer, révéler",
+      "pinyin": "bàolù",
+      "nature": "v."
+    },
+    {
+      "mot": "惹祸",
+      "traduction": "causer des ennuis, s'attirer des ennuis",
+      "pinyin": "rě huò",
+      "nature": "v."
+    },
+    {
+      "mot": "雌雄",
+      "traduction": "mâle et femelle",
+      "pinyin": "cíxióng",
+      "nature": "n."
+    },
+    {
+      "mot": "祖先",
+      "traduction": "ancêtre, aïeul",
+      "pinyin": "zǔxiān",
+      "nature": "n."
+    },
+    {
+      "mot": "遗留",
+      "traduction": "laisser derrière, transmettre",
+      "pinyin": "yíliú",
+      "nature": "v."
+    },
+    {
+      "mot": "治愈",
+      "traduction": "guérir, soigner",
+      "pinyin": "zhìyù",
+      "nature": "v."
+    },
+    {
+      "mot": "理所当然",
+      "traduction": "il va de soi, c'est naturel",
+      "pinyin": "lǐsuǒdāngrán",
+      "nature": "adj."
+    },
+    {
+      "mot": "神经",
+      "traduction": "nerf",
+      "pinyin": "shénjīng",
+      "nature": "n."
+    },
+    {
+      "mot": "给予",
+      "traduction": "donner, accorder",
+      "pinyin": "jǐyǔ",
+      "nature": "v."
+    },
+    {
+      "mot": "患者",
+      "traduction": "patient",
+      "pinyin": "huànzhě",
+      "nature": "n."
+    },
+    {
+      "mot": "障碍",
+      "traduction": "obstacle, trouble, handicap",
+      "pinyin": "zhàng'ài",
+      "nature": "n."
+    },
+    {
+      "mot": "症状",
+      "traduction": "symptôme",
+      "pinyin": "zhèngzhuàng",
+      "nature": "n."
+    },
+    {
+      "mot": "辅助",
+      "traduction": "assister, auxiliaire",
+      "pinyin": "fǔzhù",
+      "nature": "v./adj."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 不妨 », adverbe, indique que l'on peut faire cela, qu'il n'y a pas d'obstacle. Il contient l'idée que l'interlocuteur pense que faire cela est mieux, et est utilisé dans des contextes d'encouragement ou de suggestion.",
+      "sous_points": [
+        {
+          "structure": "不妨 (bùfáng)",
+          "description": "Adverbe signifiant « il n'y a pas d'inconvénient à, autant, on pourrait aussi bien ».",
+          "exemples": [
+            {
+              "texte": "有什么意见，你不妨直说。",
+              "traduction": "Si tu as des opinions, tu pourrais tout aussi bien les dire directement.",
+              "pinyin": "Yǒu shénme yìjiàn, nǐ bùfáng zhíshuō."
+            },
+            {
+              "texte": "什么是白噪音？我们不妨形象地描绘一下。",
+              "traduction": "Qu'est-ce que le bruit blanc ? Nous pourrions tout aussi bien le décrire de manière vivante.",
+              "pinyin": "Shénme shì bái zàoyīn? Wǒmen bùfáng xíngxiàng de miáohuì yīxià."
+            },
+            {
+              "texte": "改变人们的传统观念可能不容易，但我们不妨试一试。",
+              "traduction": "Changer les conceptions traditionnelles des gens n'est peut-être pas facile, mais nous pourrions essayer.",
+              "pinyin": "Gǎibiàn rénmen de chuántǒng guānniàn kěnéng bù róngyì, dàn wǒmen bùfáng shì yī shì."
+            },
+            {
+              "texte": "有什么意见，你不妨当面提出来，不要在背后议论。",
+              "traduction": "Si tu as des opinions, tu pourrais tout aussi bien les exprimer en personne, ne discute pas derrière le dos des gens.",
+              "pinyin": "Yǒu shénme yìjiàn, nǐ bùfáng dāngmiàn tí chūlái, bùyào zài bèihòu yìlùn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 务必 », adverbe, exprime une attitude ferme, signifiant « il faut absolument, il faut à tout prix ». Il modifie souvent un verbe ou un groupe verbal.",
+      "sous_points": [
+        {
+          "structure": "务必 (wùbì)",
+          "description": "Adverbe signifiant « il faut absolument, être sûr de ».",
+          "exemples": [
+            {
+              "texte": "鸟叫停止，意味着有了险情，务必要提高警惕了。",
+              "traduction": "Le chant des oiseaux s'arrête, cela signifie qu'il y a un danger, il faut absolument être vigilant.",
+              "pinyin": "Niǎo jiào tíngzhǐ, yìwèizhe yǒu le xiǎnqíng, wùbì yào tígāo jǐngtì le."
+            },
+            {
+              "texte": "50岁以上的人容易骨折，因此进行跳跃或其他剧烈活动时务必注意了。",
+              "traduction": "Les personnes de plus de 50 ans se fracturent facilement les os, donc il faut absolument faire attention lors de sauts ou d'autres activités intenses.",
+              "pinyin": "50 suì yǐshàng de rén róngyì gǔzhé, yīncǐ jìnxíng tiàoyuè huò qítā jùliè huódòng shí wùbì zhùyì le."
+            },
+            {
+              "texte": "海带凉拌菜做法超级简单，不过务必将海带多泡些时间，不然不易消化。",
+              "traduction": "La recette de salade d'algues est super simple, mais il faut absolument faire tremper les algues plus longtemps, sinon elles ne seront pas faciles à digérer.",
+              "pinyin": "Hǎidài liángbàncài zuòfǎ chāojí jiǎndān, bùguò wùbì jiāng hǎidài duō pào xiē shíjiān, bùrán bù yì xiāohuà."
+            },
+            {
+              "texte": "明天的会非常重要，大家务必参加。",
+              "traduction": "La réunion de demain est très importante, tout le monde doit absolument y assister.",
+              "pinyin": "Míngtiān de huì fēicháng zhòngyào, dàjiā wùbì cānjiā."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 鉴于 », conjonction, signifie « compte tenu de, en considération de ». Utilisé au début de la première proposition d'une phrase complexe pour indiquer la base, la cause ou la raison de l'action de la deuxième proposition. Utilisé dans la langue écrite.",
+      "sous_points": [
+        {
+          "structure": "鉴于 (jiànyú)",
+          "description": "Conjonction signifiant « compte tenu de, en considération de ».",
+          "exemples": [
+            {
+              "texte": "鉴于农村教师严重缺乏，他决定大学毕业以后，到农村去当老师。",
+              "traduction": "Compte tenu de la grave pénurie d'enseignants ruraux, il a décidé d'aller enseigner à la campagne après avoir obtenu son diplôme universitaire.",
+              "pinyin": "Jiànyú nóngcūn jiàoshī yánzhòng quēfá, tā juédìng dàxué bìyè yǐhòu, dào nóngcūn qù dāng lǎoshī."
+            },
+            {
+              "texte": "鉴于白噪音有这样的功效，它理所当然地成了医生的好帮手。",
+              "traduction": "Compte tenu de l'efficacité du bruit blanc, il est naturellement devenu un bon auxiliaire pour les médecins.",
+              "pinyin": "Jiànyú bái zàoyīn yǒu zhèyàng de gōngxiào, tā lǐsuǒdāngrán de chéng le yīshēng de hǎo bāngshǒu."
+            },
+            {
+              "texte": "鉴于中国的娱乐片起步较晚，创作人员在把握观众心理、掌握特定技巧等方面尚有欠缺，这样的研讨会无疑给创作者提供了极大的帮助。",
+              "traduction": "Compte tenu du démarrage tardif des films de divertissement en Chine et des lacunes des créateurs dans la compréhension de la psychologie du public et la maîtrise de techniques spécifiques, un tel séminaire a sans aucun doute apporté une aide précieuse aux créateurs.",
+              "pinyin": "Jiànyú Zhōngguó de yúlèpiàn qǐbù jiào wǎn, chuàngzuò rényuán zài bǎwò guānzhòng xīnlǐ, zhǎngwò tèdìng jìqiǎo děng fāngmiàn shàng yǒu qiànquē, zhèyàng de yántǎohuì wúyí gěi chuàngzuòzhě tígōng le jí dà de bāngzhù."
+            },
+            {
+              "texte": "鉴于他出色的表现，公司决定让他担任部门经理。",
+              "traduction": "Compte tenu de son excellente performance, l'entreprise a décidé de le nommer chef de département.",
+              "pinyin": "Jiànyú tā chūsè de biǎoxiàn, gōngsī juédìng ràng tā dànrèn bùmén jīnglǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "« 不得已 » (bùdéyǐ) est un adjectif qui signifie \"n'avoir pas d'autre choix que, être forcé de\", décrivant une situation ou une raison inévitable. « 不得不 » (bùdé bù) est une locution adverbiale qui signifie \"devoir, être obligé de\", indiquant une contrainte à accomplir une action. « 不得不 » est toujours suivi d'un verbe.",
+      "sous_points": [
+        {
+          "structure": "不得已 (bùdéyǐ)",
+          "description": "Adjectif, utilisé pour décrire une situation ou une raison. Souvent suivi de de (的) ou utilisé seul ou après 是 (shì).",
+          "exemples": [
+            {
+              "texte": "实在是不得意，我把房子卖了。",
+              "traduction": "C'était vraiment inévitable, j'ai vendu la maison.",
+              "pinyin": "Shízài shì bùdéyǐ, wǒ bǎ fángzi mài le."
+            },
+            {
+              "texte": "这是不得已的措施，请大家谅解。",
+              "traduction": "C'est une mesure inévitable, veuillez comprendre.",
+              "pinyin": "Zhè shì bùdéyǐ de cuòshī, qǐng dàjiā liàngjiě."
+            },
+            {
+              "texte": "这样安排也是出于不得已，你就别抱怨了。",
+              "traduction": "Cet arrangement était aussi par nécessité, alors ne te plains pas.",
+              "pinyin": "Zhèyàng ānpái yě shì chū yú bùdéyǐ, nǐ jiù bié bàoyuàn le."
+            }
+          ]
+        },
+        {
+          "structure": "不得不 (bùdé bù) + Verbe",
+          "description": "Locution adverbiale, exprime une obligation ou une contrainte à faire quelque chose. Elle est suivie directement d'un verbe.",
+          "exemples": [
+            {
+              "texte": "父亲去世以后，他不得不放弃学业，出去打工。",
+              "traduction": "Après le décès de son père, il a dû abandonner ses études et aller travailler.",
+              "pinyin": "Fùqīn qùshì yǐhòu, tā bùdé bù fàngqì xuéyè, chūqù dǎgōng."
+            },
+            {
+              "texte": "他们实在没有别的办法，不得不出去向别人借钱。",
+              "traduction": "Ils n'avaient vraiment pas d'autre choix que d'aller emprunter de l'argent à d'autres.",
+              "pinyin": "Tāmen shízài méiyǒu bié de bànfǎ, bùdé bù chūqù xiàng biérén jiè qián."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "« 不论...还是... » (bùlùn... háishì...) est une conjonction qui signifie « peu importe... ou... », « que ce soit... ou... ». Elle est utilisée pour indiquer que la conclusion ou le résultat reste le même quelles que soient les différentes situations énumérées.",
+      "sous_points": [
+        {
+          "structure": "不论...还是...",
+          "description": "Indique que la conclusion est valable quelles que soient les options présentées. Peut être suivi d'un nom, d'un pronom, d'un verbe ou d'une phrase.",
+          "exemples": [
+            {
+              "texte": "其实不论是鸟叫，还是虫叫，都是寻求异性时，不得已而采取的危险举动。",
+              "traduction": "En fait, que ce soit le chant des oiseaux ou celui des insectes, ce sont des actions dangereuses prises à contrecœur lorsqu'ils cherchent un partenaire.",
+              "pinyin": "Qíshí bùlùn shì niǎo jiào, háishì chóng jiào, dōu shì xúnqiú yìxìng shí, bùdéyǐ ér cǎiqǔ de wéixiǎn jǔdòng."
+            },
+            {
+              "texte": "不论刮风还是下雨，他都坚持去图书馆学习。",
+              "traduction": "Qu'il vente ou qu'il pleuve, il insiste pour aller étudier à la bibliothèque.",
+              "pinyin": "Bùlùn guāfēng háishì xiàyǔ, tā dōu jiānchí qù túshūguǎn xuéxí."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "« 既要...又要... » (jì yào... yòu yào...) est une structure conjonctive qui exprime que deux actions, conditions ou objectifs sont nécessaires ou existent simultanément. Elle se traduit par « il faut à la fois... et à la fois... », « non seulement... mais aussi... ».",
+      "sous_points": [
+        {
+          "structure": "既要...又要...",
+          "description": "Indique la simultanéité ou la double nécessité de deux éléments. Peut lier deux verbes ou deux propositions.",
+          "exemples": [
+            {
+              "texte": "既要延续后代，又要保护自己，那就只有用最大的声音，拼命呼唤。",
+              "traduction": "Il faut à la fois perpétuer la descendance et se protéger, donc il n'y a qu'à utiliser le plus grand son, appeler désespérément.",
+              "pinyin": "Jì yào yánxù hòudài, yòu yào bǎohù zìjǐ, nà jiù zhǐyǒu yòng zuìdà de shēngyīn, pīnmìng hūhuàn."
+            },
+            {
+              "texte": "既要学习好，又要玩得开心，是很不容易的。",
+              "traduction": "Il est très difficile de bien étudier et de s'amuser en même temps.",
+              "pinyin": "Jì yào xuéxí hǎo, yòu yào wán dé kāixīn, shì hěn bù róngyì de."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

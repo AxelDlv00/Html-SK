@@ -1,0 +1,439 @@
+{
+  "leçon": 3,
+  "titre": "桌子上放着很多饮料",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "明天是晴天还是阴天？",
+          "traduction": "Demain, il fera beau ou nuageux ?",
+          "pinyin": "Xiǎogāng: Míngtiān shì qíngtiān háishì yīntiān?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "阴天，电视上说多云。怎么了？有事？",
+          "traduction": "Nuageux, la télévision dit qu'il y aura des nuages. Qu'est-ce qu'il y a ? Y a-t-il quelque chose ?",
+          "pinyin": "Xiǎolì: Yīntiān, diànshì shang shuō duōyún. Zěnme le? Yǒu shì?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "没事，我们明天要去爬山。",
+          "traduction": "Rien, nous allons faire de la randonnée demain.",
+          "pinyin": "Xiǎogāng: Méi shì, wǒmen míngtiān yào qù pá shān."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "爬山的时候要小心点儿。",
+          "traduction": "Sois prudent quand tu feras de la randonnée.",
+          "pinyin": "Xiǎolì: Pá shān de shíhou yào xiǎoxīn diǎnr."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "好，你也去吗？",
+          "traduction": "D'accord, tu y vas aussi ?",
+          "pinyin": "Xiǎogāng: Hǎo, nǐ yě qù ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我不去，我有事。",
+          "traduction": "Je n'y vais pas, j'ai quelque chose à faire.",
+          "pinyin": "Xiǎolì: Wǒ bú qù, wǒ yǒu shì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "还是",
+          "traduction": "ou",
+          "pinyin": "háishì",
+          "nature": "conj."
+        },
+        {
+          "mot": "爬山",
+          "traduction": "faire de la randonnée, escalader une montagne",
+          "pinyin": "pá shān",
+          "nature": "v."
+        },
+        {
+          "mot": "小心",
+          "traduction": "prudent, faire attention",
+          "pinyin": "xiǎoxīn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "你觉得这条裤子怎么样？",
+          "traduction": "Que penses-tu de ce pantalon ?",
+          "pinyin": "Zhōu tàitai: Nǐ juéde zhè tiáo kùzi zěnmeyàng?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "我记得你已经有两条这样的裤子了。",
+          "traduction": "Je me souviens que tu as déjà deux pantalons comme ça.",
+          "pinyin": "Zhōu Míng: Wǒ jìde nǐ yǐjīng yǒu liǎng tiáo zhèyàng de kùzi le."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "那我们再看看别的。",
+          "traduction": "Alors regardons d'autres choses.",
+          "pinyin": "Zhōu tàitai: Nà wǒmen zài kànkàn biéde."
+        },
+        {
+          "personnage": "周明",
+          "texte": "这件衬衫怎么样？",
+          "traduction": "Que penses-tu de cette chemise ?",
+          "pinyin": "Zhōu Míng: Zhè jiàn chènshān zěnmeyàng?"
+        },
+        {
+          "personnage": "周太太",
+          "texte": "还不错，多少钱？",
+          "traduction": "Pas mal, combien ça coûte ?",
+          "pinyin": "Zhōu tàitai: Hái bùcuò, duōshǎo qián?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "这上面写着320元。",
+          "traduction": "Il est écrit 320 yuans dessus.",
+          "pinyin": "Zhōu Míng: Zhè shàngmiàn xiězhe sān bǎi èrshí yuán."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "买一件。",
+          "traduction": "Achète-en une.",
+          "pinyin": "Zhōu tàitai: Mǎi yí jiàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "条",
+          "traduction": "classificateur pour les pantalons, robes, etc.",
+          "pinyin": "tiáo",
+          "nature": "m."
+        },
+        {
+          "mot": "裤子",
+          "traduction": "pantalon",
+          "pinyin": "kùzi",
+          "nature": "n."
+        },
+        {
+          "mot": "记得",
+          "traduction": "se souvenir",
+          "pinyin": "jìde",
+          "nature": "v."
+        },
+        {
+          "mot": "衬衫",
+          "traduction": "chemise",
+          "pinyin": "chènshān",
+          "nature": "n."
+        },
+        {
+          "mot": "元",
+          "traduction": "unité monétaire (yuan)",
+          "pinyin": "yuán",
+          "nature": "m."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周太太",
+          "texte": "这些水果真新鲜，我们买西瓜还是苹果？",
+          "traduction": "Ces fruits sont vraiment frais, on achète de la pastèque ou des pommes ?",
+          "pinyin": "Zhōu tàitai: Zhèxiē shuǐguǒ zhēn xīnxiān, wǒmen mǎi xīguā háishì píngguǒ?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "西瓜吧。你看，这上面写着“西瓜不甜不要钱”。",
+          "traduction": "La pastèque. Regarde, il est écrit dessus « Pas de pastèque sucrée, pas d'argent ».",
+          "pinyin": "Zhōu Míng: Xīguā ba. Nǐ kàn, zhè shàngmiàn xiězhe “xīguā bù tián bú yào qián”."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "那我们买一个大点儿的吧。",
+          "traduction": "Alors achetons-en un plus grand.",
+          "pinyin": "Zhōu tàitai: Nà wǒmen mǎi yí ge dà diǎnr de ba."
+        },
+        {
+          "personnage": "周明",
+          "texte": "再买几个苹果。",
+          "traduction": "Achète aussi quelques pommes.",
+          "pinyin": "Zhōu Míng: Zài mǎi jǐ ge píngguǒ."
+        },
+        {
+          "personnage": "周太太",
+          "texte": "好啊，今天晚上只吃水果不吃饭！",
+          "traduction": "D'accord, ce soir on ne mange que des fruits, pas de repas !",
+          "pinyin": "Zhōu tàitai: Hǎo a, jīntiān wǎnshang zhǐ chī shuǐguǒ bù chī fàn!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "新鲜",
+          "traduction": "frais",
+          "pinyin": "xīnxiān",
+          "nature": "adj."
+        },
+        {
+          "mot": "甜",
+          "traduction": "sucré",
+          "pinyin": "tián",
+          "nature": "adj."
+        },
+        {
+          "mot": "只",
+          "traduction": "seulement, uniquement",
+          "pinyin": "zhǐ",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "桌子上放着很多饮料，你喝什么？",
+          "traduction": "Il y a beaucoup de boissons sur la table, que bois-tu ?",
+          "pinyin": "Xiǎolì: Zhuōzi shang fàngzhe hěn duō yīnliào, nǐ hè shénme?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "茶或者咖啡都可以。你呢？你喝什么？",
+          "traduction": "Du thé ou du café, les deux sont bien. Et toi ? Que bois-tu ?",
+          "pinyin": "Xiǎogāng: Chá huòzhě kāfēi dōu kěyǐ. Nǐ ne? Nǐ hè shénme?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我喝茶，茶是我的最爱。天冷了或者工作累了的时候，喝杯热茶会很舒服。",
+          "traduction": "Je bois du thé, le thé est ma boisson préférée. Quand il fait froid ou que je suis fatiguée du travail, boire une tasse de thé chaud est très agréable.",
+          "pinyin": "Xiǎolì: Wǒ hè chá, chá shì wǒ de zuì ài. Tiān lěng le huòzhě gōngzuò lèi le de shíhou, hè bēi rè chá huì hěn shūfu."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你喜欢喝什么茶？",
+          "traduction": "Quel thé aimes-tu boire ?",
+          "pinyin": "Xiǎogāng: Nǐ xǐhuān hè shénme chá?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "花茶，绿茶，红茶，我都喜欢。",
+          "traduction": "Le thé aux fleurs, le thé vert, le thé noir, j'aime tout.",
+          "pinyin": "Xiǎolì: Huāchá, lǜchá, hóngchá, wǒ dōu xǐhuān."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "饮料",
+          "traduction": "boisson",
+          "pinyin": "yīnliào",
+          "nature": "n."
+        },
+        {
+          "mot": "或者",
+          "traduction": "ou bien",
+          "pinyin": "huòzhě",
+          "nature": "conj."
+        },
+        {
+          "mot": "咖啡",
+          "traduction": "café",
+          "pinyin": "kāfēi",
+          "nature": "n."
+        },
+        {
+          "mot": "最爱",
+          "traduction": "préféré, amour préféré",
+          "pinyin": "zuì'ài",
+          "nature": "n."
+        },
+        {
+          "mot": "舒服",
+          "traduction": "confortable, agréable",
+          "pinyin": "shūfu",
+          "nature": "adj."
+        },
+        {
+          "mot": "花茶",
+          "traduction": "thé aux fleurs",
+          "pinyin": "huāchá",
+          "nature": "n."
+        },
+        {
+          "mot": "绿茶",
+          "traduction": "thé vert",
+          "pinyin": "lǜchá",
+          "nature": "n."
+        },
+        {
+          "mot": "红茶",
+          "traduction": "thé noir (lit. thé rouge)",
+          "pinyin": "hóngchá",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, on peut utiliser « 还是 » et « 或者 » pour exprimer un choix. En général, « 还是 » est utilisé dans les phrases interrogatives, et « 或者 » dans les phrases déclaratives.",
+      "sous_points": [
+        {
+          "structure": "还是 / 或者",
+          "description": "« 还是 » est utilisé dans les phrases interrogatives, et « 或者 » dans les phrases déclaratives.",
+          "exemples": [
+            {
+              "texte": "你要喝咖啡还是喝茶？",
+              "traduction": "Tu veux boire du café ou du thé ?",
+              "pinyin": "Nǐ yào hē kāfēi háishì hē chá?"
+            },
+            {
+              "texte": "明天是晴天还是阴天？",
+              "traduction": "Demain, il fera beau ou nuageux ?",
+              "pinyin": "Míngtiān shì qíngtiān háishì yīntiān?"
+            },
+            {
+              "texte": "今天晚上吃米饭或者面条都可以。",
+              "traduction": "Ce soir, on peut manger du riz ou des nouilles.",
+              "pinyin": "Jīntiān wǎnshàng chī mǐfàn huòzhě miàntiáo dōu kěyǐ."
+            },
+            {
+              "texte": "天冷了或者工作累了的时候，喝杯热茶很好。",
+              "traduction": "Quand il fait froid ou qu'on est fatigué du travail, boire une tasse de thé chaud est très agréable.",
+              "pinyin": "Tiān lěng le huòzhě gōngzuò lèi le de shíhou, hè bēi rè chá hěn hǎofú."
+            },
+            {
+              "texte": "水果或者面包都会对你的身体好。",
+              "traduction": "Les fruits ou le pain seront bons pour ta santé.",
+              "pinyin": "Shuǐguǒ huòzhě miànbāo dōu huì duì nǐ de shēntǐ hǎo."
+            }
+          ]
+        },
+        {
+          "structure": "Clause interrogative avec 还是",
+          "description": "Dans les phrases contenant une clause interrogative, seul « 还是 » peut être utilisé dans cette clause.",
+          "exemples": [
+            {
+              "texte": "周太太40岁还是50岁，我们不知道。",
+              "traduction": "Nous ne savons pas si Madame Zhou a 40 ou 50 ans.",
+              "pinyin": "Zhōu tàitai sìshí suì háishì wǔshí suì, wǒmen bù zhīdào."
+            },
+            {
+              "texte": "小丽还没想好周末去爬山还是去看电影。",
+              "traduction": "Xiaoli n'a pas encore décidé si elle irait faire de la randonnée ou voir un film ce week-end.",
+              "pinyin": "Xiǎolì hái méi xiǎng hǎo zhōumò qù pá shān háishì qù kàn diànyǐng."
+            },
+            {
+              "texte": "他的生日是10月还是11月，我不记得了。",
+              "traduction": "Je ne me souviens plus si son anniversaire est en octobre ou en novembre.",
+              "pinyin": "Tā de shēngrì shì shí yuè háishì shíyī yuè, wǒ bù jìde le."
+            },
+            {
+              "texte": "我不知道这个人是男的还是女的。",
+              "traduction": "Je ne sais pas si cette personne est un homme ou une femme.",
+              "pinyin": "Wǒ bù zhīdào zhè ge rén shì nán de háishì nǚ de."
+            },
+            {
+              "texte": "红的还是黑的？",
+              "traduction": "Le rouge ou le noir ?",
+              "pinyin": "Hóng de háishì hēi de?"
+            },
+            {
+              "texte": "他们是大学生还是中学生？",
+              "traduction": "Sont-ils des étudiants universitaires ou des lycéens ?",
+              "pinyin": "Tāmen shì dàxuéshēng háishì zhōngxuéshēng?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure « Mot de lieu + V着 + Numéral + Classificateur + Nom » est utilisée en chinois pour indiquer l'existence de quelque chose quelque part.",
+      "sous_points": [
+        {
+          "structure": "Location Word + V着 + NP",
+          "description": "Dans cette structure, le verbe V est souvent « 放 » (fàng), « 写 » (xiě), « 坐 » (zuò), ou « 住 » (zhù), etc. Le groupe nominal (NP) est généralement un objet indéfini, comme « 一本书 » (yì běn shū, un livre) ou « 几个人 » (jǐ ge rén, plusieurs personnes), et ne peut pas être un nom ou un syntagme nominal défini comme « 这本书 » (zhè běn shū, ce livre) ou « 周经理 » (Zhōu jīnglǐ, le Manager Zhou).",
+          "exemples": [
+            {
+              "texte": "桌子上放着很多饮料。",
+              "traduction": "Il y a beaucoup de boissons sur la table.",
+              "pinyin": "Zhuōzi shang fàngzhe hěn duō yīnliào."
+            },
+            {
+              "texte": "桌子上放着这么多好吃的，你说我吃什么好？",
+              "traduction": "Il y a tant de bonnes choses à manger sur la table, dis, qu'est-ce que je devrais manger ?",
+              "pinyin": "Zhuōzi shang fàngzhe zhème duō hǎochī de, nǐ shuō wǒ chī shénme hǎo?"
+            },
+            {
+              "texte": "机票上写着12月4号。",
+              "traduction": "Il est écrit le 4 décembre sur le billet d'avion.",
+              "pinyin": "Jīpiào shang xiězhe shí'èr yuè sì hào."
+            },
+            {
+              "texte": "电脑旁边放着，是你的吗？",
+              "traduction": "C'est posé à côté de l'ordinateur, c'est le tien ?",
+              "pinyin": "Diànnǎo pángbiān fàngzhe, shì nǐ de ma?"
+            },
+            {
+              "texte": "你家楼上住着很多人吗？",
+              "traduction": "Beaucoup de gens habitent à l'étage de ta maison ?",
+              "pinyin": "Nǐ jiā lóu shàng zhùzhe hěn duō rén ma?"
+            }
+          ]
+        },
+        {
+          "structure": "Location Word + 没V着 + NP",
+          "description": "Dans cette structure, la forme négative est « Location Word + 没V着 + NP », sans classificateur devant le syntagme nominal (NP).",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'auxiliaire modal « 会 » est utilisé dans une phrase pour indiquer une possibilité, faisant généralement référence à un événement qui n'est pas encore arrivé.",
+      "sous_points": [
+        {
+          "structure": "会表示可能",
+          "description": "L'auxiliaire modal « 会 » est utilisé dans une phrase pour indiquer une possibilité, faisant généralement référence à un événement qui n'est pas encore arrivé.",
+          "exemples": [
+            {
+              "texte": "你穿得那么少，会感冒的。",
+              "traduction": "Tu t'habilles si légèrement, tu vas attraper froid.",
+              "pinyin": "Nǐ chuān de nàme shǎo, huì gǎnmào de."
+            },
+            {
+              "texte": "别担心，我会照顾好自己。",
+              "traduction": "Ne t'inquiète pas, je prendrai bien soin de moi.",
+              "pinyin": "Bié dānxīn, wǒ huì zhàogù hǎo zìjǐ."
+            },
+            {
+              "texte": "你不给他打电话吗，他会不高兴的。",
+              "traduction": "Tu ne vas pas l'appeler ? Il sera mécontent.",
+              "pinyin": "Nǐ bù gěi tā dǎ diànhuà ma, tā huì bù gāoxìng de."
+            },
+            {
+              "texte": "喝杯热茶会很舒服。",
+              "traduction": "Boire une tasse de thé chaud sera très agréable/confortable.",
+              "pinyin": "Hē bēi rè chá huì hěn shūfu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

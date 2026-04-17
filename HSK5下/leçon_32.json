@@ -1,0 +1,502 @@
+{
+  "leçon": 32,
+  "titre": "身边的环保",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "如果你觉得地球上的一点儿小污染没什么关系，那你可就大错特错了！",
+          "traduction": "Si tu penses qu'un peu de pollution sur Terre n'est pas grave, alors tu te trompes lourdement !",
+          "pinyin": "Rúguǒ nǐ juédé dìqiú shàng de yīdiǎnr xiǎo wūrǎn méi shénme guānxì, nà nǐ kě jiù dà cuò tè cuò le!"
+        },
+        {
+          "personnage": null,
+          "texte": "环境污染会危害动物、植物以及人类自身。",
+          "traduction": "La pollution environnementale nuira aux animaux, aux plantes et aux humains eux-mêmes.",
+          "pinyin": "Huánjìng wūrǎn huì wéihài dòngwù, zhíwù yǐjí rénlèi zìshēn."
+        },
+        {
+          "personnage": null,
+          "texte": "有些生活在过去的动物，你今天再也看不到了，植物也面临着同样的危险。",
+          "traduction": "Certains animaux qui vivaient dans le passé, tu ne les verras plus aujourd'hui, et les plantes font face au même danger.",
+          "pinyin": "Yǒuxiē shēnghuó zài guòqù de dòngwù, nǐ jīntiān zài yě kàn bù dào le, zhíwù yě miànlínzhe tóngyàng de wéixiǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "动植物的消失，部分原因是由于自然界的变化，比如洪水、地震等改变了它们生活的环境，",
+          "traduction": "La disparition de la faune et de la flore est en partie due aux changements naturels, comme les inondations, les tremblements de terre qui ont modifié leur environnement de vie,",
+          "pinyin": "Dòng zhíwù de xiāoshī, bùfèn yuányīn shì yóuyú zìránjiè de biànhuà, bǐrú hóngshuǐ, dìzhèn děng gǎibiàn le tāmen shēnghuó de huánjìng,"
+        },
+        {
+          "personnage": null,
+          "texte": "但更大的原因则是人类对自然的破坏——有些地区的森林已经几乎被人砍光了，",
+          "traduction": "mais la raison principale est la destruction de la nature par l'homme — les forêts de certaines régions ont été presque entièrement coupées,",
+          "pinyin": "Dàn gèng dà de yuányīn zé shì rénlèi duì zìrán de pòhuài — yǒuxiē dìqū de sēnlín yǐjīng jīhū bèi rén kǎn guāng le,"
+        },
+        {
+          "personnage": null,
+          "texte": "很多河流被污染，不再适合鱼类生存，",
+          "traduction": "de nombreuses rivières sont polluées et ne conviennent plus à la survie des poissons,",
+          "pinyin": "Hěn duō hé liú bèi wūrǎn, bù zài shìhé yú lèi shēngcún,"
+        },
+        {
+          "personnage": null,
+          "texte": "有的地区原本是草原，如今已变为沙漠……",
+          "traduction": "Certaines régions qui étaient autrefois des prairies sont maintenant devenues des déserts...",
+          "pinyin": "Yǒude dìqū yuánběn shì cǎoyuán, rú jīn yǐ biàn wèi shāmò……"
+        },
+        {
+          "personnage": null,
+          "texte": "从国际环保组织公布的数据可知，地球上一半以上的动植物正在消失，这是真实的情况，一点儿也不夸张。",
+          "traduction": "Selon les données publiées par les organisations internationales de protection de l'environnement, plus de la moitié des animaux et des plantes sur Terre disparaissent, c'est une situation réelle, pas du tout exagérée.",
+          "pinyin": "Cóng guójì huánbǎo zǔzhī gōngbù de shùjù kě zhī, dìqiú shàng yībàn yǐshàng de dòng zhíwù zhèngzài xiāoshī, zhè shì zhēnshí de qíngkuàng, yīdiǎnr yě bù kuāzhāng."
+        },
+        {
+          "personnage": null,
+          "texte": "人类自身也饱受污染的危害。",
+          "traduction": "L'humanité elle-même souffre également des méfaits de la pollution.",
+          "pinyin": "Rénlèi zìshēn yě bǎoshòu wūrǎn de wéihài."
+        },
+        {
+          "personnage": null,
+          "texte": "有些地区地表水已污染，地下水又被过量使用，水资源短缺问题就连科学家们也不知道该如何解决，",
+          "traduction": "Dans certaines régions, les eaux de surface sont déjà polluées, les eaux souterraines sont surexploitées, et même les scientifiques ne savent pas comment résoudre le problème de la pénurie d'eau,",
+          "pinyin": "Yǒuxiē dìqū dìbiǎoshuǐ yǐ wūrǎn, dìxiàshuǐ yòu bèi guòliàng shǐyòng, shuǐ zīyuán duǎnquē wèntí jiù lián kēxuéjiāmen yě bù zhīdào gāi rúhé jiějué,"
+        },
+        {
+          "personnage": null,
+          "texte": "目前世界上有 17% 的人无法享用干净的饮用水，而每年死于与空气污染有关的疾病的人比死于车祸的还要多。",
+          "traduction": "Actuellement, 17% de la population mondiale n'a pas accès à de l'eau potable propre, et chaque année, plus de personnes meurent de maladies liées à la pollution de l'air que d'accidents de voiture.",
+          "pinyin": "Mùqián shìjiè shàng yǒu bǎi fēn zhī shíqī de rén wúfǎ xiǎngyòng gānjìng de yǐnyòngshuǐ, ér měinián sǐ yú yǔ kōngqì wūrǎn yǒuguān de jíbing de rén bǐ sǐ yú chēhuò de hái yào duō."
+        },
+        {
+          "personnage": null,
+          "texte": "这些数据确实令人不安。",
+          "traduction": "Ces données sont en effet préoccupantes.",
+          "pinyin": "Zhèxiē shùjù quèshí lìng rén bù'ān."
+        },
+        {
+          "personnage": null,
+          "texte": "一部分环境污染是由工业农业生产活动造成的，例如，大型工厂生产过程中，有的会产生大量废水；",
+          "traduction": "Une partie de la pollution environnementale est causée par les activités de production industrielle et agricole, par exemple, lors du processus de production de grandes usines, certaines produisent une grande quantité d'eaux usées;",
+          "pinyin": "Yībùfèn huánjìng wūrǎn shì yóu gōngyè nóngyè shēngchǎn huódòng zàochéng de, lìrú, dàxíng gōngchǎng shēngchǎn guòchéng zhōng, yǒude huì chǎnshēng dàliàng fèishuǐ;"
+        },
+        {
+          "personnage": null,
+          "texte": "有的要大量燃烧煤炭，从而产生大量废气和废物。",
+          "traduction": "d'autres brûlent de grandes quantités de charbon, produisant ainsi beaucoup de gaz d'échappement et de déchets.",
+          "pinyin": "Yǒude yào dàliàng ránshāo méitàn, cóng'ér chǎnshēng dàliàng fèiqì hé fèiwù."
+        },
+        {
+          "personnage": null,
+          "texte": "还有一部分污染和我们的日常生活密切相关，汽车尾气就是其中之一。",
+          "traduction": "Une autre partie de la pollution est étroitement liée à notre vie quotidienne, les gaz d'échappement des voitures en sont un exemple.",
+          "pinyin": "Hái yǒu yībùfèn wūrǎn hé wǒmen de rìcháng shēnghuó mìqiè xiāngguān, qìchē wěiqì jiù shì qí zhōng zhī yī."
+        },
+        {
+          "personnage": null,
+          "texte": "此外，垃圾也会对环境造成严重的损害。",
+          "traduction": "De plus, les déchets causent également de graves dommages à l'environnement.",
+          "pinyin": "Cǐwài, lājī yě huì duì huánjìng zàochéng yánzhòng de sǔnhài."
+        },
+        {
+          "personnage": null,
+          "texte": "幸运的是，越来越多的人敏感地认识到了环境问题的严重，并自觉地投入到了保护地球的行动中。",
+          "traduction": "Heureusement, de plus en plus de gens prennent conscience de la gravité des problèmes environnementaux et s'engagent activement dans la protection de la Terre.",
+          "pinyin": "Xìngyùn de shì, yuè lái yuè duō de rén míngǎn de rènshí dào le huánjìng wèntí de yánzhòng, bìng zìjué de tóurù dào le bǎohù dìqiú de xíngdòng zhōng."
+        },
+        {
+          "personnage": null,
+          "texte": "生产中，增加环保设施，减少污染物排放，调整能源消费结构，逐步向可再生能源转变；",
+          "traduction": "Dans la production, ils augmentent les installations de protection de l'environnement, réduisent les émissions de polluants, ajustent la structure de consommation d'énergie et se tournent progressivement vers les énergies renouvelables;",
+          "pinyin": "Shēngchǎn zhōng, zēngjiā huánbǎo shèshī, jiǎnshǎo wūrǎnwù páifàng, tiáozhěng néngyuán xiāofèi jiégòu, zhúbù xiàng kě zàishēng néngyuán zhuǎnbiàn;"
+        },
+        {
+          "personnage": null,
+          "texte": "而在日常生活中，改变生活习惯，尽量减少生活垃圾，做到垃圾分类。",
+          "traduction": "Et dans la vie quotidienne, ils changent leurs habitudes de vie, réduisent au maximum les déchets ménagers et pratiquent le tri des déchets.",
+          "pinyin": "Ér zài rìcháng shēnghuó zhōng, gǎibiàn shēnghuó xíguàn, jǐnliàng jiǎnshǎo shēnghuó lājī, zuò dào lājī fēnlèi."
+        },
+        {
+          "personnage": null,
+          "texte": "同时，尽量多骑自行车，多选择公共交通，少使用私家车。这些为此付出努力的人们令人尊敬，取得的成绩也令人鼓舞。",
+          "traduction": "En même temps, ils font du vélo autant que possible, choisissent davantage les transports en commun et utilisent moins les voitures privées. Ces personnes qui font des efforts pour cela sont respectables, et les résultats obtenus sont également encourageants.",
+          "pinyin": "Tóngshí, jǐnliàng duō qí zìxíngchē, duō xuǎnzé gōnggòng jiāotōng, shǎo shǐyòng sījiāchē. Zhèxiē wèi cǐ fùchū nǔlì de rénmen lìng rén zūnjìng, qǔdé de chéngjī yě lìng rén gǔwǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "地球是人类共同的家园，我们应该把它看作一个属于自己的大房间。",
+          "traduction": "La Terre est le foyer commun de l'humanité, nous devrions la considérer comme une grande pièce qui nous appartient.",
+          "pinyin": "Dìqiú shì rénlèi gòngtóng de jiāyuán, wǒmen yīnggāi bǎ tā kàn zuò yī gè shǔyú zìjǐ de dà fángjiān."
+        },
+        {
+          "personnage": null,
+          "texte": "房间脏了，消极的逃避和不符合实际的幻想都不能解决问题，",
+          "traduction": "Si la pièce est sale, l'évasion passive et les fantasmes irréalistes ne peuvent résoudre le problème,",
+          "pinyin": "Fángjiān zàng le, xiāojí de táobì hé bù fúhé shíjì de huànxiǎng dōu bù néng jiějué wèntí,"
+        },
+        {
+          "personnage": null,
+          "texte": "为保持它的卫生每一个人都应付出行动，做出贡献。",
+          "traduction": "pour maintenir son hygiène, chacun doit agir et apporter sa contribution.",
+          "pinyin": "Wèi bǎochí tā de wèishēng měi yī gè rén dōu yīng fùchū xíngdòng, zuò chū gòngxiàn."
+        },
+        {
+          "personnage": null,
+          "texte": "人类的命运由我们自己掌握，改变要靠我们自己。",
+          "traduction": "Le destin de l'humanité est entre nos mains, le changement dépend de nous-mêmes.",
+          "pinyin": "Rénlèi de mìngyùn yóu wǒmen zìjǐ zhǎngwò, gǎibiàn yào kào wǒmen zìjǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "消失",
+          "traduction": "disparaître",
+          "pinyin": "xiāoshī",
+          "nature": "v."
+        },
+        {
+          "mot": "洪水",
+          "traduction": "inondation",
+          "pinyin": "hóngshuǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "地震",
+          "traduction": "tremblement de terre",
+          "pinyin": "dìzhèn",
+          "nature": "n."
+        },
+        {
+          "mot": "破坏",
+          "traduction": "détruire, endommager",
+          "pinyin": "pòhuài",
+          "nature": "v."
+        },
+        {
+          "mot": "砍",
+          "traduction": "couper, abattre",
+          "pinyin": "kǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "生存",
+          "traduction": "vivre, subsister",
+          "pinyin": "shēngcún",
+          "nature": "v."
+        },
+        {
+          "mot": "沙漠",
+          "traduction": "désert",
+          "pinyin": "shāmò",
+          "nature": "n."
+        },
+        {
+          "mot": "公布",
+          "traduction": "annoncer, rendre public",
+          "pinyin": "gōngbù",
+          "nature": "v."
+        },
+        {
+          "mot": "数据",
+          "traduction": "données",
+          "pinyin": "shùjù",
+          "nature": "n."
+        },
+        {
+          "mot": "真实",
+          "traduction": "réel, actuel",
+          "pinyin": "zhēnshí",
+          "nature": "adj."
+        },
+        {
+          "mot": "夸张",
+          "traduction": "exagéré",
+          "pinyin": "kuāzhāng",
+          "nature": "adj."
+        },
+        {
+          "mot": "资源",
+          "traduction": "ressource",
+          "pinyin": "zīyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "车祸",
+          "traduction": "accident de la route",
+          "pinyin": "chēhuò",
+          "nature": "n."
+        },
+        {
+          "mot": "不安",
+          "traduction": "inquiet, troublé",
+          "pinyin": "bù'ān",
+          "nature": "adj."
+        },
+        {
+          "mot": "工业",
+          "traduction": "industrie",
+          "pinyin": "gōngyè",
+          "nature": "n."
+        },
+        {
+          "mot": "农业",
+          "traduction": "agriculture",
+          "pinyin": "nóngyè",
+          "nature": "n."
+        },
+        {
+          "mot": "生产",
+          "traduction": "produire, fabriquer",
+          "pinyin": "shēngchǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "大型",
+          "traduction": "à grande échelle",
+          "pinyin": "dàxíng",
+          "nature": "adj."
+        },
+        {
+          "mot": "工厂",
+          "traduction": "usine",
+          "pinyin": "gōngchǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "废",
+          "traduction": "déchet, inutile",
+          "pinyin": "fèi",
+          "nature": "adj."
+        },
+        {
+          "mot": "燃烧",
+          "traduction": "brûler, combuster",
+          "pinyin": "ránshāo",
+          "nature": "v."
+        },
+        {
+          "mot": "煤炭",
+          "traduction": "charbon",
+          "pinyin": "méitàn",
+          "nature": "n."
+        },
+        {
+          "mot": "密切",
+          "traduction": "proche, intime",
+          "pinyin": "mìqiè",
+          "nature": "adj."
+        },
+        {
+          "mot": "尾气",
+          "traduction": "gaz d'échappement, émission de véhicule",
+          "pinyin": "wěiqì",
+          "nature": "n."
+        },
+        {
+          "mot": "幸运",
+          "traduction": "chanceux, fortuné",
+          "pinyin": "xìngyùn",
+          "nature": "adj."
+        },
+        {
+          "mot": "敏感",
+          "traduction": "sensible, susceptible",
+          "pinyin": "míngǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "自觉",
+          "traduction": "conscient, de sa propre initiative",
+          "pinyin": "zìjué",
+          "nature": "adj."
+        },
+        {
+          "mot": "设施",
+          "traduction": "installation, équipement",
+          "pinyin": "shèshī",
+          "nature": "n."
+        },
+        {
+          "mot": "能源",
+          "traduction": "ressource énergétique",
+          "pinyin": "néngyuán",
+          "nature": "n."
+        },
+        {
+          "mot": "逐步",
+          "traduction": "progressivement, pas à pas",
+          "pinyin": "zhúbù",
+          "nature": "adv."
+        },
+        {
+          "mot": "尽量",
+          "traduction": "autant que possible, faire de son mieux",
+          "pinyin": "jǐnliàng",
+          "nature": "adv."
+        },
+        {
+          "mot": "私",
+          "traduction": "privé",
+          "pinyin": "sī",
+          "nature": "adj."
+        },
+        {
+          "mot": "尊敬",
+          "traduction": "respecter, estimer",
+          "pinyin": "zūnjìng",
+          "nature": "v."
+        },
+        {
+          "mot": "鼓舞",
+          "traduction": "encourager, inspirer",
+          "pinyin": "gǔwǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "消极",
+          "traduction": "passif, inactif",
+          "pinyin": "xiāojí",
+          "nature": "adj."
+        },
+        {
+          "mot": "幻想",
+          "traduction": "fantaisie, illusion",
+          "pinyin": "huànxiǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "贡献",
+          "traduction": "contribution; contribuer, dévouer",
+          "pinyin": "gòngxiàn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "命运",
+          "traduction": "destin, fatalité",
+          "pinyin": "mìngyùn",
+          "nature": "n."
+        },
+        {
+          "mot": "掌握",
+          "traduction": "prendre en charge, contrôler",
+          "pinyin": "zhǎngwò",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 密切 » peut être un adjectif ou un verbe.",
+      "sous_points": [
+        {
+          "structure": "用作形容词，表示关系近。",
+          "description": "Utilisé comme adjectif, signifie « proche » ou « intime » (en parlant de relations).",
+          "exemples": [
+            {
+              "texte": "还有一部分污染和我们的日常生活密切相关。",
+              "traduction": "Une autre partie de la pollution est étroitement liée à notre vie quotidienne.",
+              "pinyin": "Hái yǒu yībùfèn wūrǎn hé wǒmen de rìcháng shēnghuó mìqiè xiāngguān."
+            },
+            {
+              "texte": "参加了这次环保活动后，两人便有了共同语言，来往也比先前密切了。",
+              "traduction": "Après avoir participé à cette activité de protection de l'environnement, les deux ont eu un langage commun, et leurs échanges sont devenus plus étroits qu'auparavant.",
+              "pinyin": "Cānjiā le zhè cì huánbǎo huódòng hòu, liǎng rén biàn yǒu le gòngtóng yǔyán, láiwǎng yě bǐ xiānqián mìqiè le."
+            }
+          ]
+        },
+        {
+          "structure": "用作形容词，表示（对问题等）重视、仔细、周到。",
+          "description": "Utilisé comme adjectif, signifie « attentif », « méticuleux » ou « rigoureux » (en parlant d'une observation, d'une coopération).",
+          "exemples": [
+            {
+              "texte": "刘医生密切地观察着李妈妈病情的发展。",
+              "traduction": "Le docteur Liu observait attentivement l'évolution de la maladie de Maman Li.",
+              "pinyin": "Liú yīshēng mìqiè de guāncházhe Lǐ māmā bìngqíng de fāzhǎn."
+            },
+            {
+              "texte": "家长应和老师密切配合，形成合力，保持教育的一致性。",
+              "traduction": "Les parents doivent coopérer étroitement avec les enseignants, former une force unie et maintenir la cohérence de l'éducation.",
+              "pinyin": "Jiāzhǎng yīng hé lǎoshī mìqiè pèihé, xíngchéng hélì, bǎochí jiàoyù de yīzhìxìng."
+            }
+          ]
+        },
+        {
+          "structure": "用作动词，意思是“使关系近”。",
+          "description": "Utilisé comme verbe, signifie « rapprocher » ou « renforcer (une relation) ».",
+          "exemples": [
+            {
+              "texte": "这条铁路的建成，大大密切了西南地区与首都的联系。",
+              "traduction": "La construction de cette voie ferrée a considérablement renforcé les liens entre le sud-ouest et la capitale.",
+              "pinyin": "Zhè tiáo tiělù de jiànchéng, dàdà mìqièle xī nán dìqū yǔ shǒudū de liánxì."
+            },
+            {
+              "texte": "友好城市之间的交往密切了两国人民之间的友谊。",
+              "traduction": "Les échanges entre villes jumelées ont renforcé l'amitié entre les peuples des deux pays.",
+              "pinyin": "Yǒuhǎo chéngshì zhī jiān de jiāowǎng mìqièle liǎng guó rénmín zhī jiān de yǒuyì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 尽量 » est un adverbe.",
+      "sous_points": [
+        {
+          "structure": "表示努力在一定范围内达到最大限度。",
+          "description": "Indique s'efforcer d'atteindre le maximum dans une certaine limite, dans la mesure du possible.",
+          "exemples": [
+            {
+              "texte": "同时，尽量多骑自行车，多选择公共交通，少使用私家车。",
+              "traduction": "En même temps, faites du vélo autant que possible, choisissez davantage les transports en commun et utilisez moins les voitures privées.",
+              "pinyin": "Tóngshí, jǐnliàng duō qí zìxíngchē, duō xuǎnzé gōnggòng jiāotōng, shǎo shǐyòng sījiāchē."
+            },
+            {
+              "texte": "老年人要尽量少吃油炸食品。",
+              "traduction": "Les personnes âgées devraient manger le moins possible d'aliments frits.",
+              "pinyin": "Lǎoniánrén yào jǐnliàng shǎo chī yóuzhá shípǐn."
+            },
+            {
+              "texte": "为了节约能源，请大家都尽量使用节能电器。",
+              "traduction": "Pour économiser l'énergie, tout le monde devrait utiliser des appareils économes en énergie autant que possible.",
+              "pinyin": "Wèile jiéyuē néngyuán, qǐng dàjiā dōu jǐnliàng shǐyòng jié néng diànqì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 逐步 » est un adverbe.",
+      "sous_points": [
+        {
+          "structure": "表示一步一步地，多用于人为的情况，一般不能修饰形容词性词语。",
+          "description": "Indique « pas à pas », « progressivement », principalement utilisé pour des situations causées par l'homme, et ne modifie généralement pas les termes adjectivaux.",
+          "exemples": [
+            {
+              "texte": "云计算应用市场规模正在逐步扩大。",
+              "traduction": "La taille du marché des applications de cloud computing s'étend progressivement.",
+              "pinyin": "Yún jìsuàn yìngyòng shìchǎng guīmó zhèngzài zhúbù kuòdà."
+            },
+            {
+              "texte": "调整能源消费结构，逐步向可再生能源转变；",
+              "traduction": "ajuster la structure de consommation d'énergie et se tourner progressivement vers les énergies renouvelables ;",
+              "pinyin": "Tiáozhěng néngyuán xiāofèi jiégòu, zhúbù xiàng kě zàishēng néngyuán zhuǎnbiàn;"
+            },
+            {
+              "texte": "记者了解到，现在受灾群众已逐步恢复了正常的生产生活。",
+              "traduction": "Les journalistes ont appris que les victimes de la catastrophe ont progressivement repris une vie normale de production et de subsistance.",
+              "pinyin": "Jìzhě liǎojiě dào, xiànzài shòuzāi qúnzhòng yǐ zhúbù huīfù le zhèngcháng de shēngchǎn shēnghuó."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

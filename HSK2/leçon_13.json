@@ -1,0 +1,388 @@
+{
+  "leçon": 13,
+  "titre": "门开着呢",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "门开着呢，请进。",
+          "traduction": "La porte est ouverte, veuillez entrer.",
+          "pinyin": "Mén kāi zhe ne, qǐng jìn."
+        },
+        {
+          "personnage": "B",
+          "texte": "请问，张先生在吗？",
+          "traduction": "Excusez-moi, Monsieur Zhang est-il là ?",
+          "pinyin": "Qǐngwèn, Zhāng xiānsheng zài ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "他出去了。你下午再来吧。",
+          "traduction": "Il est sorti. Tu peux revenir cet après-midi.",
+          "pinyin": "Tā chūqu le. Nǐ xiàwǔ zài lái ba."
+        },
+        {
+          "personnage": "B",
+          "texte": "好的，谢谢!",
+          "traduction": "D'accord, merci !",
+          "pinyin": "Hǎo de, xièxie!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "着",
+          "traduction": "particule structurelle (utilisée pour indiquer la continuation d'un état ou d'une action)",
+          "pinyin": "zhe",
+          "nature": "part."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "那个正在说话的女孩儿是谁？",
+          "traduction": "Qui est cette fille qui est en train de parler ?",
+          "pinyin": "Nàge zhèngzài shuōhuà de nǚháir shì shéi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我知道她的名字，她姓杨，叫杨笑笑，她姐姐是我同学。",
+          "traduction": "Je connais son nom, son nom de famille est Yang, elle s'appelle Yang Xiaoxiao, sa sœur aînée est ma camarade de classe.",
+          "pinyin": "Wǒ zhīdào tā de míngzi, tā xìng Yáng, jiào Yáng Xiàoxiào, tā jiějie shì wǒ tóngxué."
+        },
+        {
+          "personnage": "A",
+          "texte": "那个手里拿着铅笔的呢？",
+          "traduction": "Et celle qui tient un crayon à la main ?",
+          "pinyin": "Nàge shǒu lǐ ná zhe qiānbǐ de ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不认识。",
+          "traduction": "Je ne la connais pas.",
+          "pinyin": "Wǒ bú rènshì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "手",
+          "traduction": "main",
+          "pinyin": "shǒu",
+          "nature": "n."
+        },
+        {
+          "mot": "拿",
+          "traduction": "tenir, prendre, apporter",
+          "pinyin": "ná",
+          "nature": "v."
+        },
+        {
+          "mot": "铅笔",
+          "traduction": "crayon",
+          "pinyin": "qiānbǐ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "听说你有女朋友了？我认识她吗？",
+          "traduction": "On dit que tu as une petite amie maintenant ? Est-ce que je la connais ?",
+          "pinyin": "Tīngshuō nǐ yǒu nǚpéngyou le? Wǒ rènshì tā ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "就是我们班那个长着两个大眼睛，非常爱笑的女孩儿。",
+          "traduction": "C'est la fille de notre classe qui a de grands yeux et qui aime beaucoup rire.",
+          "pinyin": "Jiù shì wǒmen bān nàge zhǎng zhe liǎng ge dà yǎnjīng, fēicháng ài xiào de nǚháir."
+        },
+        {
+          "personnage": "A",
+          "texte": "她不是有男朋友吗？",
+          "traduction": "Elle n'avait pas déjà un petit ami ?",
+          "pinyin": "Tā bú shì yǒu nánpéngyou ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "那个已经是她的前男友了。",
+          "traduction": "C'était déjà son ex-petit ami.",
+          "pinyin": "Nàge yǐjīng shì tā de qián nányǒu le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "班",
+          "traduction": "classe, groupe",
+          "pinyin": "bān",
+          "nature": "n."
+        },
+        {
+          "mot": "长",
+          "traduction": "pousser, croître, avoir (ici, des yeux)",
+          "pinyin": "zhǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "笑",
+          "traduction": "sourire, rire",
+          "pinyin": "xiào",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "请问，这儿离新京宾馆远吗？",
+          "traduction": "Excusez-moi, l'hôtel Xinjing est-il loin d'ici ?",
+          "pinyin": "Qǐngwèn, zhèr lí Xīnjīng Bīnguǎn yuǎn ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不远，走路二十分钟就到。",
+          "traduction": "Non loin, il faut vingt minutes à pied.",
+          "pinyin": "Bù yuǎn, zǒu lù èrshí fēnzhōng jiù dào."
+        },
+        {
+          "personnage": "A",
+          "texte": "你能告诉我怎么走吗？",
+          "traduction": "Pouvez-vous me dire comment y aller ?",
+          "pinyin": "Nǐ néng gàosu wǒ zěnme zǒu ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "从这儿一直往前走，到了前面的路口再往右走。",
+          "traduction": "D'ici, allez tout droit, et tournez à droite au prochain carrefour.",
+          "pinyin": "Cóng zhèr yìzhí wǎng qián zǒu, dào le qiánmiàn de lùkǒu zài wǎng yòu zǒu."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "宾馆",
+          "traduction": "hôtel",
+          "pinyin": "bīnguǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "一直",
+          "traduction": "tout droit, continuellement",
+          "pinyin": "yìzhí",
+          "nature": "adv."
+        },
+        {
+          "mot": "往",
+          "traduction": "vers, en direction de",
+          "pinyin": "wǎng",
+          "nature": "prep."
+        },
+        {
+          "mot": "路口",
+          "traduction": "carrefour, croisement",
+          "pinyin": "lùkǒu",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "着",
+      "traduction": "particule structurelle (utilisée pour indiquer la continuation d'un état ou d'une action)",
+      "pinyin": "zhe",
+      "nature": "part."
+    },
+    {
+      "mot": "手",
+      "traduction": "main",
+      "pinyin": "shǒu",
+      "nature": "n."
+    },
+    {
+      "mot": "拿",
+      "traduction": "tenir, prendre, apporter",
+      "pinyin": "ná",
+      "nature": "v."
+    },
+    {
+      "mot": "铅笔",
+      "traduction": "crayon",
+      "pinyin": "qiānbǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "班",
+      "traduction": "classe, groupe",
+      "pinyin": "bān",
+      "nature": "n."
+    },
+    {
+      "mot": "长",
+      "traduction": "pousser, croître, avoir (ici, des yeux)",
+      "pinyin": "zhǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "笑",
+      "traduction": "sourire, rire",
+      "pinyin": "xiào",
+      "nature": "v."
+    },
+    {
+      "mot": "宾馆",
+      "traduction": "hôtel",
+      "pinyin": "bīnguǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "一直",
+      "traduction": "tout droit, continuellement",
+      "pinyin": "yìzhí",
+      "nature": "adv."
+    },
+    {
+      "mot": "往",
+      "traduction": "vers, en direction de",
+      "pinyin": "wǎng",
+      "nature": "prep."
+    },
+    {
+      "mot": "路口",
+      "traduction": "carrefour, croisement",
+      "pinyin": "lùkǒu",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La particule structurelle “着”",
+      "sous_points": [
+        {
+          "structure": "Verbe + 着",
+          "description": "La particule structurale “着” est utilisée après un verbe pour indiquer la continuation d'un état ou d'une action.",
+          "exemples": [
+            {
+              "texte": "门开着呢。",
+              "traduction": "La porte est ouverte.",
+              "pinyin": "Mén kāi zhe ne."
+            },
+            {
+              "texte": "老师穿着一件红衣服。",
+              "traduction": "Le professeur porte un vêtement rouge.",
+              "pinyin": "Lǎoshī chuān zhe yí jiàn hóng yīfu."
+            },
+            {
+              "texte": "他手里拿着一个铅笔。",
+              "traduction": "Il tient un crayon à la main.",
+              "pinyin": "Tā shǒu lǐ ná zhe yí ge qiānbǐ."
+            },
+            {
+              "texte": "很多学生坐着听课。",
+              "traduction": "Beaucoup d'élèves sont assis à écouter le cours.",
+              "pinyin": "Hěn duō xuésheng zuò zhe tīng kè."
+            }
+          ]
+        },
+        {
+          "structure": "没(有) + Verbe + 着",
+          "description": "À la forme négative, “没” (ou “没有”) est ajouté avant le verbe.",
+          "exemples": [
+            {
+              "texte": "门没开着。",
+              "traduction": "La porte n'est pas ouverte.",
+              "pinyin": "Mén méi kāi zhe."
+            },
+            {
+              "texte": "他没拿着铅笔。",
+              "traduction": "Il ne tient pas de crayon.",
+              "pinyin": "Tā méi ná zhe qiānbǐ."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + 着 + 没有？",
+          "description": "À la forme interrogative, “没有” est ajouté à la fin de la phrase.",
+          "exemples": [
+            {
+              "texte": "门开着没有？",
+              "traduction": "La porte est-elle ouverte ?",
+              "pinyin": "Mén kāi zhe méiyǒu?"
+            },
+            {
+              "texte": "他拿着铅笔没有？",
+              "traduction": "Tient-il un crayon ?",
+              "pinyin": "Tā ná zhe qiānbǐ méiyǒu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La question rhétorique “不是……吗”",
+      "sous_points": [
+        {
+          "structure": "不是……吗",
+          "description": "“不是……吗” est souvent utilisé pour rappeler quelque chose ou pour exprimer l'incompréhension ou l'insatisfaction de l'interlocuteur.",
+          "exemples": [
+            {
+              "texte": "不是说今天有雨吗？怎么没下？",
+              "traduction": "On n'a pas dit qu'il pleuvrait aujourd'hui ? Comment ça se fait qu'il n'a pas plu ?",
+              "pinyin": "Bú shì shuō jīntiān yǒu yǔ ma? Zěnme méi xià?"
+            },
+            {
+              "texte": "你不是北京人吗？怎么不会说北京话？",
+              "traduction": "Tu n'es pas de Pékin ? Comment se fait-il que tu ne saches pas parler le dialecte de Pékin ?",
+              "pinyin": "Nǐ bú shì Běijīng rén ma? Zěnme bú huì shuō Běijīng huà?"
+            },
+            {
+              "texte": "她不是有男朋友了吗？",
+              "traduction": "Elle n'avait pas déjà un petit ami ?",
+              "pinyin": "Tā bú shì yǒu nánpéngyou le ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La préposition “往”",
+      "sous_points": [
+        {
+          "structure": "往 + direction",
+          "description": "La préposition \"往\" est souvent utilisée pour indiquer une direction.",
+          "exemples": [
+            {
+              "texte": "从这儿往前走，就是我们学校。",
+              "traduction": "D'ici, allez tout droit, c'est notre école.",
+              "pinyin": "Cóng zhèr wǎng qián zǒu, jiù shì wǒmen xuéxiào."
+            },
+            {
+              "texte": "你看，往左走是医院，往右走是银行。",
+              "traduction": "Regarde, en allant à gauche c'est l'hôpital, en allant à droite c'est la banque.",
+              "pinyin": "Nǐ kàn, wǎng zuǒ zǒu shì yīyuàn, wǎng yòu zǒu shì yínháng."
+            },
+            {
+              "texte": "从这儿一直往前走，到了前面的路口再往右走。",
+              "traduction": "D'ici, allez tout droit, et tournez à droite au prochain carrefour.",
+              "pinyin": "Cóng zhèr yìzhí wǎng qián zǒu, dào le qiánmiàn de lùkǒu zài wǎng yòu zǒu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

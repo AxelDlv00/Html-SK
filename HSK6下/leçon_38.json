@@ -1,0 +1,234 @@
+{
+  "leçon": 38,
+  "titre": "国际开放局部",
+  "textes": [],
+  "vocabulaire": [
+    {
+      "mot": "依据",
+      "traduction": "base, fondement; se baser sur",
+      "pinyin": "yījù",
+      "nature": "n/v"
+    },
+    {
+      "mot": "数额",
+      "traduction": "montant, somme",
+      "pinyin": "shù'é",
+      "nature": "n"
+    },
+    {
+      "mot": "遵循",
+      "traduction": "suivre, obéir à",
+      "pinyin": "zūnxún",
+      "nature": "v"
+    },
+    {
+      "mot": "孕育",
+      "traduction": "concevoir, engendrer, incuber",
+      "pinyin": "yùnyù",
+      "nature": "v"
+    },
+    {
+      "mot": "扩充",
+      "traduction": "étendre, développer",
+      "pinyin": "kuòchōng",
+      "nature": "v"
+    },
+    {
+      "mot": "屡次",
+      "traduction": "à plusieurs reprises, maintes fois",
+      "pinyin": "lǚcì",
+      "nature": "adv"
+    },
+    {
+      "mot": "物美价廉",
+      "traduction": "bon marché et de bonne qualité",
+      "pinyin": "wùměijiàlián",
+      "nature": "idm"
+    },
+    {
+      "mot": "齐心协力",
+      "traduction": "unir ses efforts",
+      "pinyin": "qíxīnxiélì",
+      "nature": "idm"
+    },
+    {
+      "mot": "以往",
+      "traduction": "autrefois, par le passé",
+      "pinyin": "yǐwǎng",
+      "nature": "n/adv"
+    },
+    {
+      "mot": "空想",
+      "traduction": "rêverie, fantasme; rêver en l'air",
+      "pinyin": "kōngxiǎng",
+      "nature": "n/v"
+    },
+    {
+      "mot": "永恒",
+      "traduction": "éternel",
+      "pinyin": "yǒnghéng",
+      "nature": "adj"
+    },
+    {
+      "mot": "资本",
+      "traduction": "capital",
+      "pinyin": "zīběn",
+      "nature": "n"
+    },
+    {
+      "mot": "专长",
+      "traduction": "spécialité, compétence",
+      "pinyin": "zhuāncháng",
+      "nature": "n"
+    },
+    {
+      "mot": "财务",
+      "traduction": "finances, affaires financières",
+      "pinyin": "cáiwù",
+      "nature": "n"
+    },
+    {
+      "mot": "通货膨胀",
+      "traduction": "inflation",
+      "pinyin": "tōnghuò péngzhàng",
+      "nature": "n"
+    },
+    {
+      "mot": "季度",
+      "traduction": "trimestre",
+      "pinyin": "jìdù",
+      "nature": "n"
+    },
+    {
+      "mot": "策略",
+      "traduction": "stratégie, tactique",
+      "pinyin": "cèlüè",
+      "nature": "n"
+    },
+    {
+      "mot": "残疾",
+      "traduction": "handicapé; infirmité",
+      "pinyin": "cánjí",
+      "nature": "adj/n"
+    },
+    {
+      "mot": "化验",
+      "traduction": "analyser, faire une analyse (médicale)",
+      "pinyin": "huàyàn",
+      "nature": "v"
+    },
+    {
+      "mot": "解剖",
+      "traduction": "dissèquer, analyser",
+      "pinyin": "jiěpōu",
+      "nature": "v"
+    },
+    {
+      "mot": "麻醉",
+      "traduction": "anesthésier",
+      "pinyin": "mázuì",
+      "nature": "v"
+    },
+    {
+      "mot": "脉搏",
+      "traduction": "pouls",
+      "pinyin": "màibó",
+      "nature": "n"
+    },
+    {
+      "mot": "瘫痪",
+      "traduction": "paralysé; paralysie",
+      "pinyin": "tānhuàn",
+      "nature": "v/n"
+    },
+    {
+      "mot": "按摩",
+      "traduction": "masser; massage",
+      "pinyin": "ànmó",
+      "nature": "v/n"
+    },
+    {
+      "mot": "隔离",
+      "traduction": "isoler, mettre en quarantaine",
+      "pinyin": "gélí",
+      "nature": "v"
+    },
+    {
+      "mot": "债券",
+      "traduction": "obligation (financière), bon",
+      "pinyin": "zhàiquàn",
+      "nature": "n"
+    },
+    {
+      "mot": "基金",
+      "traduction": "fonds (financier), fonds de placement",
+      "pinyin": "jījīn",
+      "nature": "n"
+    },
+    {
+      "mot": "统筹兼顾",
+      "traduction": "planification globale et prise en compte de tous les aspects",
+      "pinyin": "tǒngchóu jiāngù",
+      "nature": "idm"
+    },
+    {
+      "mot": "分散风险",
+      "traduction": "diversifier les risques",
+      "pinyin": "fēnsàn fēngxiǎn",
+      "nature": "v"
+    },
+    {
+      "mot": "利润",
+      "traduction": "profit, bénéfice",
+      "pinyin": "lìrùn",
+      "nature": "n"
+    },
+    {
+      "mot": "成交",
+      "traduction": "conclure une affaire",
+      "pinyin": "chéngjiāo",
+      "nature": "v"
+    },
+    {
+      "mot": "分红",
+      "traduction": "distribuer des dividendes; dividende",
+      "pinyin": "fēnhóng",
+      "nature": "v/n"
+    },
+    {
+      "mot": "交易",
+      "traduction": "transaction; échanger",
+      "pinyin": "jiāoyì",
+      "nature": "n/v"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La figure de style \"反复\" (fǎnfù), ou répétition, est utilisée pour accentuer une idée ou une émotion spécifique en répétant délibérément un mot, une phrase ou une structure de phrase.",
+      "sous_points": [
+        {
+          "structure": "反复 (fǎnfù) - Répétition",
+          "description": "Cette technique rhétorique sert à renforcer un message, à souligner une émotion ou à créer un rythme distinctif dans le texte par la reproduction intentionnelle d'éléments linguistiques.",
+          "exemples": [
+            {
+              "texte": "这就是市场，只要你细心研究市场，细心研究消费者的需求，细心研究市场产品的优劣，对产品的不足做些局部改进，就有可能得到消费者的认可。",
+              "traduction": "C'est le marché : tant que vous étudiez attentivement le marché, étudiez attentivement les besoins des consommateurs, étudiez attentivement les avantages et les inconvénients des produits du marché, et apportez quelques améliorations locales aux insuffisances des produits, il est possible d'obtenir la reconnaissance des consommateurs.",
+              "pinyin": "Zhè jiù shì shìchǎng, zhǐyào nǐ xìxīn yánjiū shìchǎng, xìxīn yánjiū xiāofèizhě de xūqiú, xìxīn yánjiū shìchǎng chǎnpǐn de yōuliè, duì chǎnpǐn de bùzú zuò xiē júbù gǎijìn, jiù yǒu kěnéng dédào xiāofèizhě de rènkě."
+            },
+            {
+              "texte": "大山原来是这样的！月亮原来是这样的！核桃树原来是这样的！香雪走着，就像第一次认出养育她成人的山谷。",
+              "traduction": "La grande montagne était donc comme ça ! La lune était donc comme ça ! Le noyer était donc comme ça ! Xiangxue marchait, comme si elle reconnaissait pour la première fois la vallée qui l'avait élevée jusqu'à l'âge adulte.",
+              "pinyin": "Dàshān yuánlái shì zhèyàng de! Yuèliang yuánlái shì zhèyàng de! Hétáoshù yuánlái shì zhèyàng de! Xiāngxuě zǒuzhe, jiù xiàng dì yī cì rènchū yǎngyù tā chéngrén de shāngǔ."
+            },
+            {
+              "texte": "“大堰河，为了生活，在她流尽了她的乳液之后，她就开始用抱过我的双臂劳动了；她含着汗，洗着我们的衣服，她含着汗，提着菜篮到村边的结冰的池塘去，她含着汗，切着冰肩悉索的萝卜，她含着汗，用手掏着猪吃的麦糟，她含着汗，扇着炖肉的炉子的火，她含着汗，背了畚箕到广场上去，晒好那些大豆和小麦。” (艾青《大堰河——我的保姆》)",
+              "traduction": "“Dayanhe, pour la vie, après avoir épuisé tout son lait maternel, elle a commencé à travailler avec les bras qui m'avaient porté ; elle, en sueur, lavait nos vêtements, elle, en sueur, portait le panier de légumes jusqu'à l'étang gelé au bord du village, elle, en sueur, coupait les radis croustillants sur l'épaule de glace, elle, en sueur, puisait à la main le fourrage de blé pour les cochons, elle, en sueur, éventait le feu du poêle pour le ragoût, elle, en sueur, portait la pelle à grain sur la place, pour y faire sécher les fèves de soja et le blé.” (Ai Qing \"Dayanhe - Ma nourrice\")",
+              "pinyin": "“Dàyànhé, wèile shēnghuó, zài tā liújìn le tā de rǔyè zhīhòu, tā jiù kāishǐ yòng bàoguò wǒ de shuāngbì láodòng le; tā hánzhe hàn, xǐzhe wǒmen de yīfu, tā hánzhe hàn, tízhe càilán dào cūn biān de jiébīng de chítáng qù, tā hánzhe hàn, qiēzhe bīngjiān xīsuǒ de luóbo, tā hánzhe hàn, yòng shǒu tāozhe zhū chī de màizāo, tā hánzhe hàn, shànzhe dùnròu de lúzǐ de huǒ, tā hánzhe hàn, bèi le běnjī dào guǎngchǎng shàng qù, shài hǎo nàxiē dàdòu hé xiǎomài.” (Ài Qīng 《Dàyànhé — Wǒ de Bǎomǔ》)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

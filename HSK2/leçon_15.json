@@ -1,0 +1,685 @@
+{
+  "leçon": 15,
+  "titre": "新年就要到了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天是12月20日，新年就要到了。",
+          "traduction": "Aujourd'hui est le 20 décembre, le Nouvel An approche.",
+          "pinyin": "Jīntiān shì shí'èr yuè èrshí rì, xīnnián jiù yào dào le."
+        },
+        {
+          "personnage": "B",
+          "texte": "新年你准备做什么？",
+          "traduction": "Qu'est-ce que tu prévois de faire pour le Nouvel An ?",
+          "pinyin": "Xīnnián nǐ zhǔnbèi zuò shénme?"
+        },
+        {
+          "personnage": "A",
+          "texte": "我想去北京旅游，北京很不错，我去过一次。",
+          "traduction": "Je veux aller voyager à Pékin, Pékin est très bien, j'y suis allé une fois.",
+          "pinyin": "Wǒ xiǎng qù Běijīng lǚyóu, Běijīng hěn búcuò, wǒ qùguó yí cì."
+        },
+        {
+          "personnage": "B",
+          "texte": "你买票了吗？",
+          "traduction": "As-tu acheté les billets ?",
+          "pinyin": "Nǐ mǎi piào le ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "还没有呢，明天就去火车站买票。",
+          "traduction": "Pas encore, j'irai acheter les billets à la gare demain.",
+          "pinyin": "Hái méiyǒu ne, míngtiān jiù qù huǒchēzhàn mǎi piào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "日",
+          "traduction": "jour, date",
+          "pinyin": "rì",
+          "nature": "n."
+        },
+        {
+          "mot": "新年",
+          "traduction": "Nouvel An",
+          "pinyin": "xīnnián",
+          "nature": "n."
+        },
+        {
+          "mot": "票",
+          "traduction": "billet",
+          "pinyin": "piào",
+          "nature": "n."
+        },
+        {
+          "mot": "火车站",
+          "traduction": "gare",
+          "pinyin": "huǒchēzhàn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "时间过得真快，新的一年快要到了！",
+          "traduction": "Le temps passe vite, la nouvelle année approche !",
+          "pinyin": "Shíjiān guò de zhēn kuài, xīn de yì nián kuàiyào dào le!"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，谢谢大家这一年对我的帮助！",
+          "traduction": "Oui, merci à tous pour votre aide cette année !",
+          "pinyin": "Shì a, xièxie dàjiā zhè yì nián duì wǒ de bāngzhù!"
+        },
+        {
+          "personnage": "C",
+          "texte": "希望我们的公司明年更好！",
+          "traduction": "J'espère que notre entreprise sera encore meilleure l'année prochaine !",
+          "pinyin": "Xīwàng wǒmen de gōngsī míngnián gèng hǎo!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "大家",
+          "traduction": "tout le monde",
+          "pinyin": "dàjiā",
+          "nature": "pron."
+        },
+        {
+          "mot": "更",
+          "traduction": "plus, davantage",
+          "pinyin": "gèng",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你妹妹怎么还没来？",
+          "traduction": "Comment ça se fait que ta petite sœur n'est pas encore venue ?",
+          "pinyin": "Nǐ mèimei zěnme hái méi lái?"
+        },
+        {
+          "personnage": "A",
+          "texte": "都八点四十了！",
+          "traduction": "Il est déjà huit heures quarante !",
+          "pinyin": "Dōu bā diǎn sìshí le!"
+        },
+        {
+          "personnage": "B",
+          "texte": "我们再等她几分钟吧。",
+          "traduction": "Attendons-la encore quelques minutes.",
+          "pinyin": "Wǒmen zài děng tā jǐ fēnzhōng ba."
+        },
+        {
+          "personnage": "A",
+          "texte": "都等她半个小时了！",
+          "traduction": "On l'a déjà attendue une demi-heure !",
+          "pinyin": "Dōu děng tā bàn ge xiǎoshí le!"
+        },
+        {
+          "personnage": "B",
+          "texte": "她来了，我听见她说话了。",
+          "traduction": "Elle est là, je l'ai entendue parler.",
+          "pinyin": "Tā lái le, wǒ tīngjiàn tā shuō huà le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "妹妹",
+          "traduction": "petite sœur",
+          "pinyin": "mèimei",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "天阴了，我要回去了。",
+          "traduction": "Le ciel s'est couvert, je dois rentrer.",
+          "pinyin": "Tiān yīn le, wǒ yào huíqu le."
+        },
+        {
+          "personnage": "B",
+          "texte": "好的。快要下雨了，你路上慢点儿。",
+          "traduction": "D'accord. Il va bientôt pleuvoir, sois prudent sur la route.",
+          "pinyin": "Hǎo de. Kuàiyào xià yǔ le, nǐ lùshàng màndiǎnr."
+        },
+        {
+          "personnage": "A",
+          "texte": "没关系，我坐公共汽车。",
+          "traduction": "Pas de problème, je prends le bus.",
+          "pinyin": "Méi guānxi, wǒ zuò gōnggòng qìchē."
+        },
+        {
+          "personnage": "B",
+          "texte": "好的。再见。",
+          "traduction": "D'accord. Au revoir.",
+          "pinyin": "Hǎo de. Zàijiàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "阴",
+          "traduction": "couvert, nuageux",
+          "pinyin": "yīn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "春节是中国人的“新年”，是中国最重要的传统节日。春节是个欢乐祥和的节日，也是亲人团聚的日子。每年春节的时候，离家在外的人们都会赶回家中，和亲人一起过春节。大家一起贴对联、放鞭炮、吃饺子、看春节联欢晚会，高高兴兴地过年。孩子们最喜欢过春节了，因为他们可以从长辈那里得到压岁钱。节日的热烈气氛不仅洋溢在各家各户，也充满大街小巷。一些地方还会有舞狮子、舞龙灯、逛庙会等文化活动。",
+          "traduction": "Le Nouvel An chinois est le \"Nouvel An\" des Chinois, c'est la fête traditionnelle la plus importante en Chine. Le Nouvel An chinois est une fête joyeuse et paisible, c'est aussi le jour des retrouvailles familiales. Chaque année, pendant le Nouvel An chinois, les gens qui sont loin de chez eux rentrent chez eux en hâte pour célébrer la fête avec leurs proches. Tout le monde colle des couplets antitétiques, tire des pétards, mange des raviolis, regarde le Gala du Festival du Printemps, et passe la nouvelle année joyeusement. Les enfants aiment le plus le Nouvel An chinois, car ils peuvent recevoir de l'argent de leurs aînés en cadeau. L'atmosphère festive et animée imprègne non seulement chaque foyer, mais aussi les rues et les ruelles. Dans certains endroits, il y aura aussi des activités culturelles telles que des danses du lion, des danses du dragon-lanterne, et des visites de foires de temples, etc.",
+          "pinyin": "Chūnjié shì Zhōngguó rén de \"Xīnnián\", shì Zhōngguó zuì zhòngyào de chuántǒng jiérì. Chūnjié shì ge huānlè xiánghé de jiérì, yě shì qīnrén tuánjù de rìzi. Měi nián Chūnjié de shíhou, lí jiā zài wài de rénmen dōu huì gǎnhuí jiā zhōng, hé qīnrén yìqǐ guò Chūnjié. Dàjiā yìqǐ tiē duìlián, fàng biānpào, chī jiǎozi, kàn Chūnjié Liánhuān Wǎnhuì, gāogāoxìngxìng de guònián. Háizimen zuì xǐhuan guò Chūnjié le, yīnwèi tāmen kěyǐ cóng zhǎngbèi nàlǐ dédào yāsuìqián. Jiérì de rèliè qìfēn bùjǐn yángyì zài gèjiā gèhù, yě chōngmǎn dàjiē xiǎoxiàng. Yīxiē dìfang hái huì yǒu wǔ shīzi, wǔ lóngdēng, guàng miàohuì děng wénhuà huódòng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "春节",
+          "traduction": "Fête du Printemps, Nouvel An Chinois",
+          "pinyin": "Chūnjié",
+          "nature": "n."
+        },
+        {
+          "mot": "传统",
+          "traduction": "tradition, traditionnel",
+          "pinyin": "chuántǒng",
+          "nature": "n./adj."
+        },
+        {
+          "mot": "节日",
+          "traduction": "fête, festival",
+          "pinyin": "jiérì",
+          "nature": "n."
+        },
+        {
+          "mot": "欢乐",
+          "traduction": "joyeux, joyeuse",
+          "pinyin": "huānlè",
+          "nature": "adj."
+        },
+        {
+          "mot": "祥和",
+          "traduction": "paisible, propice",
+          "pinyin": "xiánghé",
+          "nature": "adj."
+        },
+        {
+          "mot": "团聚",
+          "traduction": "se réunir, réunion",
+          "pinyin": "tuánjù",
+          "nature": "v./n."
+        },
+        {
+          "mot": "离家",
+          "traduction": "quitter la maison",
+          "pinyin": "lí jiā",
+          "nature": "v."
+        },
+        {
+          "mot": "赶回家",
+          "traduction": "se dépêcher de rentrer à la maison",
+          "pinyin": "gǎn huí jiā",
+          "nature": "v."
+        },
+        {
+          "mot": "贴",
+          "traduction": "coller",
+          "pinyin": "tiē",
+          "nature": "v."
+        },
+        {
+          "mot": "对联",
+          "traduction": "couplet antitétique (collé sur les montants de porte)",
+          "pinyin": "duìlián",
+          "nature": "n."
+        },
+        {
+          "mot": "放鞭炮",
+          "traduction": "tirer des pétards",
+          "pinyin": "fàng biānpào",
+          "nature": "v."
+        },
+        {
+          "mot": "饺子",
+          "traduction": "raviolis chinois",
+          "pinyin": "jiǎozi",
+          "nature": "n."
+        },
+        {
+          "mot": "春节联欢晚会",
+          "traduction": "Gala du Festival du Printemps",
+          "pinyin": "Chūnjié Liánhuān Wǎnhuì",
+          "nature": "n."
+        },
+        {
+          "mot": "高高兴兴",
+          "traduction": "joyeusement, avec joie",
+          "pinyin": "gāogāoxìngxìng",
+          "nature": "adv."
+        },
+        {
+          "mot": "长辈",
+          "traduction": "aîné(e)",
+          "pinyin": "zhǎngbèi",
+          "nature": "n."
+        },
+        {
+          "mot": "压岁钱",
+          "traduction": "argent porte-bonheur (offert aux enfants pour le Nouvel An)",
+          "pinyin": "yāsuìqián",
+          "nature": "n."
+        },
+        {
+          "mot": "热烈",
+          "traduction": "chaleureux, enthousiaste",
+          "pinyin": "rèliè",
+          "nature": "adj."
+        },
+        {
+          "mot": "气氛",
+          "traduction": "atmosphère, ambiance",
+          "pinyin": "qìfēn",
+          "nature": "n."
+        },
+        {
+          "mot": "洋溢",
+          "traduction": "déborder de, être rempli de",
+          "pinyin": "yángyì",
+          "nature": "v."
+        },
+        {
+          "mot": "各家各户",
+          "traduction": "chaque famille",
+          "pinyin": "gèjiā gèhù",
+          "nature": "n."
+        },
+        {
+          "mot": "充满",
+          "traduction": "remplir, être rempli de",
+          "pinyin": "chōngmǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "大街小巷",
+          "traduction": "rues et ruelles",
+          "pinyin": "dàjiē xiǎoxiàng",
+          "nature": "n."
+        },
+        {
+          "mot": "舞狮子",
+          "traduction": "danse du lion",
+          "pinyin": "wǔ shīzi",
+          "nature": "v./n."
+        },
+        {
+          "mot": "舞龙灯",
+          "traduction": "danse du dragon-lanterne",
+          "pinyin": "wǔ lóngdēng",
+          "nature": "v./n."
+        },
+        {
+          "mot": "逛",
+          "traduction": "se promener, flâner",
+          "pinyin": "guàng",
+          "nature": "v."
+        },
+        {
+          "mot": "庙会",
+          "traduction": "foire de temple",
+          "pinyin": "miàohuì",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "日",
+      "traduction": "jour, date",
+      "pinyin": "rì",
+      "nature": "n."
+    },
+    {
+      "mot": "新年",
+      "traduction": "Nouvel An",
+      "pinyin": "xīnnián",
+      "nature": "n."
+    },
+    {
+      "mot": "票",
+      "traduction": "billet",
+      "pinyin": "piào",
+      "nature": "n."
+    },
+    {
+      "mot": "火车站",
+      "traduction": "gare",
+      "pinyin": "huǒchēzhàn",
+      "nature": "n."
+    },
+    {
+      "mot": "大家",
+      "traduction": "tout le monde",
+      "pinyin": "dàjiā",
+      "nature": "pron."
+    },
+    {
+      "mot": "更",
+      "traduction": "plus, davantage",
+      "pinyin": "gèng",
+      "nature": "adv."
+    },
+    {
+      "mot": "妹妹",
+      "traduction": "petite sœur",
+      "pinyin": "mèimei",
+      "nature": "n."
+    },
+    {
+      "mot": "阴",
+      "traduction": "couvert, nuageux",
+      "pinyin": "yīn",
+      "nature": "adj."
+    },
+    {
+      "mot": "帮助",
+      "traduction": "aide, aider",
+      "pinyin": "bāngzhù",
+      "nature": "n./v."
+    },
+    {
+      "mot": "旅游",
+      "traduction": "voyager, tourisme",
+      "pinyin": "lǚyóu",
+      "nature": "v./n."
+    },
+    {
+      "mot": "春节",
+      "traduction": "Fête du Printemps, Nouvel An Chinois",
+      "pinyin": "Chūnjié",
+      "nature": "n."
+    },
+    {
+      "mot": "传统",
+      "traduction": "tradition, traditionnel",
+      "pinyin": "chuántǒng",
+      "nature": "n./adj."
+    },
+    {
+      "mot": "节日",
+      "traduction": "fête, festival",
+      "pinyin": "jiérì",
+      "nature": "n."
+    },
+    {
+      "mot": "欢乐",
+      "traduction": "joyeux, joyeuse",
+      "pinyin": "huānlè",
+      "nature": "adj."
+    },
+    {
+      "mot": "祥和",
+      "traduction": "paisible, propice",
+      "pinyin": "xiánghé",
+      "nature": "adj."
+    },
+    {
+      "mot": "团聚",
+      "traduction": "se réunir, réunion",
+      "pinyin": "tuánjù",
+      "nature": "v./n."
+    },
+    {
+      "mot": "离家",
+      "traduction": "quitter la maison",
+      "pinyin": "lí jiā",
+      "nature": "v."
+    },
+    {
+      "mot": "赶回家",
+      "traduction": "se dépêcher de rentrer à la maison",
+      "pinyin": "gǎn huí jiā",
+      "nature": "v."
+    },
+    {
+      "mot": "贴",
+      "traduction": "coller",
+      "pinyin": "tiē",
+      "nature": "v."
+    },
+    {
+      "mot": "对联",
+      "traduction": "couplet antitétique (collé sur les montants de porte)",
+      "pinyin": "duìlián",
+      "nature": "n."
+    },
+    {
+      "mot": "放鞭炮",
+      "traduction": "tirer des pétards",
+      "pinyin": "fàng biānpào",
+      "nature": "v."
+    },
+    {
+      "mot": "饺子",
+      "traduction": "raviolis chinois",
+      "pinyin": "jiǎozi",
+      "nature": "n."
+    },
+    {
+      "mot": "春节联欢晚会",
+      "traduction": "Gala du Festival du Printemps",
+      "pinyin": "Chūnjié Liánhuān Wǎnhuì",
+      "nature": "n."
+    },
+    {
+      "mot": "高高兴兴",
+      "traduction": "joyeusement, avec joie",
+      "pinyin": "gāogāoxìngxìng",
+      "nature": "adv."
+    },
+    {
+      "mot": "长辈",
+      "traduction": "aîné(e)",
+      "pinyin": "zhǎngbèi",
+      "nature": "n."
+    },
+    {
+      "mot": "压岁钱",
+      "traduction": "argent porte-bonheur (offert aux enfants pour le Nouvel An)",
+      "pinyin": "yāsuìqián",
+      "nature": "n."
+    },
+    {
+      "mot": "热烈",
+      "traduction": "chaleureux, enthousiaste",
+      "pinyin": "rèliè",
+      "nature": "adj."
+    },
+    {
+      "mot": "气氛",
+      "traduction": "atmosphère, ambiance",
+      "pinyin": "qìfēn",
+      "nature": "n."
+    },
+    {
+      "mot": "洋溢",
+      "traduction": "déborder de, être rempli de",
+      "pinyin": "yángyì",
+      "nature": "v."
+    },
+    {
+      "mot": "各家各户",
+      "traduction": "chaque famille",
+      "pinyin": "gèjiā gèhù",
+      "nature": "n."
+    },
+    {
+      "mot": "充满",
+      "traduction": "remplir, être rempli de",
+      "pinyin": "chōngmǎn",
+      "nature": "v."
+    },
+    {
+      "mot": "大街小巷",
+      "traduction": "rues et ruelles",
+      "pinyin": "dàjiē xiǎoxiàng",
+      "nature": "n."
+    },
+    {
+      "mot": "舞狮子",
+      "traduction": "danse du lion",
+      "pinyin": "wǔ shīzi",
+      "nature": "v./n."
+    },
+    {
+      "mot": "舞龙灯",
+      "traduction": "danse du dragon-lanterne",
+      "pinyin": "wǔ lóngdēng",
+      "nature": "v./n."
+    },
+    {
+      "mot": "逛",
+      "traduction": "se promener, flâner",
+      "pinyin": "guàng",
+      "nature": "v."
+    },
+    {
+      "mot": "庙会",
+      "traduction": "foire de temple",
+      "pinyin": "miàohuì",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure \"快要/快/就要/要……了\" indique qu'un événement est sur le point de se produire. Si la phrase contient un complément de temps (adverbial de temps), seule la structure \"就要……了\" peut être utilisée.",
+      "sous_points": [
+        {
+          "structure": "快要/快/就要/要……了",
+          "description": "Ces structures sont utilisées pour exprimer qu'une action ou un événement va se produire bientôt.",
+          "exemples": [
+            {
+              "texte": "新年就要到了。",
+              "traduction": "Le Nouvel An approche.",
+              "pinyin": "Xīnnián jiù yào dào le."
+            },
+            {
+              "texte": "新的一年快要到了！",
+              "traduction": "La nouvelle année approche !",
+              "pinyin": "Xīn de yì nián kuàiyào dào le!"
+            },
+            {
+              "texte": "快要下雨了。",
+              "traduction": "Il va bientôt pleuvoir.",
+              "pinyin": "Kuàiyào xià yǔ le."
+            },
+            {
+              "texte": "姐姐就要回国了。",
+              "traduction": "Ma sœur va bientôt rentrer au pays.",
+              "pinyin": "Jiějǐe jiù yào huí guó le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure \"都……了\" signifie \"déjà\", exprimant généralement un ton emphatique ou de plainte.",
+      "sous_points": [
+        {
+          "structure": "都 + [temps/quantité/âge] + 了",
+          "description": "Utilisé pour indiquer que quelque chose s'est déjà produit, souvent avec une nuance d'emphase ou d'impatience.",
+          "exemples": [
+            {
+              "texte": "都8点了，快点儿起床吧。",
+              "traduction": "Il est déjà 8 heures, lève-toi vite.",
+              "pinyin": "Dōu bā diǎn le, kuài diǎnr qǐchuáng ba."
+            },
+            {
+              "texte": "你都十岁了，可以自己洗衣服了。",
+              "traduction": "Tu as déjà dix ans, tu peux laver tes vêtements tout seul.",
+              "pinyin": "Nǐ dōu shí suì le, kěyǐ zìjǐ xǐ yīfu le."
+            },
+            {
+              "texte": "都等她半个小时了。",
+              "traduction": "On l'a déjà attendue une demi-heure.",
+              "pinyin": "Dōu děng tā bàn gè xiǎoshí le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Les questions se terminant par \"吧\" ont une intonation descendante, et celles se terminant par \"吗\" ont une intonation montante.",
+      "sous_points": [
+        {
+          "structure": "Questions avec '吧'",
+          "description": "Intonation descendante, souvent utilisée pour confirmer une supposition ou pour une suggestion douce.",
+          "exemples": [
+            {
+              "texte": "这本书是你的吧?",
+              "traduction": "Ce livre est à toi, n'est-ce pas ?",
+              "pinyin": "Zhè běn shū shì nǐ de ba?"
+            },
+            {
+              "texte": "明天是星期二吧?",
+              "traduction": "Demain, c'est mardi, n'est-ce pas ?",
+              "pinyin": "Míngtiān shì xīngqī èr ba?"
+            },
+            {
+              "texte": "你买票了吧?",
+              "traduction": "Tu as acheté le billet, n'est-ce pas ?",
+              "pinyin": "Nǐ mǎi piào le ba?"
+            }
+          ]
+        },
+        {
+          "structure": "Questions avec '吗'",
+          "description": "Intonation montante, utilisée pour poser une question simple ou pour demander une confirmation neutre.",
+          "exemples": [
+            {
+              "texte": "这本书是你的吗?",
+              "traduction": "Ce livre est à toi ?",
+              "pinyin": "Zhè běn shū shì nǐ de ma?"
+            },
+            {
+              "texte": "明天是星期二吗?",
+              "traduction": "Demain, c'est mardi ?",
+              "pinyin": "Míngtiān shì xīngqī èr ma?"
+            },
+            {
+              "texte": "你买票了吗?",
+              "traduction": "Tu as acheté le billet ?",
+              "pinyin": "Nǐ mǎi piào le ma?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

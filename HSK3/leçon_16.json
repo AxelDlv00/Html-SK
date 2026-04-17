@@ -1,0 +1,334 @@
+{
+  "leçon": 16,
+  "titre": "我现在累得下了班就想睡觉",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "我不喜欢一直住在同一个城市，想去其他城市看一看。",
+          "traduction": "Je n'aime pas vivre tout le temps dans la même ville, je veux aller voir d'autres villes.",
+          "pinyin": "Wǒ bù xǐhuan yìzhí zhù zài tóng yí ge chéngshì, xiǎng qù qítā chéngshì kàn yí kàn."
+        },
+        {
+          "personnage": "周明",
+          "texte": "我年轻的时候也这么想，但是那时候没有钱，如果有钱，就去了。",
+          "traduction": "Quand j'étais jeune, je pensais aussi comme ça, mais à cette époque je n'avais pas d'argent. Si j'avais eu de l'argent, j'y serais allé.",
+          "pinyin": "Wǒ niánqīng de shíhou yě zhème xiǎng, dànshì nà shíhou méiyǒu qián, rúguǒ yǒu qián, jiù qù le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "那您现在为什么不去？",
+          "traduction": "Alors pourquoi n'y allez-vous pas maintenant ?",
+          "pinyin": "Nà nín xiànzài wèi shénme bú qù?"
+        },
+        {
+          "personnage": "周明",
+          "texte": "现在钱不是问题了，主要是没有时间。",
+          "traduction": "Maintenant l'argent n'est plus un problème, le principal c'est que je n'ai pas le temps.",
+          "pinyin": "Xiànzài qián bú shì wèntí le, zhǔyào shì méiyǒu shíjiān."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我认为现在您有时间也不会出去玩儿。",
+          "traduction": "Je pense que même si vous aviez le temps maintenant, vous ne sortiriez pas vous amuser.",
+          "pinyin": "Wǒ rènwéi xiànzài nín yǒu shíjiān yě bú huì chūqu wánr."
+        },
+        {
+          "personnage": "周明",
+          "texte": "你说得对，我现在累得下了班就想睡觉。",
+          "traduction": "Vous avez raison, je suis tellement fatigué maintenant que je n'ai qu'une envie, c'est de dormir après le travail.",
+          "pinyin": "Nǐ shuō de duì, wǒ xiànzài lèi de xiàle bān jiù xiǎng shuì jiào."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "城市",
+          "traduction": "Ville",
+          "pinyin": "chéngshì",
+          "nature": "n."
+        },
+        {
+          "mot": "如果",
+          "traduction": "Si, au cas où",
+          "pinyin": "rúguǒ",
+          "nature": "conj."
+        },
+        {
+          "mot": "认为",
+          "traduction": "Penser, croire",
+          "pinyin": "rènwéi",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "谢谢你们来看我女儿。你送的小皮鞋和小帽子真漂亮！",
+          "traduction": "Merci d'être venus voir ma fille. Les petites chaussures en cuir et le petit chapeau que tu as offerts sont vraiment jolis !",
+          "pinyin": "Xièxie nǐmen lái kàn wǒ nǚ'ér. Nǐ sòng de xiǎo píxié hé xiǎo màozi zhēn piàoliang!"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "别客气，你女儿长得白白的、胖胖的，真可爱！现在多高了？",
+          "traduction": "De rien, ta fille est si blanche et dodue, elle est vraiment adorable ! Quelle taille fait-elle maintenant ?",
+          "pinyin": "Bié kèqi, nǐ nǚ'ér zhǎng de báibái de, pàngpàng de, zhēn kě'ài! Xiànzài duō gāo le?"
+        },
+        {
+          "personnage": "同事",
+          "texte": "快1米了，25公斤。",
+          "traduction": "Bientôt 1 mètre, 25 kilogrammes.",
+          "pinyin": "Kuài yì mǐ le, èrshíwǔ gōngjīn."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你看她鼻子小小的，头发黑黑的；长得像谁？",
+          "traduction": "Regarde son petit nez, ses cheveux noirs ; à qui ressemble-t-elle ?",
+          "pinyin": "Nǐ kàn tā bízi xiǎoxiǎo de, tóufa hēihēi de; zhǎng de xiàng shéi?"
+        },
+        {
+          "personnage": "同事",
+          "texte": "像她爸爸，刚出生时她爸爸高兴得一个晚上都没睡着。",
+          "traduction": "À son père, quand elle est née, son père était si heureux qu'il n'a pas dormi de toute une nuit.",
+          "pinyin": "Xiàng tā bàba, gāng chūshēng shí tā bàba gāoxìng de yí ge wǎnshang dōu méi shuì zháo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "皮鞋",
+          "traduction": "Chaussures en cuir",
+          "pinyin": "píxié",
+          "nature": "n."
+        },
+        {
+          "mot": "帽子",
+          "traduction": "Chapeau, casquette",
+          "pinyin": "màozi",
+          "nature": "n."
+        },
+        {
+          "mot": "长",
+          "traduction": "Grandir, pousser, se développer (physiquement)",
+          "pinyin": "zhǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "可爱",
+          "traduction": "Mignon, adorable",
+          "pinyin": "kě'ài",
+          "nature": "adj."
+        },
+        {
+          "mot": "米",
+          "traduction": "Mètre",
+          "pinyin": "mǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "公斤",
+          "traduction": "Kilogramme",
+          "pinyin": "gōngjīn",
+          "nature": "n."
+        },
+        {
+          "mot": "鼻子",
+          "traduction": "Nez",
+          "pinyin": "bízi",
+          "nature": "n."
+        },
+        {
+          "mot": "头发",
+          "traduction": "Cheveux",
+          "pinyin": "tóufa",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "我的牙还是很疼。",
+          "traduction": "J'ai toujours mal aux dents.",
+          "pinyin": "Wǒ de yá háishì hěn téng."
+        },
+        {
+          "personnage": "同事",
+          "texte": "如果不舒服，就去医院检查一下吧。",
+          "traduction": "Si tu ne te sens pas bien, va à l'hôpital te faire examiner.",
+          "pinyin": "Rúguǒ bù shūfu, jiù qù yīyuàn jiǎnchá yíxià ba."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "检查好几次了，但是没什么用。",
+          "traduction": "J'ai été examiné plusieurs fois, mais ça ne sert à rien.",
+          "pinyin": "Jiǎnchá hǎo jǐ cì le, dànshì méi shénme yòng."
+        },
+        {
+          "personnage": "同事",
+          "texte": "大夫怎么说的？",
+          "traduction": "Qu'a dit le médecin ?",
+          "pinyin": "Dàifu zěnme shuō de?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "每次医生都告诉我，回家好好儿刷牙。",
+          "traduction": "Chaque fois le médecin me dit de bien me brosser les dents en rentrant chez moi.",
+          "pinyin": "Měi cì yīshēng dōu gàosu wǒ, huí jiā hǎohǎor shuā yá."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "检查",
+          "traduction": "Vérifier, examiner",
+          "pinyin": "jiǎnchá",
+          "nature": "v."
+        },
+        {
+          "mot": "刷牙",
+          "traduction": "Se brosser les dents",
+          "pinyin": "shuā yá",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "很多人都觉得现在人和人的关系冷冷的，这可能是因为工作太忙，忙得没时间跟别人见面，累得不愿意和别人多说话。其实，我们应该多对别人笑笑，说话时如果能多用一些“您好”“谢谢”这样的词语，和别人的关系就会变得更好。",
+          "traduction": "Beaucoup de gens trouvent que les relations humaines sont froides de nos jours, c'est peut-être parce que le travail est trop prenant, ils sont trop occupés pour rencontrer d'autres personnes, trop fatigués pour leur parler davantage. En fait, nous devrions sourire plus aux autres, et si nous pouvions utiliser davantage de mots comme \"bonjour\" et \"merci\" lorsque nous parlons, les relations avec les autres s'amélioreraient.",
+          "pinyin": "Hěn duō rén dōu juéde xiànzài rén hé rén de guānxì lěnglěng de, zhè kěnéng shì yīnwèi gōngzuò tài máng, máng de méi shíjiān gēn biérén jiàn miàn, lèi de bú yuànyì hé biérén duō shuō huà. Qíshí, wǒmen yīnggāi duō duì biérén xiàoxiào, shuō huà shí rúguǒ néng duō yòng yīxiē “nín hǎo” “xièxie” zhèyàng de cíyǔ, hé biérén de guānxì jiù huì biàn de gèng hǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "关系",
+          "traduction": "Relation",
+          "pinyin": "guānxì",
+          "nature": "n."
+        },
+        {
+          "mot": "别人",
+          "traduction": "D'autres personnes, autrui",
+          "pinyin": "biérén",
+          "nature": "n."
+        },
+        {
+          "mot": "词语",
+          "traduction": "Mot, expression",
+          "pinyin": "cíyǔ",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure “如果……（的话），（S）就……”",
+      "sous_points": [
+        {
+          "structure": "如果……（的话），（S）就……",
+          "description": "La proposition suivant “如果” est une hypothèse, et la proposition après “就” est le résultat produit dans cette situation hypothétique. Notez que le sujet de la deuxième proposition doit être placé juste avant “就”. Par exemple :",
+          "exemples": [
+            {
+              "texte": "如果你太累了，就休息一会儿。",
+              "traduction": "Si tu es trop fatigué, repose-toi un instant.",
+              "pinyin": "Rúguǒ nǐ tài lèi le, jiù xiūxi yíhuìr."
+            },
+            {
+              "texte": "如果你喜欢，我就给你买。",
+              "traduction": "Si tu aimes, je te l'achèterai.",
+              "pinyin": "Rúguǒ nǐ xǐhuan, wǒ jiù gěi nǐ mǎi."
+            },
+            {
+              "texte": "如果有钱的话，我就去旅游。",
+              "traduction": "Si j'avais de l'argent, j'irais voyager.",
+              "pinyin": "Rúguǒ yǒu qián de huà, wǒ jiù qù lǚyóu."
+            },
+            {
+              "texte": "如果不舒服，就去医院检查一下吧。",
+              "traduction": "Si tu ne te sens pas bien, va à l'hôpital te faire examiner.",
+              "pinyin": "Rúguǒ bù shūfu, jiù qù yīyuàn jiǎnchá yíxià ba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Les compléments d'état complexes",
+      "sous_points": [
+        {
+          "structure": "得 (en tant que complément d'état)",
+          "description": "En chinois, “得” peut être utilisé pour former un complément d'état, décrivant un certain état. Généralement, “得” est précédé d'un adjectif ou d'un verbe et suivi d'un groupe verbal. Par exemple :",
+          "exemples": [
+            {
+              "texte": "孩子们玩儿得不想回家。",
+              "traduction": "Les enfants se sont tellement amusés qu'ils ne voulaient plus rentrer à la maison.",
+              "pinyin": "Háizimen wánr de bù xiǎng huí jiā."
+            },
+            {
+              "texte": "弟弟高兴得跑了起来。",
+              "traduction": "Le petit frère était si heureux qu'il s'est mis à courir.",
+              "pinyin": "Dìdi gāoxìng de pǎo le qǐlái."
+            },
+            {
+              "texte": "儿子累得下了班就睡觉了。",
+              "traduction": "Le fils était si fatigué qu'il s'est endormi dès qu'il a quitté le travail.",
+              "pinyin": "Érzi lèi de xiàle bān jiù shuì jiào le."
+            },
+            {
+              "texte": "人们忙得没时间跟别人见面。",
+              "traduction": "Les gens sont si occupés qu'ils n'ont pas le temps de rencontrer d'autres personnes.",
+              "pinyin": "Rénmen máng de méi shíjiān gēn biérén jiàn miàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La redoublement des adjectifs monosyllabiques",
+      "sous_points": [
+        {
+          "structure": "AA的",
+          "description": "En chinois, la redoublement d'un adjectif monosyllabique sous la forme “AA的” est utilisé pour décrire les caractéristiques d'une personne ou d'une chose, indiquant un degré intense ou une affection particulière. Par exemple :",
+          "exemples": [
+            {
+              "texte": "你送的花红红的，我很喜欢。",
+              "traduction": "Les fleurs que tu as offertes sont bien rouges, je les aime beaucoup.",
+              "pinyin": "Nǐ sòng de huā hónghóng de, wǒ hěn xǐhuan."
+            },
+            {
+              "texte": "这些草绿绿的，真漂亮。",
+              "traduction": "Ces herbes sont bien vertes, vraiment jolies.",
+              "pinyin": "Zhèxiē cǎo lǜlǜ de, zhēn piàoliang."
+            },
+            {
+              "texte": "他鼻子小小的，长得像谁？",
+              "traduction": "Son nez est tout petit, à qui ressemble-t-il ?",
+              "pinyin": "Tā bízi xiǎoxiǎo de, zhǎng de xiàng shéi?"
+            },
+            {
+              "texte": "你女儿长得白白的、胖胖的，真可爱！",
+              "traduction": "Ta fille est toute blanche et dodue, vraiment adorable !",
+              "pinyin": "Nǐ nǚ'ér zhǎng de báibái de, pàngpàng de, zhēn kě'ài!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

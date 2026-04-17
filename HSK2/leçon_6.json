@@ -1,0 +1,301 @@
+{
+  "leçon": 6,
+  "titre": "你怎么不吃了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你知道小王今天什么时候来学校吗？",
+          "traduction": "Sais-tu quand Petit Wang vient à l'école aujourd'hui ?",
+          "pinyin": "Nǐ zhīdào Xiǎo Wáng jīntiān shénme shíhou lái xuéxiào ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他已经来了。",
+          "traduction": "Il est déjà venu.",
+          "pinyin": "Tā yǐjīng lái le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你怎么知道他来了？",
+          "traduction": "Comment sais-tu qu'il est venu ?",
+          "pinyin": "Nǐ zěnme zhīdào tā lái le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我在门外看见他的自行车了。",
+          "traduction": "J'ai vu son vélo devant la porte.",
+          "pinyin": "Wǒ zài mén wài kànjiàn tā de zìxíngchē le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "门",
+          "traduction": "porte, portail",
+          "pinyin": "mén",
+          "nature": "n."
+        },
+        {
+          "mot": "外",
+          "traduction": "extérieur, dehors",
+          "pinyin": "wài",
+          "nature": "n."
+        },
+        {
+          "mot": "自行车",
+          "traduction": "vélo",
+          "pinyin": "zìxíngchē",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天的羊肉很好吃，你怎么不吃了？",
+          "traduction": "L'agneau d'aujourd'hui est très bon, pourquoi ne manges-tu plus ?",
+          "pinyin": "Jīntiān de yángróu hěn hǎochī, nǐ zěnme bù chī le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这个星期天天都吃羊肉，不想吃了。",
+          "traduction": "Cette semaine, je mange de l'agneau tous les jours, je ne veux plus en manger.",
+          "pinyin": "Zhège xīngqí tiāntiān dōu chī yángróu, bù xiǎng chī le."
+        },
+        {
+          "personnage": "A",
+          "texte": "那你还想吃什么？",
+          "traduction": "Alors, qu'est-ce que tu veux manger d'autre ?",
+          "pinyin": "Nà nǐ hái xiǎng chī shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "来一点儿面条吧。",
+          "traduction": "Un peu de nouilles s'il te plaît.",
+          "pinyin": "Lái yìdiǎnr miàntiáo ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "羊肉",
+          "traduction": "agneau (viande)",
+          "pinyin": "yángróu",
+          "nature": "n."
+        },
+        {
+          "mot": "好吃",
+          "traduction": "délicieux, savoureux",
+          "pinyin": "hǎochī",
+          "nature": "adj."
+        },
+        {
+          "mot": "面条",
+          "traduction": "nouilles",
+          "pinyin": "miàntiáo",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天你们怎么都没去打篮球？",
+          "traduction": "Pourquoi aucun de vous n'est allé jouer au basketball hier ?",
+          "pinyin": "Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?"
+        },
+        {
+          "personnage": "B",
+          "texte": "因为昨天下雨，所以我们都没去。我去游泳了。",
+          "traduction": "Parce qu'il a plu hier, nous n'y sommes pas allés. Je suis allé nager.",
+          "pinyin": "Yīnwèi zuótiān xià yǔ, suǒyǐ wǒmen dōu méi qù. Wǒ qù yóu yǒng le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你经常游泳吗？",
+          "traduction": "Nages-tu souvent ?",
+          "pinyin": "Nǐ jīngcháng yóu yǒng ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这个月我天天游泳，我现在七十公斤了。",
+          "traduction": "Ce mois-ci, je nage tous les jours, je pèse maintenant 70 kilogrammes.",
+          "pinyin": "Zhège yuè wǒ tiāntiān yóu yǒng, wǒ xiànzài qīshí gōngjīn le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "打篮球",
+          "traduction": "jouer au basketball",
+          "pinyin": "dǎ lánqiú",
+          "nature": "v."
+        },
+        {
+          "mot": "因为",
+          "traduction": "parce que, à cause de",
+          "pinyin": "yīnwèi",
+          "nature": "conj."
+        },
+        {
+          "mot": "所以",
+          "traduction": "donc, c'est pourquoi",
+          "pinyin": "suǒyǐ",
+          "nature": "conj."
+        },
+        {
+          "mot": "游泳",
+          "traduction": "nager",
+          "pinyin": "yóu yǒng",
+          "nature": "v."
+        },
+        {
+          "mot": "经常",
+          "traduction": "souvent, fréquemment",
+          "pinyin": "jīngcháng",
+          "nature": "adv."
+        },
+        {
+          "mot": "公斤",
+          "traduction": "kilogramme",
+          "pinyin": "gōngjīn",
+          "nature": "m."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "这两天怎么没看见小张？",
+          "traduction": "Pourquoi n'a-t-on pas vu Petit Zhang ces deux derniers jours ?",
+          "pinyin": "Zhè liǎng tiān zěnme méi kànjiàn Xiǎo Zhāng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他去北京了。",
+          "traduction": "Il est allé à Pékin.",
+          "pinyin": "Tā qù Běijīng le."
+        },
+        {
+          "personnage": "A",
+          "texte": "去北京了？是去旅游吗？",
+          "traduction": "Il est allé à Pékin ? C'est pour voyager ?",
+          "pinyin": "Qù Běijīng le? Shì qù lǚyóu ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不是，听说他是去看他姐姐。",
+          "traduction": "Non, il paraît qu'il est allé voir sa sœur aînée.",
+          "pinyin": "Bú shì, tīngshuō tā shì qù kàn tā jiějie."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "姐姐",
+          "traduction": "grande sœur",
+          "pinyin": "jiějie",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'interrogatif “怎么” (zěnme)",
+      "sous_points": [
+        {
+          "structure": "怎么 + verbe/adjectif",
+          "description": "Utilisé pour demander la raison de quelque chose, exprime souvent l'étonnement ou la surprise.",
+          "exemples": [
+            {
+              "texte": "你怎么不吃饭？",
+              "traduction": "Pourquoi ne manges-tu pas ?",
+              "pinyin": "Nǐ zěnme bù chī fàn?"
+            },
+            {
+              "texte": "你怎么不高兴？",
+              "traduction": "Pourquoi n'es-tu pas content ?",
+              "pinyin": "Nǐ zěnme bù gāoxìng?"
+            },
+            {
+              "texte": "你怎么知道他来了？",
+              "traduction": "Comment sais-tu qu'il est venu ?",
+              "pinyin": "Nǐ zěnme zhīdào tā lái le?"
+            },
+            {
+              "texte": "今天的羊肉很好吃，你怎么不吃了？",
+              "traduction": "L'agneau d'aujourd'hui est très bon, pourquoi ne manges-tu plus ?",
+              "pinyin": "Jīntiān de yángróu hěn hǎochī, nǐ zěnme bù chī le?"
+            },
+            {
+              "texte": "昨天你们怎么都没去打篮球？",
+              "traduction": "Pourquoi aucun de vous n'est allé jouer au basketball hier ?",
+              "pinyin": "Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La réduplication des classificateurs",
+      "sous_points": [
+        {
+          "structure": "Classificateur redoublé",
+          "description": "Après réduplication, un classificateur signifie \"chaque/tout\", soulignant qu'une caractéristique spécifique est partagée par chaque membre d'un groupe, généralement suivi de \"都\".",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La paire de conjonctions “因为……，所以……”",
+      "sous_points": [
+        {
+          "structure": "因为...，所以...",
+          "description": "Les deux conjonctions sont utilisées pour relier deux propositions dans une relation de cause à effet, la première proposition étant la cause et la seconde l'effet. Elles peuvent apparaître par paires ou l'une d'entre elles peut être omise dans une phrase.",
+          "exemples": [
+            {
+              "texte": "因为天气不好，所以没去商店。",
+              "traduction": "Parce que le temps était mauvais, donc je ne suis pas allé au magasin.",
+              "pinyin": "Yīnwèi tiānqì bù hǎo, suǒyǐ wǒ méi qù shāngdiàn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Le stress logique dans une phrase",
+      "sous_points": [
+        {
+          "structure": "Mise en évidence d'informations importantes",
+          "description": "Le locuteur met l'accent sur les informations ou le contenu qu'il juge importants dans une phrase. Cet accent est appelé stress logique ou stress emphatique. La position du stress logique peut varier selon le contexte, modifiant ainsi le sens principal de la phrase.",
+          "exemples": [
+            {
+              "texte": "他在房间学习汉语呢。",
+              "traduction": "C'est *lui* qui étudie le chinois dans la chambre (pas quelqu'un d'autre).",
+              "pinyin": "Tā zài fángjiān xuéxí Hànyǔ ne."
+            },
+            {
+              "texte": "他在房间学习汉语呢。",
+              "traduction": "Il étudie le chinois *dans la chambre* (pas ailleurs).",
+              "pinyin": "Tā zài fángjiān xuéxí Hànyǔ ne."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

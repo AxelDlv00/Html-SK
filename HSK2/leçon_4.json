@@ -1,0 +1,321 @@
+{
+  "leçon": 4,
+  "titre": "这个工作是他帮我介绍的",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "生日快乐！这是送给你的！",
+          "traduction": "Joyeux anniversaire ! Ceci est pour toi !",
+          "pinyin": "Shēngrì kuàilè! Zhè shì sòng gěi nǐ de!"
+        },
+        {
+          "personnage": "B",
+          "texte": "是什么？是一本书吗？",
+          "traduction": "Qu'est-ce que c'est ? C'est un livre ?",
+          "pinyin": "Shì shénme? Shì yì běn shū ma?"
+        },
+        {
+          "personnage": "A",
+          "texte": "对，这本书是我写的。",
+          "traduction": "Oui, ce livre a été écrit par moi.",
+          "pinyin": "Duì, zhè běn shū shì wǒ xiě de."
+        },
+        {
+          "personnage": "B",
+          "texte": "太谢谢你了！",
+          "traduction": "Merci beaucoup !",
+          "pinyin": "Tài xièxie nǐ le!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "生日",
+          "traduction": "anniversaire",
+          "pinyin": "shēngrì",
+          "nature": "n."
+        },
+        {
+          "mot": "快乐",
+          "traduction": "heureux, joyeux",
+          "pinyin": "kuàilè",
+          "nature": "adj."
+        },
+        {
+          "mot": "给",
+          "traduction": "(utilisé après un verbe) à, pour",
+          "pinyin": "gěi",
+          "nature": "prep."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "早上，有你一个电话。",
+          "traduction": "Ce matin, tu as eu un appel.",
+          "pinyin": "Zǎoshang, yǒu nǐ yí ge diànhuà."
+        },
+        {
+          "personnage": "B",
+          "texte": "电话是谁打的？",
+          "traduction": "Qui a passé l'appel ?",
+          "pinyin": "Diànhuà shì shéi dǎ de?"
+        },
+        {
+          "personnage": "A",
+          "texte": "不知道，是儿子接的。",
+          "traduction": "Je ne sais pas, c'est notre fils qui a répondu.",
+          "pinyin": "Bù zhīdào, shì érzi jiē de."
+        },
+        {
+          "personnage": "B",
+          "texte": "好，晚上，我问一下儿子。",
+          "traduction": "D'accord, ce soir, je vais demander à notre fils.",
+          "pinyin": "Hǎo, wǎnshang, wǒ wèn yíxià érzi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "接",
+          "traduction": "recevoir, prendre, accepter (un appel)",
+          "pinyin": "jiē",
+          "nature": "v."
+        },
+        {
+          "mot": "晚上",
+          "traduction": "soir, nuit",
+          "pinyin": "wǎnshang",
+          "nature": "n."
+        },
+        {
+          "mot": "问",
+          "traduction": "demander",
+          "pinyin": "wèn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你喜欢踢足球吗?",
+          "traduction": "Aimes-tu jouer au football ?",
+          "pinyin": "Nǐ xǐhuan tī zúqiú ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "非常喜欢。",
+          "traduction": "Oui, beaucoup.",
+          "pinyin": "Fēicháng xǐhuan."
+        },
+        {
+          "personnage": "A",
+          "texte": "你是什么时候开始踢足球的?",
+          "traduction": "Quand as-tu commencé à jouer au football ?",
+          "pinyin": "Nǐ shì shénme shíhou kāishǐ tī zúqiú de?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我十一岁的时候开始踢足球，已经踢了十年了。",
+          "traduction": "J'ai commencé à jouer au football quand j'avais onze ans, et j'y joue depuis dix ans.",
+          "pinyin": "Wǒ shíyī suì de shíhou kāishǐ tī zúqiú, yǐjīng tī le shí nián le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "非常",
+          "traduction": "très, extrêmement",
+          "pinyin": "fēicháng",
+          "nature": "adv."
+        },
+        {
+          "mot": "开始",
+          "traduction": "commencer",
+          "pinyin": "kāishǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "已经",
+          "traduction": "déjà",
+          "pinyin": "yǐjīng",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你在这儿工作多长时间了?",
+          "traduction": "Depuis combien de temps travailles-tu ici ?",
+          "pinyin": "Nǐ zài zhèr gōngzuò duō cháng shíjiān le?"
+        },
+        {
+          "personnage": "B",
+          "texte": "已经两年多了，我是2011年来的。",
+          "traduction": "Plus de deux ans déjà, je suis venu en 2011.",
+          "pinyin": "Yǐjīng liǎng nián duō le, wǒ shì èr líng yī yī nián lái de."
+        },
+        {
+          "personnage": "A",
+          "texte": "你认识谢先生吗?",
+          "traduction": "Connais-tu M. Xie ?",
+          "pinyin": "Nǐ rènshí Xiè xiānshēng ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "认识，我们是大学同学，这个工作是他帮我介绍的。",
+          "traduction": "Oui, nous étions camarades de classe à l'université, c'est lui qui m'a présenté ce travail.",
+          "pinyin": "Rènshí, wǒmen shì dàxué tóngxué, zhège gōngzuò shì tā bāng wǒ jièshào de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "长",
+          "traduction": "long",
+          "pinyin": "cháng",
+          "nature": "adj."
+        },
+        {
+          "mot": "两",
+          "traduction": "deux",
+          "pinyin": "liǎng",
+          "nature": "num."
+        },
+        {
+          "mot": "帮",
+          "traduction": "aider, assister",
+          "pinyin": "bāng",
+          "nature": "v."
+        },
+        {
+          "mot": "介绍",
+          "traduction": "présenter, recommander",
+          "pinyin": "jièshào",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure “是……的” : Emphatiser l'agent d'une action",
+      "sous_points": [
+        {
+          "structure": "是……的",
+          "description": "Lorsque l'occurrence d'une action est connue, “是……的” peut être utilisée pour souligner l'agent de l'action. La forme négative est obtenue en ajoutant “不” avant “是”.",
+          "exemples": [
+            {
+              "texte": "这块手表不是我的。",
+              "traduction": "Cette montre n'est pas la mienne.",
+              "pinyin": "Zhè kuài shǒubiǎo bú shì wǒ de."
+            },
+            {
+              "texte": "手机是儿子买的。",
+              "traduction": "Le téléphone a été acheté par le fils.",
+              "pinyin": "Shǒujī shì érzi mǎi de."
+            },
+            {
+              "texte": "我是昨天来的。",
+              "traduction": "Je suis venu hier.",
+              "pinyin": "Wǒ shì zuótiān lái de."
+            },
+            {
+              "texte": "电话不是儿子打的。",
+              "traduction": "L'appel n'a pas été passé par le fils.",
+              "pinyin": "Diànhuà bú shì érzi dǎ de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Indiquer le temps avec “……的时候”",
+      "sous_points": [
+        {
+          "structure": "数量 + 的时候",
+          "description": "“数量 + 的时候” est utilisé pour indiquer le temps.",
+          "exemples": [
+            {
+              "texte": "今天早上八点的时候我没在家。",
+              "traduction": "Ce matin à huit heures, je n'étais pas à la maison.",
+              "pinyin": "Jīntiān zǎoshang bā diǎn de shíhou wǒ méi zài jiā."
+            },
+            {
+              "texte": "我十八岁的时候一个人来到北京。",
+              "traduction": "Quand j'avais dix-huit ans, je suis venu seul à Pékin.",
+              "pinyin": "Wǒ shíbā suì de shíhou yí ge rén lái dào Běijīng."
+            },
+            {
+              "texte": "我十一岁的时候开始踢足球。",
+              "traduction": "J'ai commencé à jouer au football quand j'avais onze ans.",
+              "pinyin": "Wǒ shíyī suì de shíhou kāishǐ tī zúqiú."
+            }
+          ]
+        },
+        {
+          "structure": "动词 + 的时候",
+          "description": "“动词 + 的时候” est également utilisé pour indiquer le temps.",
+          "exemples": [
+            {
+              "texte": "我睡觉的时候，我妈妈在做饭。",
+              "traduction": "Quand je dormais, ma mère faisait la cuisine.",
+              "pinyin": "Wǒ shuìjiào de shíhou, wǒ māma zài zuò fàn."
+            },
+            {
+              "texte": "麦克到学校的时候下雨了。",
+              "traduction": "Il a plu quand Mike est arrivé à l'école.",
+              "pinyin": "Màikè dào xuéxiào de shíhou xiàyǔ le."
+            },
+            {
+              "texte": "王老师工作的时候，她丈夫开车去医院了。",
+              "traduction": "Quand le professeur Wang travaillait, son mari est allé à l'hôpital en voiture.",
+              "pinyin": "Wáng lǎoshī gōngzuò de shíhou, tā zhàngfu kāichē qù yīyuàn le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe de temps “已经”",
+      "sous_points": [
+        {
+          "structure": "已经 + ...",
+          "description": "“已经” indique qu'une action est terminée ou a atteint un certain degré.",
+          "exemples": [
+            {
+              "texte": "王老师已经回家了。",
+              "traduction": "Le professeur Wang est déjà rentré chez lui.",
+              "pinyin": "Wáng lǎoshī yǐjīng huíjiā le."
+            },
+            {
+              "texte": "我的身体已经好了。",
+              "traduction": "Ma santé s'est déjà améliorée.",
+              "pinyin": "Wǒ de shēntǐ yǐjīng hǎo le."
+            },
+            {
+              "texte": "已经踢了十年了。",
+              "traduction": "J'y joue depuis déjà dix ans.",
+              "pinyin": "Yǐjīng tī le shí nián le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

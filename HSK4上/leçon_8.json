@@ -1,0 +1,718 @@
+{
+  "leçon": 8,
+  "titre": "生活中不缺少美",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李老师",
+          "texte": "这种巧克力味道不错，你在哪儿买的？",
+          "traduction": "Ce chocolat a bon goût, où l'as-tu acheté ?",
+          "pinyin": "Zhè zhǒng qiǎokèlì wèidào búcuò, nǐ zài nǎr mǎi de?"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "不是我买的，是我女儿给我从国外带回来的礼物。",
+          "traduction": "Ce n'est pas moi qui l'ai acheté, c'est un cadeau que ma fille m'a ramené de l'étranger.",
+          "pinyin": "Bú shì wǒ mǎi de, shì wǒ nǚ'ér gěi wǒ cóng guówài dài huílái de lǐwù."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "很多人出国后常常会买外国的巧克力，回来送给亲戚朋友。",
+          "traduction": "Beaucoup de gens, après être allés à l'étranger, achètent souvent du chocolat étranger pour l'offrir à leurs proches et amis en rentrant.",
+          "pinyin": "Hěn duō rén chūguó hòu chángcháng huì mǎi wàiguó de qiǎokèlì, huílái sònggěi qīnqi péngyou."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "是啊，因为很多人都爱吃巧克力，尤其是女性。",
+          "traduction": "Oui, c'est vrai, car beaucoup de gens adorent le chocolat, surtout les femmes.",
+          "pinyin": "Shì a, yīnwèi hěn duō rén dōu ài chī qiǎokèlì, yóuqí shì nǚxìng."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "这是为什么呢？",
+          "traduction": "Pourquoi cela ?",
+          "pinyin": "Zhè shì wèi shénme ne?"
+        },
+        {
+          "personnage": "高老师",
+          "texte": "巧克力大多是甜的，而很多女性都喜欢吃甜的。而且，听说伤心难过的时候吃块儿巧克力，还能使人的心情变得愉快。",
+          "traduction": "Le chocolat est principalement doux, et beaucoup de femmes aiment manger des choses sucrées. De plus, on dit que manger un morceau de chocolat quand on est triste peut aussi rendre les gens joyeux.",
+          "pinyin": "Qiǎokèlì dàduō shì tián de, ér hěn duō nǚxìng dōu xǐhuān chī tián de. Érqiě, tīngshuō shāngxīn nánguò de shíhou chī kuàir qiǎokèlì, hái néng shǐ rén de xīnqíng biàn de yúkuài."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "亲戚",
+          "traduction": "parent, membre de la famille",
+          "pinyin": "qīnqi",
+          "nature": "nom"
+        },
+        {
+          "mot": "伤心",
+          "traduction": "triste, affligé",
+          "pinyin": "shāngxīn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "使",
+          "traduction": "faire, causer",
+          "pinyin": "shǐ",
+          "nature": "verbe"
+        },
+        {
+          "mot": "心情",
+          "traduction": "humeur, état d'esprit",
+          "pinyin": "xīnqíng",
+          "nature": "nom"
+        },
+        {
+          "mot": "愉快",
+          "traduction": "joyeux, agréable",
+          "pinyin": "yúkuài",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小夏",
+          "texte": "这里的景色真美，空气也好。",
+          "traduction": "Le paysage ici est vraiment beau, et l'air est bon aussi.",
+          "pinyin": "Zhèlǐ de jǐngsè zhēn měi, kōngqì yě hǎo."
+        },
+        {
+          "personnage": "马克",
+          "texte": "怎么样，心情好些了吗？",
+          "traduction": "Comment ça va, ton humeur est-elle meilleure ?",
+          "pinyin": "Zěnmeyàng, xīnqíng hǎoxiē le ma?"
+        },
+        {
+          "personnage": "小夏",
+          "texte": "好多了，上次足球比赛后，好久都没这么放松了。",
+          "traduction": "Beaucoup mieux, depuis le dernier match de football, je ne m'étais pas autant détendu depuis longtemps.",
+          "pinyin": "Hǎoduō le, shàng cì zúqiú bǐsài hòu, hǎojiǔ dōu méi zhème fàngsōng le."
+        },
+        {
+          "personnage": "马克",
+          "texte": "你不要有压力，好好儿准备下次比赛就好了。",
+          "traduction": "Ne te mets pas la pression, prépare bien le prochain match, c'est tout.",
+          "pinyin": "Nǐ búyào yǒu yālì, hǎohāor zhǔnbèi xià cì bǐsài jiù hǎo le."
+        },
+        {
+          "personnage": "小夏",
+          "texte": "这段时间我总是一个人坐在房间里回忆那次比赛。如果我们能再努力一点儿，就一定会多进一个球。",
+          "traduction": "Pendant cette période, je suis toujours seul dans ma chambre à me remémorer ce match. Si nous avions pu faire un peu plus d'efforts, nous aurions certainement marqué un but de plus.",
+          "pinyin": "Zhè duàn shíjiān wǒ zǒngshì yí ge rén zuò zài fángjiān li huíyì nà cì bǐsài. Rúguǒ wǒmen néng zài nǔlì yìdiǎnr, jiù yídìng huì duō jìn yí ge qiú."
+        },
+        {
+          "personnage": "马克",
+          "texte": "事情已经发生了，过去的就让它成为过去吧。只要这次你好好儿准备，一定能把比赛踢好。",
+          "traduction": "C'est déjà arrivé, laissons le passé devenir le passé. Tant que tu te prépares bien cette fois, tu pourras certainement bien jouer le match.",
+          "pinyin": "Shìqing yǐjīng fāshēng le, guòqù de jiù ràng tā chéngwéi guòqù ba. Zhǐyào zhè cì nǐ hǎohāor zhǔnbèi, yídìng néng bǎ bǐsài tīhǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "放松",
+          "traduction": "se détendre",
+          "pinyin": "fàngsōng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "压力",
+          "traduction": "pression, stress",
+          "pinyin": "yālì",
+          "nature": "nom"
+        },
+        {
+          "mot": "回忆",
+          "traduction": "se remémorer, se souvenir",
+          "pinyin": "huíyì",
+          "nature": "verbe"
+        },
+        {
+          "mot": "发生",
+          "traduction": "arriver, se produire",
+          "pinyin": "fāshēng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "成为",
+          "traduction": "devenir",
+          "pinyin": "chéngwéi",
+          "nature": "verbe"
+        },
+        {
+          "mot": "只要",
+          "traduction": "tant que, pourvu que",
+          "pinyin": "zhǐyào",
+          "nature": "conjonction"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "马克",
+          "texte": "师傅，我去大使馆，你是不是走错了？",
+          "traduction": "Maître, je vais à l'ambassade, ne vous êtes-vous pas trompé de chemin ?",
+          "pinyin": "Shīfu, wǒ qù dàshǐguǎn, nǐ shì bú shì zǒucuò le?"
+        },
+        {
+          "personnage": "师傅",
+          "texte": "现在是上班时间，前面有点儿堵车，我们走另外一条路，距离差不多。",
+          "traduction": "C'est l'heure de pointe, il y a un peu d'embouteillage devant, nous prenons une autre route, la distance est à peu près la même.",
+          "pinyin": "Xiànzài shì shàngbān shíjiān, qiánmiàn yǒudiǎnr dǔchē, wǒmen zǒu lìngwài yì tiáo lù, jùlí chàbuduō."
+        },
+        {
+          "personnage": "马克",
+          "texte": "那就好，堵车浪费时间，遇到堵车，心情也“堵”。",
+          "traduction": "C'est bon alors, les embouteillages font perdre du temps, et quand on est pris dans les embouteillages, l'humeur est aussi 'bloquée'.",
+          "pinyin": "Nà jiù hǎo, dǔchē làngfèi shíjiān, yùdào dǔchē, xīnqíng yě “dǔ”."
+        },
+        {
+          "personnage": "师傅",
+          "texte": "可不是！上班堵车怕迟到，下班堵车怕回家晚。每天在马路上开车，要想不遇到堵车，还真难。",
+          "traduction": "C'est bien vrai ! Dans les embouteillages pour aller au travail, on a peur d'être en retard ; dans les embouteillages pour rentrer à la maison, on a peur de rentrer tard. Conduire tous les jours sur la route, vouloir éviter les embouteillages, c'est vraiment difficile.",
+          "pinyin": "Kěbúshì! Shàngbān dǔchē pà chídào, xiàbān dǔchē pà huíjiā wǎn. Měitiān zài mǎlù shàng kāichē, yào xiǎng bú yùdào dǔchē, hái zhēn nán."
+        },
+        {
+          "personnage": "马克",
+          "texte": "一遇到堵车，人们就容易变得没有耐心。长期这样，还会影响脾气甚至性格。但是您的心情为什么这么好呢？",
+          "traduction": "Dès qu'il y a un embouteillage, les gens deviennent facilement impatients. À long terme, cela peut même affecter le caractère et la personnalité. Mais pourquoi êtes-vous de si bonne humeur ?",
+          "pinyin": "Yí yùdào dǔchē, rénmen jiù róngyì biànde méiyǒu nàixīn. Chángqī zhèyàng, hái huì yǐngxiǎng píqì shènzhì xìnggé. Dànshì nín de xīnqíng wèi shénme zhème hǎo ne?"
+        },
+        {
+          "personnage": "师傅",
+          "texte": "我们改变不了堵车，但是可以试着改变自己的心情。堵车时正好可以休息一下，还可以听听自己喜欢的音乐。",
+          "traduction": "Nous ne pouvons pas changer les embouteillages, mais nous pouvons essayer de changer notre propre humeur. Pendant les embouteillages, on peut justement se reposer un peu et écouter de la musique qu'on aime.",
+          "pinyin": "Wǒmen gǎibiàn bù liǎo dǔchē, dànshì kěyǐ shìzhe gǎibiàn zìjǐ de xīnqíng. Dǔchē shí zhènghǎo kěyǐ xiūxí yīxià, hái kěyǐ tīngting zìjǐ xǐhuān de yīnyuè."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "草绿了，那是生命的颜色；花开了，那是大自然的礼物。生活中不缺少美，缺少的是发现美的眼睛。只要有心，生活中的美到处都是。生活的态度要自己选择，因此，遇到烦恼时，你应该想一些办法让自己从不高兴的心情中走出来。窗外是什么样子，我们无法改变，但我们可以选择站在哪个窗户前。选择一个能够带给我们快乐的窗户，这样才能选对心情，选对生活的态度。",
+          "traduction": "L'herbe est verte, c'est la couleur de la vie ; les fleurs ont éclos, ce sont les cadeaux de la nature. La vie ne manque pas de beauté, ce qui manque, ce sont les yeux pour la découvrir. Tant qu'on y met du cœur, la beauté est partout dans la vie. L'attitude face à la vie doit être choisie par soi-même. Par conséquent, lorsque vous rencontrez des ennuis, vous devriez trouver des moyens de sortir de votre mauvaise humeur. Nous ne pouvons pas changer ce qu'il y a dehors, mais nous pouvons choisir devant quelle fenêtre nous nous tenons. Choisir une fenêtre qui nous apporte de la joie, c'est ainsi que l'on peut choisir la bonne humeur, choisir la bonne attitude face à la vie.",
+          "pinyin": "Cǎo lǜ le, nà shì shēngmìng de yánsè; huā kāi le, nà shì dàzìrán de lǐwù. Shēnghuó zhōng bù quēshǎo měi, quēshǎo de shì fāxiàn měi de yǎnjīng. Zhǐyào yǒuxīn, shēnghuó zhōng de měi dàochù dōu shì. Shēnghuó de tàidù yào zìjǐ xuǎnzé, yīncǐ, yùdào fánnǎo shí, nǐ yīnggāi xiǎng yīxiē bànfǎ ràng zìjǐ cóng bù gāoxìng de xīnqíng zhōng zǒuchūlái. Chuāngwài shì shénme yàngzi, wǒmen wúfǎ gǎibiàn, dàn wǒmen kěyǐ xuǎnzé zhàn zài nǎ ge chuānghù qián. Xuǎnzé yí ge nénggòu dài gěi wǒmen kuàilè de chuānghù, zhèyàng cái néng xuǎnduì xīnqíng, xuǎnduì shēnghuó de tàidù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "态度",
+          "traduction": "attitude",
+          "pinyin": "tàidù",
+          "nature": "nom"
+        },
+        {
+          "mot": "烦恼",
+          "traduction": "souci, ennui",
+          "pinyin": "fánnǎo",
+          "nature": "nom"
+        },
+        {
+          "mot": "窗户",
+          "traduction": "fenêtre",
+          "pinyin": "chuānghù",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "科学研究证明，女孩子对衣服颜色的选择往往与她们的性格有关。喜欢穿白色衣服的女孩子性格比较阳光，生活态度积极向上是她们的共同特点；而喜欢穿红色衣服的女孩子性格比较浪漫。颜色也会影响人的心情，不同的颜色会给我们带来不同的感情变化。红色让人变得热情；黄色和白色让人心情愉快；黑色却容易让人感到伤心；人们在看到蓝色时会觉得很舒服，变得安静下来；绿色让我们的眼睛得到休息。",
+          "traduction": "Les recherches scientifiques prouvent que le choix des couleurs de vêtements des filles est souvent lié à leur personnalité. Les filles qui aiment porter des vêtements blancs ont un caractère plutôt enjoué, et une attitude positive envers la vie est leur caractéristique commune ; tandis que les filles qui aiment porter des vêtements rouges ont un caractère plus romantique. Les couleurs influencent également l'humeur des gens, différentes couleurs nous apportent différents changements émotionnels. Le rouge rend les gens passionnés ; le jaune et le blanc rendent les gens joyeux ; le noir a tendance à rendre les gens tristes ; les gens se sentent très à l'aise et se calment en voyant le bleu ; le vert repose nos yeux.",
+          "pinyin": "Kēxué yánjiū zhèngmíng, nǚháizi duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān. Xǐhuān chuān báisè yīfu de nǚháizi xìnggé bǐjiào yángguāng, shēnghuó tàidù jījí xiàngshàng shì tāmen de gòngtóng tèdiǎn; ér xǐhuān chuān hóngsè yīfu de nǚháizi xìnggé bǐjiào làngmàn. Yánsè yě huì yǐngxiǎng rén de xīnqíng, bùtóng de yánsè huì gěi wǒmen dài lái bùtóng de gǎnqíng biànhuà. Hóngsè ràng rén biàn de rèqíng; huángsè hé báisè ràng rén xīnqíng yúkuài; hēisè què róngyì ràng rén gǎndào shāngxīn; rénmen zài kàndào lánsè shí huì juéde hěn shūfu, biàn de ānjìng xiàlái; lǜsè ràng wǒmen de yǎnjīng dédào xiūxi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "往往",
+          "traduction": "souvent, d'habitude",
+          "pinyin": "wǎngwǎng",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "与",
+          "traduction": "avec, et, donner",
+          "pinyin": "yǔ",
+          "nature": "conjonction/préposition"
+        },
+        {
+          "mot": "有关",
+          "traduction": "lié à, avoir un rapport avec",
+          "pinyin": "yǒuguān",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "共同",
+          "traduction": "commun, en commun",
+          "pinyin": "gòngtóng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "特点",
+          "traduction": "caractéristique, particularité",
+          "pinyin": "tèdiǎn",
+          "nature": "nom"
+        },
+        {
+          "mot": "浪漫",
+          "traduction": "romantique",
+          "pinyin": "làngmàn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "影响",
+          "traduction": "influencer, influence",
+          "pinyin": "yǐngxiǎng",
+          "nature": "verbe/nom"
+        },
+        {
+          "mot": "积极",
+          "traduction": "actif, positif",
+          "pinyin": "jījí",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "却",
+          "traduction": "mais, cependant",
+          "pinyin": "què",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "感到",
+          "traduction": "sentir, éprouver",
+          "pinyin": "gǎndào",
+          "nature": "verbe"
+        },
+        {
+          "mot": "安静",
+          "traduction": "calme, tranquille",
+          "pinyin": "ānjìng",
+          "nature": "adjectif"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "大使馆",
+      "traduction": "ambassade",
+      "pinyin": "dàshǐguǎn",
+      "nature": "nom"
+    },
+    {
+      "mot": "生命",
+      "traduction": "vie",
+      "pinyin": "shēngmìng",
+      "nature": "nom"
+    },
+    {
+      "mot": "师傅",
+      "traduction": "maître, artisan, ouvrier qualifié",
+      "pinyin": "shīfu",
+      "nature": "nom"
+    },
+    {
+      "mot": "巧克力",
+      "traduction": "chocolat",
+      "pinyin": "qiǎokèlì",
+      "nature": "nom"
+    },
+    {
+      "mot": "景色",
+      "traduction": "paysage, vue",
+      "pinyin": "jǐngsè",
+      "nature": "nom"
+    },
+    {
+      "mot": "堵车",
+      "traduction": "embouteillage",
+      "pinyin": "dǔchē",
+      "nature": "verbe/nom"
+    },
+    {
+      "mot": "亲戚",
+      "traduction": "parent, membre de la famille",
+      "pinyin": "qīnqi",
+      "nature": "nom"
+    },
+    {
+      "mot": "伤心",
+      "traduction": "triste, affligé",
+      "pinyin": "shāngxīn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "使",
+      "traduction": "faire, causer",
+      "pinyin": "shǐ",
+      "nature": "verbe"
+    },
+    {
+      "mot": "心情",
+      "traduction": "humeur, état d'esprit",
+      "pinyin": "xīnqíng",
+      "nature": "nom"
+    },
+    {
+      "mot": "愉快",
+      "traduction": "joyeux, agréable",
+      "pinyin": "yúkuài",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "放松",
+      "traduction": "se détendre",
+      "pinyin": "fàngsōng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "压力",
+      "traduction": "pression, stress",
+      "pinyin": "yālì",
+      "nature": "nom"
+    },
+    {
+      "mot": "回忆",
+      "traduction": "se remémorer, se souvenir",
+      "pinyin": "huíyì",
+      "nature": "verbe"
+    },
+    {
+      "mot": "发生",
+      "traduction": "arriver, se produire",
+      "pinyin": "fāshēng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "成为",
+      "traduction": "devenir",
+      "pinyin": "chéngwéi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "只要",
+      "traduction": "tant que, pourvu que",
+      "pinyin": "zhǐyào",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "态度",
+      "traduction": "attitude",
+      "pinyin": "tàidù",
+      "nature": "nom"
+    },
+    {
+      "mot": "烦恼",
+      "traduction": "souci, ennui",
+      "pinyin": "fánnǎo",
+      "nature": "nom"
+    },
+    {
+      "mot": "窗户",
+      "traduction": "fenêtre",
+      "pinyin": "chuānghù",
+      "nature": "nom"
+    },
+    {
+      "mot": "往往",
+      "traduction": "souvent, d'habitude",
+      "pinyin": "wǎngwǎng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "与",
+      "traduction": "avec, et, donner",
+      "pinyin": "yǔ",
+      "nature": "conjonction/préposition"
+    },
+    {
+      "mot": "有关",
+      "traduction": "lié à, avoir un rapport avec",
+      "pinyin": "yǒuguān",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "共同",
+      "traduction": "commun, en commun",
+      "pinyin": "gòngtóng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "特点",
+      "traduction": "caractéristique, particularité",
+      "pinyin": "tèdiǎn",
+      "nature": "nom"
+    },
+    {
+      "mot": "浪漫",
+      "traduction": "romantique",
+      "pinyin": "làngmàn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "影响",
+      "traduction": "influencer, influence",
+      "pinyin": "yǐngxiǎng",
+      "nature": "verbe/nom"
+    },
+    {
+      "mot": "积极",
+      "traduction": "actif, positif",
+      "pinyin": "jījí",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "却",
+      "traduction": "mais, cependant",
+      "pinyin": "què",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "感到",
+      "traduction": "sentir, éprouver",
+      "pinyin": "gǎndào",
+      "nature": "verbe"
+    },
+    {
+      "mot": "安静",
+      "traduction": "calme, tranquille",
+      "pinyin": "ānjìng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "证明",
+      "traduction": "prouver, certifier, démonstration",
+      "pinyin": "zhèngmíng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "耐心",
+      "traduction": "patience",
+      "pinyin": "nàixīn",
+      "nature": "nom"
+    },
+    {
+      "mot": "缺少",
+      "traduction": "manquer de, faire défaut",
+      "pinyin": "quēshǎo",
+      "nature": "verbe"
+    },
+    {
+      "mot": "到处",
+      "traduction": "partout, en tout lieu",
+      "pinyin": "dàochù",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "重要",
+      "traduction": "important",
+      "pinyin": "zhòngyào",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "主要",
+      "traduction": "principal, principalement",
+      "pinyin": "zhǔyào",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "要是",
+      "traduction": "si, au cas où",
+      "pinyin": "yàoshì",
+      "nature": "conjonction"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "\"使\" est un verbe qui signifie \"faire, causer\", similaire à \"让\" (ràng), et il est généralement utilisé dans la langue écrite.",
+      "sous_points": [
+        {
+          "structure": "使",
+          "description": "Le verbe “使” (shǐ) signifie \"faire\" ou \"causer\", similaire à \"让” (ràng), mais il est plus couramment utilisé dans la langue écrite. Il indique qu'une action ou un état a un effet sur quelqu'un ou quelque chose.",
+          "exemples": [
+            {
+              "texte": "她看都没看过我一眼，怎么样才能使她喜欢我呢？",
+              "traduction": "Elle ne m'a même pas jeté un coup d'œil, comment puis-je faire en sorte qu'elle m'aime ?",
+              "pinyin": "Tā kàn dōu méi kànguo wǒ yì yǎn, zěnmeyàng cái néng shǐ tā xǐhuān wǒ ne?"
+            },
+            {
+              "texte": "在中国生活的三年使他在音乐方面有了很多新的想法。",
+              "traduction": "Les trois années qu'il a vécues en Chine lui ont donné beaucoup de nouvelles idées musicales.",
+              "pinyin": "Zài Zhōngguó shēnghuó de sān nián shǐ tā zài yīnyuè fāngmiàn yǒu le hěn duō xīn de xiǎngfǎ."
+            },
+            {
+              "texte": "听说伤心难过的时候吃块儿巧克力，还能使人的心情变得愉快。",
+              "traduction": "On dit que manger un morceau de chocolat quand on est triste peut aussi rendre les gens joyeux.",
+              "pinyin": "Tīngshuō shāngxīn nánguò de shíhou chī kuàir qiǎokèlì, hái néng shǐ rén de xīnqíng biàn de yúkuài."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La conjonction \"只要\" est souvent utilisée dans la structure \"只要……就……\", où la clause après \"只要\" énonce une condition essentielle et celle après \"就\" indique le résultat de cette condition.",
+      "sous_points": [
+        {
+          "structure": "只要……就……",
+          "description": "La structure \"只要……就……\" (zhǐyào... jiù...) est utilisée pour exprimer qu'une certaine condition (après \"只要\") est nécessaire et suffisante pour qu'un résultat (après \"就\") se produise. Cela signifie \"tant que... alors...\" ou \"pourvu que... alors...\".",
+          "exemples": [
+            {
+              "texte": "只要这次你好好儿准备，一定能把比赛踢好。",
+              "traduction": "Tant que tu te prépares bien cette fois, tu pourras certainement bien jouer le match.",
+              "pinyin": "Zhǐyào zhè cì nǐ hǎohāor zhǔnbèi, yídìng néng bǎ bǐsài tīhǎo."
+            },
+            {
+              "texte": "只要你用心就会发现，身边有那么多有意思的事情，有那么多不一样的生活。",
+              "traduction": "Tant que tu y mettras du cœur, tu découvriras qu'il y a tant de choses intéressantes et de vies différentes autour de toi.",
+              "pinyin": "Zhǐyào nǐ yòngxīn jiù huì fāxiàn, shēnbiān yǒu nàme duō yǒu yìsi de shìqing, yǒu nàme duō bù yīyàng de shēnghuó."
+            },
+            {
+              "texte": "每个人对幸福有不同的理解，对我来说，只要能做自己喜欢的事，就是幸福。",
+              "traduction": "Chacun a une compréhension différente du bonheur ; pour moi, tant que je peux faire ce que j'aime, c'est le bonheur.",
+              "pinyin": "Měi ge rén duì xìngfú yǒu bùtóng de lǐjiě, duì wǒ lái shuō, zhǐyào néng zuò zìjǐ xǐhuān de shì, jiù shì xìngfú."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe \"可不是\" (kěbúshì) est utilisé pour exprimer l'accord ou l'écho avec ce que l'autre partie a dit. Il est souvent utilisé seul comme une phrase. On peut aussi utiliser \"可不\" (kěbù) à la place.",
+      "sous_points": [
+        {
+          "structure": "可不是 / 可不",
+          "description": "\"可不是\" (kěbúshì) ou sa forme courte \"可不\" (kěbù) est un adverbe qui exprime un fort accord ou une adhésion aux paroles de l'interlocuteur. Il signifie \"C'est bien vrai !\", \"N'est-ce pas !\", ou \"Exactement !\".",
+          "exemples": [
+            {
+              "texte": "A: 没想到咱们毕业都已经十年了。\nB: 可不是！时间过得太快了，真想大家。",
+              "traduction": "A: Je n'aurais jamais pensé que cela fait déjà dix ans que nous avons obtenu notre diplôme.\nB: Exactement ! Le temps passe trop vite, ils me manquent vraiment tous.",
+              "pinyin": "A: Méi xiǎngdào zánmen bìyè dōu yǐjīng shí nián le.\nB: Kěbúshì! Shíjiān guò de tài kuài le, zhēn xiǎng dàjiā."
+            },
+            {
+              "texte": "A: 遇到堵车，心情也“堵”。\nB: 可不是！上班堵车怕迟到，下班堵车怕回家晚。",
+              "traduction": "A: Quand on est dans un embouteillage, l'humeur est aussi \"bloquée\".\nB: C'est bien vrai ! Dans les embouteillages pour aller au travail, on a peur d'être en retard ; dans les embouteillages pour rentrer à la maison, on a peur de rentrer tard.",
+              "pinyin": "A: Yùdào dǔchē, xīnqíng yě “dǔ”.\nB: Kěbúshì! Shàngbān dǔchē pà chídào, xiàbān dǔchē pà huíjiā wǎn."
+            },
+            {
+              "texte": "A: 这家网球馆的服务不错，给我的印象很好。\nB: 可不是！这儿不仅环境好，还免费提供吃的和水，打球打累的时候，可以吃点儿东西休息一下。",
+              "traduction": "A: Le service de ce club de tennis est bon, ça m'a fait une très bonne impression.\nB: Exactement ! Non seulement l'environnement est bon ici, mais ils offrent aussi de la nourriture et de l'eau gratuitement ; quand on est fatigué de jouer, on peut manger un peu et se reposer.",
+              "pinyin": "A: Zhè jiā wǎngqiúguǎn de fúwù búcuò, gěi wǒ de yìnxiàng hěn hǎo.\nB: Kěbúshì! Zhèr bùjǐn huánjìng hǎo, hái miǎnfèi tígōng chī de hé shuǐ, dǎqiú dǎ lèi de shíhou, kěyǐ chī diǎnr dōngxi xiūxí yīxià."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La conjonction “因此” (yīncǐ) signifie \"à cause de cela\" ou \"par conséquent\". Elle est similaire à “所以” (suǒyǐ) mais ne peut pas être utilisée avec “因为” (yīnwèi).",
+      "sous_points": [
+        {
+          "structure": "因此",
+          "description": "La conjonction “因此” (yīncǐ) signifie \"à cause de cela\" ou \"par conséquent\". Elle est similaire à “所以” (suǒyǐ) mais ne peut pas être utilisée avec “因为” (yīnwèi). Elle est souvent utilisée pour relier une cause ou une raison à son effet ou sa conclusion.",
+          "exemples": [
+            {
+              "texte": "我认识他很多年，因此，很了解他的性格。",
+              "traduction": "Je le connais depuis de nombreuses années, par conséquent, je comprends très bien son caractère.",
+              "pinyin": "Wǒ rènshi tā hěnduō nián, yīncǐ, hěn liáojiě tā de xìnggé."
+            },
+            {
+              "texte": "每个学生的性格、能力不同，因此，老师要根据学生的特点，用不同的方法。",
+              "traduction": "Le caractère et les capacités de chaque élève sont différents, par conséquent, les enseignants doivent utiliser des méthodes différentes en fonction des caractéristiques des élèves.",
+              "pinyin": "Měi ge xuéshēng de xìnggé, nénglì bùtóng, yīncǐ, lǎoshī yào gēnjù xuéshēng de tèdiǎn, yòng bùtóng de fāngfǎ."
+            },
+            {
+              "texte": "生活的态度要自己选择，因此，遇到烦恼时，你应该想一些办法让自己从不高兴的心情中走出来。",
+              "traduction": "L'attitude face à la vie doit être choisie par soi-même, par conséquent, lorsque vous rencontrez des ennuis, vous devriez trouver des moyens de vous sortir de votre mauvaise humeur.",
+              "pinyin": "Shēnghuó de tàidù yào zìjǐ xuǎnzé, yīncǐ, yùdào fánnǎo shí, nǐ yīnggāi xiǎng yīxiē bànfǎ ràng zìjǐ cóng bù gāoxìng de xīnqíng zhōng zǒuchūlái."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "L'adverbe “往往” (wǎngwǎng) indique qu'une certaine situation se produit fréquemment dans des conditions spécifiques, basée sur l'expérience passée, et est généralement utilisé pour décrire des événements ayant une certaine régularité.",
+      "sous_points": [
+        {
+          "structure": "往往",
+          "description": "L'adverbe “往往” (wǎngwǎng) est utilisé pour décrire une situation qui se produit fréquemment ou habituellement dans des circonstances spécifiques, basée sur des expériences passées. Il exprime une régularité ou une tendance et est uniquement utilisé pour des situations déjà survenues.",
+          "exemples": [
+            {
+              "texte": "女孩子对衣服颜色的选择往往与她们的性格有关。",
+              "traduction": "Le choix des couleurs de vêtements des filles est souvent lié à leur personnalité.",
+              "pinyin": "Nǚháizi duì yīfu yánsè de xuǎnzé wǎngwǎng yǔ tāmen de xìnggé yǒuguān."
+            },
+            {
+              "texte": "有经验的出租车司机往往对道路情况都非常熟悉，他们知道一天的每个时段什么地方可能堵车。",
+              "traduction": "Les chauffeurs de taxi expérimentés connaissent souvent très bien l'état des routes, ils savent où il peut y avoir des embouteillages à chaque moment de la journée.",
+              "pinyin": "Yǒu jīngyàn de chūzūchē sījī wǎngwǎng duì dàolù qíngkuàng dōu fēicháng shúxi, tāmen zhīdào yì tiān de měi ge shíduàn shénme dìfang kěnéng dǔchē."
+            },
+            {
+              "texte": "除了正式的名字，中国人一般都有个小名。在家里，父母往往只叫孩子的小名。",
+              "traduction": "En dehors de leur nom officiel, les Chinois ont généralement un petit nom. À la maison, les parents n'appellent souvent les enfants que par leur petit nom.",
+              "pinyin": "Chúle zhèngshì de míngzi, Zhōngguórén yìbān dōu yǒu ge xiǎomíng. Zài jiā lǐ, fùmǔ wǎngwǎng zhǐ jiào háizi de xiǎomíng."
+            }
+          ]
+        },
+        {
+          "structure": "Comparaison entre “往往” et “经常”",
+          "description": "Ces deux adverbes peuvent tous deux indiquer qu'une situation se produit à plusieurs reprises, mais il existe des différences importantes :\n1.  **Régularité et subjectivité:**\n    *   “往往” résume des situations passées avec une régularité certaine et n'est pas utilisé pour des souhaits subjectifs, donc il s'applique uniquement à des événements déjà survenus.\n    *   “经常” indique simplement qu'une action se produit plusieurs fois sans nécessairement de régularité ; il peut être utilisé pour des souhaits subjectifs et donc pour des situations qui n'ont pas encore eu lieu mais qui pourraient se produire à plusieurs reprises.\n2.  **Spécificité des conditions:**\n    *   Les phrases utilisant “往往” spécifient souvent les circonstances, conditions ou résultats liés à l'action.\n    *   Les phrases utilisant “经常” n'ont pas cette restriction.\n3.  **Forme courte:**\n    *   “经常” est souvent équivalent à “常”.\n    *   “往往” ne peut pas être raccourci en “往”.",
+          "exemples": [
+            {
+              "texte": "要是缺少调查、不听别人说明情况，不理解往往/经常就可能发生。",
+              "traduction": "S'il manque d'enquête, si on n'écoute pas les explications des autres, l'incompréhension peut souvent/fréquemment se produire.",
+              "pinyin": "Yàoshi quēshǎo diàochá, bù tīng biérén shuōmíng qíngkuàng, bù lǐjiě wǎngwǎng/jīngcháng jiù kěnéng fāshēng."
+            },
+            {
+              "texte": "吃完晚饭，他们一家往往去附近的公园散散步。",
+              "traduction": "Après le dîner, leur famille va souvent se promener dans le parc voisin.",
+              "pinyin": "Chī wán wǎnfàn, tāmen yì jiā wǎngwǎng qù fùjìn de gōngyuán sàn san bù."
+            },
+            {
+              "texte": "长时间对着电脑工作对身体不好，我们以后也经常去公园散散步吧。",
+              "traduction": "Travailler longtemps devant l'ordinateur n'est pas bon pour la santé, allons nous promener au parc plus souvent à l'avenir.",
+              "pinyin": "Cháng shíjiān duì zhe diànnǎo gōngzuò duì shēntǐ bù hǎo, wǒmen yǐhòu yě jīngcháng qù gōngyuán sàn san bù ba."
+            },
+            {
+              "texte": "上大学时我很喜欢运动，往往/经常在周末打篮球、踢足球。",
+              "traduction": "Quand j'étais à l'université, j'aimais beaucoup le sport, je jouais souvent/fréquemment au basket et au football le week-end.",
+              "pinyin": "Shàng dàxué shí wǒ hěn xǐhuān yùndòng, wǎngwǎng/jīngcháng zài zhōumò dǎ lánqiú, tī zúqiú."
+            },
+            {
+              "texte": "上大学时我很喜欢运动，经常打篮球、踢足球。",
+              "traduction": "Quand j'étais à l'université, j'aimais beaucoup le sport, je jouais souvent au basket et au football.",
+              "pinyin": "Shàng dàxué shí wǒ hěn xǐhuān yùndòng, jīngcháng dǎ lánqiú, tī zúqiú."
+            },
+            {
+              "texte": "在商家打折的时候，有的人(经)常会买一些自己本来不需要，甚至很可能一直都用不到的东西。",
+              "traduction": "Lorsque les commerçants font des réductions, certaines personnes achètent souvent des choses dont elles n'ont pas vraiment besoin, et qu'elles risquent même de ne jamais utiliser.",
+              "pinyin": "Zài shāngjiā dǎzhé de shíhou, yǒu de rén (jīng)cháng huì mǎi yīxiē zìjǐ běnlái bù xūyào, shènzhì hěn kěnéng yìzhí dōu yòng bù dào de dōngxi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

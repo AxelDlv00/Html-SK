@@ -1,0 +1,439 @@
+{
+  "leçon": 36,
+  "titre": "中国古代书院",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国藏书的历史很长，有2000多年了，有官方藏书，也有私人藏书。",
+          "traduction": "L'histoire de la collection de livres en Chine est très longue, plus de 2000 ans, il y a eu des collections officielles et aussi des collections privées.",
+          "pinyin": "Zhōngguó cángshū de lìshǐ hěn cháng, yǒu èrqiān duō nián le, yǒu guānfāng cángshū, yě yǒu sīrén cángshū."
+        },
+        {
+          "personnage": null,
+          "texte": "唐代有人把藏书的地方称作书院，之后各种书院层出不穷，甚至有人把自己的书屋也命名为书院。",
+          "traduction": "Sous la dynastie Tang, certains appelaient les lieux de collection de livres des académies (shuyuan). Après cela, toutes sortes d'académies sont apparues sans cesse, et certains ont même nommé leur propre bibliothèque \"shuyuan\".",
+          "pinyin": "Tángdài yǒurén bǎ cángshū de dìfang chēng zuò shūyuàn, zhīhòu gè zhǒng shūyuàn cénchū-bùqióng, shènzhì yǒurén bǎ zìjǐ de shūwū yě míngmìng wéi shūyuàn."
+        },
+        {
+          "personnage": null,
+          "texte": "时光流转，书院渐渐发展成了藏书、教学和研究相结合的教育机构。",
+          "traduction": "Le temps a passé, et les académies se sont progressivement développées pour devenir des institutions éducatives combinant la collection de livres, l'enseignement et la recherche.",
+          "pinyin": "Shíguāng liúzhuǎn, shūyuàn jiànjiàn fāzhǎn chéng le cángshū, jiàoxué hé yánjiū xiāng jiéhé de jiàoyù jīgòu."
+        },
+        {
+          "personnage": null,
+          "texte": "比如，东佳书院就是中国书院史上最早拥有学田①、订有规章制度、收有学生的私办书院。",
+          "traduction": "Par exemple, l'Académie Dongjia fut la plus ancienne académie privée de l'histoire des académies chinoises à posséder des terres agricoles (pour son financement)①, à avoir établi des règles et règlements, et à accueillir des étudiants.",
+          "pinyin": "Bǐrú, Dōngjiā Shūyuàn jiù shì Zhōngguó shūyuàn shǐ shàng zuì zǎo yǒngyǒu xuétián, dìng yǒu guīzhāng zhìdù, shōu yǒu xuéshēng de sībàn shūyuàn."
+        },
+        {
+          "personnage": null,
+          "texte": "它前后存在了千余年，名字更换了三四次，截止到清朝末年，书院制度终止，东佳书院改成了学校。",
+          "traduction": "Elle a existé pendant plus de mille ans, son nom a été changé trois ou quatre fois, et jusqu'à la fin de la dynastie Qing, lorsque le système des académies a pris fin, l'Académie Dongjia a été transformée en école.",
+          "pinyin": "Tā qiánhòu cúnzài le qiānyú nián, míngzi gēnghuàn le sānsì cì, jiézhǐ dào Qīngcháo mònián, shūyuàn zhìdù zhōngzhǐ, Dōngjiā Shūyuàn gǎi chéng le xuéxiào."
+        },
+        {
+          "personnage": null,
+          "texte": "可以这样说，萌芽于唐，完备于宋，废止于清的东佳书院是中国书院制度的一个缩影。",
+          "traduction": "On peut dire que l'Académie Dongjia, qui a germé sous les Tang, s'est perfectionnée sous les Song et a été abolie sous les Qing, est un microcosme du système des académies chinoises.",
+          "pinyin": "Kěyǐ zhèyàng shuō, méngyá yú Táng, wánbèi yú Sòng, fèizhǐ yú Qīng de Dōngjiā Shūyuàn shì Zhōngguó shūyuàn zhìdù de yī ge suōyǐng."
+        },
+        {
+          "personnage": null,
+          "texte": "历史上的书院立足于人才培养。",
+          "traduction": "Les académies historiques étaient fondées sur la formation des talents.",
+          "pinyin": "Lìzú yú réncái péiyǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "它把灵魂塑造看得和学问同等重要；提倡刻苦、严谨的治学精神；努力实践自由活泼的办学宗旨。",
+          "traduction": "Elles considéraient la formation de l'âme comme aussi importante que l'érudition ; elles préconisaient un esprit d'étude diligent et rigoureux ; elles s'efforçaient de pratiquer un objectif éducatif libre et vivant.",
+          "pinyin": "Tā bǎ línghún sùzào kàndé hé xuéwèn tóngděng zhòngyào; tíchàng kèkǔ, yánjǐn de zhìxué jīngshén; nǔlì shíjiàn zìyóu huópō de bànxué zōngzhǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "书院的历史是中国古代教育史上的一份珍贵遗产。",
+          "traduction": "L'histoire des académies est un précieux héritage de l'histoire de l'éducation de la Chine ancienne.",
+          "pinyin": "Shūyuàn de lìshǐ shì Zhōngguó gǔdài jiàoyù shǐ shàng de yī fèn zhēnguì yíchǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "德业并重是书院自始至终的追求目标。",
+          "traduction": "Accorder une importance égale à la vertu et aux réalisations était l'objectif constant des académies.",
+          "pinyin": "Déyè bìng zhòng shì shūyuàn zìshǐzhìzhōng de zhuīqiú mùbiāo."
+        },
+        {
+          "personnage": null,
+          "texte": "翻开各时代书院颁布的《学规》就能发现，书院重视学问，更重视品德修养。",
+          "traduction": "En ouvrant les \"Règles d'étude\" promulguées par les académies de chaque époque, on peut découvrir que les académies valorisaient l'érudition, et encore plus la culture morale.",
+          "pinyin": "Fān kāi gè shídài shūyuàn bānbù de 《Xuéguī》 jiù néng fāxiàn, shūyuàn zhòngshì xuéwèn, gèng zhòngshì pǐndé xiūyǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "比如，丽泽书院《学规》第一条大意是：凡是本书院的学子，都要孝顺长辈，敬爱兄长，为人忠诚，守信用。",
+          "traduction": "Par exemple, le sens général de la première règle de l'Académie Lize est : tout étudiant de cette académie doit être filial envers ses aînés, respecter et aimer ses frères aînés, être loyal envers les autres et tenir parole.",
+          "pinyin": "Bǐrú, Lìzé Shūyuàn 《Xuéguī》 dì yī tiáo dàyì shì: Fán shì běn shūyuàn de xuézǐ, dōu yào xiàoshùn zhǎngbèi, jìng'ài xiōngzhǎng, wéirén zhōngchéng, shǒuxìnyòng."
+        },
+        {
+          "personnage": null,
+          "texte": "不顺从长辈，和兄弟不友善，与人不和睦，对朋友不忠诚，言行不一，擅以虚伪的言辞掩饰过失的无耻之徒，一经发现，本 书院定不容纳。",
+          "traduction": "Ceux qui désobéissent à leurs aînés, ne sont pas amicaux avec leurs frères, ne sont pas en harmonie avec les autres, ne sont pas loyaux envers leurs amis, dont les paroles et les actes sont incohérents, et les scélérats sans vergogne qui dissimulent leurs fautes avec des mots hypocrites, une fois découverts, cette académie ne les tolérera absolument pas.",
+          "pinyin": "Bù shùncóng zhǎngbèi, hé xiōngdì bù yǒushàn, yǔ rén bù hémù, duì péngyǒu bù zhōngchéng, yánxíng bù yī, shànyǐ xūwěi de yáncí yǎnshì guòshī de wúchǐ zhī tú, yī jīng fāxiàn, běn shūyuàn dìng bù róngnà."
+        },
+        {
+          "personnage": null,
+          "texte": "短短一段文字透露出这样的信息：书院在人文环境的治理上是有标准的，那就是树立正气，唾弃卑鄙、堕落的腐败行为。",
+          "traduction": "Ce court passage révèle l'information suivante : les académies avaient des normes pour la gestion de l'environnement humain, à savoir établir la droiture et rejeter les comportements bas, dégénérés et corrompus.",
+          "pinyin": "Duǎnduǎn yī duàn wénzì tòulù chū zhèyàng de xìnxī: shūyuàn zài rénwén huánjìng de zhìlǐ shàng shì yǒu biāozhǔn de, nà jiù shì shùlì zhèngqì, tuòqì bēibì, duòluò de fǔbài xíngwéi."
+        },
+        {
+          "personnage": null,
+          "texte": "因此，有学问、有道德、有崇高的境界，就成为了古代知识分子立志终生攀登的道德高峰。",
+          "traduction": "Par conséquent, avoir de l'érudition, de la moralité et un état d'esprit noble est devenu le sommet moral que les intellectuels de l'Antiquité se sont efforcés d'atteindre tout au long de leur vie.",
+          "pinyin": "Yīncǐ, yǒu xuéwèn, yǒu dàodé, yǒu chónggāo de jìngjiè, jiù chéngwéi le gǔdài zhīshífènzǐ lìzhì zhōngshēng pāndēng de dàodé gāofēng."
+        },
+        {
+          "personnage": null,
+          "texte": "提倡刻苦、严谨的治学精神是古代书院的共同特点。",
+          "traduction": "Préconiser un esprit d'étude diligent et rigoureux était une caractéristique commune des académies anciennes.",
+          "pinyin": "Tíchàng kèkǔ, yánjǐn de zhìxué jīngshén shì gǔdài shūyuàn de gòngtóng tèdiǎn."
+        },
+        {
+          "personnage": null,
+          "texte": "古代书院学术思想各有不同，但治学态度却极为相似，认为读书没有窍门，没有捷径，唯有发扬勤奋好学的精神，扎扎实实，一步一个脚印，才能做好学问。",
+          "traduction": "Les idées académiques des académies anciennes différaient, mais leur attitude envers l'étude était extrêmement similaire, elles estimaient qu'il n'y avait pas de secret, pas de raccourci pour étudier, seule la promotion d'un esprit d'assiduité et d'amour de l'étude, de manière concrète, pas à pas, pouvait mener à une bonne érudition.",
+          "pinyin": "Gǔdài shūyuàn xuéshù sīxiǎng gè yǒu bùtóng, dàn zhìxué tàidù què jíwéi xiāngsì, rènwéi dúshū méiyǒu qiàomén, méiyǒu jiéjìng, wéiyǒu fāyáng qínfèn hàoxué de jīngshén, zhāzhāshíshí, yī bù yī ge jiǎoyìn, cái néng zuò hǎo xuéwèn."
+        },
+        {
+          "personnage": null,
+          "texte": "在学习方法上，提倡读书成诵，因为“书读百遍，其义自见①”；提倡温故知新②；提倡博学求精③；提倡读书须有疑④。",
+          "traduction": "En termes de méthodes d'étude, elles préconisaient la lecture par cœur, car \"lire un livre cent fois en comprend naturellement le sens ①\" ; elles préconisaient de réviser l'ancien pour apprendre le nouveau ② ; elles préconisaient d'apprendre beaucoup et de viser la précision ③ ; elles préconisaient d'avoir des doutes en lisant ④.",
+          "pinyin": "Zài xuéxí fāngfǎ shàng, tíchàng dúshū chéngsòng, yīnwèi “shū dú bǎibiàn, qí yì zì jiàn①”; tíchàng wēngù zhīxīn②; tíchàng bóxué qiújīng③; tíchàng dúshū xū yǒu yí④."
+        },
+        {
+          "personnage": null,
+          "texte": "书院在办学方法上，努力实践自由活泼的办学思想。",
+          "traduction": "En ce qui concerne les méthodes d'enseignement, les académies s'efforçaient de pratiquer une philosophie éducative libre et vivante.",
+          "pinyin": "Shūyuàn zài bànxué fāngfǎ shàng, nǔlì shíjiàn zìyóu huópō de bànxué sīxiǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "首先，书院本着贫富平等的原则，敞开大门，招收平民子弟入学，这在当时确实是令人震撼的开明之举。",
+          "traduction": "Tout d'abord, les académies, fidèles au principe d'égalité entre riches et pauvres, ouvraient grand leurs portes et recrutaient les enfants du peuple pour l'admission, ce qui était à l'époque une mesure éclairée et véritablement choquante.",
+          "pinyin": "Shǒuxiān, shūyuàn běnzhe pínfù píngděng de yuánzé, chǎngkāi dàmén, zhāoshōu píngmín zǐdì rùxué, zhè zài dāngshí quèshí shì lìng rén zhènhàn de kāimíng zhī jǔ."
+        },
+        {
+          "personnage": null,
+          "texte": "其二，书院重视自修和研究，在读书的过程中倡议自行思考，杜绝外来因素",
+          "traduction": "Deuxièmement, les académies valorisaient l'auto-apprentissage et la recherche, elles encourageaient la réflexion autonome pendant l'étude et éliminaient les influences externes.",
+          "pinyin": "Qí èr, shūyuàn zhòngshì zìxiū hé yánjiū, zài dúshū de guòchéng zhōng chàngyì zìxíng sīkǎo, dùjué wàilái yīnsù"
+        },
+        {
+          "personnage": null,
+          "texte": "的干涉，也不会过多过问，以便开发学生的自主学习能力，激发学生的主动性和创造性。",
+          "traduction": "[sans] l'ingérence [des autorités], ni s'immiscer excessivement, afin de développer la capacité d'apprentissage autonome des étudiants et de stimuler leur initiative et leur créativité.",
+          "pinyin": "de gānshè, yě bù huì guòduō guòwèn, yǐbiàn kāifā xuéshēng de zìzhǔ xuéxí nénglì, jīfā xuéshēng de zhǔdòngxìng hé chuàngzàoxìng."
+        },
+        {
+          "personnage": null,
+          "texte": "其三，鉴于一个人的知识是有限的，大家的知识是无限的，个人解决不了的问题，在众人的智慧面前就不是问题，书院倡导互相切磋、互相学习。",
+          "traduction": "Troisièmement, étant donné que la connaissance d'une personne est limitée, mais que celle de tous est illimitée, les problèmes qu'un individu ne peut résoudre ne sont plus des problèmes devant la sagesse collective. Les académies encourageaient les échanges et l'apprentissage mutuel.",
+          "pinyin": "Qí sān, jiànyú yī ge rén de zhīshi shì yǒuxiàn de, dàjiā de zhīshi shì wúxiàn de, gèrén jiějué bù liǎo de wèntí, zài zhòngrén de zhìhuì miànqián jiù bù shì wèntí, shūyuàn chàngdǎo hùxiāng qiēcuō, hùxiāng xuéxí."
+        },
+        {
+          "personnage": null,
+          "texte": "其四，鼓励师生之间相互质疑，形成探讨争辩、求真求实的学习风气。",
+          "traduction": "Quatrièmement, elles encourageaient les doutes mutuels entre enseignants et élèves, favorisant une atmosphère d'étude axée sur la discussion, le débat et la recherche de la vérité et de la réalité.",
+          "pinyin": "Qí sì, gǔlì shīshēng zhī jiān xiānghù zhìyí, xíngchéng tàntǎo zhēngbiàn, qiúzhēn qiúshí de xuéxí fēngqì."
+        },
+        {
+          "personnage": null,
+          "texte": "另外，重视观点的多元化，开展不同观点的论辩、交流，也是书院提倡的。观点对立、有分歧不要紧，开放、保守也无关紧要，书院主张不同学派、不同主张之间的争辩与较量，为此书院设立了讲演辩论制度，类似今天的“论坛”。这种学术活动很受欢迎，学子们学习热情高涨，相互激励，取长补短，共同进步。",
+          "traduction": "De plus, l'importance accordée à la diversité des points de vue, le développement de débats et d'échanges sur des opinions différentes étaient également encouragés par les académies. Que les points de vue soient opposés, qu'il y ait des désaccords n'avait pas d'importance ; que ce soit ouvert ou conservateur était également sans conséquence. Les académies prônaient les débats et les confrontations entre différentes écoles de pensée et différentes opinions. À cette fin, les académies ont mis en place un système de conférences et de débats, similaire aux \"forums\" d'aujourd'hui. Ces activités académiques étaient très populaires, les étudiants étaient très enthousiastes à l'idée d'apprendre, s'encourageaient mutuellement, s'entraidaient et progressaient ensemble.",
+          "pinyin": "Lìngwài, zhòngshì guāndiǎn de duōyuánhuà, kāizhǎn bùtóng guāndiǎn de lùnbiàn, jiāoliú, yě shì shūyuàn tíchàng de. Guāndiǎn duìlì, yǒu fēnqí bù yàojǐn, kāifàng, bǎoshǒu yě wúguān-jǐnyào, shūyuàn zhǔzhāng bùtóng xuépài, bùtóng zhǔzhāng zhī jiān de zhēngbiàn yǔ jiàoliàng, wèi cǐ shūyuàn shèlì le jiǎngyǎn biànlùn zhìdù, lèisì jīntiān de \"lùntán\". Zhè zhǒng xuéshù huódòng hěn shòu huānyíng, xuézǐmen xuéxí rèqíng gāozhàng, xiānghù jīlì, qǔcháng-bǔduǎn, gòngtóng jìnbù."
+        },
+        {
+          "personnage": null,
+          "texte": "书院讲究长幼，注重礼节，但不拘泥；主张刻苦自励，自主学习，却又鼓励相互质疑、辩论。",
+          "traduction": "Les académies attachaient de l'importance à la hiérarchie d'âge, respectaient les rituels, mais sans s'y conformer strictement ; elles prônaient le travail acharné et l'auto-motivation, l'apprentissage autonome, tout en encourageant les doutes mutuels et le débat.",
+          "pinyin": "Shūyuàn jiǎngjiu zhǎngyòu, zhùzhòng lǐjié, dàn bù jūnì; zhǔzhāng kèkǔ zìlì, zìzhǔ xuéxí, què yòu gǔlì xiānghù zhìyí, biànlùn."
+        },
+        {
+          "personnage": null,
+          "texte": "书院内师生关系融洽，感情深厚，学生衷心爱戴名师，因为他们学识广博，品德过人，给学生做出了最好的示范，是学生崇敬的偶像。",
+          "traduction": "Au sein des académies, les relations entre enseignants et élèves étaient harmonieuses et profondes ; les élèves aimaient et respectaient sincèrement les maîtres célèbres, car ils possédaient une vaste érudition et une moralité exceptionnelle, offrant le meilleur exemple aux étudiants et étant les idoles que ces derniers vénéraient.",
+          "pinyin": "Shūyuàn nèi shīshēng guānxì róngqià, gǎnqíng shēnhòu, xuéshēng zhōngxīn àidài míngshī, yīnwèi tāmen xuéshí guǎngbó, pǐndé guòrén, gěi xuéshēng zuòchū le zuì hǎo de shìfàn, shì xuéshēng chóngjìng de ǒuxiàng."
+        },
+        {
+          "personnage": null,
+          "texte": "书院对中国封建社会教育、学术的发展，产生过重要影响。",
+          "traduction": "Les académies ont eu une influence significative sur le développement de l'éducation et de l'érudition dans la société féodale chinoise.",
+          "pinyin": "Shūyuàn duì Zhōngguó fēngjiàn shèhuì jiàoyù, xuéshù de fāzhǎn, chǎnshēng guò zhòngyào yǐngxiǎng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "官方",
+          "traduction": "autorité, officiel, du gouvernement",
+          "pinyin": "guānfāng",
+          "nature": "n"
+        },
+        {
+          "mot": "层出不穷",
+          "traduction": "émerger sans cesse, apparaître en flot continu",
+          "pinyin": "cénchū-bùqióng",
+          "nature": "idiom"
+        },
+        {
+          "mot": "命名",
+          "traduction": "nommer",
+          "pinyin": "míngmìng",
+          "nature": "v"
+        },
+        {
+          "mot": "规章",
+          "traduction": "règles, règlements",
+          "pinyin": "guīzhāng",
+          "nature": "n"
+        },
+        {
+          "mot": "截止",
+          "traduction": "jusqu'à, au plus tard",
+          "pinyin": "jiézhǐ",
+          "nature": "v"
+        },
+        {
+          "mot": "终止",
+          "traduction": "arrêter, mettre fin à",
+          "pinyin": "zhōngzhǐ",
+          "nature": "v"
+        },
+        {
+          "mot": "完备",
+          "traduction": "complet, parfait",
+          "pinyin": "wánbèi",
+          "nature": "adj"
+        },
+        {
+          "mot": "立足",
+          "traduction": "s'établir, être basé sur",
+          "pinyin": "lìzú",
+          "nature": "v"
+        },
+        {
+          "mot": "灵魂",
+          "traduction": "âme, esprit",
+          "pinyin": "línghún",
+          "nature": "n"
+        },
+        {
+          "mot": "颁布",
+          "traduction": "promulguer, publier",
+          "pinyin": "bānbù",
+          "nature": "v"
+        },
+        {
+          "mot": "品德",
+          "traduction": "caractère moral, vertu",
+          "pinyin": "pǐndé",
+          "nature": "n"
+        },
+        {
+          "mot": "过失",
+          "traduction": "faute, erreur",
+          "pinyin": "guòshī",
+          "nature": "n"
+        },
+        {
+          "mot": "无耻",
+          "traduction": "sans honte, effronté",
+          "pinyin": "wúchǐ",
+          "nature": "adj"
+        },
+        {
+          "mot": "干涉",
+          "traduction": "interférer, s'ingérer",
+          "pinyin": "gānshè",
+          "nature": "v"
+        },
+        {
+          "mot": "过问",
+          "traduction": "s'enquérir de, se mêler de",
+          "pinyin": "guòwèn",
+          "nature": "v"
+        },
+        {
+          "mot": "激发",
+          "traduction": "stimuler, inspirer, exciter",
+          "pinyin": "jīfā",
+          "nature": "v"
+        },
+        {
+          "mot": "鉴于",
+          "traduction": "étant donné que, compte tenu de",
+          "pinyin": "jiànyú",
+          "nature": "conj"
+        },
+        {
+          "mot": "切磋",
+          "traduction": "échanger des idées, discuter pour s'améliorer",
+          "pinyin": "qiēcuō",
+          "nature": "v"
+        },
+        {
+          "mot": "质疑",
+          "traduction": "s'interroger sur, mettre en doute",
+          "pinyin": "zhìyí",
+          "nature": "v"
+        },
+        {
+          "mot": "争辩",
+          "traduction": "débattre, discuter vivement",
+          "pinyin": "zhēngbiàn",
+          "nature": "v"
+        },
+        {
+          "mot": "较量",
+          "traduction": "rivaliser, mesurer sa force",
+          "pinyin": "jiàoliàng",
+          "nature": "v"
+        },
+        {
+          "mot": "拘泥",
+          "traduction": "s'attacher trop à, être rigide",
+          "pinyin": "jūnì",
+          "nature": "v"
+        },
+        {
+          "mot": "自励",
+          "traduction": "s'encourager soi-même, s'auto-discipliner",
+          "pinyin": "zìlì",
+          "nature": "v"
+        },
+        {
+          "mot": "融洽",
+          "traduction": "harmonieux, cordial",
+          "pinyin": "róngqià",
+          "nature": "adj"
+        },
+        {
+          "mot": "衷心",
+          "traduction": "sincèrement, du fond du cœur",
+          "pinyin": "zhōngxīn",
+          "nature": "adv"
+        },
+        {
+          "mot": "爱戴",
+          "traduction": "aimer et respecter, vénérer",
+          "pinyin": "àidài",
+          "nature": "v"
+        },
+        {
+          "mot": "广博",
+          "traduction": "vaste, étendu (connaissances)",
+          "pinyin": "guǎngbó",
+          "nature": "adj"
+        },
+        {
+          "mot": "偶像",
+          "traduction": "idole",
+          "pinyin": "ǒuxiàng",
+          "nature": "n"
+        },
+        {
+          "mot": "封建",
+          "traduction": "féodal",
+          "pinyin": "fēngjiàn",
+          "nature": "adj"
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot auxiliaire \"一经\" est utilisé pour indiquer qu'une fois qu'une certaine action ou étape est réalisée, un certain résultat sera produit en conséquence, se traduisant souvent par \"dès que\" ou \"une fois que\".",
+      "sous_points": [
+        {
+          "structure": "一经 + [action/étape], ... [résultat]",
+          "description": "Exprime une relation de cause à effet où le résultat découle directement de la réalisation de l'action ou de l'étape.",
+          "exemples": [
+            {
+              "texte": "凡是本书院的学子，都要孝顺长辈，敬爱兄长，为人忠诚，守信用。不顺从长辈，和兄弟不友善，与人不和睦，对朋友不忠诚，言行不一，擅以虚伪的言辞掩饰过失的无耻之徒，一经发现，本书院定不容纳。",
+              "traduction": "Tout étudiant de cette académie doit être filial envers ses aînés, respecter et aimer ses frères aînés, être loyal envers les autres et tenir parole. Ceux qui désobéissent à leurs aînés, ne sont pas amicaux avec leurs frères, ne sont pas en harmonie avec les autres, ne sont pas loyaux envers leurs amis, dont les paroles et les actes sont incohérents, et les scélérats sans vergogne qui dissimulent leurs fautes avec des mots hypocrites, une fois découverts, cette académie ne les tolérera absolument pas.",
+              "pinyin": "Fán shì běn shūyuàn de xuézǐ, dōu yào xiàoshùn zhǎngbèi, jìng'ài xiōngzhǎng, wéirén zhōngchéng, shǒuxìnyòng. Bù shùncóng zhǎngbèi, hé xiōngdì bù yǒushàn, yǔ rén bù hémù, duì péngyǒu bù zhōngchéng, yánxíng bù yī, shànyǐ xūwěi de yáncí yǎnshì guòshī de wúchǐ zhī tú, yī jīng fāxiàn, běn shūyuàn dìng bù róngnà."
+            },
+            {
+              "texte": "语言是人类祖先在社会劳动和社会交往中，出于交流思想、传递信息的需要而产生的。语言一经产生，又对人类的心理发展起了巨大的推动作用，使人类的心理产生质的飞跃。",
+              "traduction": "Le langage est né du besoin des ancêtres humains de communiquer des idées et de transmettre des informations lors du travail social et des interactions sociales. Une fois le langage créé, il a joué un rôle de promotion considérable dans le développement psychologique de l'humanité, provoquant un saut qualitatif dans la psychologie humaine.",
+              "pinyin": "Yǔyán shì rénlèi zǔxiān zài shèhuì láodòng hé shèhuì jiāowǎng zhōng, chūyú jiāoliú sīxiǎng, chuándì xìnxī de xūyào ér chǎnshēng de. Yǔyán yī jīng chǎnshēng, yòu duì rénlèi de xīnlǐ fāzhǎn qǐ le jùdà de tuīdòng zuòyòng, shǐ rénlèi de xīnlǐ chǎnshēng zhì de fēiyuè."
+            },
+            {
+              "texte": "所谓集体领导，是集体决策、共同负责的制度，即对重大问题，由领导集团全体成员讨论，做出决策和决定，一经决定，必须共同遵守。",
+              "traduction": "La soi-disant direction collective est un système de prise de décision collective et de responsabilité partagée, c'est-à-dire que pour les questions importantes, tous les membres du groupe de direction discutent, prennent des décisions et des résolutions, et une fois décidées, elles doivent être respectées collectivement.",
+              "pinyin": "Suǒwèi jítǐ lǐngdǎo, shì jítǐ juécè, gòngtóng fùzé de zhìdù, jí duì zhòngdà wèntí, yóu lǐngdǎo jítuán quántǐ chéngyuán tǎolùn, zuòchū juécè hé juédìng, yī jīng juédìng, bìxū gòngtóng zūnshǒu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La préposition \"本着\" (běnzhe) signifie \"conformément à\", \"en s'appuyant sur\", ou \"dans l'esprit de\", indiquant le respect d'un principe, d'une règle, d'un objectif ou d'une attitude.",
+      "sous_points": [
+        {
+          "structure": "本着 + [groupe nominal]",
+          "description": "Le groupe nominal suivant \"本着\" a souvent pour noyau des mots comme 原则 (yuánzé, principe), 精神 (jīngshén, esprit), 宗旨 (zōngzhǐ, objectif), 态度 (tàidù, attitude), 方针 (fāngzhēn, politique), ou 观点 (guāndiǎn, point de vue).",
+          "exemples": [
+            {
+              "texte": "书院本着贫富平等的原则，敞开大门，招收平民子弟入学，这在当时确实是令人震撼的开明之举。",
+              "traduction": "Les académies, fidèles au principe d'égalité entre riches et pauvres, ouvraient grand leurs portes et recrutaient les enfants du peuple pour l'admission, ce qui était à l'époque une mesure éclairée et véritablement choquante.",
+              "pinyin": "Shūyuàn běnzhe pínfù píngděng de yuánzé, chǎngkāi dàmén, zhāoshōu píngmín zǐdì rùxué, zhè zài dāngshí quèshí shì lìng rén zhènhàn de kāimíng zhī jǔ."
+            },
+            {
+              "texte": "两国谈判代表本着互谅互让、平等协商的精神，解决了拖延多年的问题。这充分说明，只要两国有诚意加强沟通，加强合作，没有解决不了的问题。",
+              "traduction": "Les représentants des négociations entre les deux pays, dans un esprit de compréhension mutuelle, de concessions réciproques et de consultation égale, ont résolu des problèmes qui traînaient depuis de nombreuses années. Cela démontre pleinement que tant que les deux pays sont sincères dans le renforcement de la communication et de la coopération, il n'y a pas de problème qui ne puisse être résolu.",
+              "pinyin": "Liǎng guó tánpàn dàibiǎo běnzhe hùliàng-hùràng, píngděng xiéshāng de jīngshén, jiějué le tuōyán duōnián de wèntí. Zhè chōngfèn shuōmíng, zhǐyào liǎng guó yǒu chéngyì jiāqiáng gōutōng, jiāqiáng hézuò, méiyǒu jiějué bù liǎo de wèntí."
+            },
+            {
+              "texte": "该公司本着“一切为用户着想，一切为用户服务”的宗旨，积极主动地征求用户意见，定期征求经销单位的意见，使他们的产品在市场上越来越受欢迎。",
+              "traduction": "Cette entreprise, conformément à son objectif de \"tout pour les utilisateurs, tout au service des utilisateurs\", sollicite activement les avis des utilisateurs et recueille régulièrement les opinions des distributeurs, ce qui rend leurs produits de plus en plus populaires sur le marché.",
+              "pinyin": "Gāi gōngsī běnzhe \"yīqiè wèi yònghù zhǔoxiǎng, yīqiè wèi yònghù fúwù\" de zōngzhǐ, jījí zhǔdòng de zhēngqiú yònghù yìjiàn, dìngqī zhēngqiú jīngxiāo dānwèi de yìjiàn, shǐ tāmen de chǎnpǐn zài shìchǎng shàng yuè lái yuè shòu huānyíng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La structure \"论点 + 例证\" (lùndiǎn + lìzhèng, Thèse + Preuve) est une méthode de composition couramment utilisée dans les textes argumentatifs. Elle consiste à présenter d'abord une thèse (l'idée principale ou l'affirmation) puis à la prouver et à l'illustrer par des exemples concrets et spécifiques.",
+      "sous_points": [
+        {
+          "structure": "Thèse + Exemples",
+          "description": "Cette structure permet de rendre l'argumentation plus convaincante et plus claire en fournissant des preuves empiriques ou des illustrations pour étayer l'affirmation initiale.",
+          "exemples": [
+            {
+              "texte": "我们的地球正在不断变暖，这是毋庸置疑的。政府间气候变化专门委员会（IPCC）第四次评估报告指出，最近100年（1906年~2005年）全球平均地表温度上升了 0.74℃。过去50年的升温速度几乎是过去100年升温速度的2倍，也就是说地球不仅在变暖，其升温的速度还在加快。",
+              "traduction": "Notre Terre ne cesse de se réchauffer, cela ne fait aucun doute. Le quatrième rapport d'évaluation du Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC) indique qu'au cours des 100 dernières années (1906-2005), la température moyenne de la surface du globe a augmenté de 0,74 ℃. Le rythme de réchauffement au cours des 50 dernières années est presque le double de celui des 100 dernières années, ce qui signifie que la Terre ne se réchauffe pas seulement, mais que le rythme de son réchauffement s'accélère.",
+              "pinyin": "Wǒmen de dìqiú zhèngzài bùduàn biàn nuǎn, zhè shì wúyóngzhìyí de. Zhèngfǔ jiān qìhòu biànhuà zhuānmén wěiyuánhuì (IPCC) dì sì cì pínggū bàogào zhǐchū, zuìjìn yī bǎi nián (yī jiǔ líng liù nián ~ èr líng líng wǔ nián) quánqiú píngjūn dìbiǎo wēndù shàngshēng le líng diǎn qī sì shèshì dù. Guòqù wǔshí nián de shēngwēn sùdù jīhū shì guòqù yī bǎi nián shēngwēn sùdù de liǎng bèi, yě jiù shì shuō dìqiú bùjǐn zài biàn nuǎn, qí shēngwēn de sùdù hái zài jiākuài."
+            },
+            {
+              "texte": "面对气候变暖，我们可以从身边的一点一滴做起。比如，尽量多乘坐公共交通工具；调小中央暖气，多穿一件衣服；购买家用电器时尽量选择节能家电；电视机和电脑如果不用就关掉，不要让它们处于待机状态；充分利用太阳能。这些生活中的细微之处都可以为我们节约能源做出很大的贡献，减少了能源的消耗就减少了温室气体的排放，也就为减缓气候变化出了一份力。",
+              "traduction": "Face au réchauffement climatique, nous pouvons agir à petite échelle. Par exemple, essayez d'utiliser davantage les transports en commun ; baissez le chauffage central et mettez un vêtement supplémentaire ; choisissez des appareils électroménagers économes en énergie lors de l'achat ; éteignez la télévision et l'ordinateur s'ils ne sont pas utilisés, ne les laissez pas en veille ; utilisez pleinement l'énergie solaire. Ces petits détails de la vie quotidienne peuvent grandement contribuer à économiser l'énergie, et réduire la consommation d'énergie réduit les émissions de gaz à effet de serre, contribuant ainsi à atténuer le changement climatique.",
+              "pinyin": "Miànduì qìhòu biàn nuǎn, wǒmen kěyǐ cóng shēnbiān de yī diǎn yī dī zuò qǐ. Bǐrú, jǐnliàng duō chéngzuò gōnggòng jiāotōng gōngjù; diào xiǎo zhōngyāng nuǎnqì, duō chuān yī jiàn yīfu; gòumǎi jiāyòng diànqì shí jǐnliàng xuǎnzé jiénéng jiādiàn; diànshìjī hé diànnǎo rúguǒ bù yòng jiù guān diào, bùyào ràng tāmen chǔyú dàijī zhuàngtài; chōngfèn lìyòng tàiyángnéng. Zhèxiē shēnghuó zhōng de xìwēi zhī chù dōu kěyǐ wèi wǒmen jiéyuē néngyuán zuòchū hěn dà de gòngxiàn, jiǎnshǎo le néngyuán de xiāohào jiù jiǎnshǎo le wēnshì qìtǐ de páifàng, yě jiù wèi jiǎnhuǎn qìhòu biànhuà chū le yī fèn lì."
+            },
+            {
+              "texte": "时光流转，书院渐渐发展成了藏书、教学和研究相结合的教育机构。比如，东佳书院就是中国书院史上最早拥有学田、订有规章制度、收有学生的私办书院。它前后存在了千余年，名字更换了三四次，截止到清朝末年，书院制度终止，东佳书院改成了学校。可以这样说，萌芽于唐，完备于宋，废止于清的东佳书院是中国书院制度的一个缩影。",
+              "traduction": "Le temps a passé, et les académies se sont progressivement développées pour devenir des institutions éducatives combinant la collection de livres, l'enseignement et la recherche. Par exemple, l'Académie Dongjia fut la plus ancienne académie privée de l'histoire des académies chinoises à posséder des terres agricoles (pour son financement), à avoir établi des règles et règlements, et à accueillir des étudiants. Elle a existé pendant plus de mille ans, son nom a été changé trois ou quatre fois, et jusqu'à la fin de la dynastie Qing, lorsque le système des académies a pris fin, l'Académie Dongjia a été transformée en école. On peut dire que l'Académie Dongjia, qui a germé sous les Tang, s'est perfectionnée sous les Song et a été abolie sous les Qing, est un microcosme du système des académies chinoises.",
+              "pinyin": "Shíguāng liúzhuǎn, shūyuàn jiànjiàn fāzhǎn chéng le cángshū, jiàoxué hé yánjiū xiāng jiéhé de jiàoyù jīgòu. Bǐrú, Dōngjiā Shūyuàn jiù shì Zhōngguó shūyuàn shǐ shàng zuì zǎo yǒngyǒu xuétián, dìng yǒu guīzhāng zhìdù, shōu yǒu xuéshēng de sībàn shūyuàn. Tā qiánhòu cúnzài le qiānyú nián, míngzi gēnghuàn le sānsì cì, jiézhǐ dào Qīngcháo mònián, shūyuàn zhìdù zhōngzhǐ, Dōngjiā Shūyuàn gǎi chéng le xuéxiào. Kěyǐ zhèyàng shuō, méngyá yú Táng, wánbèi yú Sòng, fèizhǐ yú Qīng de Dōngjiā Shūyuàn shì Zhōngguó shūyuàn zhìdù de yī ge suōyǐng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

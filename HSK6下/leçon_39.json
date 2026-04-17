@@ -1,0 +1,163 @@
+{
+  "leçon": 39,
+  "titre": "互联网时代的生活",
+  "textes": [],
+  "vocabulaire": [
+    {
+      "mot": "辩护",
+      "traduction": "défendre, plaider",
+      "pinyin": "biànhù",
+      "nature": "v"
+    },
+    {
+      "mot": "当事人",
+      "traduction": "partie (à un procès), personne concernée",
+      "pinyin": "dāngshìrén",
+      "nature": "n"
+    },
+    {
+      "mot": "诬陷",
+      "traduction": "calomnier, accuser faussement",
+      "pinyin": "wūxiàn",
+      "nature": "v"
+    },
+    {
+      "mot": "判决",
+      "traduction": "jugement, verdict; juger",
+      "pinyin": "pànjué",
+      "nature": "n/v"
+    },
+    {
+      "mot": "宪法",
+      "traduction": "constitution (loi)",
+      "pinyin": "xiànfǎ",
+      "nature": "n"
+    },
+    {
+      "mot": "治安",
+      "traduction": "sécurité publique, ordre public",
+      "pinyin": "zhì'ān",
+      "nature": "n"
+    },
+    {
+      "mot": "走私",
+      "traduction": "faire de la contrebande, contrebande",
+      "pinyin": "zǒusī",
+      "nature": "v/n"
+    },
+    {
+      "mot": "公证",
+      "traduction": "authentifier, notarier; notariat",
+      "pinyin": "gōngzhèng",
+      "nature": "v/n"
+    },
+    {
+      "mot": "总统选举",
+      "traduction": "élection présidentielle",
+      "pinyin": "zǒngtǒng xuǎnjǔ",
+      "nature": "n"
+    },
+    {
+      "mot": "政党",
+      "traduction": "parti politique",
+      "pinyin": "zhèngdǎng",
+      "nature": "n"
+    },
+    {
+      "mot": "候选人",
+      "traduction": "candidat",
+      "pinyin": "hòuxuǎnrén",
+      "nature": "n"
+    },
+    {
+      "mot": "党主席",
+      "traduction": "président de parti",
+      "pinyin": "dǎng zhǔxí",
+      "nature": "n"
+    },
+    {
+      "mot": "竞选",
+      "traduction": "faire campagne électorale",
+      "pinyin": "jìngxuǎn",
+      "nature": "v"
+    },
+    {
+      "mot": "行政长官",
+      "traduction": "chef de l'exécutif, administrateur en chef",
+      "pinyin": "xíngzhèng chángguān",
+      "nature": "n"
+    },
+    {
+      "mot": "最高法院",
+      "traduction": "Cour suprême",
+      "pinyin": "zuìgāo fǎyuàn",
+      "nature": "n"
+    },
+    {
+      "mot": "院长",
+      "traduction": "doyen, président (d'une cour, académie, hôpital)",
+      "pinyin": "yuànzhǎng",
+      "nature": "n"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Cette section aborde la distinction entre les termes 乐趣 (lèqù) et 兴趣 (xìngqù), qui tous deux sont liés au plaisir ou à l'attrait pour quelque chose, mais avec des nuances d'utilisation différentes.",
+      "sous_points": [
+        {
+          "structure": "词语辨析：乐趣 (lèqù) vs 兴趣 (xìngqù)",
+          "description": "乐趣 (lèqù) fait référence au plaisir, à la joie, à l'amusement que l'on tire d'une activité ou d'une situation. C'est le sentiment subjectif et le divertissement. 兴趣 (xìngqù) désigne l'intérêt, la curiosité pour quelque chose, l'inclination à s'engager dans une activité ou à apprendre sur un sujet.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La figure de style \"夸张\" (kuāzhāng), ou exagération, consiste à décrire délibérément les objets ou événements de manière amplifiée ou minimisée pour accentuer leur nature et leurs caractéristiques, et stimuler l'imagination des lecteurs.",
+      "sous_points": [
+        {
+          "structure": "夸张 (kuāzhāng) - Exagération",
+          "description": "Cette technique rhétorique consiste à décrire délibérément un objet ou un événement en le présentant de manière amplifiée ou minimisée. Elle est utilisée pour mettre en évidence son essence et ses caractéristiques, tout en stimulant l'imagination.",
+          "exemples": [
+            {
+              "texte": "它能让我们自如地通话、视频、传递消息，哪怕你在天涯海角。",
+              "traduction": "Il nous permet de téléphoner, de faire des appels vidéo et de transmettre des messages librement, même si vous êtes aux confins du monde.",
+              "pinyin": "Tā néng ràng wǒmen zìrú de tōnghuà, shìpín, chuándì xiāoxī, nǎpà nǐ zài tiānyáhǎijiǎo."
+            },
+            {
+              "texte": "他种的瓜不光甜，几十里外就能闻到瓜香。",
+              "traduction": "Les melons qu'il cultive ne sont pas seulement doux, on peut en sentir le parfum à des dizaines de li à la ronde.",
+              "pinyin": "Tā zhǒng de guā bùguāng tián, jǐ shí lǐ wài jiù néng wén dào guā xiāng."
+            },
+            {
+              "texte": "看见这鲜绿的麦苗，就闻出白面包子的香味来了。",
+              "traduction": "En voyant ces jeunes pousses de blé d'un vert éclatant, on sent déjà le parfum des petits pains à la vapeur.",
+              "pinyin": "Kànjiàn zhè xiānlǜ de màimiáo, jiù wénchū báimiànbāozi de xiāngwèi lái le."
+            },
+            {
+              "texte": "我住的房间，只有巴掌这么大。",
+              "traduction": "La pièce où j'habite est grande comme la paume de ma main.",
+              "pinyin": "Wǒ zhù de fángjiān, zhǐyǒu bāzhang zhème dà."
+            },
+            {
+              "texte": "他饿得可以把一头大象吃下去。",
+              "traduction": "Il avait si faim qu'il aurait pu manger un éléphant entier.",
+              "pinyin": "Tā è de kěyǐ bǎ yì tóu dàxiàng chī xiàqù."
+            },
+            {
+              "texte": "整个礼堂静得连掉根针都能听见。",
+              "traduction": "La salle était si silencieuse qu'on aurait pu entendre une aiguille tomber.",
+              "pinyin": "Zhěnggè lǐtáng jìng de lián diào gēn zhēn dōu néng tīngjiàn."
+            },
+            {
+              "texte": "天热得像下火一样，柏油路都烤化了。",
+              "traduction": "Il faisait une chaleur de four, le bitume de la route fondait.",
+              "pinyin": "Tiān rè de xiàng xià huǒ yíyàng, bǎiyóulù dōu kǎo huà le."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "leçon": 1,
+  "titre": "简单的爱情",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "听说你男朋友李进跟你是一个学校的，是你同学吗？",
+          "traduction": "J'ai entendu dire que ton petit ami Li Jin est de la même école que toi, c'est ton camarade de classe ?",
+          "pinyin": "Tīngshuō nǐ nánpéngyou Lǐ Jìn gēn nǐ shì yí ge xuéxiào de, shì nǐ tóngxué ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "是的，他学的是新闻，我学的是法律，我和他不是一个班。",
+          "traduction": "Oui, il étudie le journalisme, et moi le droit. Nous ne sommes pas dans la même classe.",
+          "pinyin": "Shì de, tā xué de shì xīnwén, wǒ xué de shì fǎlǜ, wǒ hé tā bú shì yí ge bān."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "那你们俩是怎么认识的？",
+          "traduction": "Alors, comment vous êtes-vous rencontrés tous les deux ?",
+          "pinyin": "Nà nǐmen liǎ shì zěnme rènshi de?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我们是在一次足球比赛中认识的。我们班跟他们班比赛，他一个人踢进两个球，我对他印象很深，后来就慢慢熟悉了。",
+          "traduction": "Nous nous sommes rencontrés lors d'un match de football. Notre classe jouait contre la leur, il a marqué deux buts à lui seul. Il m'a fait une forte impression, et plus tard, nous sommes devenus peu à peu familiers.",
+          "pinyin": "Wǒmen shì zài yí cì zúqiú bǐsài zhōng rènshi de. Wǒmen bān gēn tāmen bān bǐsài, tā yí ge rén tī jìn liǎng ge qiú, wǒ duì tā yìnxiàng hěn shēn, hòulái jiù mànman shúxī le."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "你为什么喜欢他？",
+          "traduction": "Pourquoi l'aimes-tu ?",
+          "pinyin": "Nǐ wèi shénme xǐhuān tā?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "他不仅足球踢得好，性格也不错。",
+          "traduction": "Non seulement il joue bien au football, mais son caractère est aussi bon.",
+          "pinyin": "Tā bùjǐn zúqiú tī de hǎo, xìnggé yě búcuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "孙月",
+          "traduction": "Sun Yue (nom d'une personne)",
+          "pinyin": "Sūn Yuè",
+          "nature": "nom propre"
+        },
+        {
+          "mot": "王静",
+          "traduction": "Wang Jing (nom d'une personne)",
+          "pinyin": "Wáng Jìng",
+          "nature": "nom propre"
+        },
+        {
+          "mot": "李进",
+          "traduction": "Li Jin (nom d'une personne)",
+          "pinyin": "Lǐ Jìn",
+          "nature": "nom propre"
+        },
+        {
+          "mot": "法律",
+          "traduction": "loi",
+          "pinyin": "fǎlǜ",
+          "nature": "nom"
+        },
+        {
+          "mot": "俩",
+          "traduction": "deux, tous les deux",
+          "pinyin": "liǎ",
+          "nature": "numéral-classificateur"
+        },
+        {
+          "mot": "印象",
+          "traduction": "impression",
+          "pinyin": "yìnxiàng",
+          "nature": "nom"
+        },
+        {
+          "mot": "深",
+          "traduction": "profond",
+          "pinyin": "shēn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "熟悉",
+          "traduction": "être familier avec",
+          "pinyin": "shúxī",
+          "nature": "verbe"
+        },
+        {
+          "mot": "不仅",
+          "traduction": "non seulement",
+          "pinyin": "bùjǐn",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "性格",
+          "traduction": "caractère, personnalité",
+          "pinyin": "xìnggé",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "李老师，我下个月5号就要结婚了。",
+          "traduction": "Professeur Li, je vais me marier le 5 du mois prochain.",
+          "pinyin": "Lǐ lǎoshī, wǒ xià ge yuè wǔ hào jiù yào jié hūn le."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "你是在开玩笑吧？你们不是才认识一个月？",
+          "traduction": "Tu plaisantes, non ? Vous ne vous connaissez que depuis un mois ?",
+          "pinyin": "Nǐ shì zài kāi wánxiào ba? Nǐmen bú shì cái rènshi yí ge yuè?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "虽然我们认识的时间不长，但我从来没这么快乐过。",
+          "traduction": "Bien que nous ne nous connaissions pas depuis longtemps, je n'ai jamais été aussi heureuse.",
+          "pinyin": "Suīrán wǒmen rènshi de shíjiān bù cháng, dàn wǒ cónglái méi zhème kuàile guo."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "两个人在一起，最好能有共同的兴趣和爱好。",
+          "traduction": "Pour deux personnes ensemble, il est préférable d'avoir des intérêts et des passions communs.",
+          "pinyin": "Liǎng ge rén zài yīqǐ, zuìhǎo néng yǒu gòngtóng de xìngqù hé àihào."
+        },
+        {
+          "personnage": "王静",
+          "texte": "我们有很多共同的爱好，经常一起打球、唱歌、做菜。",
+          "traduction": "Nous avons beaucoup de passions communes, nous jouons souvent au ballon, chantons, et cuisinons ensemble.",
+          "pinyin": "Wǒmen yǒu hěn duō gòngtóng de àihào, jīngcháng yīqǐ dǎ qiú, chàng gē, zuò cài."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "看来你真的找到适合你的人了。祝你们幸福！",
+          "traduction": "Il semble que tu aies vraiment trouvé la personne qui te convient. Je vous souhaite d'être heureux !",
+          "pinyin": "Kàn lái nǐ zhēn de zhǎodào shìhé nǐ de rén le. Zhù nǐmen xìngfú!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "李",
+          "traduction": "Li (nom de famille chinois)",
+          "pinyin": "Lǐ",
+          "nature": "nom propre"
+        },
+        {
+          "mot": "开玩笑",
+          "traduction": "plaisanter",
+          "pinyin": "kāi wánxiào",
+          "nature": "verbe"
+        },
+        {
+          "mot": "从来",
+          "traduction": "depuis toujours, jamais (dans une phrase négative)",
+          "pinyin": "cónglái",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "最好",
+          "traduction": "il vaut mieux",
+          "pinyin": "zuìhǎo",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "共同",
+          "traduction": "commun, partagé",
+          "pinyin": "gòngtóng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "适合",
+          "traduction": "convenir, aller à",
+          "pinyin": "shìhé",
+          "nature": "verbe"
+        },
+        {
+          "mot": "幸福",
+          "traduction": "heureux",
+          "pinyin": "xìngfú",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "高老师",
+          "texte": "听说您跟妻子结婚快二十年了？",
+          "traduction": "J'ai entendu dire que vous êtes marié avec votre femme depuis presque vingt ans ?",
+          "pinyin": "Tīngshuō nín gēn qīzi jiéhūn kuài èrshí nián le?"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "到6月9号，我们就结婚二十年了。这么多年，我们的生活一直挺幸福的。",
+          "traduction": "Le 9 juin, nous aurons vingt ans de mariage. Pendant toutes ces années, notre vie a toujours été très heureuse.",
+          "pinyin": "Dào liù yuè jiǔ hào, wǒmen jiù jiéhūn èrshí nián le. Zhème duō nián, wǒmen de shēnghuó yīzhí tǐng xìngfú de."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。但是现在……",
+          "traduction": "Quand mon mari et moi venions juste de nous marier, nous trouvions tout très nouveau chaque jour, et nous avions des choses infinies à nous dire ensemble. Mais maintenant...",
+          "pinyin": "Wǒ hé zhàngfu gāng jiéhūn de shíhou, měi tiān dōu juéde hěn xīnxiān, zài yīqǐ yǒu shuō bu wán de huà. Dànshì xiànzài……"
+        },
+        {
+          "personnage": "李老师",
+          "texte": "两个人共同生活，只有浪漫和新鲜感是不够的。",
+          "traduction": "Pour deux personnes qui vivent ensemble, le romantisme et la nouveauté seuls ne suffisent pas.",
+          "pinyin": "Liǎng ge rén gòngtóng shēnghuó, zhǐ yǒu làngmàn hé xīnxiānggǎn shì bú gòu de."
+        },
+        {
+          "personnage": "高老师",
+          "texte": "您说的对！我现在每天看到的都是他的缺点。",
+          "traduction": "Vous avez raison ! Maintenant, chaque jour, je ne vois que ses défauts.",
+          "pinyin": "Nín shuō de duì! Wǒ xiànzài měi tiān kàndào de dōu shì tā de quēdiǎn."
+        },
+        {
+          "personnage": "李老师",
+          "texte": "两个人在一起时间长了，就会有很多问题。只有接受了他的缺点，你们才能更好地一起生活。",
+          "traduction": "Lorsque deux personnes sont ensemble pendant longtemps, il y aura beaucoup de problèmes. Ce n'est qu'en acceptant ses défauts que vous pourrez mieux vivre ensemble.",
+          "pinyin": "Liǎng ge rén zài yīqǐ shíjiān cháng le, jiù huì yǒu hěn duō wèntí. Zhī yǒu jiēshòule tā de quēdiǎn, nǐmen cái néng gèng hǎo de yīqǐ shēnghuó."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "高",
+          "traduction": "Gao (nom de famille chinois)",
+          "pinyin": "Gāo",
+          "nature": "nom propre"
+        },
+        {
+          "mot": "生活",
+          "traduction": "vie ; vivre",
+          "pinyin": "shēnghuó",
+          "nature": "nom/verbe"
+        },
+        {
+          "mot": "刚",
+          "traduction": "juste, pas longtemps (il y a)",
+          "pinyin": "gāng",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "浪漫",
+          "traduction": "romantique",
+          "pinyin": "làngmàn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "够",
+          "traduction": "suffire",
+          "pinyin": "gòu",
+          "nature": "verbe"
+        },
+        {
+          "mot": "缺点",
+          "traduction": "défaut",
+          "pinyin": "quēdiǎn",
+          "nature": "nom"
+        },
+        {
+          "mot": "接受",
+          "traduction": "accepter",
+          "pinyin": "jiēshòu",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "很多女孩子羡慕浪漫的爱情。那什么是浪漫呢？年轻人说：浪漫是她想要月亮时，你不会给她星星；中年人说：浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯；老年人说：浪漫其实就像歌中唱的那样，“我能想到最浪漫的事，就是和你一起慢慢变老。”其实，让我们感动的，就是生活中简单的爱情。有时候，简单就是最大的幸福。",
+          "traduction": "Beaucoup de jeunes filles envient l'amour romantique. Alors, qu'est-ce que le romantisme ? Les jeunes disent : le romantisme, c'est quand elle veut la lune, tu ne lui donneras pas d'étoiles ; Les personnes d'âge moyen disent : le romantisme, c'est même si l'on travaille tard jusqu'à minuit, quand on rentre à la maison, la lumière est encore allumée chez soi ; Les personnes âgées disent : le romantisme, en fait, c'est comme le chante la chanson, \"La chose la plus romantique que je puisse imaginer, c'est vieillir lentement avec toi.\" En réalité, ce qui nous émeut, c'est l'amour simple dans la vie. Parfois, la simplicité est le plus grand bonheur.",
+          "pinyin": "Hěn duō nǚháizi xiànmù làngmàn de àiqíng. Nà shénme shì làngmàn ne? Niánqīng rén shuō: Làngmàn shì tā xiǎng yào yuèliàng shí, nǐ bú huì gěi tā xīngxīng; Zhōngnián rén shuō: Làngmàn shì jíshǐ wǎnshàng jiābān dào líng diǎn, dào jiā shí, zìjǐ jiālǐ yě hái liàngzhe dēng; Lǎonián rén shuō: Làngmàn qíshí jiù xiàng gē zhōng chàng de nàyàng, “Wǒ néng xiǎngdào zuì làngmàn de shì, jiù shì hé nǐ yìqǐ mànmán biàn lǎo.” Qíshí, ràng wǒmen gǎndòng de, jiù shì shēnghuó zhōng jiǎndān de àiqíng. Yǒu shíhou, jiǎndān jiù shì zuì dà de xìngfú."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "羡慕",
+          "traduction": "envier, admirer",
+          "pinyin": "xiànmù",
+          "nature": "verbe"
+        },
+        {
+          "mot": "月亮",
+          "traduction": "lune",
+          "pinyin": "yuèliàng",
+          "nature": "nom"
+        },
+        {
+          "mot": "星星",
+          "traduction": "étoile",
+          "pinyin": "xīngxing",
+          "nature": "nom"
+        },
+        {
+          "mot": "加班",
+          "traduction": "faire des heures supplémentaires, travailler tard",
+          "pinyin": "jiābān",
+          "nature": "verbe"
+        },
+        {
+          "mot": "亮",
+          "traduction": "allumé, lumineux",
+          "pinyin": "liàng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "感动",
+          "traduction": "émouvoir, toucher",
+          "pinyin": "gǎndòng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "简单",
+          "traduction": "simple",
+          "pinyin": "jiǎndān",
+          "nature": "adjectif"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "说到结婚，人们就会很自然地想起爱情。爱情是结婚的重要原因，但两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。\n我丈夫是个很幽默的人。即使是很普通的事情，从他嘴里说出来也会变得很有意思。在我难过的时候，他总是有办法让我高兴起来。而且他的脾气也不错，结婚快十年了，我们俩几乎没因为什么事红过脸，很多人都特别羡慕我们。",
+          "traduction": "En parlant de mariage, les gens pensent naturellement à l'amour. L'amour est une raison importante pour se marier, mais pour deux personnes vivant ensemble, il ne faut pas seulement un amour romantique, mais aussi une attraction mutuelle sur le plan du caractère.\nMon mari est une personne très humoristique. Même les choses les plus ordinaires, dites par lui, deviennent très intéressantes. Quand je suis triste, il a toujours un moyen de me rendre heureuse. De plus, son tempérament est bon, nous sommes mariés depuis presque dix ans, nous n'avons presque jamais rougi (nous n'avons jamais eu de dispute) à cause de quoi que ce soit, beaucoup de gens nous envient particulièrement.",
+          "pinyin": "Shuōdào jiéhūn, rénmen jiù huì hěn zìrán de xiǎngqǐ àiqíng. Àiqíng shì jiéhūn de zhòngyào yuányīn, dàn liǎng ge rén gòngtóng shēnghuó, bùjǐn xūyào làngmàn de àiqíng, gèng xūyào xìnggé shàng hùxiāng xīyǐn.\nWǒ zhàngfu shì ge hěn yōumò de rén. Jíshǐ shì hěn pǔtōng de shìqing, cóng tā zuǐ lǐ shuō chūlái yě huì biàn de hěn yǒu yìsi. Zài wǒ nánguò de shíhou, tā zǒng shì yǒu bànfǎ ràng wǒ gāoxìng qǐlái. Érqiě tā de píqi yě búcuò, jiéhūn kuài shí nián le, wǒmen liǎ jīhū méi yīnwèi shénme shì hóng guò liǎn, hěn duō rén dōu tèbié xiànmù wǒmen."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "自然",
+          "traduction": "naturellement, naturel",
+          "pinyin": "zìrán",
+          "nature": "adverbe/adjectif"
+        },
+        {
+          "mot": "吸引",
+          "traduction": "attirer",
+          "pinyin": "xīyǐn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "幽默",
+          "traduction": "humour, humoristique",
+          "pinyin": "yōumò",
+          "nature": "nom/adjectif"
+        },
+        {
+          "mot": "脾气",
+          "traduction": "tempérament, caractère",
+          "pinyin": "píqi",
+          "nature": "nom"
+        },
+        {
+          "mot": "几乎",
+          "traduction": "presque",
+          "pinyin": "jīhū",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "红过脸",
+          "traduction": "se fâcher, avoir des altercations",
+          "pinyin": "hóng guò liǎn",
+          "nature": "idiome"
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La conjonction \"不仅\" est utilisée dans la première proposition, souvent suivie de \"也/还/而且\" dans la deuxième proposition, indiquant une signification supplémentaire en plus de ce qui a été dit dans la première proposition. \"不仅\" est utilisé après le sujet lorsque les deux propositions partagent un même sujet, et il est utilisé avant le premier sujet lorsque les deux propositions ont des sujets différents.",
+      "sous_points": [
+        {
+          "structure": "Sujet + 不仅……，也/还/而且…… (Sujet identique)",
+          "description": "Lorsque le sujet des deux propositions est le même, \"不仅\" est placé après le sujet.",
+          "exemples": [
+            {
+              "texte": "他不仅足球踢得好，性格也不错。",
+              "traduction": "Non seulement il joue bien au football, mais son caractère est aussi bon.",
+              "pinyin": "Tā bùjǐn zúqiú tī de hǎo, xìnggé yě búcuò."
+            },
+            {
+              "texte": "小时候，他经常生病，所以每天都去跑步锻炼身体。谁也没有想到，长大以后，他不仅身体健康，还成了一名长跑运动员。",
+              "traduction": "Quand il était enfant, il tombait souvent malade, alors il allait courir tous les jours pour faire de l'exercice. Personne ne s'attendait à ce que, une fois adulte, il soit non seulement en bonne santé, mais devienne aussi un coureur de fond.",
+              "pinyin": "Xiǎoshíhou, tā jīngcháng shēngbìng, suǒyǐ měi tiān dōu qù pǎobù duànliàn shēntǐ. Shéi yě méiyǒu xiǎngdào, zhǎngdà yǐhòu, tā bùjǐn shēntǐ jiànkāng, hái chéngle yī míng chángpǎo yùndòngyuán."
+            }
+          ]
+        },
+        {
+          "structure": "不仅……，Sujet + 也/还/而且…… (Sujets différents)",
+          "description": "Lorsque les sujets des deux propositions sont différents, \"不仅\" est placé avant le premier sujet.",
+          "exemples": [
+            {
+              "texte": "我打算去云南玩儿，听说那边不仅很美，而且人也非常热情。",
+              "traduction": "J'ai l'intention d'aller jouer au Yunnan, j'ai entendu dire que là-bas, non seulement c'est très beau, mais en plus les gens sont très chaleureux.",
+              "pinyin": "Wǒ dǎsuàn qù Yúnnán wánr, tīngshuō nà biān bùjǐn hěn měi, érqiě rén yě fēicháng rèqíng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe \"从来\" indique que quelque chose a toujours été ainsi, du passé jusqu'au présent. Il est généralement utilisé dans des phrases négatives.",
+      "sous_points": [
+        {
+          "structure": "从来 (généralement dans des phrases négatives)",
+          "description": "Exprime une habitude ou une situation constante depuis toujours, souvent pour insister sur une négation.",
+          "exemples": [
+            {
+              "texte": "老张这个人开会从来不迟到。今天到现在还没来，可能是有什么事情，你打个电话问问他吧。",
+              "traduction": "Ce vieux Zhang n'est jamais en retard aux réunions. Aujourd'hui, il n'est pas encore venu, il y a peut-être quelque chose, appelle-le pour lui demander.",
+              "pinyin": "Lǎo Zhāng zhè ge rén kāihuì cónglái bù chídào. Jīntiān dào xiànzài hái méi lái, kěnéng shì yǒu shénme shìqing, nǐ dǎ ge diànhuà wènwen tā ba."
+            },
+            {
+              "texte": "虽然我们认识的时间不长，但我从来没这么快乐过。",
+              "traduction": "Bien que nous ne nous connaissions pas depuis longtemps, je n'ai jamais été aussi heureuse.",
+              "pinyin": "Suīrán wǒmen rènshi de shíjiān bù cháng, dàn wǒ cónglái méi zhème kuàile guo."
+            },
+            {
+              "texte": "这家面馆儿从来只卖一种东西：牛肉面。因为面做得很好吃，而且不贵。很多新客人变成了老客人，老客人又带来更多新客人。",
+              "traduction": "Ce restaurant de nouilles n'a toujours vendu qu'une seule chose : des nouilles au bœuf. Parce que les nouilles sont délicieuses et pas chères. Beaucoup de nouveaux clients sont devenus des clients réguliers, et les clients réguliers ont ramené encore plus de nouveaux clients.",
+              "pinyin": "Zhè jiā miànguǎnr cónglái zhǐ mài yī zhǒng dōngxi: niúròumiàn. Yīnwèi miàn zuò de hěn hǎochī, érqiě bú guì. Hěn duō xīn kèren biànchéng le lǎo kèren, lǎo kèren yòu dàilái gèng duō xīn kèren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe \"刚\" indique qu'une action ou une situation s'est produite il y a peu de temps. Il est utilisé après le sujet et avant le verbe.",
+      "sous_points": [
+        {
+          "structure": "Sujet + 刚 + Verbe",
+          "description": "Utilisé pour exprimer une action ou une situation récente.",
+          "exemples": [
+            {
+              "texte": "我上午刚借的那本书，怎么找不到了？",
+              "traduction": "Le livre que je viens d'emprunter ce matin, comment se fait-il que je ne le trouve plus ?",
+              "pinyin": "Wǒ shàngwǔ gāng jiè de nà běn shū, zěnme zhǎo bu dào le?"
+            },
+            {
+              "texte": "A: 我刚从会议室过来，怎么一个人也没有？B: 对不起，今天的会议改到明天上午了。",
+              "traduction": "A: Je viens de la salle de réunion, comment se fait-il qu'il n'y ait personne ? B: Désolé, la réunion d'aujourd'hui a été reportée à demain matin.",
+              "pinyin": "A: Wǒ gāng cóng huìyìshì guòlái, zěnme yí ge rén yě méiyǒu? B: Duìbuqǐ, jīntiān de huìyì gǎi dào míngtiān shàngwǔ le."
+            },
+            {
+              "texte": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。",
+              "traduction": "Quand mon mari et moi venions juste de nous marier, nous trouvions tout très nouveau chaque jour, et nous avions des choses infinies à nous dire ensemble.",
+              "pinyin": "Wǒ hé zhàngfu gāng jiéhūn de shíhou, měi tiān dōu juéde hěn xīnxiān, zài yīqǐ yǒu shuō bu wán de huà."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Comparaison entre l'adverbe \"刚\" et le nom temporel \"刚才\". Les deux indiquent qu'une action ou une situation s'est produite il y a peu de temps, mais ils ont des usages distincts.",
+      "sous_points": [
+        {
+          "structure": "Similarité : 刚 et 刚才",
+          "description": "Les deux indiquent qu'une action ou une situation s'est produite il y a peu de temps et peuvent servir de modificateur adverbial.",
+          "exemples": [
+            {
+              "texte": "你叔叔刚刚才打电话来说给你发了个电子邮件。",
+              "traduction": "Ton oncle vient juste d'appeler pour dire qu'il t'avait envoyé un e-mail.",
+              "pinyin": "Nǐ shūshu gānggāngcái dǎ diànhuà lái shuō gěi nǐ fā le ge diànzǐ yóujiàn."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 1 : Nature et position",
+          "description": "\"刚\" est un adverbe, utilisé uniquement après le sujet et avant le verbe ; \"刚才\" est un nom temporel qui peut être utilisé avant ou après le sujet.",
+          "exemples": [
+            {
+              "texte": "我刚看了邮箱，没有新邮件。",
+              "traduction": "Je viens juste de regarder ma boîte mail, il n'y a pas de nouveaux e-mails.",
+              "pinyin": "Wǒ gāng kàn le yóuxiāng, méiyǒu xīn yóujiàn."
+            },
+            {
+              "texte": "我刚才去洗手间了，你给我打电话了？",
+              "traduction": "Je suis allé aux toilettes tout à l'heure, tu m'as appelé ?",
+              "pinyin": "Wǒ gāngcái qù xǐshǒujiān le, nǐ gěi wǒ dǎ diànhuà le?"
+            },
+            {
+              "texte": "刚才我去洗手间了，你给我打电话了？",
+              "traduction": "Tout à l'heure, je suis allé aux toilettes, tu m'as appelé ?",
+              "pinyin": "Gāngcái wǒ qù xǐshǒujiān le, nǐ gěi wǒ dǎ diànhuà le?"
+            }
+          ]
+        },
+        {
+          "structure": "Différence 2 : Présence de mots temporels",
+          "description": "\"刚\" peut être précédé d'un mot temporel ; \"刚才\" ne le peut pas.",
+          "exemples": [
+            {
+              "texte": "我上个月刚结婚，正准备和我先生一起出去旅游。",
+              "traduction": "Je me suis marié le mois dernier, et je me prépare à partir en voyage avec mon mari.",
+              "pinyin": "Wǒ shàng ge yuè gāng jiéhūn, zhèng zhǔnbèi hé wǒ xiānsheng yìqǐ chūqù lǚyóu."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 3 : Durée d'action",
+          "description": "Dans une phrase avec \"刚\", le verbe peut être suivi d'un mot de durée ; \"刚才\" ne le peut pas.",
+          "exemples": [
+            {
+              "texte": "他刚来一会儿。",
+              "traduction": "Il vient juste d'arriver il y a un petit moment.",
+              "pinyin": "Tā gāng lái yí huìr."
+            }
+          ]
+        },
+        {
+          "structure": "Différence 4 : Négation",
+          "description": "\"刚才\" peut être suivi d'un mot négatif ; \"刚\" ne le peut pas.",
+          "exemples": [
+            {
+              "texte": "你为什么刚才不说，现在才说？",
+              "traduction": "Pourquoi ne l'as-tu pas dit tout à l'heure, et tu le dis seulement maintenant ?",
+              "pinyin": "Nǐ wèi shénme gāngcái bù shuō, xiànzài cái shuō?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La conjonction \"即使\" est utilisée dans la première proposition, souvent coordonnée avec \"也\" dans la deuxième proposition. La structure indique généralement une concession hypothétique, bien qu'elle puisse aussi indiquer quelque chose qui s'est déjà produit ou existe. \"即使\" peut être utilisé avant ou après le sujet de la première proposition.",
+      "sous_points": [
+        {
+          "structure": "即使……也……",
+          "description": "Exprimer une concession, qu'elle soit hypothétique ou factuelle.",
+          "exemples": [
+            {
+              "texte": "你应该多回家看看老人，即使只是跟他们吃吃饭、聊聊天，他们也会觉得很幸福。",
+              "traduction": "Tu devrais rentrer plus souvent voir les personnes âgées, même si ce n'est que pour manger et discuter avec eux, ils se sentiront très heureux.",
+              "pinyin": "Nǐ yīnggāi duō huí jiā kànkan lǎorén, jíshǐ zhǐ shì gēn tāmen chī chīfàn, liáoliáo tiān, tāmen yě huì juéde hěn xìngfú."
+            },
+            {
+              "texte": "大部分人每天晚上最少应该睡7个小时，但有些人即使只睡5个小时也没问题。",
+              "traduction": "La plupart des gens devraient dormir au moins 7 heures par nuit, mais pour certaines personnes, même dormir seulement 5 heures n'est pas un problème.",
+              "pinyin": "Dàbùfen rén měi tiān wǎnshàng zuìshǎo yīnggāi shuì qī ge xiǎoshí, dàn yǒuxiē rén jíshǐ zhǐ shuì wǔ ge xiǎoshí yě méi wèntí."
+            },
+            {
+              "texte": "浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯。",
+              "traduction": "Le romantisme, c'est même si l'on travaille tard jusqu'à minuit, quand on rentre à la maison, la lumière est encore allumée chez soi.",
+              "pinyin": "Làngmàn shì jíshǐ wǎnshàng jiābān dào líng diǎn, dào jiā shí, zìjǐ jiālǐ yě hái liàngzhe dēng."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "Le nom de localité \"上\" est utilisé après un autre nom. En plus d'indiquer \"à la surface d'un objet\", il peut aussi signifier \"dans un certain domaine\" ou \"à un certain égard\".",
+      "sous_points": [
+        {
+          "structure": "(在)……上",
+          "description": "Indique un domaine, un aspect ou une surface.",
+          "exemples": [
+            {
+              "texte": "今天的作业是复习生词，明天课上听写。",
+              "traduction": "Le devoir d'aujourd'hui est de réviser le nouveau vocabulaire, demain il y aura une dictée en classe.",
+              "pinyin": "Jīntiān de zuòyè shì fùxí shēngcí, míngtiān kè shàng tīngxiě."
+            },
+            {
+              "texte": "来北方好几年了吧？你觉得北方和南方在饮食上有什么不同？",
+              "traduction": "Tu es venu dans le Nord depuis plusieurs années, n'est-ce pas ? Trouves-tu des différences entre le Nord et le Sud en termes de régime alimentaire ?",
+              "pinyin": "Lái běifāng hǎo jǐ nián le ba? Nǐ juéde běifāng hé nánfāng zài yǐnshí shàng yǒu shénme bùtóng?"
+            },
+            {
+              "texte": "两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。",
+              "traduction": "Pour deux personnes qui vivent ensemble, il ne faut pas seulement un amour romantique, mais aussi une attraction mutuelle sur le plan du caractère.",
+              "pinyin": "Liǎng ge rén gòngtóng shēnghuó, bùjǐn xūyào làngmàn de àiqíng, gèng xūyào xìnggé shàng hùxiāng xīyǐn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

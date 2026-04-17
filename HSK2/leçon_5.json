@@ -1,0 +1,312 @@
+{
+  "leçon": 5,
+  "titre": "就买这件吧",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "晚上我们去饭馆吃饭，怎么样？",
+          "traduction": "Ce soir, on va manger au restaurant, qu'en penses-tu ?",
+          "pinyin": "Wǎnshang wǒmen qù fànguǎn chī fàn, zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我不想去外面吃，我想在家吃。",
+          "traduction": "Je ne veux pas manger dehors, je veux manger à la maison.",
+          "pinyin": "Wǒ bù xiǎng qù wàimiàn chī, wǒ xiǎng zài jiā chī."
+        },
+        {
+          "personnage": "A",
+          "texte": "那你准备做什么呢？",
+          "traduction": "Alors, qu'est-ce que tu as l'intention de préparer ?",
+          "pinyin": "Nà nǐ zhǔnbèi zuò shénme ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "就做你爱吃的鱼吧。",
+          "traduction": "Je vais juste préparer le poisson que tu aimes.",
+          "pinyin": "Jiù zuò nǐ ài chī de yú ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "外面",
+          "traduction": "dehors, extérieur",
+          "pinyin": "wàimiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "准备",
+          "traduction": "avoir l'intention de, préparer",
+          "pinyin": "zhǔnbèi",
+          "nature": "v."
+        },
+        {
+          "mot": "就",
+          "traduction": "justement, précisément, alors (indique une conclusion ou une résolution)",
+          "pinyin": "jiù",
+          "nature": "adv."
+        },
+        {
+          "mot": "鱼",
+          "traduction": "poisson",
+          "pinyin": "yú",
+          "nature": "n."
+        },
+        {
+          "mot": "吧",
+          "traduction": "(particule modale à la fin d'une phrase pour indiquer une consultation, suggestion, demande ou commandement)",
+          "pinyin": "ba",
+          "nature": "part."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "帮我看一下这件衣服怎么样。",
+          "traduction": "Aide-moi à regarder comment est ce vêtement.",
+          "pinyin": "Bāng wǒ kàn yíxià zhè jiàn yīfu zěnmeyàng."
+        },
+        {
+          "personnage": "B",
+          "texte": "颜色还可以，就是有点儿大。",
+          "traduction": "La couleur est pas mal, c'est juste un peu grand.",
+          "pinyin": "Yánsè hái kěyǐ, jiùshì yǒudiǎnr dà."
+        },
+        {
+          "personnage": "A",
+          "texte": "这件小的怎么样？",
+          "traduction": "Que penses-tu de cette petite pièce ?",
+          "pinyin": "Zhè jiàn xiǎo de zěnmeyàng?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这件不错，就买这件吧。",
+          "traduction": "Celle-ci est très bien, prends celle-ci.",
+          "pinyin": "Zhè jiàn búcuò, jiù mǎi zhè jiàn ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "件",
+          "traduction": "(classificateur pour les vêtements et certains objets)",
+          "pinyin": "jiàn",
+          "nature": "m."
+        },
+        {
+          "mot": "还",
+          "traduction": "plutôt, encore",
+          "pinyin": "hái",
+          "nature": "adv."
+        },
+        {
+          "mot": "可以",
+          "traduction": "pas mal, passable",
+          "pinyin": "kěyǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "不错",
+          "traduction": "pas mal du tout, plutôt bon",
+          "pinyin": "búcuò",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "今天去不去打球？",
+          "traduction": "Tu vas jouer au ballon aujourd'hui ou pas ?",
+          "pinyin": "Jīntiān qù bu qù dǎ qiú?"
+        },
+        {
+          "personnage": "B",
+          "texte": "这两天有点儿累，不去打球了。",
+          "traduction": "Ces deux derniers jours, je suis un peu fatigué, je ne vais plus jouer au ballon.",
+          "pinyin": "Zhè liǎng tiān yǒudiǎnr lèi, bú qù dǎ qiú le."
+        },
+        {
+          "personnage": "A",
+          "texte": "你在做什么呢？是在想昨天的考试吗？",
+          "traduction": "Qu'est-ce que tu fais ? Tu penses à l'examen d'hier ?",
+          "pinyin": "Nǐ zài zuò shénme ne? Shì zài xiǎng zuótiān de kǎoshì ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "是啊，我觉得听和说还可以，读和写不好，很多字我都不知道是什么意思。",
+          "traduction": "Oui, je trouve que l'écoute et l'expression orale sont pas mal, mais la lecture et l'écriture ne sont pas bonnes, je ne connais pas le sens de beaucoup de caractères.",
+          "pinyin": "Shì a, wǒ juéde tīng hé shuō hái kěyǐ, dú hé xiě bù hǎo, hěn duō zì wǒ dōu bù zhīdào shì shénme yìsi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "考试",
+          "traduction": "examen, test",
+          "pinyin": "kǎoshì",
+          "nature": "n."
+        },
+        {
+          "mot": "意思",
+          "traduction": "sens, signification",
+          "pinyin": "yìsi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "休息一下吧，喝咖啡吗？",
+          "traduction": "Reposons-nous un peu, tu veux du café ?",
+          "pinyin": "Xiūxi yíxià ba, hē kāfēi ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "不喝了，我已经喝两杯了。",
+          "traduction": "Non, je ne bois plus, j'ai déjà bu deux tasses.",
+          "pinyin": "Bù hē le, wǒ yǐjīng hē liǎng bēi le."
+        },
+        {
+          "personnage": "A",
+          "texte": "是啊，咖啡喝多了对身体不好。",
+          "traduction": "Oui, trop de café n'est pas bon pour la santé.",
+          "pinyin": "Shì a, kāfēi hē duō le duì shēntǐ bù hǎo."
+        },
+        {
+          "personnage": "B",
+          "texte": "以后我少喝一点儿，每天喝一杯。",
+          "traduction": "À l'avenir, je boirai un peu moins, une tasse par jour.",
+          "pinyin": "Yǐhòu wǒ shǎo hē yìdiǎnr, měi tiān hē yì bēi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "咖啡",
+          "traduction": "café",
+          "pinyin": "kǎfēi",
+          "nature": "n."
+        },
+        {
+          "mot": "对",
+          "traduction": "à, pour, envers (utilisé avant un nom ou un pronom)",
+          "pinyin": "duì",
+          "nature": "prep."
+        },
+        {
+          "mot": "以后",
+          "traduction": "après, par la suite",
+          "pinyin": "yǐhòu",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “就” (jiù)",
+      "sous_points": [
+        {
+          "structure": "就 + verbe",
+          "description": "Indique une conclusion ou une résolution prise sur la base de ce qui a été mentionné précédemment.",
+          "exemples": [
+            {
+              "texte": "你不想去，就在家休息吧。",
+              "traduction": "Si tu ne veux pas y aller, alors repose-toi à la maison.",
+              "pinyin": "Nǐ bù xiǎng qù, jiù zài jiā xiūxi ba."
+            },
+            {
+              "texte": "这儿的咖啡不错，就喝咖啡吧。",
+              "traduction": "Le café ici est bon, alors buvons du café.",
+              "pinyin": "Zhèr de kāfēi búcuò, jiù hē kāfēi ba."
+            },
+            {
+              "texte": "就做你爱吃的鱼吧。",
+              "traduction": "Je vais juste préparer le poisson que tu aimes.",
+              "pinyin": "Jiù zuò nǐ ài chī de yú ba."
+            }
+          ]
+        },
+        {
+          "structure": "就是",
+          "description": "Dans la phrase “颜色还可以，就是有点儿大”, “就是” exprime une concession.",
+          "exemples": [
+            {
+              "texte": "颜色还可以，就是有点儿大。",
+              "traduction": "La couleur est pas mal, c'est juste un peu grand.",
+              "pinyin": "Yánsè hái kěyǐ, jiùshì yǒudiǎnr dà."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe modal “还” (hái) (1)",
+      "sous_points": [
+        {
+          "structure": "还 + adjectif",
+          "description": "Signifie que quelque chose est passable ou acceptable.",
+          "exemples": [
+            {
+              "texte": "A: 你身体怎么样？ B: 还好。",
+              "traduction": "A: Comment va ta santé ? B: Pas mal.",
+              "pinyin": "A: Nǐ shēntǐ zěnmeyàng? B: Hái hǎo."
+            },
+            {
+              "texte": "A: 这件衣服大吗？ B: 还行，不太大。",
+              "traduction": "A: Ce vêtement est-il grand ? B: C'est passable, pas trop grand.",
+              "pinyin": "A: Zhè jiàn yīfu dà ma? B: Hái xíng, bú tài dà."
+            },
+            {
+              "texte": "A: 昨天的考试怎么样？ B: 我觉得听和说还可以，读和写不好。",
+              "traduction": "A: Comment était l'examen d'hier ? B: Je trouve que l'écoute et l'expression orale sont pas mal, mais la lecture et l'écriture ne sont pas bonnes.",
+              "pinyin": "A: Zuótiān de kǎoshì zěnmeyàng? B: Wǒ juéde tīng hé shuō hái kěyǐ, dú hé xiě bù hǎo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'adverbe de degré “有点儿” (yǒudiǎnr)",
+      "sous_points": [
+        {
+          "structure": "有点儿 + adjectif/verbe",
+          "description": "Indique généralement l'humeur négative ou le mécontentement de l'orateur.",
+          "exemples": [
+            {
+              "texte": "今天天气有点儿冷。",
+              "traduction": "Il fait un peu froid aujourd'hui.",
+              "pinyin": "Jīntiān tiānqì yǒudiǎnr lěng."
+            },
+            {
+              "texte": "我昨天有点儿累。",
+              "traduction": "J'étais un peu fatigué hier.",
+              "pinyin": "Wǒ zuótiān yǒudiǎnr lèi."
+            },
+            {
+              "texte": "(这件衣服)有点儿大。",
+              "traduction": "(Ce vêtement) est un peu grand.",
+              "pinyin": "Zhè jiàn yīfu yǒudiǎnr dà."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

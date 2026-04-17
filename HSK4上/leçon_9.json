@@ -1,0 +1,936 @@
+{
+  "leçon": 9,
+  "titre": "阳光总在风雨后",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "怎么又买了这么多饼干和巧克力？难道你不减肥了？",
+          "traduction": "Comment as-tu encore acheté autant de biscuits et de chocolat ? Tu ne perds plus de poids, c'est ça ?",
+          "pinyin": "Zěnme yòu mǎi le zhème duō bǐnggān hé qiǎokèlì? Nándào nǐ bù jiǎnféi le?"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "减了一个月都没瘦下来，我实在没有信心了。",
+          "traduction": "J'ai essayé de perdre du poids pendant un mois mais je n'ai pas maigri, je n'ai vraiment plus confiance.",
+          "pinyin": "Jiǎn le yí ge yuè dōu méi shòu xiàlái, wǒ shízài méiyǒu xìnxīn le."
+        },
+        {
+          "personnage": "王静",
+          "texte": "如果你想减肥，就得少吃东西，而且要多运动。",
+          "traduction": "Si tu veux perdre du poids, tu dois moins manger et faire plus d'exercice.",
+          "pinyin": "Rúguǒ nǐ xiǎng jiǎnféi, jiù děi shǎo chī dōngxi, érqiě yào duō yùndòng."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "我就是这么做的，但这一个月下来，我只轻了一公斤。",
+          "traduction": "C'est exactement ce que j'ai fait, mais après ce mois, je n'ai perdu qu'un kilogramme.",
+          "pinyin": "Wǒ jiù shì zhème zuò de, dàn zhè yí ge yuè xiàlái, wǒ zhǐ qīngle yì gōngjīn."
+        },
+        {
+          "personnage": "王静",
+          "texte": "一个月太短了。要想减肥成功，只能坚持，才会慢慢有效果。",
+          "traduction": "Un mois, c'est trop court. Pour réussir à perdre du poids, il faut seulement persévérer, alors seulement ça aura un effet petit à petit.",
+          "pinyin": "Yí ge yuè tài duǎn le. Yào xiǎng jiǎnféi chénggōng, zhǐ néng jiānchí, cái huì màn màn yǒu xiàoguǒ."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "我本来已经打算放弃了，但是你刚才的话让我改变了主意。这些饼干和巧克力送给你了。",
+          "traduction": "J'avais initialement l'intention d'abandonner, mais tes paroles de tout à l'heure m'ont fait changer d'avis. Ces biscuits et chocolats sont pour toi.",
+          "pinyin": "Wǒ běnlái yǐjīng dǎsuàn fàngqì le, dànshì nǐ gāngcái de huà ràng wǒ gǎibiàn le zhǔyì. Zhèxiē bǐnggān hé qiǎokèlì sònggěi nǐ le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "饼干",
+          "traduction": "biscuit",
+          "pinyin": "bǐnggān",
+          "nature": "nom"
+        },
+        {
+          "mot": "难道",
+          "traduction": "utilisé dans une question rhétorique pour l'emphase",
+          "pinyin": "nándào",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "得",
+          "traduction": "devoir, falloir",
+          "pinyin": "děi",
+          "nature": "auxiliaire de mode"
+        },
+        {
+          "mot": "坚持",
+          "traduction": "persévérer, insister",
+          "pinyin": "jiānchí",
+          "nature": "verbe"
+        },
+        {
+          "mot": "放弃",
+          "traduction": "abandonner",
+          "pinyin": "fàngqì",
+          "nature": "verbe"
+        },
+        {
+          "mot": "主意",
+          "traduction": "idée, plan",
+          "pinyin": "zhǔyì",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "李进",
+          "texte": "你网球打得真好，还得过那么多国际大奖！每次看你比赛，感觉你轻轻松松就赢了。",
+          "traduction": "Tu joues vraiment bien au tennis, et tu as même remporté tant de grands prix internationaux ! Chaque fois que je te vois jouer, j'ai l'impression que tu gagnes facilement.",
+          "pinyin": "Nǐ wǎngqiú dǎ de zhēn hǎo, hái dé guò nàme duō guójì dà jiǎng! Měi cì kàn nǐ bǐsài, gǎnjué nǐ qīngqīngsōngsōng jiù yíng le."
+        },
+        {
+          "personnage": "张远",
+          "texte": "哪里啊！那是你没看到我辛苦练习的一面，没有人随随便便就能成功的。",
+          "traduction": "Où ça ! C'est parce que tu n'as pas vu le côté où je m'entraîne dur, personne ne peut réussir sans effort.",
+          "pinyin": "Nǎli a! Nà shì nǐ méi kàndào wǒ xīnkǔ liànxí de yì miàn, méiyǒu rén suísuíbiànbiàn jiù néng chénggōng de."
+        },
+        {
+          "personnage": "李进",
+          "texte": "我从小也对网球感兴趣，但是到现在还是打得不怎么样。",
+          "traduction": "Depuis tout petit, je suis aussi intéressé par le tennis, mais jusqu'à présent, je ne joue toujours pas très bien.",
+          "pinyin": "Wǒ cóngxiǎo yě duì wǎngqiú gǎnxìngqù, dànshì dào xiàn zài hái shì dǎ de bù zěnmeyàng."
+        },
+        {
+          "personnage": "张远",
+          "texte": "你知道吗？不管春夏秋冬，我练球从来没有休息过一天。",
+          "traduction": "Sais-tu ? Qu'importe le printemps, l'été, l'automne ou l'hiver, je ne me suis jamais reposé un seul jour de l'entraînement.",
+          "pinyin": "Nǐ zhīdào ma? Bùguǎn chūn xià qiūdōng, wǒ liàn qiú cónglái méiyǒu xiūxí guo yì tiān."
+        },
+        {
+          "personnage": "李进",
+          "texte": "真是不容易啊！看来我只看到了你成功时获得的鲜花，却没注意到你成功前流下的汗水。",
+          "traduction": "C'est vraiment pas facile ! On dirait que je n'ai vu que les fleurs que tu as reçues lors de ton succès, mais je n'ai pas remarqué la sueur que tu as versée avant ton succès.",
+          "pinyin": "Zhēn shì bù róngyì a! Kànlái wǒ zhǐ kàndào le nǐ chénggōng shí huòdé de xiānhuā, què méi zhùyì dào nǐ chénggōng qián liúxià de hànshuǐ."
+        },
+        {
+          "personnage": "张远",
+          "texte": "任何成功都要通过努力才能得到。只要你坚持练习，我相信你也会越打越好的。",
+          "traduction": "Tout succès s'obtient par l'effort. Tant que tu persévères dans l'entraînement, je suis sûr que tu joueras de mieux en mieux.",
+          "pinyin": "Rènhé chénggōng dōu yào tōngguò nǔlì cái néng dédào. Zhǐyào nǐ jiānchí liànxí, wǒ xiāngxìn nǐ yě huì yuè dǎ yuè hǎo de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "网球",
+          "traduction": "tennis",
+          "pinyin": "wǎngqiú",
+          "nature": "nom"
+        },
+        {
+          "mot": "国际",
+          "traduction": "international",
+          "pinyin": "guójì",
+          "nature": "nom"
+        },
+        {
+          "mot": "轻松",
+          "traduction": "détendu, sans effort",
+          "pinyin": "qīngsōng",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "赢",
+          "traduction": "gagner",
+          "pinyin": "yíng",
+          "nature": "verbe"
+        },
+        {
+          "mot": "随便",
+          "traduction": "désinvolte, à l'improviste",
+          "pinyin": "suíbiàn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "汗",
+          "traduction": "sueur, transpiration",
+          "pinyin": "hàn",
+          "nature": "nom"
+        },
+        {
+          "mot": "通过",
+          "traduction": "à travers, au moyen de",
+          "pinyin": "tōngguò",
+          "nature": "préposition"
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小林",
+          "texte": "你还记得王红吗？我在报纸上看到一篇关于她的新闻，她现在已经是一个有名的作家了。",
+          "traduction": "Tu te souviens encore de Wang Hong ? J'ai vu un article à son sujet dans le journal, elle est maintenant une écrivaine célèbre.",
+          "pinyin": "Nǐ hái jìde Wáng Hóng ma? Wǒ zài bàozhǐ shàng kàndào yì piàn guānyú tā de xīnwén, tā xiànzài yǐjīng shì yí ge yǒumíng de zuòjiā le."
+        },
+        {
+          "personnage": "小李",
+          "texte": "听说她毕业后放弃了律师的工作，开始专门写小说，没想到她竟然成功了。",
+          "traduction": "J'ai entendu dire qu'après avoir obtenu son diplôme, elle a abandonné son travail d'avocate pour se consacrer à l'écriture de romans, je n'aurais jamais pensé qu'elle réussirait.",
+          "pinyin": "Tīngshuō tā bìyè hòu fàngqì le lǜshī de gōngzuò, kāishǐ zhuānmén xiě xiǎoshuō, méi xiǎngdào tā jìngrán chénggōng le."
+        },
+        {
+          "personnage": "小林",
+          "texte": "当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。",
+          "traduction": "À ce moment-là, ses parents et ses proches ne la soutenaient pas, mais elle a persisté dans son choix, et maintenant elle a finalement prouvé à tout le monde que son choix était correct.",
+          "pinyin": "Dāngshí tā de fùmù hé qīnqi dōu bù zhīchí tā, kěshì tā jiānchí zìjǐ de xuǎnzé, xiànzài zhōngyú xiàng suǒyǒu rén zhèngmíng le tā de xuǎnzé shì zhèngquè de."
+        },
+        {
+          "personnage": "小李",
+          "texte": "看来为了自己的理想，放弃一些东西也是值得的。",
+          "traduction": "Il semble que pour son idéal, abandonner certaines choses en vaille la peine.",
+          "pinyin": "Kànlái wèile zìjǐ de lǐxiǎng, fàngqì yīxiē dōngxi yě shì zhídé de."
+        },
+        {
+          "personnage": "小林",
+          "texte": "一个人只有两只手，不可能得到所有想要的东西，所以有时候放弃是一种聪明的选择。",
+          "traduction": "Une personne n'a que deux mains, il est impossible d'obtenir tout ce qu'elle veut, donc parfois, abandonner est un choix intelligent.",
+          "pinyin": "Yí ge rén zhǐyǒu liǎng zhī shǒu, bù kěnéng dédào suǒyǒu xiǎng yào de dōngxi, suǒyǐ yǒu shíhòu fàngqì shì yì zhǒng cōngmíng de xuǎnzé."
+        },
+        {
+          "personnage": "小李",
+          "texte": "是啊，只有学会放弃，才能把自己的能力用到最该做的事情上，最后获得成功。",
+          "traduction": "Oui, ce n'est qu'en apprenant à abandonner qu'on peut utiliser ses capacités pour les choses les plus importantes à faire, et finalement réussir.",
+          "pinyin": "Shì a, zhǐyǒu xuéhuì fàngqǐ, cái néng bǎ zìjǐ de nénglì yòngdào zuì gāi zuò de shìqing shàng, zuìhòu huòdé chénggōng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "篇",
+          "traduction": "classificateur pour les écrits, articles",
+          "pinyin": "piān",
+          "nature": "classificateur"
+        },
+        {
+          "mot": "作家",
+          "traduction": "écrivain",
+          "pinyin": "zuòjiā",
+          "nature": "nom"
+        },
+        {
+          "mot": "当时",
+          "traduction": "à ce moment-là, à cette époque",
+          "pinyin": "dāngshí",
+          "nature": "nom"
+        },
+        {
+          "mot": "可是",
+          "traduction": "mais, cependant",
+          "pinyin": "kěshì",
+          "nature": "conjonction"
+        },
+        {
+          "mot": "正确",
+          "traduction": "juste, correct",
+          "pinyin": "zhèngquè",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "理想",
+          "traduction": "idéal",
+          "pinyin": "lǐxiǎng",
+          "nature": "nom"
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。要是太看重结果，失败就会给人们带来很多烦恼。我们应该把注意力放在做事情的过程上，这样你会在做的过程中发现解决问题的快乐，这是其他任何东西都给不了的。即使最后失败了也没有关系，因为至少你已经努力过，而且我们还可以从失败中总结出有用的经验，有了这些积累，成功自然离我们越来越近。",
+          "traduction": "Si tu veux faire quelque chose, alors fais-le courageusement, ne t'inquiète pas du résultat, ne pense pas à savoir si tu vas échouer. Si tu attaches trop d'importance au résultat, l'échec apportera beaucoup de soucis aux gens. Nous devrions nous concentrer sur le processus de faire les choses, ainsi tu découvriras la joie de résoudre les problèmes pendant le processus. C'est quelque chose que rien d'autre ne peut t'apporter. Même si tu échoues finalement, ce n'est pas grave, car au moins tu auras essayé, et nous pouvons aussi tirer des expériences utiles de l'échec. Avec ces accumulations, le succès se rapprochera naturellement de nous.",
+          "pinyin": "Rúguǒ nǐ xiǎng zuò shénme shìqing, nà jiù yǒnggǎn de qù zuò, bùyào dānxīn jiéguǒ, bùyào kǎolǜ huì bu huì shībài. Yàoshì tài kànzhòng jiéguǒ, shībài jiù huì gěi rénmen dàilái hěn duō fánnǎo. Wǒmen yīnggāi bǎ zhùyìlì fàngzài zuò shìqing de guòchéng shang, zhèyàng nǐ huì zài zuò de guòchéng zhōng fāxiàn jiějué wèntí de kuàilè. Zhè shì qítā rènhé dōngxi dōu gěi bu liǎo de. Jíshǐ zuìhòu shībài le yě méiyǒu guānxi. Yīnwèi zhìshǎo nǐ yǐjīng nǔlì guò, érqǐe wǒmen hái kěyǐ cóng shībài zhōng zǒngjié chū yǒuyòng de jīngyàn, yǒule zhèxiē jīlěi, chénggōng zìrán lí wǒmen yuè lái yuè jìn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "勇敢",
+          "traduction": "courageux, brave",
+          "pinyin": "yǒnggǎn",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "担心",
+          "traduction": "s'inquiéter",
+          "pinyin": "dānxīn",
+          "nature": "verbe"
+        },
+        {
+          "mot": "失败",
+          "traduction": "échouer, échec",
+          "pinyin": "shībài",
+          "nature": "verbe"
+        },
+        {
+          "mot": "过程",
+          "traduction": "processus, déroulement",
+          "pinyin": "guòchéng",
+          "nature": "nom"
+        },
+        {
+          "mot": "至少",
+          "traduction": "au moins",
+          "pinyin": "zhìshǎo",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "积累",
+          "traduction": "accumuler, accumulation",
+          "pinyin": "jīlěi",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "每一个人都希望成功，可是很多时候，在成功之前会遇到很多困难。有些人遇到困难就放弃，而有些人遇到困难却想办法解决它。对困难的态度不同，结果也是不一样的。爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。取得成功的人往往都经历过许多失败，他们和普通人的区别就是他们都坚持了下来。所以就算只有1%的希望，我们也要做出100%的努力。困难只是暂时的，“阳光总在风雨后”，只有我们勇敢地面对困难，才能有希望取得成功。",
+          "traduction": "Tout le monde espère réussir, mais très souvent, on rencontre de nombreuses difficultés avant le succès. Certaines personnes abandonnent lorsqu'elles rencontrent des difficultés, tandis que d'autres trouvent des moyens de les résoudre. Les attitudes différentes face aux difficultés entraînent des résultats différents. Edison n'a trouvé le matériau capable d'allumer l'ampoule qu'après avoir cherché des milliers de matériaux. Les personnes qui réussissent ont souvent connu de nombreux échecs, et la différence entre elles et les gens ordinaires est qu'elles ont toutes persisté. Par conséquent, même s'il n'y a qu'1% d'espoir, nous devons faire 100% d'efforts. Les difficultés ne sont que temporaires, \"le soleil vient toujours après la tempête\", ce n'est qu'en affrontant courageusement les difficultés que nous pouvons espérer réussir.",
+          "pinyin": "Měi yí ge rén dōu xīwàng chénggōng, kěshì hěn duō shíhou, zài chénggōng zhīqián huì yùdào hěn duō kùnnan. Yǒuxiē rén yùdào kùnnan jiù fàngqì, ér yǒuxiē rén yùdào kùnnan què xiǎng bànfǎ jiějué tā. Duì kùnnan de tàidù bù tóng, jiéguǒ yě shì bù yīyàng de. Àidíshēng jiù shì zài zhǎole shàng qiān zhǒng cáiliào hòu cái zhǎodàole néng diǎnliàng diàndēng de cáiliào. Qǔdé chénggōng de rén wǎngwǎng dōu jīnglì guò xǔduō shībài, tāmen hé pǔtōng rén de qūbié jiù shì tāmen dōu jiānchíle xiàlái. Suǒyǐ jiùsuàn zhǐyǒu bǎi fēn zhī yī de xīwàng, wǒmen yě yào zuòchū bǎi fēn zhī bǎi de nǔlì. Kùnnan zhǐ shì zànshí de, “Yángguāng zǒng zài fēngyǔ hòu”, zhǐyǒu wǒmen yǒnggǎn de miànduì kùnnan, cái néng yǒu xīwàng qǔdé chénggōng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "困难",
+          "traduction": "difficulté, difficile",
+          "pinyin": "kùnnan",
+          "nature": "nom"
+        },
+        {
+          "mot": "态度",
+          "traduction": "attitude",
+          "pinyin": "tàidù",
+          "nature": "nom"
+        },
+        {
+          "mot": "材料",
+          "traduction": "matériau, matière",
+          "pinyin": "cáiliào",
+          "nature": "nom"
+        },
+        {
+          "mot": "经历",
+          "traduction": "vivre, expérimenter, expérience",
+          "pinyin": "jīnglì",
+          "nature": "verbe"
+        },
+        {
+          "mot": "取得",
+          "traduction": "obtenir, acquérir",
+          "pinyin": "qǔdé",
+          "nature": "verbe"
+        },
+        {
+          "mot": "区别",
+          "traduction": "différence",
+          "pinyin": "qūbié",
+          "nature": "nom"
+        },
+        {
+          "mot": "暂时",
+          "traduction": "temporaire, provisoirement",
+          "pinyin": "zànshí",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "面对",
+          "traduction": "faire face à",
+          "pinyin": "miànduì",
+          "nature": "verbe"
+        }
+      ]
+    },
+    {
+      "texte_numero": 6,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国有句俗话，叫作“千里之行，始于足下”。它告诉我们，要想成功必须从小事做起，并且懂得坚持。世间最容易的事是坚持，最难的事也是坚持。说它容易，是因为只要愿意做，人人能做到；说它难，是因为真正能做到的，终究只是少数人。成功在于坚持，这是一个并不神秘的秘诀。如果在努力的过程中遇到困难，也不要放弃。",
+          "traduction": "Il y a un proverbe chinois qui dit : « Un voyage de mille li commence par le premier pas. » Il nous dit que pour réussir, il faut commencer par de petites choses et savoir persévérer. La chose la plus facile au monde est la persévérance, et la chose la plus difficile est aussi la persévérance. On dit qu'elle est facile parce que tout le monde peut le faire s'il le veut ; on dit qu'elle est difficile parce que ceux qui y parviennent vraiment ne sont finalement qu'une minorité. Le succès réside dans la persévérance, c'est un secret qui n'est pas du tout mystérieux. Si tu rencontres des difficultés au cours de l'effort, n'abandonne pas.",
+          "pinyin": "Zhōngguó yǒu jù súhuà, jiàozuò “qiānlǐ zhī xíng, shǐ yú zú xià”. Tā gàosu wǒmen, yào xiǎng chénggōng bìxū cóng xiǎo shì zuò qǐ, bìngqiě dǒngde jiānchí. Shìjiān zuì róngyì de shì shì jiānchí, zuì nán de shì yě shì jiānchí. Shuō tā róngyì, shì yīnwèi zhǐyào yuànyì zuò, rénrén néng zuò dào; shuō tā nán, shì yīnwèi zhēnzhèng néng zuò dào de, zhōngjiū zhǐ shì shǎoshù rén. Chénggōng zàiyú jiānchí, zhè shì yí ge bìng bù shénmì de mìjué. Rúguǒ zài nǔlì de guòchéng zhōng yùdào kùnnan, yě bùyào fàngqì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "俗话",
+          "traduction": "proverbe, dicton",
+          "pinyin": "súhuà",
+          "nature": "nom"
+        },
+        {
+          "mot": "千里之行，始于足下",
+          "traduction": "un voyage de mille li commence par le premier pas",
+          "pinyin": "qiānlǐ zhī xíng, shǐ yú zú xià",
+          "nature": "idiome"
+        },
+        {
+          "mot": "懂得",
+          "traduction": "comprendre, savoir",
+          "pinyin": "dǒngde",
+          "nature": "verbe"
+        },
+        {
+          "mot": "世间",
+          "traduction": "dans le monde, sur terre",
+          "pinyin": "shìjiān",
+          "nature": "nom"
+        },
+        {
+          "mot": "终究",
+          "traduction": "finalement, à la fin",
+          "pinyin": "zhōngjiū",
+          "nature": "adverbe"
+        },
+        {
+          "mot": "少数",
+          "traduction": "minorité, petit nombre",
+          "pinyin": "shǎoshù",
+          "nature": "nom"
+        },
+        {
+          "mot": "在于",
+          "traduction": "résider dans, dépendre de",
+          "pinyin": "zàiyú",
+          "nature": "verbe"
+        },
+        {
+          "mot": "神秘",
+          "traduction": "mystérieux, secret",
+          "pinyin": "shénmì",
+          "nature": "adjectif"
+        },
+        {
+          "mot": "秘诀",
+          "traduction": "secret, astuce",
+          "pinyin": "mìjué",
+          "nature": "nom"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "饼干",
+      "traduction": "biscuit",
+      "pinyin": "bǐnggān",
+      "nature": "nom"
+    },
+    {
+      "mot": "难道",
+      "traduction": "utilisé dans une question rhétorique pour l'emphase",
+      "pinyin": "nándào",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "得",
+      "traduction": "devoir, falloir",
+      "pinyin": "děi",
+      "nature": "auxiliaire de mode"
+    },
+    {
+      "mot": "坚持",
+      "traduction": "persévérer, insister",
+      "pinyin": "jiānchí",
+      "nature": "verbe"
+    },
+    {
+      "mot": "放弃",
+      "traduction": "abandonner",
+      "pinyin": "fàngqì",
+      "nature": "verbe"
+    },
+    {
+      "mot": "主意",
+      "traduction": "idée, plan",
+      "pinyin": "zhǔyì",
+      "nature": "nom"
+    },
+    {
+      "mot": "网球",
+      "traduction": "tennis",
+      "pinyin": "wǎngqiú",
+      "nature": "nom"
+    },
+    {
+      "mot": "国际",
+      "traduction": "international",
+      "pinyin": "guójì",
+      "nature": "nom"
+    },
+    {
+      "mot": "轻松",
+      "traduction": "détendu, sans effort",
+      "pinyin": "qīngsōng",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "赢",
+      "traduction": "gagner",
+      "pinyin": "yíng",
+      "nature": "verbe"
+    },
+    {
+      "mot": "随便",
+      "traduction": "désinvolte, à l'improviste",
+      "pinyin": "suíbiàn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "汗",
+      "traduction": "sueur, transpiration",
+      "pinyin": "hàn",
+      "nature": "nom"
+    },
+    {
+      "mot": "通过",
+      "traduction": "à travers, au moyen de",
+      "pinyin": "tōngguò",
+      "nature": "préposition"
+    },
+    {
+      "mot": "篇",
+      "traduction": "classificateur pour les écrits, articles",
+      "pinyin": "piān",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "作家",
+      "traduction": "écrivain",
+      "pinyin": "zuòjiā",
+      "nature": "nom"
+    },
+    {
+      "mot": "当时",
+      "traduction": "à ce moment-là, à cette époque",
+      "pinyin": "dāngshí",
+      "nature": "nom"
+    },
+    {
+      "mot": "可是",
+      "traduction": "mais, cependant",
+      "pinyin": "kěshì",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "正确",
+      "traduction": "juste, correct",
+      "pinyin": "zhèngquè",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "理想",
+      "traduction": "idéal",
+      "pinyin": "lǐxiǎng",
+      "nature": "nom"
+    },
+    {
+      "mot": "勇敢",
+      "traduction": "courageux, brave",
+      "pinyin": "yǒnggǎn",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "担心",
+      "traduction": "s'inquiéter",
+      "pinyin": "dānxīn",
+      "nature": "verbe"
+    },
+    {
+      "mot": "结果",
+      "traduction": "résultat",
+      "pinyin": "jiéguǒ",
+      "nature": "nom"
+    },
+    {
+      "mot": "失败",
+      "traduction": "échouer, échec",
+      "pinyin": "shībài",
+      "nature": "verbe"
+    },
+    {
+      "mot": "过程",
+      "traduction": "processus, déroulement",
+      "pinyin": "guòchéng",
+      "nature": "nom"
+    },
+    {
+      "mot": "至少",
+      "traduction": "au moins",
+      "pinyin": "zhìshǎo",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "积累",
+      "traduction": "accumuler, accumulation",
+      "pinyin": "jīlěi",
+      "nature": "verbe"
+    },
+    {
+      "mot": "困难",
+      "traduction": "difficulté, difficile",
+      "pinyin": "kùnnan",
+      "nature": "nom"
+    },
+    {
+      "mot": "态度",
+      "traduction": "attitude",
+      "pinyin": "tàidù",
+      "nature": "nom"
+    },
+    {
+      "mot": "材料",
+      "traduction": "matériau, matière",
+      "pinyin": "cáiliào",
+      "nature": "nom"
+    },
+    {
+      "mot": "经历",
+      "traduction": "vivre, expérimenter, expérience",
+      "pinyin": "jīnglì",
+      "nature": "verbe"
+    },
+    {
+      "mot": "取得",
+      "traduction": "obtenir, acquérir",
+      "pinyin": "qǔdé",
+      "nature": "verbe"
+    },
+    {
+      "mot": "区别",
+      "traduction": "différence",
+      "pinyin": "qūbié",
+      "nature": "nom"
+    },
+    {
+      "mot": "暂时",
+      "traduction": "temporaire, provisoirement",
+      "pinyin": "zànshí",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "面对",
+      "traduction": "faire face à",
+      "pinyin": "miànduì",
+      "nature": "verbe"
+    },
+    {
+      "mot": "取",
+      "traduction": "prendre, récupérer (des objets)",
+      "pinyin": "qǔ",
+      "nature": "verbe"
+    },
+    {
+      "mot": "幽默",
+      "traduction": "humoristique, humour",
+      "pinyin": "yōumò",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "短信",
+      "traduction": "SMS, message texte",
+      "pinyin": "duǎnxìn",
+      "nature": "nom"
+    },
+    {
+      "mot": "遍",
+      "traduction": "classificateur pour les actions répétées",
+      "pinyin": "biàn",
+      "nature": "classificateur"
+    },
+    {
+      "mot": "肯定",
+      "traduction": "certainement, être sûr",
+      "pinyin": "kěndìng",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "按时",
+      "traduction": "à temps, ponctuellement",
+      "pinyin": "ànshí",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "任务",
+      "traduction": "tâche, mission",
+      "pinyin": "rènwu",
+      "nature": "nom"
+    },
+    {
+      "mot": "客气",
+      "traduction": "poli, courtois",
+      "pinyin": "kèqi",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "不过",
+      "traduction": "seulement, simplement",
+      "pinyin": "búguò",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "想法",
+      "traduction": "idée, opinion",
+      "pinyin": "xiǎngfǎ",
+      "nature": "nom"
+    },
+    {
+      "mot": "尽管",
+      "traduction": "bien que, malgré",
+      "pinyin": "jǐnguǎn",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "辛苦",
+      "traduction": "difficile, pénible, travailler dur",
+      "pinyin": "xīnkǔ",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "效果",
+      "traduction": "effet, résultat",
+      "pinyin": "xiàoguǒ",
+      "nature": "nom"
+    },
+    {
+      "mot": "如果",
+      "traduction": "si, au cas où",
+      "pinyin": "rúguǒ",
+      "nature": "conjonction"
+    },
+    {
+      "mot": "俗话",
+      "traduction": "proverbe, dicton",
+      "pinyin": "súhuà",
+      "nature": "nom"
+    },
+    {
+      "mot": "千里之行，始于足下",
+      "traduction": "un voyage de mille li commence par le premier pas",
+      "pinyin": "qiānlǐ zhī xíng, shǐ yú zú xià",
+      "nature": "idiome"
+    },
+    {
+      "mot": "懂得",
+      "traduction": "comprendre, savoir",
+      "pinyin": "dǒngde",
+      "nature": "verbe"
+    },
+    {
+      "mot": "世间",
+      "traduction": "dans le monde, sur terre",
+      "pinyin": "shìjiān",
+      "nature": "nom"
+    },
+    {
+      "mot": "终究",
+      "traduction": "finalement, à la fin",
+      "pinyin": "zhōngjiū",
+      "nature": "adverbe"
+    },
+    {
+      "mot": "少数",
+      "traduction": "minorité, petit nombre",
+      "pinyin": "shǎoshù",
+      "nature": "nom"
+    },
+    {
+      "mot": "在于",
+      "traduction": "résider dans, dépendre de",
+      "pinyin": "zàiyú",
+      "nature": "verbe"
+    },
+    {
+      "mot": "神秘",
+      "traduction": "mystérieux, secret",
+      "pinyin": "shénmì",
+      "nature": "adjectif"
+    },
+    {
+      "mot": "秘诀",
+      "traduction": "secret, astuce",
+      "pinyin": "mìjué",
+      "nature": "nom"
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'adverbe “难道” (nándào) est utilisé dans une question rhétorique pour renforcer le ton. Utilisé dans une question rhétorique affirmative, il exprime une signification négative ; utilisé dans une question rhétorique négative, il exprime une signification affirmative. Par exemple, la phrase “难道汉语真的这么难吗？” (Le chinois est-il vraiment si difficile ?) souligne que le chinois n'est pas difficile.",
+      "sous_points": [
+        {
+          "structure": "难道",
+          "description": "L'adverbe “难道” (nándào) est utilisé dans une question rhétorique pour renforcer le ton. Il signifie \"n'est-ce pas ?\", \"se pourrait-il que ?\" ou \"est-ce que... vraiment ?\" et sert à exprimer une certaine incrédulité ou à impliquer une réponse évidente.",
+          "exemples": [
+            {
+              "texte": "怎么又买了这么多饼干和巧克力？难道你不减肥了？",
+              "traduction": "Comment as-tu encore acheté autant de biscuits et de chocolat ? Tu ne perds plus de poids, c'est ça ?",
+              "pinyin": "Zěnme yòu mǎi le zhème duō bǐnggān hé qiǎokèlì? Nándào nǐ bù jiǎnféi le?"
+            },
+            {
+              "texte": "A: 喂，都十点了，你怎么还不来？\nB: 难道你没看短信？我今天有事去不了了。",
+              "traduction": "A: Hé, il est déjà dix heures, pourquoi n'es-tu toujours pas là ?\nB: Tu n'as pas lu mon message ? J'ai quelque chose à faire aujourd'hui, je ne pourrai pas venir.",
+              "pinyin": "A: Wèi, dōu shí diǎn le, nǐ zěnme hái bù lái? B: Nándào nǐ méi kàn duǎnxìn? Wǒ jīntiān yǒu shì qù bù liǎo le."
+            },
+            {
+              "texte": "A: 你不是两点就出发了吗？难道路上花了两个多小时？\nB: 我那辆车出了点儿问题，刚才把车送去修了。",
+              "traduction": "A: Tu n'es pas parti à deux heures ? Il n'est pas possible que le trajet ait pris plus de deux heures ?\nB: Il y a eu un problème avec ma voiture, je viens de l'envoyer pour la faire réparer.",
+              "pinyin": "A: Nǐ bú shì liǎng diǎn jiù chūfā le ma? Nándào lù shàng huā le liǎng ge duō xiǎoshí? B: Wǒ nà liàng chē chū le diǎnr wèntí, gāngcái bǎ chē sòng qù xiū le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "\"通过\" peut être une préposition ou un verbe, avec des significations différentes. Il peut indiquer l'atteinte d'un résultat par un moyen, le fait de traverser un lieu, ou de satisfaire une norme ou une exigence.",
+      "sous_points": [
+        {
+          "structure": "通过 (préposition)",
+          "description": "Utilisé comme préposition, \"通过\" (tōngguò) signifie atteindre un certain résultat par quelqu'un ou par le moyen de quelque chose, en indiquant un moyen, une méthode ou une voie.",
+          "exemples": [
+            {
+              "texte": "任何成功都要通过努力才能得到。",
+              "traduction": "Tout succès s'obtient par l'effort.",
+              "pinyin": "Rènhé chénggōng dōu yào tōngguò nǔlì cái néng dédào."
+            },
+            {
+              "texte": "这个节目我一直在看，它介绍了很多生活中的小知识。很多以前我没有注意到的问题，现在通过它了解了不少。",
+              "traduction": "J'ai toujours regardé cette émission, elle présente beaucoup de petites connaissances de la vie. Beaucoup de problèmes auxquels je n'avais pas prêté attention auparavant, maintenant grâce à elle, j'en ai appris pas mal.",
+              "pinyin": "Zhège jiémù wǒ yìzhí zài kàn, tā jièshào le hěn duō shēnghuó zhōng de xiǎo zhīshi. Hěn duō yǐqián wǒ méiyǒu zhùyì dào de wèntí, xiànzài tōngguò tā liǎojiě le bù shǎo."
+            }
+          ]
+        },
+        {
+          "structure": "通过 (verbe - passer à travers)",
+          "description": "Utilisé comme verbe, \"通过\" (tōngguò) signifie traverser un endroit, passer d'une extrémité ou d'un côté à l'autre.",
+          "exemples": [
+            {
+              "texte": "这条街只能步行通过。",
+              "traduction": "Cette rue ne peut être traversée qu'à pied.",
+              "pinyin": "Zhè tiáo jiē zhǐ néng bùxíng tōngguò."
+            }
+          ]
+        },
+        {
+          "structure": "通过 (verbe - réussir, atteindre un standard)",
+          "description": "Utilisé comme verbe, \"通过\" (tōngguò) peut aussi signifier satisfaire une certaine norme ou atteindre une certaine exigence, souvent dans le contexte de réussir un examen ou un entretien.",
+          "exemples": [
+            {
+              "texte": "我通过那家公司的面试了。经理对我印象不错，他要我明天就正式去上班。",
+              "traduction": "J'ai réussi l'entretien de cette entreprise. Le manager a une bonne impression de moi, il veut que je commence officiellement à travailler demain.",
+              "pinyin": "Wǒ tōngguò nà jiā gōngsī de miànshì le. Jīnglǐ duì wǒ yìnxiàng búcuò, tā yào wǒ míngtiān jiù zhèngshì qù shàngbān."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La conjonction “可是” (kěshì) est utilisée dans la seconde proposition d'une phrase complexe pour indiquer une transition de sens ou un contraste. Elle est souvent coordonnée avec une proposition introduite par “虽然” avant elle, formant la structure \"虽然...，可是...\".",
+      "sous_points": [
+        {
+          "structure": "虽然...，可是...",
+          "description": "Exprime une relation de concession ou de contraste, similaire à \"bien que... mais...\" ou \"certes... cependant...\".",
+          "exemples": [
+            {
+              "texte": "A: 你怎么又想换工作了，这儿的收入不是挺高的吗？\nB: 虽然收入高，可是经常要加班，很少有时间和家人在一起。",
+              "traduction": "A: Pourquoi veux-tu encore changer de travail ? Le revenu ici n'est-il pas assez élevé ?\nB: Bien que le revenu soit élevé, je dois souvent faire des heures supplémentaires et j'ai rarement du temps avec ma famille.",
+              "pinyin": "A: Nǐ zěnme yòu xiǎng huàn gōngzuò le, zhèr de shōurù bú shì tǐng gāo de ma? B: Suīrán shōurù gāo, kěshì jīngcháng yào jiābān, hěn shǎo yǒu shíjiān hé jiārén zài yìqǐ."
+            },
+            {
+              "texte": "小时候，大家都说我像我码，尤其是性格。可是长大后，他们说我更像爸爸。",
+              "traduction": "Quand j'étais petit, tout le monde disait que je ressemblais à ma mère, surtout par mon caractère. Mais en grandissant, ils disent que je ressemble plus à mon père.",
+              "pinyin": "Xiǎo shíhou, dàjiā dōu shuō wǒ xiàng wǒ mā, yóuqí shì xìnggé. Kěshì zhǎngdà hòu, tāmen shuō wǒ gèng xiàng bàba."
+            },
+            {
+              "texte": "当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。",
+              "traduction": "À ce moment-là, ses parents et ses proches ne la soutenaient pas, mais elle a persisté dans son choix, et maintenant elle a finalement prouvé à tout le monde que son choix était correct.",
+              "pinyin": "Dāngshí tā de fùmù hé qīnqi dōu bù zhīchí tā, kěshì tā jiānchí zìjǐ de xuǎnzé, xiànzài zhōngyú xiàng suǒyǒu rén zhèngmíng le tā de xuǎnzé shì zhèngquè de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "\"结果\" (jiéguǒ) peut être utilisé comme nom pour indiquer l'état final du développement d'une chose, ou comme conjonction pour exprimer une relation de cause à effet, introduisant le résultat d'une situation mentionnée dans la proposition précédente.",
+      "sous_points": [
+        {
+          "structure": "结果 (nom)",
+          "description": "Utilisé comme nom, \"结果\" (jiéguǒ) signifie le résultat final, la conséquence ou l'aboutissement du développement d'une chose.",
+          "exemples": [
+            {
+              "texte": "小张，你这份计划书写得不错，就按照这个计划去做市场调查吧。下个月把调查结果交上来。",
+              "traduction": "Xiao Zhang, ce plan que tu as écrit est bon, fais l'étude de marché selon ce plan. Remets les résultats de l'enquête le mois prochain.",
+              "pinyin": "Xiǎo Zhāng, nǐ zhè fèn jìhuàshū xiě de búcuò, jiù ànzhào zhège jìhuà qù zuò shìchǎng diàochá ba. Xià ge yuè bǎ diàochá jiéguǒ jiāo shànglái."
+            },
+            {
+              "texte": "如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。",
+              "traduction": "Si tu veux faire quelque chose, alors fais-le courageusement, ne t'inquiète pas du résultat, ne pense pas à savoir si tu vas échouer.",
+              "pinyin": "Rúguǒ nǐ xiǎng zuò shénme shìqing, nà jiù yǒnggǎn de qù zuò, bùyào dānxīn jiéguǒ, bùyào kǎolǜ huì bu huì shībài."
+            }
+          ]
+        },
+        {
+          "structure": "结果 (conjonction)",
+          "description": "Utilisé comme conjonction, \"结果\" (jiéguǒ) indique une relation de cause à effet, introduisant le résultat ou la conséquence directe d'une situation ou d'une action mentionnée dans la proposition précédente.",
+          "exemples": [
+            {
+              "texte": "我妻子想减肥，所以她每天早上都去跑步。结果她竟然在一个月之内瘦了二十斤。",
+              "traduction": "Ma femme voulait perdre du poids, alors elle est allée courir tous les matins. Résultat, elle a étonnamment perdu vingt jin en un mois.",
+              "pinyin": "Wǒ qīzi xiǎng jiǎnféi, suǒyǐ tā měi tiān zǎoshang dōu qù pǎo bù. Jiéguǒ tā jìngrán zài yí ge yuè zhī nèi shòu le èrshí jīn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Le verbe “上” (shàng) est utilisé pour indiquer qu'un certain nombre ou une certaine quantité est atteinte ou dépassée. Il est souvent suivi d'un objet indiquant une quantité.",
+      "sous_points": [
+        {
+          "structure": "上 + [quantité]",
+          "description": "Le verbe “上” (shàng) signifie \"atteindre ou dépasser (une certaine quantité ou un certain degré)\", il est souvent suivi d'un complément indiquant une quantité.",
+          "exemples": [
+            {
+              "texte": "这个城市的地铁已经有上百年的历史了。",
+              "traduction": "Le métro de cette ville a déjà plus de cent ans d'histoire.",
+              "pinyin": "Zhège chéngshì de dìtiě yǐjīng yǒu shàng bǎi nián de lìshǐ le."
+            },
+            {
+              "texte": "每年有成千上万的高中毕业生参加艺术考试。",
+              "traduction": "Chaque année, des milliers et des dizaines de milliers de lycéens diplômés participent à l'examen d'art.",
+              "pinyin": "Měi nián yǒu chéng qiān shàng wàn de gāozhōng bìyèshēng cānjiā yìshù kǎoshì."
+            },
+            {
+              "texte": "爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。",
+              "traduction": "Edison n'a trouvé le matériau capable d'allumer l'ampoule qu'après avoir cherché des milliers de matériaux.",
+              "pinyin": "Àidíshēng jiù shì zài zhǎole shàng qiān zhǒng cáiliào hòu cái zhǎodàole néng diǎnliàng diàndēng de cáiliào."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

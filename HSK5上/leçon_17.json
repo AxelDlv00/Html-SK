@@ -1,0 +1,443 @@
+{
+  "leçon": 17,
+  "titre": "在最美好的时刻离开",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我奶奶说过：“人们应该在最美好的时候离开。”",
+          "traduction": "Ma grand-mère disait : « Les gens devraient partir au meilleur moment. »",
+          "pinyin": "Wǒ nǎinai shuō guò: “Rénmen yīnggāi zài zuì měihǎo de shíhou líkāi.”"
+        },
+        {
+          "personnage": null,
+          "texte": "因为这个认知而获得诺贝尔奖的，不是我奶奶，而是心理学家丹尼尔·卡内曼。",
+          "traduction": "Ce n'est pas ma grand-mère qui a obtenu le prix Nobel pour cette perception, mais le psychologue Daniel Kahneman.",
+          "pinyin": "Yīnwèi zhège rènzhī ér huòdé Nuòbèi'ěr Jiǎng de, bú shì wǒ nǎinai, ér shì xīnlǐxué jiā Dānní'ěr·Kǎnèimàn."
+        },
+        {
+          "personnage": null,
+          "texte": "他将这一现象命名为“峰终定律”：我们对事物的记忆仅在高峰和结尾，而事情的经过对记忆几乎没有影响。",
+          "traduction": "Il a nommé ce phénomène la « règle du pic-fin » : notre mémoire des choses ne retient que le pic et la fin, et le déroulement de l'événement n'a presque aucune influence sur la mémoire.",
+          "pinyin": "Tā jiāng zhè yī xiànxiàng mìngmíng wèi “Fēngzhōng Dìnglǜ”: Wǒmen duì shìwù de jìyì jǐn zài gāofēng hé jiéwěi, ér shìqíng de jīngguò duì jìyì jīhū méiyǒu yǐngxiǎng."
+        },
+        {
+          "personnage": null,
+          "texte": "高峰之后，终点出现得越迅速，这件事留给我们的印象就越深刻。",
+          "traduction": "Après le pic, plus la fin apparaît rapidement, plus l'impression que cet événement nous laisse est profonde.",
+          "pinyin": "Gāofēng zhīhòu, zhōngdiǎn chūxiàn de yuè xùnsù, zhè jiàn shì liú gěi wǒmen de yìnxiàng jiù yuè shēnkè."
+        },
+        {
+          "personnage": null,
+          "texte": "大部分人不理解这一定律。",
+          "traduction": "La plupart des gens ne comprennent pas cette règle.",
+          "pinyin": "Dàbùfèn rén bù lǐjiě zhè yī dìnglǜ."
+        },
+        {
+          "personnage": null,
+          "texte": "比如说为了一场戏剧演出，我们会投入很多时间，准备服装、化妆、道具、舞台美术，以创造良好的效果，争取给观众留下一个好的印象，却常常忽视结束退场时的准备。",
+          "traduction": "Par exemple, pour une représentation théâtrale, nous consacrons beaucoup de temps à préparer les costumes, le maquillage, les accessoires, la scénographie, afin de créer un bon effet et de nous efforcer de laisser une bonne impression au public, mais nous négligeons souvent la préparation de la sortie de scène à la fin.",
+          "pinyin": "Bǐrú shuō wèile yī chǎng xìjù yǎnchū, wǒmen huì tóurù hěn duō shíjiān, zhǔnbèi fúzhuāng, huàzhuāng, dàojù, wǔtái měishù, yǐ chuàngzào liánghǎo de xiàoguǒ, zhēngqǔ gěi guānzhòng liú xià yī gè hǎo de yìnxiàng, què chángcháng hūshì jiéshù tuìchǎng shí de zhǔnbèi."
+        },
+        {
+          "personnage": null,
+          "texte": "演出开始时人们认为很有魅力，但是糟糕的结局会给人留下难以忘记的坏印象。",
+          "traduction": "Au début, les gens pensent que la performance est très charmante, mais une mauvaise fin laissera une mauvaise impression difficile à oublier.",
+          "pinyin": "Yǎnchū kāishǐ shí rénmen rènwéi hěn yǒu mèilì, dànshì zāogāo de jiéjú huì gěi rén liú xià nányǐ wàngjì de huài yìnxiàng."
+        },
+        {
+          "personnage": null,
+          "texte": "有一次，我去参加一个婚礼，前三个小时感觉都很好，只在最后一个小时感到无聊。",
+          "traduction": "Une fois, j'ai assisté à un mariage, les trois premières heures étaient très agréables, je me suis ennuyé seulement la dernière heure.",
+          "pinyin": "Yǒu yī cì, wǒ qù cānyù yī gè hūnlǐ, qián sān gè xiǎoshí gǎnjué dōu hěn hǎo, zhǐ zài zuì hòu yī gè xiǎoshí gǎndào wúliáo."
+        },
+        {
+          "personnage": null,
+          "texte": "三个小时快乐减一个小时无聊等于两个小时快乐，也就是说，我愉快地度过了两个小时。",
+          "traduction": "Trois heures de plaisir moins une heure d'ennui équivalent à deux heures de plaisir, c'est-à-dire que j'ai passé deux heures agréables.",
+          "pinyin": "Sān gè xiǎoshí kuàilè jiǎn yī gè xiǎoshí wúliáo děngyú liǎng gè xiǎoshí kuàilè, yě jiù shì shuō, wǒ yúkuài de dùguò le liǎng gè xiǎoshí."
+        },
+        {
+          "personnage": null,
+          "texte": "但是，我的记忆并不是这样计算的。",
+          "traduction": "Mais ma mémoire n'est pas calculée de cette façon.",
+          "pinyin": "Dànshì, wǒ de jìyì bìng bú shì zhèyàng jìsuàn de."
+        },
+        {
+          "personnage": null,
+          "texte": "如果我参加另外一次活动，只在那里待一个小时，早早地告别，我却享受了满满60分钟的快乐。",
+          "traduction": "Si j'avais participé à une autre activité, et que je n'y étais resté qu'une heure, en partant tôt, j'aurais tout de même profité de 60 minutes complètes de bonheur.",
+          "pinyin": "Rúguǒ wǒ cānyù lìngwài yī cì huódòng, zhǐ zài nàli dāi yī gè xiǎoshí, zǎozǎo de gàobié, wǒ què xiǎngshòu le mǎnmǎn liùshí fēnzhōng de kuàilè."
+        },
+        {
+          "personnage": null,
+          "texte": "与第一次相比，第二次的聚会留给我的印象更为美好。",
+          "traduction": "Comparé à la première fois, la deuxième réunion m'a laissé une impression encore plus agréable.",
+          "pinyin": "Yǔ dì yī cì xiāng bǐ, dì èr cì de jùhuì liú gěi wǒ de yìnxiàng gèng wéi měihǎo."
+        },
+        {
+          "personnage": null,
+          "texte": "看电影也是如此。",
+          "traduction": "Regarder un film est aussi comme ça.",
+          "pinyin": "Kàn diànyǐng yě shì rúcǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "一部电影，开始虽然剧情平平常常，如果最后半个小时能使我们感动，我们依然会向别人推荐它。",
+          "traduction": "Pour un film, même si l'intrigue est ordinaire au début, si la dernière demi-heure peut nous émouvoir, nous le recommanderons tout de même aux autres.",
+          "pinyin": "Yī bù diànyǐng, kāishǐ suīrán jùqíng píngpíngchángcháng, rúguǒ zuì hòu bàn gè xiǎoshí néng shǐ wǒmen gǎndòng, wǒmen yīrán huì xiàng biérén tuījiàn tā."
+        },
+        {
+          "personnage": null,
+          "texte": "相反，如果在前半个小时就把剧情的创造力表现得淋漓尽致，结尾却非常普通，那么，观众对这部电影的评价就肯定不好，甚至会说这是一部“烂片”。",
+          "traduction": "Au contraire, si la créativité de l'intrigue est pleinement exprimée dans la première demi-heure, mais que la fin est très ordinaire, alors l'évaluation du public pour ce film sera certainement mauvaise, et ils diront même que c'est un « mauvais film ».",
+          "pinyin": "Xiāngfǎn, rúguǒ zài qián bàn gè xiǎoshí jiù bǎ jùqíng de chuàngzàolì biǎoxiàn de línlí jìnzhì, jiéwěi què fēicháng pǔtōng, nàme, guānzhòng duì zhè bù diànyǐng de píngjià jiù kěndìng bù hǎo, shènzhì huì shuō zhè shì yī bù “lànpiàn”."
+        },
+        {
+          "personnage": null,
+          "texte": "作为电视节目主持人，我在工作中常常会运用“峰终定律”。",
+          "traduction": "En tant que présentateur de télévision, j'applique souvent la « règle du pic-fin » dans mon travail.",
+          "pinyin": "Zuòwéi diànshì jiémù zhǔchí rén, wǒ zài gōngzuò zhōng chángcháng huì yùnyòng “Fēngzhōng Dìnglǜ”."
+        },
+        {
+          "personnage": null,
+          "texte": "例如，做节目时，与开幕式相比，我们宁可把更多的精力集中在闭幕式上，这样可以加强观众对节目的印象。",
+          "traduction": "Par exemple, lors de la production d'une émission, comparé à la cérémonie d'ouverture, nous préférons concentrer plus d'énergie sur la cérémonie de clôture, ce qui peut renforcer l'impression du public sur l'émission.",
+          "pinyin": "Lìrú, zuò jiémù shí, yǔ kāimùshì xiāng bǐ, wǒmen nìngkě bǎ gèng duō de jīnglì jízhōng zài bìmùshì shàng, zhèyàng kěyǐ jiāqiáng guānzhòng duì jiémù de yìnxiàng."
+        },
+        {
+          "personnage": null,
+          "texte": "虽然很多人并不了解“峰终定律”，但是，他们能从经验中体会这种做法的重要性。",
+          "traduction": "Bien que beaucoup de gens ne comprennent pas la « règle du pic-fin », ils peuvent apprécier l'importance de cette approche par expérience.",
+          "pinyin": "Suīrán hěn duō rén bìng bù liáojiě “Fēngzhōng Dìnglǜ”, dànshì, tāmen néng cóng jīngyàn zhōng tǐhuì zhè zhǒng zuòfǎ de zhòngyàoxìng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "事物",
+          "traduction": "chose, objet",
+          "pinyin": "shìwù",
+          "nature": "n."
+        },
+        {
+          "mot": "高峰",
+          "traduction": "pic, sommet",
+          "pinyin": "gāofēng",
+          "nature": "n."
+        },
+        {
+          "mot": "终点",
+          "traduction": "fin, destination",
+          "pinyin": "zhōngdiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "迅速",
+          "traduction": "rapide",
+          "pinyin": "xùnsù",
+          "nature": "adj."
+        },
+        {
+          "mot": "深刻",
+          "traduction": "profond",
+          "pinyin": "shēnkè",
+          "nature": "adj."
+        },
+        {
+          "mot": "戏剧",
+          "traduction": "drame, pièce de théâtre",
+          "pinyin": "xìjù",
+          "nature": "n."
+        },
+        {
+          "mot": "投入",
+          "traduction": "investir, consacrer; investissement; dévoué",
+          "pinyin": "tóurù",
+          "nature": "v./n./adj."
+        },
+        {
+          "mot": "服装",
+          "traduction": "vêtement, costume",
+          "pinyin": "fúzhuāng",
+          "nature": "n."
+        },
+        {
+          "mot": "化妆",
+          "traduction": "se maquiller",
+          "pinyin": "huàzhuāng",
+          "nature": "v."
+        },
+        {
+          "mot": "道具",
+          "traduction": "accessoire de scène, accessoire",
+          "pinyin": "dàojù",
+          "nature": "n."
+        },
+        {
+          "mot": "美术",
+          "traduction": "beaux-arts",
+          "pinyin": "měishù",
+          "nature": "n."
+        },
+        {
+          "mot": "以",
+          "traduction": "afin de, de manière à",
+          "pinyin": "yǐ",
+          "nature": "conj."
+        },
+        {
+          "mot": "良好",
+          "traduction": "bon, excellent",
+          "pinyin": "liánghǎo",
+          "nature": "adj."
+        },
+        {
+          "mot": "争取",
+          "traduction": "s'efforcer d'obtenir, lutter pour",
+          "pinyin": "zhēngqǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "忽视",
+          "traduction": "ignorer, négliger",
+          "pinyin": "hūshì",
+          "nature": "v."
+        },
+        {
+          "mot": "魅力",
+          "traduction": "charme",
+          "pinyin": "mèilì",
+          "nature": "n."
+        },
+        {
+          "mot": "糟糕",
+          "traduction": "mauvais, affreux",
+          "pinyin": "zāogāo",
+          "nature": "adj."
+        },
+        {
+          "mot": "婚礼",
+          "traduction": "mariage",
+          "pinyin": "hūnlǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "等于",
+          "traduction": "être égal à",
+          "pinyin": "děngyú",
+          "nature": "v."
+        },
+        {
+          "mot": "度过",
+          "traduction": "passer (du temps), traverser",
+          "pinyin": "dùguò",
+          "nature": "v."
+        },
+        {
+          "mot": "告别",
+          "traduction": "dire au revoir",
+          "pinyin": "gàobié",
+          "nature": "v."
+        },
+        {
+          "mot": "平常",
+          "traduction": "commun, ordinaire; d'habitude",
+          "pinyin": "píngcháng",
+          "nature": "adj./n."
+        },
+        {
+          "mot": "依然",
+          "traduction": "toujours, néanmoins",
+          "pinyin": "yīrán",
+          "nature": "adv."
+        },
+        {
+          "mot": "推荐",
+          "traduction": "recommander",
+          "pinyin": "tuījiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "淋漓尽致",
+          "traduction": "pleinement, complètement",
+          "pinyin": "línlí jìnzhì",
+          "nature": "idiom."
+        },
+        {
+          "mot": "评价",
+          "traduction": "évaluer; évaluation, commentaire",
+          "pinyin": "píngjià",
+          "nature": "v./n."
+        },
+        {
+          "mot": "烂",
+          "traduction": "mauvais, nul (familier)",
+          "pinyin": "làn",
+          "nature": "adj."
+        },
+        {
+          "mot": "主持",
+          "traduction": "animer, présider; animateur/animatrice",
+          "pinyin": "zhǔchí",
+          "nature": "v./n."
+        },
+        {
+          "mot": "运用",
+          "traduction": "mettre en pratique, appliquer",
+          "pinyin": "yùnyòng",
+          "nature": "v."
+        },
+        {
+          "mot": "开幕式",
+          "traduction": "cérémonie d'ouverture",
+          "pinyin": "kāimùshì",
+          "nature": "n."
+        },
+        {
+          "mot": "宁可",
+          "traduction": "préférer, plutôt",
+          "pinyin": "nìngkě",
+          "nature": "adv."
+        },
+        {
+          "mot": "集中",
+          "traduction": "concentrer, focaliser; concentré",
+          "pinyin": "jízhōng",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "体会",
+          "traduction": "apprendre par expérience, réaliser; sentiment",
+          "pinyin": "tǐhuì",
+          "nature": "v./n."
+        },
+        {
+          "mot": "诺贝尔奖",
+          "traduction": "Prix Nobel",
+          "pinyin": "Nuòbèi'ěr Jiǎng",
+          "nature": "n.p."
+        },
+        {
+          "mot": "丹尼尔·卡内曼",
+          "traduction": "Daniel Kahneman",
+          "pinyin": "Dānní'ěr·Kǎnèimàn",
+          "nature": "n.p."
+        },
+        {
+          "mot": "峰终定律",
+          "traduction": "Règle du pic-fin",
+          "pinyin": "Fēngzhōng Dìnglǜ",
+          "nature": "n.p."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“以” peut être une préposition en langue écrite, signifiant “utiliser, prendre, s'appuyer sur”, ou une conjonction, exprimant un but.",
+      "sous_points": [
+        {
+          "structure": "以 (prép.) = 用 / 拿 / 凭借",
+          "description": "En tant que préposition, “以” est souvent utilisé dans la langue écrite, signifiant “utiliser”, “prendre”, “s'appuyer sur”.",
+          "exemples": [
+            {
+              "texte": "同年4月，（微信）以英文名WeChat正式进入国际市场。",
+              "traduction": "En avril de la même année, (WeChat) est officiellement entré sur le marché international sous le nom anglais WeChat.",
+              "pinyin": "Tóngnián sì yuè, (Wēixìn) yǐ Yīngwén míng WeChat zhèngshì jìnrù guójì shìchǎng."
+            },
+            {
+              "texte": "……学生分为甲乙两队，以足球为比赛工具向篮内投，按得分多少决定输赢。",
+              "traduction": "...les élèves sont divisés en deux équipes, A et B, et utilisent le football comme outil de compétition pour lancer dans le panier, la victoire ou la défaite étant déterminée par le nombre de points.",
+              "pinyin": "...xuéshēng fēnwéi jiǎ yǐ liǎng duì, yǐ zúqiú wéi bǐsài gōngjù xiàng lán nèi tóu, àn dé fēn duōshǎo juédìng shūyíng."
+            }
+          ]
+        },
+        {
+          "structure": "以 (conj.)",
+          "description": "“以” peut également être une conjonction, souvent utilisée dans la langue écrite, pour exprimer un but.",
+          "exemples": [
+            {
+              "texte": "虽然我们已经老了，但还要坚持学习，以适应社会的发展。",
+              "traduction": "Bien que nous soyons déjà vieux, nous devons continuer à étudier afin de nous adapter au développement de la société.",
+              "pinyin": "Suīrán wǒmen yǐjīng lǎo le, dàn hái yào jiānchí xuéxí, yǐ shìyìng shèhuì de fāzhǎn."
+            },
+            {
+              "texte": "比如说为了一场戏剧演出，我们会投入很多时间，准备服装、化妆、道具、舞台美术，以创造良好的效果，……",
+              "traduction": "Par exemple, pour une représentation théâtrale, nous consacrons beaucoup de temps à préparer les costumes, le maquillage, les accessoires, la scénographie, afin de créer un bon effet, ...",
+              "pinyin": "Bǐrú shuō wèile yī chǎng xìjù yǎnchū, wǒmen huì tóurù hěn duō shíjiān, zhǔnbèi fúzhuāng, huàzhuāng, dàojù, wǔtái měishù, yǐ chuàngzào liánghǎo de xiàoguǒ, ..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“平常” est un adjectif signifiant “ordinaire, sans rien de spécial”. Il peut aussi être un nom, signifiant “d'habitude”.",
+      "sous_points": [
+        {
+          "structure": "平常 (adj.) = 普通的，没什么特别的",
+          "description": "“平常” est un adjectif qui signifie “ordinaire”, “sans rien de spécial”.",
+          "exemples": [
+            {
+              "texte": "对小王来说，今天是一个不平常的日子，因为他今天第一天上班。",
+              "traduction": "Pour Xiao Wang, aujourd'hui est un jour extraordinaire, car c'est son premier jour de travail.",
+              "pinyin": "Duì Xiǎo Wáng lái shuō, jīntiān shì yī gè bù píngcháng de rìzi, yīnwèi tā jīntiān dì yī tiān shàngbān."
+            },
+            {
+              "texte": "一部电影，开始虽然剧情平平常常，如果最后半个小时能使我们感动，我们依然会向别人推荐它。",
+              "traduction": "Pour un film, même si l'intrigue est ordinaire au début, si la dernière demi-heure peut nous émouvoir, nous le recommanderons tout de même aux autres.",
+              "pinyin": "Yī bù diànyǐng, kāishǐ suīrán jùqíng píngpíngchángcháng, rúguǒ zuì hòu bàn gè xiǎoshí néng shǐ wǒmen gǎndòng, wǒmen yīrán huì xiàng biérén tuījiàn tā."
+            }
+          ]
+        },
+        {
+          "structure": "平常 (n.) = 平时",
+          "description": "“平常” peut aussi être un nom, signifiant “d'habitude” ou “en temps normal”.",
+          "exemples": [
+            {
+              "texte": "他平常总是来得很早，今天却迟到了。",
+              "traduction": "D'habitude, il arrive toujours très tôt, mais aujourd'hui, il est en retard.",
+              "pinyin": "Tā píngcháng zǒng shì lái de hěn zǎo, jīntiān què chí dào le."
+            },
+            {
+              "texte": "校长又告诉老师们，对待这些孩子，要像平常一样，不要让孩子或家长知道他们是被选出来的。",
+              "traduction": "Le directeur a dit aux enseignants de traiter ces enfants comme d'habitude, sans laisser les enfants ou les parents savoir qu'ils avaient été sélectionnés.",
+              "pinyin": "Xiàozhǎng yòu gàosù lǎoshīmen, duìdài zhèxiē háizi, yào xiàng píngcháng yīyàng, bú yào ràng háizi huò jiāzhǎng zhīdào tāmen shì bèi xuǎn chūlái de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“宁可” est un adverbe qui, après comparaison, exprime un choix pour la partie jugée relativement plus avantageuse.",
+      "sous_points": [
+        {
+          "structure": "宁可... (也不/也) ...",
+          "description": "“宁可”, adverbe, exprime, après comparaison, le choix d'un parti jugé relativement plus avantageux.",
+          "exemples": [
+            {
+              "texte": "作为母亲，她宁可自己累一点儿，也不想委屈了孩子。",
+              "traduction": "En tant que mère, elle préfère être un peu fatiguée elle-même plutôt que de faire du tort à son enfant.",
+              "pinyin": "Zuòwéi mǔqīn, tā nìngkě zìjǐ lèi yīdiǎnr, yě bù xiǎng wěiqu le háizi."
+            },
+            {
+              "texte": "为什么大家宁可挤 (jǐ, to crowd) 成一团，也不去没人的那边？",
+              "traduction": "Pourquoi tout le monde préfère-t-il se presser en groupe plutôt que d'aller du côté où il n'y a personne ?",
+              "pinyin": "Wèishénme dàjiā nìngkě jǐ chéng yī tuán, yě bù qù méi rén de nà biān?"
+            },
+            {
+              "texte": "……做节目时，与开幕式相比，我们宁可把更多的精力集中在闭幕式上，……",
+              "traduction": "...lors de la production d'une émission, comparé à la cérémonie d'ouverture, nous préférons concentrer plus d'énergie sur la cérémonie de clôture, ...",
+              "pinyin": "...zuò jiémù shí, yǔ kāimùshì xiāng bǐ, wǒmen nìngkě bǎ gèng duō de jīnglì jízhōng zài bìmùshì shàng, ..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

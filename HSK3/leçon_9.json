@@ -1,0 +1,326 @@
+{
+  "leçon": 9,
+  "titre": "她的汉语说得跟中国人一样好",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "大山",
+          "texte": "马可，你的中文越说越好了！",
+          "traduction": "Marco, ton chinois s'améliore de plus en plus !",
+          "pinyin": "Dàshān: Mǎkě, nǐ de Zhōngwén yuè shuō yuè hǎo le!"
+        },
+        {
+          "personnage": "马可",
+          "texte": "哪里哪里，我们班王静说得更好。",
+          "traduction": "Pas du tout, pas du tout, Wang Jing de notre classe parle encore mieux.",
+          "pinyin": "Mǎkě: Nǎli nǎli, wǒmen bān Wáng Jìng shuō de gèng hǎo."
+        },
+        {
+          "personnage": "大山",
+          "texte": "怎么好？",
+          "traduction": "Comment ça, mieux ?",
+          "pinyin": "Dàshān: Zěnme hǎo?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "她的汉语说得跟中国人一样好。",
+          "traduction": "Son chinois est aussi bon que celui des Chinois.",
+          "pinyin": "Mǎkě: Tā de Hànyǔ shuō de gēn Zhōngguóren yíyàng hǎo."
+        },
+        {
+          "personnage": "大山",
+          "texte": "王静？我怎么没听说过这个名字？",
+          "traduction": "Wang Jing ? Comment se fait-il que je n'aie jamais entendu ce nom ?",
+          "pinyin": "Dàshān: Wáng Jìng? Wǒ zěnme méi tīngshuō guo zhège míngzi?"
+        },
+        {
+          "personnage": "马可",
+          "texte": "她是我们的汉语老师。",
+          "traduction": "C'est notre professeur de chinois.",
+          "pinyin": "Mǎkě: Tā shì wǒmen de Hànyǔ lǎoshī."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "中文",
+          "traduction": "langue chinoise",
+          "pinyin": "Zhōngwén",
+          "nature": "n."
+        },
+        {
+          "mot": "班",
+          "traduction": "classe",
+          "pinyin": "bān",
+          "nature": "n."
+        },
+        {
+          "mot": "一样",
+          "traduction": "identique, pareil ; aussi... que...",
+          "pinyin": "yíyàng",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "别吃了，你已经吃了三块蛋糕了。",
+          "traduction": "Arrête de manger, tu as déjà mangé trois gâteaux.",
+          "pinyin": "Xiǎolì: Bié chī le, nǐ yǐjīng chīle sān kuài dàngāo le."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "这是最后一块。",
+          "traduction": "C'est le dernier morceau.",
+          "pinyin": "Xiǎogǎng: Zhè shì zuìhòu yí kuài."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "你总是吃甜的东西，会越吃越胖。",
+          "traduction": "Tu manges toujours des choses sucrées, tu deviendras de plus en plus gros.",
+          "pinyin": "Xiǎolì: Nǐ zǒngshì chī tián de dōngxi, huì yuè chī yuè pàng."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "你放心，我一定不会变胖。",
+          "traduction": "Ne t'inquiète pas, je ne grossirai certainement pas.",
+          "pinyin": "Xiǎogǎng: Nǐ fàng xīn, wǒ yídìng bú huì biàn pàng."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "为什么？",
+          "traduction": "Pourquoi ?",
+          "pinyin": "Xiǎolì: Wèishénme?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我们家的人都很瘦，吃不胖。",
+          "traduction": "Les gens de ma famille sont tous très minces, ils ne peuvent pas grossir.",
+          "pinyin": "Xiǎogǎng: Wǒmen jiā de rén dōu hěn shòu, chī bú pàng."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "最后",
+          "traduction": "le dernier, finalement",
+          "pinyin": "zuìhòu",
+          "nature": "n."
+        },
+        {
+          "mot": "放心",
+          "traduction": "être rassuré, ne pas s'inquiéter",
+          "pinyin": "fàng xīn",
+          "nature": "v."
+        },
+        {
+          "mot": "一定",
+          "traduction": "certainement, sûrement",
+          "pinyin": "yídìng",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "我有点儿害怕。",
+          "traduction": "J'ai un peu peur.",
+          "pinyin": "Xiǎolì: Wǒ yǒudiǎnr hàipà."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "怎么了？",
+          "traduction": "Qu'est-ce qu'il y a ?",
+          "pinyin": "Xiǎogǎng: Zěnme le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "山越高，路越难走。我也越爬越冷。",
+          "traduction": "Plus la montagne est haute, plus le chemin est difficile. Et plus je grimpe, plus j'ai froid.",
+          "pinyin": "Xiǎolì: Shān yuè gāo, lù yuè nán zǒu. Wǒ yě yuè pá yuè lěng."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "不用担心，有我呢，我对这儿比较了解。",
+          "traduction": "Pas besoin de s'inquiéter, je suis là. Je connais plutôt bien cet endroit.",
+          "pinyin": "Xiǎogǎng: Bù yòng dān xīn, yǒu wǒ ne, wǒ duì zhèr bǐjiào liǎojiě."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "那我们先休息一下，一会儿再爬。",
+          "traduction": "Alors, reposons-nous un peu d'abord, nous grimperons un peu plus tard.",
+          "pinyin": "Xiǎolì: Nà wǒmen xiān xiūxi yíxià, yíhuìr zài pá."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "好，一会儿我们可以从中间这条路上去。",
+          "traduction": "D'accord, dans un instant, nous pourrons monter par ce chemin du milieu.",
+          "pinyin": "Xiǎogǎng: Hǎo, yíhuìr wǒmen kěyǐ cóng zhōngjiān zhè tiáo lù shàng qù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "担心",
+          "traduction": "s'inquiéter",
+          "pinyin": "dān xīn",
+          "nature": "v."
+        },
+        {
+          "mot": "比较",
+          "traduction": "plutôt, relativement",
+          "pinyin": "bǐjiào",
+          "nature": "adv."
+        },
+        {
+          "mot": "了解",
+          "traduction": "connaître, comprendre",
+          "pinyin": "liǎojiě",
+          "nature": "v."
+        },
+        {
+          "mot": "先",
+          "traduction": "d'abord, en premier",
+          "pinyin": "xiān",
+          "nature": "adv."
+        },
+        {
+          "mot": "中间",
+          "traduction": "milieu, centre",
+          "pinyin": "zhōngjiān",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同学",
+          "texte": "小明，你的眼睛怎么跟大熊猫一样了？",
+          "traduction": "Camarade de classe: Xiaoming, comment se fait-il que tes yeux soient comme ceux d'un panda géant ?",
+          "pinyin": "Tóngxué: Xiǎomíng, nǐ de yǎnjing zěnme gēn dà xióngmāo yíyàng le?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "我这几天脚疼，没休息好。",
+          "traduction": "Xiaoming: Ces quelques jours, j'ai mal au pied, je ne me suis pas bien reposé.",
+          "pinyin": "Xiǎomíng: Wǒ zhè jǐ tiān jiǎo téng, méi xiūxi hǎo."
+        },
+        {
+          "personnage": "同学",
+          "texte": "去医院了吗？医生说什么？",
+          "traduction": "Camarade de classe: Es-tu allé à l'hôpital ? Qu'a dit le médecin ?",
+          "pinyin": "Tóngxué: Qù yīyuàn le ma? Yīshēng shuō shénme?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "他让我多休息。休息得越多，好得越快。",
+          "traduction": "Xiaoming: Il m'a dit de me reposer davantage. Plus on se repose, plus vite on va mieux.",
+          "pinyin": "Xiǎomíng: Tā ràng wǒ duō xiūxi. Xiūxi de yuè duō, hǎo de yuè kuài."
+        },
+        {
+          "personnage": "同学",
+          "texte": "下个月的篮球比赛，你能参加吗？",
+          "traduction": "Camarade de classe: Pour le match de basketball du mois prochain, pourras-tu y participer ?",
+          "pinyin": "Tóngxué: Xià ge yuè de lánqiú bǐsài, nǐ néng cānjiā ma?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "一定能参加，一点儿影响也没有。",
+          "traduction": "Xiaoming: Je pourrai certainement y participer, cela n'aura aucune influence.",
+          "pinyin": "Xiǎomíng: Yídìng néng cānjiā, yìdiǎnr yǐngxiǎng yě méiyǒu."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "参加",
+          "traduction": "participer",
+          "pinyin": "cānjiā",
+          "nature": "v."
+        },
+        {
+          "mot": "影响",
+          "traduction": "influence",
+          "pinyin": "yǐngxiǎng",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La structure “越A越B” (plus A, plus B)",
+      "sous_points": [
+        {
+          "structure": "越A越B",
+          "description": "“越A越B” (plus A, plus B) indique que B change en fonction de A. A et B peuvent être des adjectifs, des verbes, ou des phrases verbales.",
+          "exemples": [
+            {
+              "texte": "而越下越大。",
+              "traduction": "Et plus cela tombait, plus cela devenait grand.",
+              "pinyin": "Ér yuè xià yuè dà."
+            },
+            {
+              "texte": "你的中文越说越好。",
+              "traduction": "Ton chinois s'améliore de plus en plus.",
+              "pinyin": "Nǐ de Zhōngwén yuè shuō yuè hǎo."
+            },
+            {
+              "texte": "越往南，天气越热。",
+              "traduction": "Plus on va vers le sud, plus il fait chaud.",
+              "pinyin": "Yuè wǎng nán, tiānqì yuè rè."
+            },
+            {
+              "texte": "山越高，路越难走。",
+              "traduction": "Plus la montagne est haute, plus le chemin est difficile à parcourir.",
+              "pinyin": "Shān yuè gāo, lù yuè nán zǒu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Phrases comparatives 1 : A跟B一样（+Adj）",
+      "sous_points": [
+        {
+          "structure": "A跟B一样（+Adj）",
+          "description": "“A跟B一样” signifie que A et B sont identiques après comparaison. La structure peut prendre un adjectif pour indiquer l'aspect comparé, par exemple, “一样大” signifie “de la même taille”. Sous forme négative, “不” est ajouté avant “一样”.",
+          "exemples": [
+            {
+              "texte": "这本书跟那本书一样。",
+              "traduction": "Ce livre est le même que ce livre-là.",
+              "pinyin": "Zhè běn shū gēn nà běn shū yíyàng."
+            },
+            {
+              "texte": "儿子跟爸爸一样高。",
+              "traduction": "Le fils est aussi grand que son père.",
+              "pinyin": "Érzi gēn bàba yíyàng gāo."
+            },
+            {
+              "texte": "这辆车的颜色跟那辆车不一样。",
+              "traduction": "La couleur de cette voiture n'est pas la même que celle de cette voiture-là.",
+              "pinyin": "Zhè liàng chē de yánsè gēn nà liàng chē bù yíyàng."
+            },
+            {
+              "texte": "她的汉语说得跟中国人一样好。",
+              "traduction": "Son chinois est aussi bon que celui des Chinois.",
+              "pinyin": "Tā de Hànyǔ shuō de gēn Zhōngguóren yíyàng hǎo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "leçon": 11,
+  "titre": "别忘了把空调关了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "我先走了。",
+          "traduction": "Je pars d'abord.",
+          "pinyin": "Xiǎomíng: Wǒ xiān zǒu le."
+        },
+        {
+          "personnage": "同学",
+          "texte": "你去哪儿？",
+          "traduction": "Où vas-tu ?",
+          "pinyin": "Tóngxué: Nǐ qù nǎr?"
+        },
+        {
+          "personnage": "小明",
+          "texte": "我去图书馆借本书。",
+          "traduction": "Je vais à la bibliothèque emprunter un livre.",
+          "pinyin": "Xiǎomíng: Wǒ qù túshūguǎn jiè běn shū."
+        },
+        {
+          "personnage": "同学",
+          "texte": "帮我把这本词典还了吧。",
+          "traduction": "Aide-moi à rendre ce dictionnaire.",
+          "pinyin": "Tóngxué: Bāng wǒ bǎ zhè běn cídiǎn huán le ba."
+        },
+        {
+          "personnage": "小明",
+          "texte": "好，等一会儿你离开教室的时候，记得把灯关了。",
+          "traduction": "D'accord, quand tu quitteras la salle de classe tout à l'heure, n'oublie pas d'éteindre la lumière.",
+          "pinyin": "Xiǎomíng: Hǎo, děng yíhuìr nǐ líkāi jiàoshì de shíhou, jìde bǎ dēng guān le."
+        },
+        {
+          "personnage": "同学",
+          "texte": "好的，放心吧。",
+          "traduction": "D'accord, ne t'inquiète pas.",
+          "pinyin": "Tóngxué: Hǎo de, fàngxīn ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "图书馆",
+          "traduction": "bibliothèque",
+          "pinyin": "túshūguǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "借",
+          "traduction": "emprunter, prêter",
+          "pinyin": "jiè",
+          "nature": "v."
+        },
+        {
+          "mot": "词典",
+          "traduction": "dictionnaire",
+          "pinyin": "cídiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "还",
+          "traduction": "rendre",
+          "pinyin": "huán",
+          "nature": "v."
+        },
+        {
+          "mot": "灯",
+          "traduction": "lumière, lampe",
+          "pinyin": "dēng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "周明",
+          "texte": "会议结束后，别忘记把空调关了。",
+          "traduction": "Après la réunion, n'oublie pas d'éteindre la climatisation.",
+          "pinyin": "Zhōumíng: Huìyì jiéshù hòu, bié wàngjì bǎ kōngtiáo guān le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "好的。王经理两点左右来了个电话。",
+          "traduction": "D'accord. Le directeur Wang a appelé vers deux heures.",
+          "pinyin": "Xiǎolì: Hǎo de. Wáng jīnglǐ liǎng diǎn zuǒyòu lái le ge diànhuà."
+        },
+        {
+          "personnage": "周明",
+          "texte": "他已经到北京了？",
+          "traduction": "Il est déjà arrivé à Pékin ?",
+          "pinyin": "Zhōumíng: Tā yǐjīng dào Běijīng le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "是的，他正坐地铁来我们公司呢。",
+          "traduction": "Oui, il est en train de prendre le métro pour venir à notre entreprise.",
+          "pinyin": "Xiǎolì: Shì de, tā zhèng zuò dìtiě lái wǒmen gōngsī ne."
+        },
+        {
+          "personnage": "周明",
+          "texte": "等他到了就告诉我。",
+          "traduction": "Quand il arrivera, dis-le-moi.",
+          "pinyin": "Zhōumíng: Děng tā dào le jiù gàosu wǒ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "会议",
+          "traduction": "réunion, conférence",
+          "pinyin": "huìyì",
+          "nature": "n."
+        },
+        {
+          "mot": "结束",
+          "traduction": "finir, terminer",
+          "pinyin": "jiéshù",
+          "nature": "v."
+        },
+        {
+          "mot": "忘记",
+          "traduction": "oublier",
+          "pinyin": "wàngjì",
+          "nature": "v."
+        },
+        {
+          "mot": "空调",
+          "traduction": "climatiseur",
+          "pinyin": "kōngtiáo",
+          "nature": "n."
+        },
+        {
+          "mot": "关",
+          "traduction": "fermer, éteindre",
+          "pinyin": "guān",
+          "nature": "v."
+        },
+        {
+          "mot": "地铁",
+          "traduction": "métro",
+          "pinyin": "dìtiě",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "妈妈",
+          "texte": "还差一双筷子，你去拿一下。",
+          "traduction": "Il manque encore une paire de baguettes, va en chercher.",
+          "pinyin": "Māma: Hái chà yì shuāng kuàizi, nǐ qù ná yíxià."
+        },
+        {
+          "personnage": "儿子",
+          "texte": "今天怎么做了这么多菜？",
+          "traduction": "Comment se fait-il qu'il y ait autant de plats aujourd'hui ?",
+          "pinyin": "Érzi: Jīntiān zěnme zuò le zhème duō cài?"
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "今天是你爸爸的生日。",
+          "traduction": "Aujourd'hui, c'est l'anniversaire de ton père.",
+          "pinyin": "Māma: Jīntiān shì nǐ bàba de shēngrì."
+        },
+        {
+          "personnage": "儿子",
+          "texte": "真的啊？我把爸爸的生日忘了。那我们今天喝点儿啤酒吧。",
+          "traduction": "Vraiment ? J'ai oublié l'anniversaire de papa. Alors buvons un peu de bière aujourd'hui.",
+          "pinyin": "Érzi: Zhēn de a? Wǒ bǎ bàba de shēngrì wàng le. Nà wǒmen jīntiān hē diǎnr píjiǔ ba."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "医生说你爸爸一口酒都不能喝，别让他看见酒瓶子。",
+          "traduction": "Le médecin a dit que ton père ne peut pas boire une seule gorgée d'alcool, ne le laisse pas voir la bouteille d'alcool.",
+          "pinyin": "Māma: Yīshēng shuō nǐ bàba yì kǒu jiǔ dōu bù néng hē, bié ràng tā kànjiàn jiǔ píngzi."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "双",
+          "traduction": "paire (classificateur)",
+          "pinyin": "shuāng",
+          "nature": "m."
+        },
+        {
+          "mot": "筷子",
+          "traduction": "baguettes",
+          "pinyin": "kuàizi",
+          "nature": "n."
+        },
+        {
+          "mot": "啤酒",
+          "traduction": "bière",
+          "pinyin": "píjiǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "口",
+          "traduction": "gorgée (classificateur)",
+          "pinyin": "kǒu",
+          "nature": "m."
+        },
+        {
+          "mot": "瓶子",
+          "traduction": "bouteille",
+          "pinyin": "píngzi",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "这个笔记本电脑我去年买的时候要五千块左右，现在便宜多了。我想把这个电脑卖了，再买一个更好的。现在我每天起床后的第一件事就是打开电脑，看电子邮件。我已经很少写信，也很少用笔写字，已经习惯用电脑来学习和工作了。哪一天突然没有了电脑，我们怎么办呢？",
+          "traduction": "Cet ordinateur portable coûtait environ cinq mille yuans lorsque je l'ai acheté l'année dernière, maintenant il est beaucoup moins cher. Je veux vendre cet ordinateur et en acheter un meilleur. Maintenant, la première chose que je fais chaque jour après m'être levé est d'allumer l'ordinateur et de consulter mes e-mails. J'écris très rarement des lettres et j'utilise très rarement un stylo pour écrire des caractères, je me suis habitué à utiliser l'ordinateur pour étudier et travailler. Que ferions-nous si un jour nous n'avions soudainement plus d'ordinateur ?",
+          "pinyin": "Zhège bǐjìběn diànnǎo wǒ qùnián mǎi de shíhou yào wǔqiān kuài zuǒyòu, xiànzài piányi duō le. Wǒ xiǎng bǎ zhège diànnǎo mài le, zài mǎi yí ge gèng hǎo de. Xiànzài wǒ měi tiān qǐchuáng hòu de dì yī jiàn shì jiù shì dǎkāi diànnǎo, kàn diànzǐ yóujiàn. Wǒ yǐjīng hěn shǎo xiě xìn, yě hěn shǎo yòng bǐ xiě zì, yǐjīng xíguàn yòng diànnǎo lái xuéxí hé gōngzuò le. Nǎ yì tiān túrán méiyǒu le diànnǎo, wǒmen zěnme bàn ne?"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "笔记本 (电脑)",
+          "traduction": "ordinateur portable",
+          "pinyin": "bǐjìběn (diànnǎo)",
+          "nature": "n."
+        },
+        {
+          "mot": "电子邮件",
+          "traduction": "e-mail",
+          "pinyin": "diànzǐ yóujiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "习惯",
+          "traduction": "s'habituer, habitude",
+          "pinyin": "xíguàn",
+          "nature": "v./n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Phrases avec \"把\" 1 : A 把 B + V + ……",
+      "sous_points": [
+        {
+          "structure": "A 把 B + V + ……",
+          "description": "En chinois, une phrase avec \"把\" peut être utilisée pour indiquer une action effectuée sur une personne ou une chose définie, sa structure étant \"A 把 B + V + ……\". Ce type de phrase avec \"把\" est souvent utilisé dans des contextes de demande ou d'ordre à d'autres personnes. Il est important de noter que A est l'agent de l'action, et B est l'objet de l'action. A et B doivent être spécifiques ou connus de l'interlocuteur.",
+          "exemples": [
+            {
+              "texte": "请你把衣服洗了。",
+              "traduction": "S'il te plaît, lave les vêtements.",
+              "pinyin": "Qǐng nǐ bǎ yīfu xǐ le."
+            },
+            {
+              "texte": "帮我把这本词典还了。",
+              "traduction": "Aide-moi à rendre ce dictionnaire.",
+              "pinyin": "Bāng wǒ bǎ zhè běn cídiǎn huán le."
+            },
+            {
+              "texte": "你把灯关了吧。",
+              "traduction": "Éteins la lumière.",
+              "pinyin": "Nǐ bǎ dēng guān le ba."
+            },
+            {
+              "texte": "我把爸爸的生日忘了。",
+              "traduction": "J'ai oublié l'anniversaire de papa.",
+              "pinyin": "Wǒ bǎ bàba de shēngrì wàng le."
+            }
+          ]
+        },
+        {
+          "structure": "Négation et verbes modaux",
+          "description": "Si un adverbe de négation ou un verbe modal, etc., est présent, il doit précéder \"把\".",
+          "exemples": [
+            {
+              "texte": "你没把书给我。",
+              "traduction": "Tu ne m'as pas donné le livre.",
+              "pinyin": "Nǐ méi bǎ shū gěi wǒ."
+            },
+            {
+              "texte": "你别把手机忘了。",
+              "traduction": "N'oublie pas ton téléphone portable.",
+              "pinyin": "Nǐ bié bǎ shǒujī wàng le."
+            },
+            {
+              "texte": "我不能把电脑给你。",
+              "traduction": "Je ne peux pas te donner l'ordinateur.",
+              "pinyin": "Wǒ bù néng bǎ diànnǎo gěi nǐ."
+            },
+            {
+              "texte": "你可以把空调关了吗？",
+              "traduction": "Peux-tu éteindre la climatisation ?",
+              "pinyin": "Nǐ kěyǐ bǎ kōngtiáo guān le ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Expression des nombres approximatifs 2 : 左右",
+      "sous_points": [
+        {
+          "structure": "Numéral + 左右",
+          "description": "En chinois, \"左右\" peut être utilisé après un numéral pour indiquer un nombre approximatif, comme \"三点左右\" (vers trois heures), \"五个左右\" (environ cinq), et \"十年左右\" (environ dix ans).",
+          "exemples": [
+            {
+              "texte": "周末我一般十点左右起床。",
+              "traduction": "Le week-end, je me lève généralement vers dix heures.",
+              "pinyin": "Zhōumò wǒ yìbān shí diǎn zuǒyòu qǐchuáng."
+            },
+            {
+              "texte": "我们公司有五百人左右。",
+              "traduction": "Notre entreprise compte environ cinq cents personnes.",
+              "pinyin": "Wǒmen gōngsī yǒu wǔbǎi rén zuǒyòu."
+            },
+            {
+              "texte": "王经理两点左右来了个电话。",
+              "traduction": "Le directeur Wang a appelé vers deux heures.",
+              "pinyin": "Wáng jīnglǐ liǎng diǎn zuǒyòu lái le ge diànhuà."
+            },
+            {
+              "texte": "这个笔记本电脑我去年买的时候要五千块左右。",
+              "traduction": "Cet ordinateur portable coûtait environ cinq mille yuans lorsque je l'ai acheté l'année dernière.",
+              "pinyin": "Zhège bǐjìběn diànnǎo wǒ qùnián mǎi de shíhou yào wǔqiān kuài zuǒyòu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

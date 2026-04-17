@@ -1,0 +1,664 @@
+{
+  "leçon": 28,
+  "titre": "高山流水遇知音",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "俞伯牙从小酷爱音乐，他的琴声优美动听，犹如高山流水一般。虽然大家都赞美他琴弹得好，却从没有人能真正领会他琴声的内涵，他多想找到自己的知音啊！",
+          "traduction": "Yu Boya aimait la musique passionnément depuis son enfance. Le son de sa cithare était magnifique et émouvant, tel de hautes montagnes et des eaux coulantes. Bien que tout le monde louait sa façon de jouer de la cithare, personne n'avait jamais vraiment compris le sens profond de sa musique. Comme il désirait trouver son âme sœur musicale !",
+          "pinyin": "Yú Bóyá cóngxiǎo kù'ài yīnyuè, tā de qínshēng yōuměi dòngtīng, yóurú gāoshān liúshuǐ yībān. Suīrán dàjiā dōu zànměi tā qín tán de hǎo, què cóng méiyǒu rén néng zhēnzhèng línghuì tā qínshēng de nèihán, tā duō xiǎng zhǎodào zìjǐ de zhīyīn a!"
+        },
+        {
+          "personnage": null,
+          "texte": "一个中秋之夜，他乘船来到江边，偶遇风浪，船停在了一个类似港湾的地方。晚上，风浪渐渐平息，天气晴朗，江水清澈，景色十分迷人。望着空中的明月，俞伯牙来了兴致，拿出琴弹了起来，一会儿他就沉醉在了音乐之中。",
+          "traduction": "Un soir de la Fête de la Mi-Automne, il prit un bateau et arriva au bord de la rivière. Il rencontra par hasard des vents et des vagues, et le bateau s'arrêta dans un endroit ressemblant à un havre. Le soir, les vents et les vagues s'apaisèrent progressivement, le temps était clair, l'eau de la rivière était limpide et le paysage était très enchanteur. En regardant la lune brillante dans le ciel, Yu Boya fut inspiré, sortit sa cithare et commença à jouer. En un instant, il fut plongé dans la musique.",
+          "pinyin": "Yī ge Zhōngqiū zhī yè, tā chéngchuán lái dào jiāngbiān, ǒuyù fēnglàng, chuán tíng zài le yī ge lèisì gǎngwān de dìfang. Wǎnshang, fēnglàng jiànjiàn píngxī, tiānqì qínglǎng, jiāngshuǐ qīngchè, jǐngsè shífēn mírén. Wàngzhe kōngzhōng de míngyuè, Yú Bóyá lái le xìngzhì, náchū qín tán le qǐlái, yīhuǐr tā jiù chénzuì zài le yīnyuè zhī zhōng."
+        },
+        {
+          "personnage": null,
+          "texte": "忽然他看到一个人雕塑一样站在岸边，似乎听得出了神。俞伯牙一个不留神，“啪”的一声，琴弦拨断了一根。这时，听琴的人大声说：“先生不必在意，我是个打柴的，回家晚了，走到这里听到您在弹琴，觉得琴声美妙，不由得站在这里听了起来。”",
+          "traduction": "Soudain, il vit une personne debout sur le rivage, immobile comme une statue, semblant écouter avec une concentration divine. Yu Boya, par inadvertance, « clac ! », cassa une corde de la cithare en la pinçant. À ce moment, la personne qui écoutait la cithare dit à voix haute : « Monsieur, ne vous en faites pas. Je suis un bûcheron, je suis rentré tard et en arrivant ici, j'ai entendu votre musique. Je l'ai trouvée magnifique et je n'ai pu m'empêcher de m'arrêter pour l'écouter. »",
+          "pinyin": "Hūrán tā kàndào yī ge rén diāosù yīyàng zhàn zài ànbiān, sìhū tīng de chū le shén. Yú Bóyá yī ge bù liúshén, “pā” de yī shēng, qínxián bō duàn le yī gēn. Zhè shí, tīng qín de rén dàshēng shuō: “Xiānshēng bù bì zàiyì, wǒ shì ge dǎchái de, huíjiā wǎn le, zǒu dào zhèlǐ tīngdào nín zài tánqín, juéde qínshēng měimiào, bùyóudé zhàn zài zhèlǐ tīng le qǐlái.”"
+        },
+        {
+          "personnage": null,
+          "texte": "俞伯牙借着月光仔细打量，见那人身旁放着刚刚砍伐来的木柴，果然是个打柴的。俞伯牙心想：一个打柴的怎么能听懂我的琴呢？偏僻的山野还有这么不平凡的人？于是他问：“你既然懂琴，那就请说说，我弹的是什么曲子？”",
+          "traduction": "Yu Boya l'observa attentivement à la lumière de la lune et vit que l'homme avait à ses côtés du bois de chauffage fraîchement coupé. C'était effectivement un bûcheron. Yu Boya pensa : « Comment un bûcheron peut-il comprendre ma cithare ? Y a-t-il une personne si extraordinaire dans ces montagnes reculées ? » Alors il demanda : « Puisque vous comprenez la cithare, alors dites-me, quelle est la mélodie que je jouais ? »",
+          "pinyin": "Yú Bóyá jiè zhe yuèguāng zǐxì dǎliang, jiàn nà rén shēnpáng fàng zhe gānggāng kǎnfá lái de mùchái, guǒrán shì ge dǎchái de. Yú Bóyá xīn xiǎng: Yī ge dǎchái de zěnme néng tīng dǒng wǒ de qín ne? Piānpì de shānyě hái yǒu zhème bù píngfán de rén? Yúshì tā wèn: “Nǐ jìrán dǒng qín, nà jiù qǐng shuō shuō, wǒ tán de shì shénme qǔzi?”"
+        },
+        {
+          "personnage": null,
+          "texte": "打柴人说：“先生刚才弹的乐谱是孔子为赞叹他的弟子而创作的，只可惜，您弹到第四句的时候琴弦断了。”俞伯牙不禁感叹，民间真有精通音乐之人，难能可贵！他迫不及待地想和打柴人好好聊聊。",
+          "traduction": "Le bûcheron dit : « Monsieur, la partition que vous venez de jouer a été composée par Confucius pour louer ses disciples. Malheureusement, la corde s'est cassée lorsque vous êtes arrivé à la quatrième phrase. » Yu Boya ne put s'empêcher de soupirer, pensant qu'il y avait vraiment des maîtres en musique parmi le peuple, ce qui est rare et louable ! Il était impatient de bien discuter avec le bûcheron.",
+          "pinyin": "Dǎcháirén shuō: “Xiānshēng gāngcái tán de yuèpǔ shì Kǒngzǐ wèi zàntàn tā de dìzǐ ér chuàngzuò de, zhǐ kěxī, nín tán dào dì sì jù de shíhou qínxián duàn le.” Yú Bóyá bùjīn gǎntàn, mínjiān zhēn yǒu jīngtōng yīnyuè zhī rén, nánnéng-kēguì! Tā pòbùjídài de xiǎng hé dǎcháirén hǎohǎo liáoliao."
+        },
+        {
+          "personnage": null,
+          "texte": "打柴人应邀上了船，看到俞伯牙的琴，赞道：“真是好琴。”接着又说起琴的来历，俞伯牙不禁心生钦佩。接着俞伯牙又为打柴人演奏了几曲，请他辨识其中之意。当他的琴声雄壮豪迈的时候，打柴人说：“这旋律表达了高山的雄伟壮观。有气势，有气魄！”当琴声曲折激越、节奏短促时，打柴人说：“这旋律表达的是波涛汹涌，浪花飞溅，气概非凡！”当琴声变得清新流畅时，打柴人说：“这旋律表达的是无尽的流水。”俞伯牙惊喜万分，过去没人能听懂他琴声的含义，没想到在这荒凉之地，竟觅到自己久寻不遇的知音，不仅能领会其意，还能领悟其神。",
+          "traduction": "Le bûcheron, invité, monta sur le bateau. En voyant la cithare de Yu Boya, il la loua en disant : « C'est vraiment une bonne cithare. » Puis il raconta l'histoire de la cithare, et Yu Boya ne put s'empêcher de ressentir de l'admiration. Ensuite, Yu Boya joua quelques morceaux pour le bûcheron, lui demandant d'en identifier le sens. Quand le son de sa cithare était majestueux et audacieux, le bûcheron dit : « Cette mélodie exprime la grandeur et la magnificence des hautes montagnes. Elle a de l'élan, de l'envergure ! » Quand le son de la cithare était sinueux et passionné, avec un rythme court et vif, le bûcheron dit : « Cette mélodie exprime les vagues déchaînées, les embruns jaillissants, une bravoure extraordinaire ! » Quand le son de la cithare devint frais et fluide, le bûcheron dit : « Cette mélodie exprime le flot infini de l'eau. » Yu Boya fut transporté de joie. Personne auparavant n'avait pu comprendre le sens de sa musique. Il ne s'attendait pas à trouver ici, dans ce lieu désolé, l'âme sœur qu'il avait cherchée si longtemps en vain, capable non seulement de saisir son sens, mais aussi d'en percevoir l'esprit.",
+          "pinyin": "Dǎcháirén yìngyāo shàng le chuán, kàndào Yú Bóyá de qín, zàndào: “Zhēn shì hǎo qín.” Jiēzhe yòu shuō qǐ qín de láilì, Yú Bóyá bùjīn xīn shēng qīnpèi. Jiēzhe Yú Bóyá yòu wèi dǎcháirén yǎnzòu le jǐ qǔ, qǐng tā biànshí qízhōng zhī yì. Dāng tā de qínshēng xióngzhuàng háomài de shíhou, dǎcháirén shuō: “Zhè xuánlǜ biǎodá le gāoshān de xióngwěi zhuàngguān. Yǒu qìshì, yǒu qìpò!” Dāng qínshēng qūzhé jīyuè, jiézòu duǎncù shí, dǎcháirén shuō: “Zhè xuánlǜ biǎodá de shì bōtāo xiōngyǒng, lànghuā fēijiàn, qìgài fēifán!” Dāng qínshēng biànde qīngxīn liúchàng shí, dǎcháirén shuō: “Zhè xuánlǜ biǎodá de shì wú jìn de liúshuǐ.” Yú Bóyá jīngxǐ wànfēn, guòqù méi rén néng tīng dǒng tā qínshēng de hányì, méi xiǎngdào zài zhè huāngliáng zhī dì, jìng mì dào zìjǐ jiǔ xún bù yù de zhīyīn, bùjǐn néng línghuì qí yì, hái néng lǐngwù qí shén."
+        },
+        {
+          "personnage": null,
+          "texte": "打柴人叫钟子期，两人在月下侃侃而谈，越谈越投机。黎明将至，钟子期告辞，并与俞伯牙约定，来年中秋还在这里相见。",
+          "traduction": "Le bûcheron s'appelait Zhong Ziqi. Sous la lune, les deux hommes conversèrent avec ferveur, et plus ils parlaient, plus ils se trouvaient sur la même longueur d'onde. À l'approche de l'aube, Zhong Ziqi prit congé, et convint avec Yu Boya de se retrouver ici l'année suivante, à la Fête de la Mi-Automne.",
+          "pinyin": "Dǎcháirén jiào Zhōng Zǐqī, liǎng rén zài yuè xià kǎnkǎn-értán, yuè tán yuè tóujī. Límíng jiāng zhì, Zhōng Zǐqī gàocí, bìng yǔ Yú Bóyá yuēdìng, láinián Zhōngqiū hái zài zhèlǐ xiāng jiàn."
+        },
+        {
+          "personnage": null,
+          "texte": "第二年中秋这天，俞伯牙如约来到了老地方，从黄昏等到夜幕降临，一直不见钟子期到来，他有些沮丧，开始用琴声呼唤钟子期，可还是见不到钟子期的影子。该不是有了什么变故吧？俞伯牙焦急万分。",
+          "traduction": "Le jour de la Fête de la Mi-Automne de l'année suivante, Yu Boya arriva comme convenu à l'ancien endroit. Du crépuscule jusqu'à la tombée de la nuit, il n'y eut aucun signe de Zhong Ziqi. Il était un peu abattu et commença à l'appeler avec sa cithare, mais il ne vit toujours pas l'ombre de Zhong Ziqi. N'y aurait-il pas eu un imprévu ? Yu Boya était extrêmement anxieux.",
+          "pinyin": "Dì èr nián Zhōngqiū zhè tiān, Yú Bóyá rúyuē lái dào le lǎo dìfang, cóng huánghūn děngdào yèmù jiànglín, yīzhí bù jiàn Zhōng Zǐqī dàolái, tā yǒuxiē jǔsàng, kāishǐ yòng qínshēng hūhuàn Zhōng Zǐqī, kě háishì jiàn bù dào Zhōng Zǐqī de yǐngzi. Gāi bu shì yǒu le shénme biàngù ba? Yú Bóyá jiāojí wànfēn."
+        },
+        {
+          "personnage": null,
+          "texte": "第二天，俞伯牙向一位老人打听他的好友，老人告诉他，钟子期染病，逝世已有段时间了。临走前，他留下遗言，把坟墓修在江边，到八月十五，好听俞伯牙弹琴。老人的话使俞伯牙泪流不止，他来到钟子期坟前，弹了一曲《高山流水》，曲终，他把心爱的琴捧了个粉碎，悲伤地说：“琴向来是要弹给知音听的，如今我唯一的知音已不在人世，这琴还弹给谁听呢？”",
+          "traduction": "Le lendemain, Yu Boya se renseigna auprès d'un vieil homme sur son ami. Le vieil homme lui dit que Zhong Ziqi était tombé malade et était décédé il y a déjà un certain temps. Avant de partir, il avait laissé un testament, demandant que sa tombe soit construite au bord de la rivière, afin qu'il puisse entendre Yu Boya jouer de la cithare le quinze du huitième mois. Les paroles du vieil homme firent couler les larmes de Yu Boya sans arrêt. Il se rendit devant la tombe de Zhong Ziqi, joua une mélodie intitulée \"Hautes Montagnes et Eaux Courantes\". À la fin de la mélodie, il brisa sa cithare bien-aimée et dit tristement : « La cithare a toujours été jouée pour une âme sœur. Maintenant que ma seule âme sœur n'est plus de ce monde, pour qui la jouerai-je encore ? »",
+          "pinyin": "Dì èr tiān, Yú Bóyá xiàng yī wèi lǎorén dǎtīng tā de hǎoyǒu, lǎorén gàosù tā, Zhōng Zǐqī rǎnbìng, shìshì yǐ yǒu duàn shíjiān le. Línzǒu qián, tā liúxià yíyán, bǎ fénmù xiū zài jiāngbiān, dào bā yuè shíwǔ, hǎo tīng Yú Bóyá tánqín. Lǎorén de huà shǐ Yú Bóyá lèiliú bùzhǐ, tā lái dào Zhōng Zǐqī fén qián, tán le yī qǔ 《Gāoshān Liúshuǐ》, qǔ zhōng, tā bǎ xīn'ài de qín pěng le ge fěnsuì, bēishāng de shuō: “Qín xiànglái shì yào tán gěi zhīyīn tīng de, rú jīn wǒ wéiyī de zhīyīn yǐ bù zài rénshì, zhè qín hái tán gěi shéi tīng ne?”"
+        },
+        {
+          "personnage": null,
+          "texte": "故事有些凄凉，但两位知音的深情厚谊感动了后人，至今人们还用“知音”来形容朋友之间真挚而纯洁的情谊。",
+          "traduction": "L'histoire est un peu triste, mais l'amitié profonde des deux âmes sœurs a ému les générations futures. Aujourd'hui encore, les gens utilisent « zhīyīn » pour décrire une amitié sincère et pure entre amis.",
+          "pinyin": "Gùshi yǒuxiē qīliáng, dàn liǎng wèi zhīyīn de shēnqíng hòuyì gǎndòng le hòurén, zhìjīn rénmen hái yòng “zhīyīn” lái xíngróng péngyou zhī jiān zhēnzhì ér chúnjié de qíngyì."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "酷爱",
+      "traduction": "aimer passionnément",
+      "pinyin": "kù'ài",
+      "nature": "v."
+    },
+    {
+      "mot": "优美",
+      "traduction": "gracieux, élégant",
+      "pinyin": "yōuměi",
+      "nature": "adj."
+    },
+    {
+      "mot": "动听",
+      "traduction": "agréable à l'oreille, mélodieux",
+      "pinyin": "dòngtīng",
+      "nature": "adj."
+    },
+    {
+      "mot": "犹如",
+      "traduction": "comme, ainsi que, tel que",
+      "pinyin": "yóurú",
+      "nature": "v."
+    },
+    {
+      "mot": "领会",
+      "traduction": "comprendre, saisir",
+      "pinyin": "línghuì",
+      "nature": "v."
+    },
+    {
+      "mot": "内涵",
+      "traduction": "connotation, sens profond, implication",
+      "pinyin": "nèihán",
+      "nature": "n."
+    },
+    {
+      "mot": "知音",
+      "traduction": "âme sœur, ami intime",
+      "pinyin": "zhīyīn",
+      "nature": "n."
+    },
+    {
+      "mot": "中秋",
+      "traduction": "Fête de la Mi-Automne",
+      "pinyin": "Zhōngqiū",
+      "nature": "n."
+    },
+    {
+      "mot": "偶遇",
+      "traduction": "rencontrer par hasard",
+      "pinyin": "ǒuyù",
+      "nature": "v."
+    },
+    {
+      "mot": "港湾",
+      "traduction": "havre, baie",
+      "pinyin": "gǎngwān",
+      "nature": "n."
+    },
+    {
+      "mot": "平息",
+      "traduction": "s'apaiser, se calmer",
+      "pinyin": "píngxī",
+      "nature": "v."
+    },
+    {
+      "mot": "清澈",
+      "traduction": "limpide, clair",
+      "pinyin": "qīngchè",
+      "nature": "adj."
+    },
+    {
+      "mot": "兴致",
+      "traduction": "intérêt, enthousiasme",
+      "pinyin": "xìngzhì",
+      "nature": "n."
+    },
+    {
+      "mot": "沉醉",
+      "traduction": "être plongé dans, s'enivrer de",
+      "pinyin": "chénzuì",
+      "nature": "v."
+    },
+    {
+      "mot": "雕塑",
+      "traduction": "sculpture ; sculpter",
+      "pinyin": "diāosù",
+      "nature": "n./v."
+    },
+    {
+      "mot": "不留神",
+      "traduction": "par inadvertance, ne pas faire attention",
+      "pinyin": "bù liúshén",
+      "nature": "v."
+    },
+    {
+      "mot": "琴弦",
+      "traduction": "corde (d'instrument à cordes)",
+      "pinyin": "qínxián",
+      "nature": "n."
+    },
+    {
+      "mot": "拨",
+      "traduction": "pincer, gratter (une corde)",
+      "pinyin": "bō",
+      "nature": "v."
+    },
+    {
+      "mot": "打柴",
+      "traduction": "couper du bois de chauffage, bûcheronner",
+      "pinyin": "dǎchái",
+      "nature": "v."
+    },
+    {
+      "mot": "砍伐",
+      "traduction": "abattre (arbres), couper",
+      "pinyin": "kǎnfá",
+      "nature": "v."
+    },
+    {
+      "mot": "偏僻",
+      "traduction": "reculé, isolé",
+      "pinyin": "piānpì",
+      "nature": "adj."
+    },
+    {
+      "mot": "山野",
+      "traduction": "montagnes et campagnes, régions sauvages",
+      "pinyin": "shānyě",
+      "nature": "n."
+    },
+    {
+      "mot": "不平凡",
+      "traduction": "extraordinaire",
+      "pinyin": "bù píngfán",
+      "nature": "adj."
+    },
+    {
+      "mot": "乐谱",
+      "traduction": "partition",
+      "pinyin": "yuèpǔ",
+      "nature": "n."
+    },
+    {
+      "mot": "赞叹",
+      "traduction": "louer, admirer",
+      "pinyin": "zàntàn",
+      "nature": "v."
+    },
+    {
+      "mot": "弟子",
+      "traduction": "disciple",
+      "pinyin": "dìzǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "创作",
+      "traduction": "créer, composer ; création, œuvre",
+      "pinyin": "chuàngzuò",
+      "nature": "v./n."
+    },
+    {
+      "mot": "感叹",
+      "traduction": "soupirer, s'exclamer",
+      "pinyin": "gǎntàn",
+      "nature": "v."
+    },
+    {
+      "mot": "民间",
+      "traduction": "populaire, du peuple ; parmi le peuple",
+      "pinyin": "mínjiān",
+      "nature": "n./adj."
+    },
+    {
+      "mot": "精通",
+      "traduction": "maîtriser, être expert en",
+      "pinyin": "jīngtōng",
+      "nature": "v."
+    },
+    {
+      "mot": "难能可贵",
+      "traduction": "précieux, rare et louable",
+      "pinyin": "nánnéng-kēguì",
+      "nature": "adj."
+    },
+    {
+      "mot": "应邀",
+      "traduction": "sur invitation",
+      "pinyin": "yìngyāo",
+      "nature": "v."
+    },
+    {
+      "mot": "钦佩",
+      "traduction": "admirer, respecter",
+      "pinyin": "qīnpèi",
+      "nature": "v."
+    },
+    {
+      "mot": "演奏",
+      "traduction": "jouer (un instrument), donner une performance instrumentale",
+      "pinyin": "yǎnzòu",
+      "nature": "v."
+    },
+    {
+      "mot": "豪迈",
+      "traduction": "audacieux et généreux, héroïque",
+      "pinyin": "háomài",
+      "nature": "adj."
+    },
+    {
+      "mot": "旋律",
+      "traduction": "mélodie",
+      "pinyin": "xuánlǜ",
+      "nature": "n."
+    },
+    {
+      "mot": "雄伟",
+      "traduction": "magnifique, majestueux, grandiose",
+      "pinyin": "xióngwěi",
+      "nature": "adj."
+    },
+    {
+      "mot": "壮观",
+      "traduction": "spectaculaire",
+      "pinyin": "zhuàngguān",
+      "nature": "adj."
+    },
+    {
+      "mot": "气势",
+      "traduction": "élan, force, aura",
+      "pinyin": "qìshì",
+      "nature": "n."
+    },
+    {
+      "mot": "气魄",
+      "traduction": "audace, esprit",
+      "pinyin": "qìpò",
+      "nature": "n."
+    },
+    {
+      "mot": "曲折",
+      "traduction": "tortueux, sinueux",
+      "pinyin": "qūzhé",
+      "nature": "adj."
+    },
+    {
+      "mot": "节奏",
+      "traduction": "rythme",
+      "pinyin": "jiézòu",
+      "nature": "n."
+    },
+    {
+      "mot": "短促",
+      "traduction": "court, bref",
+      "pinyin": "duǎncù",
+      "nature": "adj."
+    },
+    {
+      "mot": "波涛",
+      "traduction": "grandes vagues",
+      "pinyin": "bōtāo",
+      "nature": "n."
+    },
+    {
+      "mot": "溅",
+      "traduction": "éclabousser, jaillir",
+      "pinyin": "jiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "气概",
+      "traduction": "esprit, courage",
+      "pinyin": "qìgài",
+      "nature": "n."
+    },
+    {
+      "mot": "含义",
+      "traduction": "signification, implication",
+      "pinyin": "hányì",
+      "nature": "n."
+    },
+    {
+      "mot": "荒凉",
+      "traduction": "désolé, sauvage",
+      "pinyin": "huāngliáng",
+      "nature": "adj."
+    },
+    {
+      "mot": "领悟",
+      "traduction": "comprendre, réaliser",
+      "pinyin": "lǐngwù",
+      "nature": "v."
+    },
+    {
+      "mot": "侃侃而谈",
+      "traduction": "parler avec ferveur et assurance",
+      "pinyin": "kǎnkǎn-értán",
+      "nature": "phr."
+    },
+    {
+      "mot": "投机",
+      "traduction": "congenial, agréable",
+      "pinyin": "tóujī",
+      "nature": "adj."
+    },
+    {
+      "mot": "黎明",
+      "traduction": "aube",
+      "pinyin": "líming",
+      "nature": "n."
+    },
+    {
+      "mot": "告辞",
+      "traduction": "prendre congé",
+      "pinyin": "gàocí",
+      "nature": "v."
+    },
+    {
+      "mot": "美妙",
+      "traduction": "magnifique, merveilleux",
+      "pinyin": "měimiào",
+      "nature": "adj."
+    },
+    {
+      "mot": "出神",
+      "traduction": "être plongé dans ses pensées, être fasciné",
+      "pinyin": "chūshén",
+      "nature": "v."
+    },
+    {
+      "mot": "平凡",
+      "traduction": "ordinaire, commun",
+      "pinyin": "píngfán",
+      "nature": "adj."
+    },
+    {
+      "mot": "向来",
+      "traduction": "toujours, de tout temps",
+      "pinyin": "xiànglái",
+      "nature": "adv."
+    },
+    {
+      "mot": "激越",
+      "traduction": "impétueux, passionné, émouvant",
+      "pinyin": "jīyuè",
+      "nature": "adj."
+    },
+    {
+      "mot": "真挚",
+      "traduction": "sincère, véritable",
+      "pinyin": "zhēnzhì",
+      "nature": "adj."
+    },
+    {
+      "mot": "不止",
+      "traduction": "sans arrêt, sans fin",
+      "pinyin": "bùzhǐ",
+      "nature": "adv."
+    },
+    {
+      "mot": "逝世",
+      "traduction": "décéder, mourir",
+      "pinyin": "shìshì",
+      "nature": "v."
+    },
+    {
+      "mot": "坟墓",
+      "traduction": "tombe, sépulture",
+      "pinyin": "fénmù",
+      "nature": "n."
+    },
+    {
+      "mot": "附件",
+      "traduction": "annexe, pièce jointe",
+      "pinyin": "fùjiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "撤销",
+      "traduction": "annuler, révoquer",
+      "pinyin": "chèxiāo",
+      "nature": "v."
+    },
+    {
+      "mot": "联盟",
+      "traduction": "alliance, ligue ; s'allier",
+      "pinyin": "liánméng",
+      "nature": "n./v."
+    },
+    {
+      "mot": "溶解",
+      "traduction": "dissoudre",
+      "pinyin": "róngjiě",
+      "nature": "v."
+    },
+    {
+      "mot": "师范",
+      "traduction": "normal (école normale), modèle",
+      "pinyin": "shīfàn",
+      "nature": "adj./n."
+    },
+    {
+      "mot": "无辜",
+      "traduction": "innocent",
+      "pinyin": "wúgū",
+      "nature": "adj."
+    },
+    {
+      "mot": "监督",
+      "traduction": "superviser, surveiller ; supervision",
+      "pinyin": "jiāndū",
+      "nature": "v./n."
+    },
+    {
+      "mot": "批发",
+      "traduction": "vendre en gros ; vente en gros",
+      "pinyin": "pīfā",
+      "nature": "v./n."
+    },
+    {
+      "mot": "正负",
+      "traduction": "positif et négatif",
+      "pinyin": "zhèngfù",
+      "nature": "n."
+    },
+    {
+      "mot": "母猫",
+      "traduction": "chatte",
+      "pinyin": "mǔmāo",
+      "nature": "n."
+    },
+    {
+      "mot": "生育",
+      "traduction": "donner naissance, procréer",
+      "pinyin": "shēngyù",
+      "nature": "v."
+    },
+    {
+      "mot": "小猫",
+      "traduction": "chaton",
+      "pinyin": "xiǎomāo",
+      "nature": "n."
+    },
+    {
+      "mot": "发育",
+      "traduction": "se développer, développement",
+      "pinyin": "fāyù",
+      "nature": "v./n."
+    },
+    {
+      "mot": "活泼",
+      "traduction": "vif, animé, joyeux",
+      "pinyin": "huópō",
+      "nature": "adj."
+    },
+    {
+      "mot": "好动",
+      "traduction": "actif, aimer bouger",
+      "pinyin": "hàodòng",
+      "nature": "adj."
+    },
+    {
+      "mot": "摩擦",
+      "traduction": "frotter ; friction",
+      "pinyin": "mócā",
+      "nature": "v./n."
+    },
+    {
+      "mot": "皮毛",
+      "traduction": "fourrure, pelage",
+      "pinyin": "pímáo",
+      "nature": "n."
+    },
+    {
+      "mot": "懒洋洋",
+      "traduction": "paresseusement, avec indolence",
+      "pinyin": "lǎnyángyáng",
+      "nature": "adj./adv."
+    },
+    {
+      "mot": "睡大觉",
+      "traduction": "dormir profondément, faire la grasse matinée",
+      "pinyin": "shuì dàjiào",
+      "nature": "v."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La particule `个` peut être utilisée de différentes manières pour exprimer la rapidité, la soudaineté ou pour introduire un complément de manière.",
+      "sous_points": [
+        {
+          "structure": "一个 + Nom/Structure verbale",
+          "description": "Placé avant le verbe prédicat, indique une action rapide ou soudaine.",
+          "exemples": [
+            {
+              "texte": "他手没抓住栏杆，一个跟头栽了下来。",
+              "traduction": "Ses mains n'ont pas attrapé la balustrade, et il est tombé d'un coup.",
+              "pinyin": "Tā shǒu méi zhuāzhù lángān, yī ge gēntou zāi le xiàlái."
+            },
+            {
+              "texte": "我一个不小心，打碎了妈妈最心爱的花瓶。",
+              "traduction": "Par inadvertance, j'ai cassé le vase préféré de ma mère.",
+              "pinyin": "Wǒ yī ge bù xiǎoxīn, dǎsuì le māma zuì xīn'ài de huāpíng."
+            },
+            {
+              "texte": "俞伯牙一个不留神，“啪”的一声，琴弦拨断了一根。",
+              "traduction": "Yu Boya, par inadvertance, « clac ! », cassa une corde de la cithare en la pinçant.",
+              "pinyin": "Yú Bóyá yī ge bù liúshén, “pā” de yī shēng, qínxián bō duàn le yī gēn."
+            }
+          ]
+        },
+        {
+          "structure": "V + (了) 个 + adj/V",
+          "description": "Le `个` fonctionne de manière similaire à `得` pour introduire un complément de manière.",
+          "exemples": [
+            {
+              "texte": "他把心爱的琴捧了个粉碎。",
+              "traduction": "Il a brisé sa cithare bien-aimée en mille morceaux.",
+              "pinyin": "Tā bǎ xīn'ài de qín pěng le ge fěnsuì."
+            },
+            {
+              "texte": "我们都爱听张总讲话，开会的时候张总一张嘴，大家就会笑个不停。",
+              "traduction": "Nous aimons tous écouter M. Zhang parler. Quand il ouvre la bouche en réunion, tout le monde rit sans arrêt.",
+              "pinyin": "Wǒmen dōu ài tīng Zhāng zǒng jiǎnghuà, kāihuì de shíhou Zhāng zǒng yī zhāng zuǐ, dàjiā jiù huì xiào ge bùtíng."
+            },
+            {
+              "texte": "他们的武力太弱，不足以构成威胁，我们一定能够把他们打个落花流水。",
+              "traduction": "Leurs forces sont trop faibles pour constituer une menace ; nous pourrons certainement les battre à plate couture.",
+              "pinyin": "Tāmen de wǔlì tài ruò, bùzúyǐ gòuchéng wēixié, wǒmen yīdìng nénggòu bǎ tāmen dǎ ge luòhuāliúshuǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "L'adverbe `向来` (xiànglái) indique que quelque chose a toujours été ainsi, du passé jusqu'à présent.",
+      "sous_points": [
+        {
+          "structure": "向来",
+          "description": "Indique une situation ou une habitude constante depuis le passé.",
+          "exemples": [
+            {
+              "texte": "他们向来忠厚、老实，为人诚恳。",
+              "traduction": "Ils ont toujours été honnêtes, sincères et dignes de confiance.",
+              "pinyin": "Tāmen xiànglái zhōnghòu, láoshí, wéirén chéngkěn."
+            },
+            {
+              "texte": "他教汉语向来重视识字，这样可以使留学生熟悉语素，进而掌握大量的词汇。",
+              "traduction": "Il a toujours accordé de l'importance à la reconnaissance des caractères chinois lorsqu'il enseigne le chinois, ce qui permet aux étudiants étrangers de se familiariser avec les morphèmes et d'acquérir ainsi un grand nombre de mots de vocabulaire.",
+              "pinyin": "Tā jiāo Hànyǔ xiànglái zhòngshì shìzì, zhèyàng kěyǐ shǐ liúxuéshēng shúxī yùsù, jìn'ér zhǎngwò dàliàng de cíhuì."
+            },
+            {
+              "texte": "琴向来是要弹给知音听的，如今我唯一的知音已不在人世，这琴还弹给谁听呢？",
+              "traduction": "Une cithare est traditionnellement jouée pour une âme sœur. Maintenant que ma seule âme sœur n'est plus de ce monde, pour qui la jouerai-je encore ?",
+              "pinyin": "Qín xiànglái shì yào tán gěi zhīyīn tīng de, rújīn wǒ wéiyī de zhīyīn yǐ bù zài rénshì, zhè qín hái tán gěi shéi tīng ne?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "La figure de style de l'eupémisme (`婉曲`) consiste à éviter de nommer directement une chose, en utilisant une expression indirecte et atténuée ayant un sens similaire.",
+      "sous_points": [
+        {
+          "structure": "婉曲 (Wǎnqǔ)",
+          "description": "Utilisation d'expressions indirectes pour adoucir ou rendre moins directe la communication.",
+          "exemples": [
+            {
+              "texte": "临走前，他留下遗言，把坟墓修在江边，到八月十五，好听俞伯牙弹琴。",
+              "traduction": "Avant de partir (mourir), il laissa un testament, demandant que sa tombe soit construite au bord de la rivière, afin qu'il puisse entendre Yu Boya jouer de la cithare le quinze du huitième mois.",
+              "pinyin": "Línzǒu qián, tā liúxià yíyán, bǎ fénmù xiū zài jiāngbiān, dào bā yuè shíwǔ, hǎo tīng Yú Bóyá tánqín."
+            },
+            {
+              "texte": "各位先聊，我去方便一下。",
+              "traduction": "Discutez entre vous, je vais un instant me rafraîchir (aller aux toilettes).",
+              "pinyin": "Gèwèi xiān liáo, wǒ qù fāngbiàn yīxià."
+            },
+            {
+              "texte": "您刚40岁，长得好像有点儿着急。",
+              "traduction": "Vous n'avez que 40 ans, mais vous semblez avoir vieilli un peu vite (être vieux).",
+              "pinyin": "Nín gāng sìshí suì, zhǎng de hǎoxiàng yǒudiǎnr zháojí."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "leçon": 27,
+  "titre": "完璧归赵",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "战国后期，秦国最强。秦王得知赵王得到一块叫“和氏壁”的宝玉，传话给赵王，说愿用十五座城换和氏壁。赵王左右为难，不知如何答复秦王：答应吧，怕上当受骗——给了和氏壁，拿不到城；不答应吧，又怕得罪秦国。于是，赶忙召集大臣商议对策。",
+          "traduction": "Au cours de la période des Royaumes combattants tardifs, l'État de Qin était le plus puissant. Le roi de Qin apprit que le roi de Zhao avait obtenu un jade précieux appelé « He Shi Bi ». Il envoya un message au roi de Zhao, disant qu'il était prêt à échanger quinze villes contre le He Shi Bi. Le roi de Zhao était dans une position difficile, ne sachant comment répondre au roi de Qin : s'il acceptait, il craignait d'être trompé – donner le He Shi Bi et ne pas obtenir les villes ; s'il refusait, il craignait d'offenser l'État de Qin. Alors, il se hâta de convoquer ses ministres pour discuter d'une contre-mesure.",
+          "pinyin": "Zhànguó hòuqī, Qín guó zuì qiáng. Qín wáng dé zhī Zhào wáng dédào yī kuài jiào “Héshìbì” de bǎoyù, chuánhuà gěi Zhào wáng, shuō yuàn yòng shíwǔ zuò chéng huàn Héshìbì. Zhào wáng zuǒyòu wéinán, bù zhī rúhé dáfù Qín wáng: Dāyìng ba, pà shàngdàng shòupiàn — gěi le Héshìbì, ná bù dào chéng; bù dāyìng ba, yòu pà dézuì Qín guó. Yúshì, gǎnmáng zhàojí dàchén shāngyì duìcè."
+        },
+        {
+          "personnage": null,
+          "texte": "大臣们也没有好办法。有人提议，藺相如见多识广，有勇有谋，可以听听他怎么说。赵王请来了藺相如，并亲自向他请教。藺相如说：“秦强赵弱，凭实力，我们不答应不行；秦以十五座城换一块玉，也算慷慨，并未亏待赵国，若不答应，过错在赵；若将和氏壁送去，秦不交出城来，那么错就在秦了，因此我们只有送和氏壁。”",
+          "traduction": "Les ministres n'avaient pas non plus de bonne solution. Quelqu'un suggéra que Lin Xiangru était expérimenté et bien informé, courageux et stratège, et qu'on pouvait l'écouter. Le roi de Zhao fit venir Lin Xiangru et le consulta personnellement. Lin Xiangru dit : « Qin est fort et Zhao est faible. Vu la force relative, nous ne pouvons pas refuser. Qin offre quinze villes pour un jade, ce qui est généreux et n'a pas traité l'État de Zhao injustement. Si nous refusons, la faute incombera à Zhao. Si nous envoyons le He Shi Bi et que Qin ne livre pas les villes, alors la faute incombera à Qin. Par conséquent, nous n'avons qu'à envoyer le He Shi Bi. »",
+          "pinyin": "Dàchénmen yě méiyǒu hǎo bànfǎ. Yǒurén tíyì, Lìn Xiàngrú jiànduō shíguǎng, yǒu yǒng yǒu móu, kěyǐ tīng tīng tā zěnme shuō. Zhào wáng qǐng lái le Lìn Xiàngrú, bìng qīnzì xiàng tā qǐngjiào. Lìn Xiàngrú shuō: “Qín qiáng Zhào ruò, píng shílì, wǒmen bù dāyìng bù xíng; Qín yǐ shíwǔ zuò chéng huàn yī kuài yù, yě suàn kāngkǎi, bìng wèi kuīdài Zhào guó, ruò bù dāyìng, guòcuò zài Zhào; ruò jiāng Héshìbì sòng qù, Qín bù jiāo chū chéng lái, nàme cuò jiù zài Qín le, yīncǐ wǒmen zhǐyǒu sòng Héshìbì.”"
+        },
+        {
+          "personnage": "赵王",
+          "texte": "那就请先生即刻动身前去磋商。",
+          "traduction": "Alors, s'il vous plaît, monsieur, partez immédiatement pour négocier.",
+          "pinyin": "Nà jiù qǐng xiānshēng jíkè dòngshēn qiánqù cuōshāng."
+        },
+        {
+          "personnage": "藺相如",
+          "texte": "大王派我去，是我的荣幸。此去秦国，秦若是交了城，我便把壁留下；不交城，我一定完整归赵。",
+          "traduction": "Que Votre Majesté me confie cette mission est un honneur pour moi. Si je vais dans l'État de Qin et que Qin livre les villes, je laisserai le jade ; si Qin ne livre pas les villes, je le rapporterai intact à Zhao.",
+          "pinyin": "Dàwáng pài wǒ qù, shì wǒ de róngxìng. Cǐ qù Qín guó, Qín ruòshì jiāo le chéng, wǒ biàn bǎ bì liú xià; bù jiāo chéng, wǒ yīdìng wánzhěng guī Zhào."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "藺相如带着和氏壁到了秦国，转达了赵王的问候，把玉献给了秦王。秦王对着和氏壁左看右看，爱不释手。藺相如等了半天不见秦王提换城之事，心想果然是个圈套，可壁在秦王手里，怎么把壁拿回来呢？左思右想之后，他对秦王说：“这壁有点儿小毛病，请大王把壁归还于我，我指给大王看。”秦王把壁递给藺相如。藺相如从容地站在殿中央，手抱和氏壁说：“大王派人到赵国，说用十五座城换赵国的壁。赵王派我将壁送来。可大王您好像并没有兑现的诚意。如今壁在我手里，想不交城拿走壁，那是妄想。”藺相如发誓，如若逼他，就将自己的头和壁一起撞碎在柱子上，秦王看到的将是他的尸体和破碎的玉。秦王连忙说：“别误会，我怎么会撒谎呢？”忙命大臣拿出地图，把十五座城指给藺相如看。藺相如还是不敢相信秦王，说：“赵王送壁之前，举行了隆重的仪式：沐浴更衣，戒掉荤腥，只吃素食，以示庄严。我并非无理取闹，也不是冒犯大王。大王如真心换壁，亦请举行同样的仪式，我才敢把壁献给您。”",
+          "traduction": "Lin Xiangru arriva dans l'État de Qin avec le He Shi Bi, transmit les salutations du roi de Zhao et offrit le jade au roi de Qin. Le roi de Qin regarda le He Shi Bi de tous les côtés, ne pouvant s'en séparer. Lin Xiangru attendit longtemps sans que le roi de Qin ne mentionne l'échange des villes, pensant que c'était effectivement un piège. Mais le jade était entre les mains du roi de Qin, comment le récupérer ? Après mûre réflexion, il dit au roi de Qin : « Ce jade a un petit défaut. Veuillez me le rendre, je vous le montrerai. » Le roi de Qin tendit le jade à Lin Xiangru. Lin Xiangru se tint calmement au centre du hall, tenant le He Shi Bi dans ses mains, et dit : « Votre Majesté a envoyé quelqu'un dans l'État de Zhao pour dire qu'elle échangerait quinze villes contre le jade de Zhao. Le roi de Zhao m'a envoyé pour apporter le jade. Mais il semble que Votre Majesté n'a pas l'intention de tenir sa promesse. Maintenant que le jade est entre mes mains, vouloir le prendre sans livrer les villes, c'est une illusion. » Lin Xiangru jura que s'il était contraint, il briserait sa tête et le jade ensemble contre le pilier, et le roi de Qin ne verrait que son cadavre et le jade brisé. Le roi de Qin dit à la hâte : « Ne vous méprenez pas, comment pourrais-je mentir ? » Il ordonna aussitôt à ses ministres de sortir une carte et de montrer les quinze villes à Lin Xiangru. Lin Xiangru n'osait toujours pas croire le roi de Qin et dit : « Avant que le roi de Zhao n'envoie le jade, il a organisé une cérémonie solennelle : il s'est baigné et a changé de vêtements, a renoncé à la viande et au poisson, et n'a mangé que des légumes, pour montrer sa solennité. Je ne fais pas de caprices, et je n'offense pas Votre Majesté. Si Votre Majesté souhaite sincèrement échanger le jade, veuillez également organiser la même cérémonie, alors seulement j'oserai vous offrir le jade. »",
+          "pinyin": "Lìn Xiàngrú dàizhe Héshìbì dào le Qín guó, zhuǎndá le Zhào wáng de wènhòu, bǎ yù xiàn gěi le Qín wáng. Qín wáng duìzhe Héshìbì zuǒ kàn yòu kàn, àibúshìshǒu. Lìn Xiàngrú děng le bàntiān bú jiàn Qín wáng tí huàn chéng zhī shì, xīn xiǎng guǒrán shì ge quāntào, kě bì zài Qín wáng shǒulǐ, zěnme bǎ bì ná huí lái ne? Zuǒ sī yòu xiǎng zhīhòu, tā duì Qín wáng shuō: “Zhè bì yǒudiǎnr xiǎo máobìng, qǐng dàwáng bǎ bì guīhuán yú wǒ, wǒ zhǐ gěi dàwáng kàn.” Qín wáng bǎ bì dì gěi Lìn Xiàngrú. Lìn Xiàngrú cóngróng de zhàn zài diàn zhōngyāng, shǒu bào Héshìbì shuō: “Dàwáng pài rén dào Zhào guó, shuō yòng shíwǔ zuò chéng huàn Zhào guó de bì. Zhào wáng pài wǒ jiāng bì sòng lái. Kě dàwáng nín hǎoxiàng bìng méiyǒu duìxiàn de chéngyì. Rújīn bì zài wǒ shǒulǐ, xiǎng bù jiāo chéng ná zǒu bì, nà shì wàngxiǎng.” Lìn Xiàngrú fāshì, rúruò bī tā, jiù jiāng zìjǐ de tóu hé bì yīqǐ zhuàng suì zài zhùzi shang, Qín wáng kàndào de jiāng shì tā de shītǐ hé pòsuì de yù. Qín wáng liánmáng shuō: “Bié wùhuì, wǒ zěnme huì sāhuǎng ne?” Máng mìng dàchén náchū dìtú, bǎ shíwǔ zuò chéng zhǐ gěi Lìn Xiàngrú kàn. Lìn Xiàngrú háishì bù gǎnxìng Qín wáng, shuō: “Zhào wáng sòng bì zhīqián, jǔxíng le lóngzhòng de yíshì: mùyù gēngyī, jiè diào hūnxīng, zhǐ chī sùshí, yǐ shì zhuāngyán. Wǒ bìngfēi wúlǐ qǔnào, yě bùshì màofàn dàwáng. Dàwáng rú zhēnxīn huàn bì, yì qǐng jǔxíng tóngyàng de yíshì, wǒ cái gǎn bǎ bì xiàn gěi nín.”"
+        },
+        {
+          "personnage": null,
+          "texte": "秦王想，壁都到了我这儿，我还怕他跑了不成？就说：“好，就依你。”藺相如回到住处，立刻派人打扮成商人的模样，偷偷越过边境，把壁送回了赵国，并嘱咐身边的人，不可泄露秘密。五天后，秦王率领众臣，准备接收和氏壁。藺相如镇静地对秦王说：“秦国仗着国力雄厚，一贯霸道，不讲信用，声誉不好，事情我就不一一列举了，今天，我怕大王您不履行承诺，已经把壁送回了赵国。”",
+          "traduction": "Le roi de Qin pensa : « Le jade est déjà entre mes mains, aurais-je peur qu'il s'enfuie ? » Il dit : « D'accord, je ferai comme tu dis. » Lin Xiangru retourna à sa résidence, et envoya immédiatement quelqu'un déguisé en marchand, qui traversa secrètement la frontière pour renvoyer le jade à l'État de Zhao, et il ordonna à ses proches de ne pas révéler le secret. Cinq jours plus tard, le roi de Qin, à la tête de ses ministres, se prépara à recevoir le He Shi Bi. Lin Xiangru, calmement, dit au roi de Qin : « L'État de Qin, s'appuyant sur sa puissante force nationale, a toujours été hégémonique, sans aucune intégrité et de mauvaise réputation. Je ne les énumérerai pas un par un. Aujourd'hui, je craignais que Votre Majesté ne tienne pas votre promesse, j'ai déjà renvoyé le jade à l'État de Zhao. »",
+          "pinyin": "Qín wáng xiǎng, bì dōu dào le wǒ zhè'r, wǒ hái pà tā pǎo le bù chéng? Jiù shuō: “Hǎo, jiù yī nǐ.” Lìn Xiàngrú huí dào zhùchù, lìkè pài rén dǎbàn chéng shāngrén de múyàng, tōutōu yuèguò biānjìng, bǎ bì sòng huí le Zhào guó, bìng zhǔfù shēnbiān de rén, bùkě xièlòu mìmì. Wǔ tiān hòu, Qín wáng shuàilǐng zhòng chén, zhǔnbèi jiēshōu Héshìbì. Lìn Xiàngrú zhènjìng de duì Qín wáng shuō: “Qín guó zhàngzhe guólì xiónghòu, yīguàn bàdào, bù jiǎng xìnyòng, shēngyù bù hǎo, shìqíng wǒ jiù bù yīyī lièjǔ le, jīntiān, wǒ pà dàwáng nín bù lǚxíng chéngnuò, yǐjīng bǎ bì sòng huí le Zhào guó.”"
+        },
+        {
+          "personnage": "秦王",
+          "texte": "我堂堂秦王，还会骗你不成？你这不是歪曲我的意思吗？",
+          "traduction": "Moi, le grand roi de Qin, je te tromperais ? N'est-ce pas déformer mes paroles ?",
+          "pinyin": "Wǒ tángtáng Qín wáng, hái huì piàn nǐ bù chéng? Nǐ zhè bù shì wāiqū wǒ de yìsi ma?"
+        },
+        {
+          "personnage": "藺相如",
+          "texte": "众所周知，秦强赵弱。天下只可能强国欺负弱国，不可能弱国压迫强国。大王真要那块壁的话，不要光口头说，请先把十五座城割让给赵国，赵得到十五座城，绝不敢不把壁交出来。",
+          "traduction": "Il est de notoriété publique que Qin est fort et Zhao est faible. Au monde, il n'est possible que les États forts oppriment les États faibles, et non que les États faibles oppriment les États forts. Si Votre Majesté veut vraiment ce jade, ne vous contentez pas de le dire oralement, veuillez d'abord céder les quinze villes à l'État de Zhao. Une fois que Zhao aura obtenu les quinze villes, il n'osera absolument pas ne pas livrer le jade.",
+          "pinyin": "Zhòngsuǒzhōuzhī, Qín qiáng Zhào ruò. Tiānxià zhǐ kěnéng qiáng guó qīfù ruò guó, bù kěnéng ruò guó yāpò qiáng guó. Dàwáng zhēn yào nà kuài bì dehuà, bùyào guāng kǒutóu shuō, qǐng xiān bǎ shíwǔ zuò chéng gēlàng gěi Zhào guó, Zhào dédào shíwǔ zuò chéng, jué bù gǎn bù bǎ bì jiāo chū lái."
+        },
+        {
+          "personnage": "秦王",
+          "texte": "不就是一块玉嘛，秦赵两国总不能为这点儿小事闹出隔阂，再起争端。",
+          "traduction": "Ce n'est qu'un jade, les deux États de Qin et Zhao ne peuvent pas, pour une si petite affaire, créer de discorde et relancer un conflit.",
+          "pinyin": "Bú jiù shì yī kuài yù ma, Qín Zhào liǎng guó zǒng bù néng wèi zhè diǎnr xiǎoshì nàochū géhé, zài qǐ zhēngduān."
+        },
+        {
+          "personnage": null,
+          "texte": "藺相如归赵以后，秦国再也没有提过以城换玉的事情。",
+          "traduction": "Après que Lin Xiangru soit revenu à Zhao, l'État de Qin n'a plus jamais mentionné l'échange de villes contre le jade.",
+          "pinyin": "Lìn Xiàngrú guī Zhào yǐhòu, Qín guó zài yě méiyǒu tí guò yǐ chéng huàn yù de shìqíng."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "大学毕业生想拿到文凭，首先得通过各科目的考试，考试时当然不能作弊，平时也不能总是旷课。",
+          "traduction": "Les diplômés universitaires, pour obtenir leur diplôme, doivent d'abord réussir les examens de toutes les matières. Pendant les examens, il est bien sûr interdit de tricher, et en temps normal, on ne peut pas toujours sécher les cours.",
+          "pinyin": "Dàxué bìyèshēng xiǎng nádào wénpíng, shǒuxiān děi tōngguò gè kēmu de kǎoshì, kǎoshì shí dāngrán bù néng zuòbì, píngshí yě bù néng zǒng shì kuàngkè."
+        },
+        {
+          "personnage": null,
+          "texte": "除此以外，最重要的就是写好毕业论文了。",
+          "traduction": "En outre, le plus important est de bien rédiger le mémoire de fin d'études.",
+          "pinyin": "Chú Cǐ yǐwài, zuì zhòngyào de jiù shì xiě hǎo bìyè lùnwén le."
+        },
+        {
+          "personnage": null,
+          "texte": "论文格式要规范，标题、摘要、注释等部分都要按照规定的格式书写，此外，论文应该要点突出，论证严密。",
+          "traduction": "Le format du mémoire doit être standardisé ; les sections comme le titre, le résumé, les notes doivent toutes être écrites selon le format spécifié. De plus, le mémoire doit mettre en évidence les points essentiels et avoir une argumentation rigoureuse.",
+          "pinyin": "Lùnwén gèshì yào guīfàn, biāotí, zhāiyào, zhùshì děng bùfen dōu yào ànzhào guīdìng de gèshì shūxiě, cǐwài, lùnwén yīnggāi yàodiǎn túchū, lùnzhèng yánmì."
+        },
+        {
+          "personnage": null,
+          "texte": "一篇好的毕业论文很有可能刊登在专业刊物上呢。",
+          "traduction": "Un bon mémoire de fin d'études a de fortes chances d'être publié dans une revue spécialisée.",
+          "pinyin": "Yī piān hǎo de bìyè lùnwén hěn yǒu kěnéng kāndēng zài zhuānyè kānwù shàng ne."
+        },
+        {
+          "personnage": null,
+          "texte": "论文完成以后，就要进行论文答辩了。",
+          "traduction": "Une fois le mémoire terminé, il faut passer la soutenance du mémoire.",
+          "pinyin": "Lùnwén wánchéng yǐhòu, jiù yào jìnxíng lùnwén dábiàn le."
+        },
+        {
+          "personnage": null,
+          "texte": "只要答辩通过，就可以愉快地参加毕业典礼了。",
+          "traduction": "Tant que la soutenance est réussie, on peut joyeusement assister à la cérémonie de remise des diplômes.",
+          "pinyin": "Zhǐyào dábiàn tōngguò, jiù kěyǐ yúkuài de cānjiā bìyè diǎnlǐ le."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "玉",
+      "traduction": "jade",
+      "pinyin": "yù",
+      "nature": "n."
+    },
+    {
+      "mot": "答复",
+      "traduction": "répondre à",
+      "pinyin": "dáfù",
+      "nature": "v."
+    },
+    {
+      "mot": "得罪",
+      "traduction": "offenser, déplaire",
+      "pinyin": "dézuì",
+      "nature": "v."
+    },
+    {
+      "mot": "大臣",
+      "traduction": "ministre (d'une monarchie)",
+      "pinyin": "dàchén",
+      "nature": "n."
+    },
+    {
+      "mot": "对策",
+      "traduction": "contre-mesure",
+      "pinyin": "duìcè",
+      "nature": "n."
+    },
+    {
+      "mot": "提议",
+      "traduction": "proposer, suggérer",
+      "pinyin": "tíyì",
+      "nature": "v."
+    },
+    {
+      "mot": "请教",
+      "traduction": "demander conseil, consulter",
+      "pinyin": "qǐngjiào",
+      "nature": "v."
+    },
+    {
+      "mot": "实力",
+      "traduction": "prouesse, force réelle",
+      "pinyin": "shílì",
+      "nature": "n."
+    },
+    {
+      "mot": "慷慨",
+      "traduction": "généreux",
+      "pinyin": "kāngkǎi",
+      "nature": "adj."
+    },
+    {
+      "mot": "亏待",
+      "traduction": "traiter injustement, maltraiter",
+      "pinyin": "kuīdài",
+      "nature": "v."
+    },
+    {
+      "mot": "动身",
+      "traduction": "se mettre en route, partir",
+      "pinyin": "dòng shēn",
+      "nature": "v."
+    },
+    {
+      "mot": "磋商",
+      "traduction": "consulter, négocier",
+      "pinyin": "cuōshāng",
+      "nature": "v."
+    },
+    {
+      "mot": "荣幸",
+      "traduction": "honoré, privilégié",
+      "pinyin": "róngxìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "转达",
+      "traduction": "transmettre, faire part de",
+      "pinyin": "zhuǎndá",
+      "nature": "v."
+    },
+    {
+      "mot": "爱不释手",
+      "traduction": "aimer quelque chose tellement qu'on ne peut s'en séparer",
+      "pinyin": "àibúshìshǒu",
+      "nature": ""
+    },
+    {
+      "mot": "圈套",
+      "traduction": "piège",
+      "pinyin": "quāntào",
+      "nature": "n."
+    },
+    {
+      "mot": "归还",
+      "traduction": "rendre, restituer",
+      "pinyin": "guīhuán",
+      "nature": "v."
+    },
+    {
+      "mot": "从容",
+      "traduction": "calme, posé",
+      "pinyin": "cóngróng",
+      "nature": "adj."
+    },
+    {
+      "mot": "中央",
+      "traduction": "milieu, centre",
+      "pinyin": "zhōngyāng",
+      "nature": "n."
+    },
+    {
+      "mot": "兑现",
+      "traduction": "tenir (une promesse), honorer (un engagement)",
+      "pinyin": "duìxiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "妄想",
+      "traduction": "délire, illusion",
+      "pinyin": "wàngxiǎng",
+      "nature": "n."
+    },
+    {
+      "mot": "发誓",
+      "traduction": "jurer, faire le serment de",
+      "pinyin": "fā shì",
+      "nature": "v."
+    },
+    {
+      "mot": "尸体",
+      "traduction": "cadavre, corps sans vie",
+      "pinyin": "shītǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "撒谎",
+      "traduction": "mentir",
+      "pinyin": "sā huǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "隆重",
+      "traduction": "grand, solennel",
+      "pinyin": "lóngzhòng",
+      "nature": "adj."
+    },
+    {
+      "mot": "仪式",
+      "traduction": "cérémonie",
+      "pinyin": "yíshì",
+      "nature": "n."
+    },
+    {
+      "mot": "沐浴",
+      "traduction": "se baigner",
+      "pinyin": "mùyù",
+      "nature": "v."
+    },
+    {
+      "mot": "荤",
+      "traduction": "viande ou poisson",
+      "pinyin": "hūn",
+      "nature": "n."
+    },
+    {
+      "mot": "庄严",
+      "traduction": "digne, solennel",
+      "pinyin": "zhuāngyán",
+      "nature": "adj."
+    },
+    {
+      "mot": "无理取闹",
+      "traduction": "faire des caprices, faire des histoires pour rien",
+      "pinyin": "wúlǐ-qǔnào",
+      "nature": ""
+    },
+    {
+      "mot": "冒犯",
+      "traduction": "offenser, insulter",
+      "pinyin": "màofàn",
+      "nature": "v."
+    },
+    {
+      "mot": "亦",
+      "traduction": "aussi, également",
+      "pinyin": "yì",
+      "nature": "adv."
+    },
+    {
+      "mot": "边境",
+      "traduction": "frontière",
+      "pinyin": "biānjìng",
+      "nature": "n."
+    },
+    {
+      "mot": "泄露",
+      "traduction": "divulguer, laisser fuir",
+      "pinyin": "xièlòu",
+      "nature": "v."
+    },
+    {
+      "mot": "率领",
+      "traduction": "mener, diriger",
+      "pinyin": "shuàilǐng",
+      "nature": "v."
+    },
+    {
+      "mot": "镇静",
+      "traduction": "calme, serein",
+      "pinyin": "zhènjìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "文凭",
+      "traduction": "diplôme",
+      "pinyin": "wénpíng",
+      "nature": "n."
+    },
+    {
+      "mot": "作弊",
+      "traduction": "tricher",
+      "pinyin": "zuòbì",
+      "nature": "v."
+    },
+    {
+      "mot": "旷课",
+      "traduction": "sécher les cours",
+      "pinyin": "kuàngkè",
+      "nature": "v."
+    },
+    {
+      "mot": "毕业论文",
+      "traduction": "mémoire de fin d'études, thèse de licence",
+      "pinyin": "bìyè lùnwén",
+      "nature": "n."
+    },
+    {
+      "mot": "规范",
+      "traduction": "normaliser; norme, standard",
+      "pinyin": "guīfàn",
+      "nature": "n."
+    },
+    {
+      "mot": "标题",
+      "traduction": "titre",
+      "pinyin": "biāotí",
+      "nature": "n."
+    },
+    {
+      "mot": "摘要",
+      "traduction": "résumé",
+      "pinyin": "zhāiyào",
+      "nature": "n."
+    },
+    {
+      "mot": "注释",
+      "traduction": "note, annotation",
+      "pinyin": "zhùshì",
+      "nature": "n."
+    },
+    {
+      "mot": "要点",
+      "traduction": "point essentiel",
+      "pinyin": "yàodiǎn",
+      "nature": "n."
+    },
+    {
+      "mot": "论证",
+      "traduction": "argumenter; argumentation",
+      "pinyin": "lùnzhèng",
+      "nature": "v./n."
+    },
+    {
+      "mot": "严密",
+      "traduction": "rigoureux, strict",
+      "pinyin": "yánmì",
+      "nature": "adj."
+    },
+    {
+      "mot": "刊登",
+      "traduction": "publier",
+      "pinyin": "kāndēng",
+      "nature": "v."
+    },
+    {
+      "mot": "刊物",
+      "traduction": "publication, revue",
+      "pinyin": "kānwù",
+      "nature": "n."
+    },
+    {
+      "mot": "论文答辩",
+      "traduction": "soutenance de mémoire",
+      "pinyin": "lùnwén dábiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "毕业典礼",
+      "traduction": "cérémonie de remise des diplômes",
+      "pinyin": "bìyè diǎnlǐ",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "L'idiome « 完整归赵 » (wánzhěng guī Zhào) est une métaphore qui signifie rendre un objet intact à son propriétaire. Il est né d'un épisode historique survenu en 283 av. J.-C., lorsque Lin Xiangru a promis de rapporter le jade de He intact à l'État de Zhao s'il n'obtenait pas les quinze villes promises par le roi de Qin.",
+      "sous_points": [
+        {
+          "structure": "完整归赵 (wánzhěng guī Zhào)",
+          "description": "Exploration de l'idiome tiré du texte de la leçon, avec son contexte historique.",
+          "exemples": [
+            {
+              "texte": "此去秦国，秦若是交了城，我便把壁留下；不交城，我一定完整归赵。",
+              "traduction": "Si je vais dans l'État de Qin et que Qin livre les villes, je laisserai le jade ; si Qin ne livre pas les villes, je le rapporterai intact à Zhao.",
+              "pinyin": "Cǐ qù Qín guó, Qín ruòshì jiāo le chéng, wǒ biàn bǎ bì liú xià; bù jiāo chéng, wǒ yīdìng wánzhěng guī Zhào."
+            },
+            {
+              "texte": "此后汉语中就有了“完整归赵”这个成语，比喻将物品等完好地归还原主。",
+              "traduction": "Par la suite, l'idiome « 完整归赵 » est apparu en chinois, symbolisant le fait de rendre des objets ou autres choses intacts à leur propriétaire d'origine.",
+              "pinyin": "Cǐhòu Hànyǔ zhōng jiù yǒu le “wánzhěng guī Zhào” zhège chéngyǔ, bǐyù jiāng wùpǐn děng wánhǎo de guīhuán yuánzhǔ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure « 左……右…… » (zuǒ... yòu...) est utilisée pour souligner la répétition fréquente ou la diversité d'actions ou de choses similaires.",
+      "sous_points": [
+        {
+          "structure": "左V₁右V₂",
+          "description": "Utilisé lorsque V₁ et V₂ sont identiques ou de sens similaire, pour exprimer des actions répétées ou effectuées de plusieurs côtés.",
+          "exemples": [
+            {
+              "texte": "秦王对着和氏壁左看右看，爱不释手。",
+              "traduction": "Le roi de Qin regarda le He Shi Bi de tous les côtés, ne pouvant s'en séparer.",
+              "pinyin": "Qín wáng duìzhe Héshìbì zuǒ kàn yòu kàn, àibúshìshǒu."
+            },
+            {
+              "texte": "藺相如等了半天不见秦王提换城之事，心想果然是个圈套，可壁在秦王手里，怎么把壁拿回来呢？左思右想之后，他对秦王说：“这壁有点儿小毛病，请大王把壁归还于我，我指给大王看。”",
+              "traduction": "Lin Xiangru attendit longtemps sans que le roi de Qin ne mentionne l'échange des villes, pensant que c'était effectivement un piège. Mais le jade était entre les mains du roi de Qin, comment le récupérer ? Après mûre réflexion, il dit au roi de Qin : « Ce jade a un petit défaut. Veuillez me le rendre, je vous le montrerai. »",
+              "pinyin": "Lìn Xiàngrú děng le bàntiān bú jiàn Qín wáng tí huàn chéng zhī shì, xīn xiǎng guǒrán shì ge quāntào, kě bì zài Qín wáng shǒulǐ, zěnme bǎ bì ná huí lái ne? Zuǒ sī yòu xiǎng zhīhòu, tā duì Qín wáng shuō: “Zhè bì yǒudiǎnr xiǎo máobìng, qǐng dàwáng bǎ bì guīhuán yú wǒ, wǒ zhǐ gěi dàwáng kàn.”"
+            },
+            {
+              "texte": "这个学生上课不专心听讲，总是左顾右盼。",
+              "traduction": "Cet élève n'écoute pas attentivement en classe, il regarde toujours à gauche et à droite.",
+              "pinyin": "Zhège xuéshēng shàngkè bù zhuānxīn tīngjiǎng, zǒng shì zuǒ gù yòu pàn."
+            }
+          ]
+        },
+        {
+          "structure": "左 + 一 + 量 [ + 名 ] + 右 + 一 + 量 [ + 名 ]",
+          "description": "Utilisé pour exprimer la répétition d'une action ou l'abondance d'objets, souvent avec un ton informel ou emphatique.",
+          "exemples": [
+            {
+              "texte": "那个电影，他左一遍右一遍地看，看了七八遍也看不够。",
+              "traduction": "Ce film, il le regardait encore et encore, sept ou huit fois, mais ne s'en lassait pas.",
+              "pinyin": "Nàge diànyǐng, tā zuǒ yī biàn yòu yī biàn de kàn, kàn le qībā biàn yě kàn bù gòu."
+            },
+            {
+              "texte": "她长得漂亮，爱玩儿自拍，手机里左一张右一张，都是自己的自拍照。",
+              "traduction": "Elle est jolie et adore prendre des selfies. Son téléphone est rempli de selfies, un ici, un là.",
+              "pinyin": "Tā zhǎng de piàoliang, ài wánr zìpāi, shǒujī lǐ zuǒ yī zhāng yòu yī zhāng, dōu shì zìjǐ de zìpāizhào."
+            },
+            {
+              "texte": "妈妈左一个电话右一个电话地催他回家。",
+              "traduction": "Sa mère l'appelait sans cesse pour le presser de rentrer à la maison.",
+              "pinyin": "Māma zuǒ yī ge diànhuà yòu yī ge diànhuà de cuī tā huí jiā."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 不成 » (bù chéng) est une particule modale placée à la fin d'une phrase pour exprimer une supposition ou un ton rhétorique, souvent en écho avec des mots interrogatifs ou de doute comme « 难道 » (nándào) ou « 莫非 » (mòfēi) plus tôt dans la phrase.",
+      "sous_points": [
+        {
+          "structure": "…不成?",
+          "description": "Exprime une interrogation rhétorique ou une supposition forte, souvent pour réfuter une idée ou exprimer l'incrédulité.",
+          "exemples": [
+            {
+              "texte": "壁都到了我这儿，我还怕他跑了不成？",
+              "traduction": "Le jade est déjà en ma possession, aurais-je encore peur qu'il s'échappe ?",
+              "pinyin": "Bì dōu dào le wǒ zhè'r, wǒ hái pà tā pǎo le bù chéng?"
+            },
+            {
+              "texte": "我堂堂秦王，（难道）还会骗你不成？",
+              "traduction": "Moi, le grand roi de Qin, (est-ce que) je te tromperais ?",
+              "pinyin": "Wǒ tángtáng Qín wáng, (nándào) hái huì piàn nǐ bù chéng?"
+            },
+            {
+              "texte": "他大吃一惊，头脑中一片空白——莫非受了骗不成？",
+              "traduction": "Il fut stupéfié, son esprit complètement vide — Serait-il possible qu'il ait été dupé ?",
+              "pinyin": "Tā dàchīyījīng, tóunǎozhōng yīpiàn kòngbái — mòfēi shòu le piàn bù chéng?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Distinction entre « 一贯 » (yīguàn) et « 一直 » (yīzhí). Ces deux adverbes expriment la continuité, mais avec des nuances différentes.",
+      "sous_points": [
+        {
+          "structure": "一贯 (yīguàn) vs. 一直 (yīzhí)",
+          "description": "« 一贯 » (yīguàn) souligne la constance d'un comportement, d'une attitude, d'une caractéristique ou d'une habitude sur une longue période, impliquant une nature fixe. Il est souvent utilisé pour des traits de caractère ou des méthodes. « 一直 » (yīzhí) insiste sur la continuité ininterrompue d'une action ou d'un état depuis un certain point dans le temps (passé ou présent) jusqu'à un autre point, ou sans fin spécifiée, se concentrant sur la durée sans interruption.",
+          "exemples": [
+            {
+              "texte": "自从昨天晚上听到这个不幸的消息，她就一直在哭。",
+              "traduction": "Depuis qu'elle a entendu cette mauvaise nouvelle hier soir, elle n'a cessé de pleurer.",
+              "pinyin": "Zìcóng zuótiān wǎnshang tīng dào zhège bùxìng de xiāoxi, tā jiù yīzhí zài kū."
+            },
+            {
+              "texte": "说实话，欺上瞒下是他一贯的手段。",
+              "traduction": "Pour être honnête, tromper ses supérieurs et cacher la vérité à ses inférieurs est sa méthode habituelle.",
+              "pinyin": "Shuō shíhuà, qī shàng mán xià shì tā yīguàn de shǒuduàn."
+            },
+            {
+              "texte": "爷爷一贯为人谦虚热情，是个公认的好人。",
+              "traduction": "Grand-père a toujours été humble et chaleureux, c'est une personne reconnue comme bonne.",
+              "pinyin": "Yéye yīguàn wéirén qiānxū rèqíng, shì ge gōngrèn de hǎorén."
+            },
+            {
+              "texte": "凝视着男友英俊的面庞，小文暗想：“多希望能一直陪他走下去啊！”",
+              "traduction": "En fixant le beau visage de son petit ami, Xiaowen pensa : « Comme j'aimerais pouvoir l'accompagner jusqu'au bout ! »",
+              "pinyin": "Níngshì zhe nányǒu yīngjùn de miànpáng, Xiǎowén àn xiǎng: “Duō xīwàng néng yīzhí péi tā zǒu xiàqù a!”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "La figure de style de la « citation » (引用, yǐnyòng) consiste à insérer intentionnellement dans un texte des éléments externes comme des expressions idiomatiques, des vers de poésie, des maximes ou des allusions historiques. Cette technique permet d'exprimer des idées, des sentiments ou d'illustrer des points de vue sur de nouvelles questions ou principes de manière plus évocatrice ou pertinente.",
+      "sous_points": [
+        {
+          "structure": "引用 (yǐnyòng)",
+          "description": "Exploration de l'utilisation des citations dans le discours et l'écriture chinoise.",
+          "exemples": [
+            {
+              "texte": "赵王左右为难，不知如何答复秦王：答应吧，怕上当受骗——给了和氏壁，拿不到城；不答应吧，又怕得罪秦国。",
+              "traduction": "Le roi de Zhao était dans une position difficile, ne sachant comment répondre au roi de Qin : s'il acceptait, il craignait d'être trompé – donner le He Shi Bi et ne pas obtenir les villes ; s'il refusait, il craignait d'offenser l'État de Qin.",
+              "pinyin": "Zhào wáng zuǒyòu wéinán, bù zhī rúhé dáfù Qín wáng: Dāyìng ba, pà shàngdàng shòupiàn — gěi le Héshìbì, ná bù dào chéng; bù dāyìng ba, yòu pà dézuì Qín guó."
+            },
+            {
+              "texte": "一个村民，怎么会有如此高超的修复古代文物的技艺？这还得从几年前一批珍贵文物被盗，之后完整归赵的故事说起。",
+              "traduction": "Comment un villageois pourrait-il posséder une technique si supérieure pour restaurer d'anciennes reliques culturelles ? Cela doit commencer par l'histoire d'un lot de reliques précieuses volées il y a quelques années, puis \"rendues intactes à Zhao\".",
+              "pinyin": "Yī ge cūnmín, zěnme huì yǒu rúcǐ gāochāo de xiūfù gǔdài wénwù de jìyì? Zhè hái dé cóng jǐ nián qián yī pī zhēnguì wénwù bèi dào, zhīhòu wánzhěng guī Zhào de gùshì shuō qǐ."
+            },
+            {
+              "texte": "以前中国人深信的是“酒香不怕巷子深”，我的酒好，不用自己宣传，不用做广告，哪怕我在胡同最里头，闻着酒的香味儿你就会来。",
+              "traduction": "Auparavant, les Chinois croyaient fermement que « la bonne odeur du vin ne craint pas la profondeur de l'allée ». Mon vin est bon, pas besoin de le promouvoir, pas besoin de faire de publicité, même si je suis au fond d'une ruelle, vous viendrez en sentant l'arôme du vin.",
+              "pinyin": "Yǐqián Zhōngguórén shēnxìn de shì “jiǔ xiāng bù pà xiàngzi shēn”, wǒ de jiǔ hǎo, bù yòng zìjǐ xuānchuán, bù yòng zuò guǎnggào, nǎpà wǒ zài hútòng zuì lǐtou, wén zhe jiǔ de xiāngwèir nǐ jiù huì lái."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

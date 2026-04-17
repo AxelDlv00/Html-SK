@@ -1,0 +1,252 @@
+{
+  "leçon": 7,
+  "titre": "今天几号",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "请问， 今天几号？",
+          "traduction": "Excusez-moi, quel jour sommes-nous aujourd'hui ?",
+          "pinyin": "Qǐngwèn, jīntiān jǐ hào?"
+        },
+        {
+          "personnage": "B",
+          "texte": "今天9月1号。",
+          "traduction": "Aujourd'hui, c'est le 1er septembre.",
+          "pinyin": "Jīntiān jiǔ yuè yī hào."
+        },
+        {
+          "personnage": "A",
+          "texte": "今天星期几？",
+          "traduction": "Quel jour de la semaine sommes-nous aujourd'hui ?",
+          "pinyin": "Jīntiān xīngqī jǐ?"
+        },
+        {
+          "personnage": "B",
+          "texte": "星期三。",
+          "traduction": "Mercredi.",
+          "pinyin": "Xīngqī sān."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "请",
+          "traduction": "prier, s'il vous plaît",
+          "pinyin": "qǐng",
+          "nature": "v."
+        },
+        {
+          "mot": "问",
+          "traduction": "demander",
+          "pinyin": "wèn",
+          "nature": "v."
+        },
+        {
+          "mot": "今天",
+          "traduction": "aujourd'hui",
+          "pinyin": "jīntiān",
+          "nature": "n."
+        },
+        {
+          "mot": "号",
+          "traduction": "numéro, (pour la date du mois) jour",
+          "pinyin": "hào",
+          "nature": "n."
+        },
+        {
+          "mot": "月",
+          "traduction": "mois",
+          "pinyin": "yuè",
+          "nature": "n."
+        },
+        {
+          "mot": "星期",
+          "traduction": "semaine",
+          "pinyin": "xīngqī",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "昨天是几月几号？",
+          "traduction": "Quelle était la date hier ?",
+          "pinyin": "Zuótiān shì jǐ yuè jǐ hào?"
+        },
+        {
+          "personnage": "B",
+          "texte": "昨天是8月31号，星期二。",
+          "traduction": "C'était le 31 août, mardi.",
+          "pinyin": "Zuótiān shì bā yuè sānshíyī hào, xīngqī èr."
+        },
+        {
+          "personnage": "A",
+          "texte": "明天呢？",
+          "traduction": "Et demain ?",
+          "pinyin": "Míngtiān ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "明天是9月2号，星期四。",
+          "traduction": "Ce sera le 2 septembre, jeudi.",
+          "pinyin": "Míngtiān shì jiǔ yuè èr hào, xīngqī sì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "昨天",
+          "traduction": "hier",
+          "pinyin": "zuótiān",
+          "nature": "n."
+        },
+        {
+          "mot": "明天",
+          "traduction": "demain",
+          "pinyin": "míngtiān",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "明天 星期六，你去学校吗？",
+          "traduction": "Demain c'est samedi, vas-tu à l'école ?",
+          "pinyin": "Míngtiān xīngqī liù, nǐ qù xuéxiào ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我去学校。",
+          "traduction": "Oui, je vais à l'école.",
+          "pinyin": "Wǒ qù xuéxiào."
+        },
+        {
+          "personnage": "A",
+          "texte": "你去学校做什么？",
+          "traduction": "Que vas-tu faire à l'école ?",
+          "pinyin": "Nǐ qù xuéxiào zuò shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "我去学校看书。",
+          "traduction": "Je vais à l'école pour lire.",
+          "pinyin": "Wǒ qù xuéxiào kàn shū."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "去",
+          "traduction": "aller",
+          "pinyin": "qù",
+          "nature": "v."
+        },
+        {
+          "mot": "学校",
+          "traduction": "école",
+          "pinyin": "xuéxiào",
+          "nature": "n."
+        },
+        {
+          "mot": "看",
+          "traduction": "regarder, lire",
+          "pinyin": "kàn",
+          "nature": "v."
+        },
+        {
+          "mot": "书",
+          "traduction": "livre",
+          "pinyin": "shū",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Expression de la date (1) : mois, jour, jour de la semaine",
+      "sous_points": [
+        {
+          "structure": "[Année] + Mois + Jour / Numéro + Jour de la semaine",
+          "description": "La façon d'exprimer une date en chinois suit le principe de l'unité plus grande avant la plus petite. Le mois est dit en premier, puis le jour et enfin le jour de la semaine. Dans le langage parlé, “号” est souvent utilisé à la place de “日” pour exprimer le jour.",
+          "exemples": [
+            {
+              "texte": "9月1号，星期三。",
+              "traduction": "Le 1er septembre, mercredi.",
+              "pinyin": "Jiǔ yuè yī hào, xīngqī sān."
+            },
+            {
+              "texte": "9月2号，星期四。",
+              "traduction": "Le 2 septembre, jeudi.",
+              "pinyin": "Jiǔ yuè èr hào, xīngqī sì."
+            },
+            {
+              "texte": "8月31号，星期二。",
+              "traduction": "Le 31 août, mardi.",
+              "pinyin": "Bā yuè sānshíyī hào, xīngqī èr."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Phrases avec un prédicat nominal",
+      "sous_points": [
+        {
+          "structure": "Sujet + Phrase Nominale",
+          "description": "Une phrase avec un prédicat nominal est une phrase dont le prédicat est un élément nominal. Elle est généralement utilisée pour indiquer l'âge, l'heure, la date, etc. Contrairement au français, le verbe 'être' (是) n'est souvent pas utilisé dans ces constructions.",
+          "exemples": [
+            {
+              "texte": "今天9月1号。",
+              "traduction": "Aujourd'hui, c'est le 1er septembre.",
+              "pinyin": "Jīntiān jiǔ yuè yī hào."
+            },
+            {
+              "texte": "明天星期六。",
+              "traduction": "Demain, c'est samedi.",
+              "pinyin": "Míngtiān xīngqī liù."
+            },
+            {
+              "texte": "今天星期三。",
+              "traduction": "Aujourd'hui, c'est mercredi.",
+              "pinyin": "Jīntiān xīngqī sān."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Phrases à verbes en série (1) : 去 + lieu + faire quelque chose",
+      "sous_points": [
+        {
+          "structure": "Sujet + 去 + [Lieu] + Verbe (+ Objet)",
+          "description": "Le prédicat d'une phrase à verbes en série est constitué de deux verbes ou plus. Le deuxième verbe peut indiquer le but du premier. L'objet du premier verbe, c'est-à-dire le lieu, peut parfois être omis.",
+          "exemples": [
+            {
+              "texte": "我去学校看书。",
+              "traduction": "Je vais à l'école pour lire.",
+              "pinyin": "Wǒ qù xuéxiào kàn shū."
+            },
+            {
+              "texte": "你去学校做什么？",
+              "traduction": "Que vas-tu faire à l'école ?",
+              "pinyin": "Nǐ qù xuéxiào zuò shénme?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

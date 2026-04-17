@@ -1,0 +1,419 @@
+{
+  "leçon": 5,
+  "titre": "学一门外语需要理由吗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "我想学一门外语，迫不及待地想不再依靠翻译，独自阅读原文，哪怕是借助字典勉强查阅呢。我很快找到了一家语言学习机构，它在离我家不远的一栋办公楼上。这天我兴致勃勃地专程前去咨询。",
+          "traduction": "Je veux apprendre une langue étrangère, impatiente de ne plus dépendre de la traduction, de lire l'original par moi-même, même si c'est avec l'aide d'un dictionnaire et en me débrouillant. J'ai rapidement trouvé une institution d'apprentissage des langues, située dans un immeuble de bureaux non loin de chez moi. Ce jour-là, pleine d'enthousiasme, j'y suis allée spécialement pour demander des informations.",
+          "pinyin": "Wǒ xiǎng xué yī mén wàiyǔ, pòbùjídài de xiǎng bù zài yīkào fānyì, dúzì yuèdú yuánwén, nǎpà shì jièzhù zìdiǎn miǎnqiáng cháyuè ne. Wǒ hěn kuài zhǎodào le yī jiā yǔyán xuéxí jīgòu, tā zài lí wǒ jiā bù yuǎn de yī dòng bàngōnglóu shàng. Zhè tiān wǒ xìngzhì bóbó de zhuānchéng qiánqù zīxún."
+        },
+        {
+          "personnage": null,
+          "texte": "进了门，一位很有修养的女士迎上来，我以为交了学费就能开始快乐而美好的学习了，不料首先面对的是她接连不断的发问：“为什么要学外语？最近有出国计划吗？职业是什么？”",
+          "traduction": "En entrant, une dame très cultivée est venue à ma rencontre. Je pensais qu'en payant les frais de scolarité, je pourrais commencer un apprentissage joyeux et agréable, mais de manière inattendue, j'ai d'abord été confrontée à ses questions incessantes : « Pourquoi voulez-vous apprendre une langue étrangère ? Avez-vous des projets de voyage à l'étranger récemment ? Quelle est votre profession ? »",
+          "pinyin": "Jìn le mén, yī wèi hěn yǒu xiūyǎng de nǚshì yíng shànglái, wǒ yǐwéi jiāo le xuéfèi jiù néng kāishǐ kuàilè ér měihǎo de xuéxí le, búliào shǒuxiān miànduì de shì tā jiēlián bùduàn de fāwèn: “Wèishénme yào xué wàiyǔ? Zuìjìn yǒu chūguó jìhuà ma? Zhíyè shì shénme?”"
+        },
+        {
+          "personnage": null,
+          "texte": "“这很重要吗？”说实在的，她的问题涉及了我的隐私，我很反感，话也变得火药味十足。",
+          "traduction": "« Est-ce si important ? » Pour être honnête, ses questions touchaient à ma vie privée, j'étais très irritée, et mes paroles devinrent pleines d'animosité.",
+          "pinyin": "“Zhè hěn zhòngyào ma?” Shuō shízài de, tā de wèntí shèjí le wǒ de yīnsī, wǒ hěn fǎngǎn, huà yě biàn de huǒyàowèi shízú."
+        },
+        {
+          "personnage": null,
+          "texte": "她极力忍耐着，“是这样，我必须了解学员，为学员着想，帮他策划学习方案，以达成他的目标。”",
+          "traduction": "Elle s'efforçait de se retenir : « C'est ainsi, je dois comprendre les élèves, penser à leur bien, les aider à élaborer un plan d'apprentissage afin d'atteindre leurs objectifs. »",
+          "pinyin": "Tā jí lì rěnnài zhe, “Shì zhèyàng, wǒ bìxū liǎojiě xuéyuán, wèi xuéyuán zhuóxiǎng, bāng tā cèhuà xuéxí fāng'àn, yǐ dá chéng tā de mùbiāo.”"
+        },
+        {
+          "personnage": null,
+          "texte": "我努力使自己的口气缓和下来：“我没什么具体目标。就是找一个班插班听课，随意学学而已。”",
+          "traduction": "J'ai fait un effort pour adoucir mon ton : « Je n'ai pas d'objectif précis. C'est juste pour trouver une classe, m'y insérer et suivre les cours, apprendre un peu au hasard, c'est tout. »",
+          "pinyin": "Wǒ nǔlì shǐ zìjǐ de kǒuqì huǎnhé xiàlái: “Wǒ méishénme jùtǐ mùbiāo. Jiùshì zhǎo yī ge bān chābān tīngkè, suíyì xuéxué éryǐ.”"
+        },
+        {
+          "personnage": null,
+          "texte": "“可是，我们的班都是根据学员的具体情况设置的，如果您没有具体目标，是学不好一种语言的。”",
+          "traduction": "« Mais nos classes sont toutes configurées en fonction des situations spécifiques des élèves. Si vous n'avez pas d'objectif précis, vous ne pourrez pas bien apprendre une langue. »",
+          "pinyin": "“Kěshì, wǒmen de bān dōu shì gēnjù xuéyuán de jùtǐ qíngkuàng shèzhì de, rúguǒ nín méiyǒu jùtǐ mùbiāo, shì xué bù hǎo yī zhǒng yǔyán de.”"
+        },
+        {
+          "personnage": null,
+          "texte": "没有目标就缺乏动力，这道理我固然懂，可是，我的确说不出她所说的目标。我说我回去想想。",
+          "traduction": "Sans objectif, il manque de motivation, j'admets que je comprends ce principe, mais je ne pouvais vraiment pas énoncer l'objectif qu'elle mentionnait. J'ai dit que j'y réfléchirais en rentrant.",
+          "pinyin": "Méiyǒu mùbiāo jiù quēfá dònglì, zhè dàolǐ wǒ gùrán dǒng, kěshì, wǒ díquè shuō bu chū tā suǒ shuō de mùbiāo. Wǒ shuō wǒ huíqù xiǎngxiang."
+        },
+        {
+          "personnage": null,
+          "texte": "“您等一下。”她迅速出门，瞬间换来了一位男士。“您学这门语言是为了……”他态度和蔼，真诚恳切，我被打动了，跟他滔滔不绝起来：“我喜欢这个国家的文化，学习语言无非是为了看原文电影、读文学作品……”",
+          "traduction": "« Attendez un instant. » Elle est sortie rapidement et est revenue un instant après avec un monsieur. « Vous apprenez cette langue pour… » Son attitude était aimable, sincère et empressée. J'ai été touchée et j'ai commencé à lui parler sans discontinuer : « J'aime la culture de ce pays, apprendre la langue n'est rien d'autre que pour regarder des films en version originale et lire des œuvres littéraires… »",
+          "pinyin": "“Nín děng yīxià.” Tā xùnsù chūmén, shùnjiān huàn lái le yī wèi nánshì. “Nín xué zhè mén yǔyán shì wèile……” Tā tàidù hé'ǎi, zhēnchéng kěnqiè, wǒ bèi dǎdòng le, gēn tā tāotāobùjué qǐlái: “Wǒ xǐhuan zhè ge guójiā de wénhuà, xuéxí yǔyán wúfēi shì wèile kàn yuánwén diànyǐng, dú wénxué zuòpǐn……”"
+        },
+        {
+          "personnage": null,
+          "texte": "“明白了。不想通过翻译，直接进入原文的世界？”",
+          "traduction": "« Compris. Vous ne voulez pas passer par la traduction, mais entrer directement dans le monde de l'original ? »",
+          "pinyin": "“Míngbai le. Bù xiǎng tōngguò fānyì, zhíjiē jìnrù yuánwén de shìjiè?”"
+        },
+        {
+          "personnage": null,
+          "texte": "“对！”我欢天喜地，终于碰上了知音。",
+          "traduction": "« Exactement ! » J'étais ravie, j'avais enfin trouvé une âme sœur.",
+          "pinyin": "“Duì!” Wǒ huāntiānxǐdì, zhōngyú pèng shàng le zhīyīn."
+        },
+        {
+          "personnage": null,
+          "texte": "“我碰到过您这样的客户，可是，光凭兴趣，恐怕难以持久。”我顿时崩溃了，怎么说着说着又绕回来了。",
+          "traduction": "« J'ai déjà rencontré des clients comme vous, mais la seule motivation par l'intérêt est difficile à maintenir sur le long terme. » J'ai tout de suite craqué, comment se faisait-il qu'en parlant, on revienne au point de départ.",
+          "pinyin": "“Wǒ pèngdào guò nín zhèyàng de kèhù, kěshì, guāng píng xìngqù, kǒngpà nányǐ chíjiǔ.” Wǒ dùnshí bēngkuì le, zěnme shuō zhe shuō zhe yòu rào huílái le."
+        },
+        {
+          "personnage": null,
+          "texte": "我果断地站起来，斩钉截铁地表明要走。",
+          "traduction": "Je me suis levée résolument, déclarant d'une voix ferme et décidée que je partais.",
+          "pinyin": "Wǒ guǒduàn de zhàn qǐlái, zhǎndīng-jiétiě de biǎomíng yào zǒu."
+        },
+        {
+          "personnage": null,
+          "texte": "回家后，我不死心，开始在网上找在线学习。后来发现有一家，还真不错，从基础教起，每个句子的语法都详细讲解，不留死角，和我的思维很搭。更重要的是心里舒服——没",
+          "traduction": "Après être rentrée chez moi, je n'ai pas baissé les bras et j'ai commencé à chercher des cours en ligne. Plus tard, j'en ai trouvé un qui était vraiment pas mal, il enseignait depuis les bases, expliquait la grammaire de chaque phrase en détail, sans laisser de zones d'ombre, et correspondait bien à ma façon de penser. Plus important encore, c'était confortable psychologiquement — personne ne",
+          "pinyin": "Huí jiā hòu, wǒ bù sǐxīn, kāishǐ zài wǎngshàng zhǎo zàixiàn xuéxí. Hòulái fāxiàn yǒu yī jiā, hái zhēn bùcuò, cóng jīchǔ jiào qǐ, měi ge jùzi de yǔfǎ dōu xiángxì jiǎngjiě, bù liú sǐjiǎo, hé wǒ de sīwéi hěn dā. Gèng zhòngyào de shì xīnli shūfu — méi"
+        },
+        {
+          "personnage": null,
+          "texte": "有人硬逼着我执行学习计划，也没人问我为啥要学它，以及我的单位、身份，包括薪水——我就是个语言学习者，你管我这些干吗？",
+          "traduction": "personne ne me forçait à suivre un plan d'étude, et personne ne me demandait pourquoi je l'apprenais, ni mon lieu de travail, mon identité, y compris mon salaire — je suis juste un apprenant de langues, pourquoi vous occupez-vous de tout ça ?",
+          "pinyin": "Yǒu rén yìng bī zhe wǒ zhíxíng xuéxí jìhuà, yě méi rén wèn wǒ wèishà yào xué tā, yǐjí wǒ de dānwèi, shēnfèn, bāokuò xīnshuǐ — wǒ jiùshì ge yǔyán xuéxízhě, nǐ guǎn wǒ zhèxiē gànma?"
+        },
+        {
+          "personnage": null,
+          "texte": "我的学习方式绝对对学习效果有利，当然弊端也不少：有利的方面如上所说，弊端在于高兴了拼命学一阵子，不高兴了就搁在一边。有时还前后颠倒，因为后面那课的话题太诱惑我了。但是，利弊权衡，利还是大于弊。因为我总能在忘我的快乐中，津津有味地享受学习。",
+          "traduction": "Ma méthode d'apprentissage est absolument bénéfique pour l'efficacité de l'étude, bien sûr, elle a aussi pas mal d'inconvénients : les avantages sont ceux mentionnés ci-dessus, les inconvénients sont que quand je suis de bonne humeur, j'étudie à fond pendant un moment, et quand je ne le suis pas, je mets ça de côté. Parfois, je bouleverse même l'ordre, parce que le sujet de la leçon suivante m'attire trop. Mais, en pesant le pour et le contre, les avantages l'emportent toujours sur les inconvénients. Parce que je peux toujours profiter de l'apprentissage avec plaisir, en oubliant tout.",
+          "pinyin": "Wǒ de xuéxí fāngshì juéduì duì xuéxí xiàoguǒ yǒu lì, dāngrán bìduān yě bù shǎo: Yǒulì de fāngmiàn rú shàng suǒ shuō, bìduān zàiyú gāoxìng le pīnmìng xué yī zhènzi, bù gāoxìng le jiù gē zài yībiān. Yǒushí hái qiánhòu diāndǎo, yīnwèi hòumiàn nà kè de huàtí tài yòuhuò wǒ le. Dànshì, lìbì quánhéng, lì háishi dàyú bì. Yīnwèi wǒ zǒng néng zài wàngwǒ de kuàilè zhōng, jīnjīn yǒu wèile de xiǎngshòu xuéxí."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "迫不及待",
+          "traduction": "trop impatient pour attendre, brûler d'envie de faire qch.",
+          "pinyin": "pòbùjídài",
+          "nature": "v."
+        },
+        {
+          "mot": "依靠",
+          "traduction": "compter sur, dépendre de",
+          "pinyin": "yīkào",
+          "nature": "v."
+        },
+        {
+          "mot": "借助",
+          "traduction": "avoir l'aide de, s'appuyer sur",
+          "pinyin": "jièzhù",
+          "nature": "v."
+        },
+        {
+          "mot": "勉强",
+          "traduction": "se débrouiller avec effort, faire avec difficulté",
+          "pinyin": "miǎnqiáng",
+          "nature": "adj."
+        },
+        {
+          "mot": "机构",
+          "traduction": "organisation, institution",
+          "pinyin": "jīgòu",
+          "nature": "n."
+        },
+        {
+          "mot": "栋",
+          "traduction": "classificateur pour les bâtiments",
+          "pinyin": "dòng",
+          "nature": "m."
+        },
+        {
+          "mot": "兴致勃勃",
+          "traduction": "plein d'enthousiasme, de bonne humeur",
+          "pinyin": "xìngzhì bóbó",
+          "nature": "adj."
+        },
+        {
+          "mot": "专程",
+          "traduction": "voyage spécial",
+          "pinyin": "zhuānchéng",
+          "nature": "adv."
+        },
+        {
+          "mot": "修养",
+          "traduction": "culture de soi, éducation",
+          "pinyin": "xiūyǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "接连",
+          "traduction": "à la suite, successivement",
+          "pinyin": "jiēlián",
+          "nature": "adv."
+        },
+        {
+          "mot": "涉及",
+          "traduction": "impliquer, concerner",
+          "pinyin": "shèjí",
+          "nature": "v."
+        },
+        {
+          "mot": "隐私",
+          "traduction": "vie privée",
+          "pinyin": "yīnsī",
+          "nature": "n."
+        },
+        {
+          "mot": "反感",
+          "traduction": "dégoûté, avoir de l'antipathie",
+          "pinyin": "fǎngǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "火药",
+          "traduction": "poudre à canon",
+          "pinyin": "huǒyào",
+          "nature": "n."
+        },
+        {
+          "mot": "忍耐",
+          "traduction": "se retenir, faire preuve de patience",
+          "pinyin": "rěnnài",
+          "nature": "v."
+        },
+        {
+          "mot": "着想",
+          "traduction": "considérer, penser à",
+          "pinyin": "zhuóxiǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "策划",
+          "traduction": "planifier, élaborer un plan",
+          "pinyin": "cèhuà",
+          "nature": "v."
+        },
+        {
+          "mot": "达成",
+          "traduction": "atteindre, réaliser",
+          "pinyin": "dá chéng",
+          "nature": "v."
+        },
+        {
+          "mot": "口气",
+          "traduction": "ton, manière de parler",
+          "pinyin": "kǒuqì",
+          "nature": "n."
+        },
+        {
+          "mot": "缓和",
+          "traduction": "atténué, adouci, apaisé",
+          "pinyin": "huǎnhé",
+          "nature": "adj."
+        },
+        {
+          "mot": "随意",
+          "traduction": "librement, à volonté",
+          "pinyin": "suíyì",
+          "nature": "adj."
+        },
+        {
+          "mot": "而已",
+          "traduction": "rien de plus, seulement",
+          "pinyin": "éryǐ",
+          "nature": "part."
+        },
+        {
+          "mot": "设置",
+          "traduction": "mettre en place, établir",
+          "pinyin": "shèzhì",
+          "nature": "v."
+        },
+        {
+          "mot": "动力",
+          "traduction": "motivation, élan",
+          "pinyin": "dònglì",
+          "nature": "n."
+        },
+        {
+          "mot": "固然",
+          "traduction": "certes, il est vrai que",
+          "pinyin": "gùrán",
+          "nature": "conj."
+        },
+        {
+          "mot": "恳切",
+          "traduction": "sincère, pressant",
+          "pinyin": "kěnqiè",
+          "nature": "adj."
+        },
+        {
+          "mot": "无非",
+          "traduction": "rien d'autre que, seulement",
+          "pinyin": "wúfēi",
+          "nature": "adv."
+        },
+        {
+          "mot": "知音",
+          "traduction": "personne qui apprécie profondément les talents de qqn, ami intime",
+          "pinyin": "zhīyīn",
+          "nature": "n."
+        },
+        {
+          "mot": "客户",
+          "traduction": "client",
+          "pinyin": "kèhù",
+          "nature": "n."
+        },
+        {
+          "mot": "持久",
+          "traduction": "durable, persistant",
+          "pinyin": "chíjiǔ",
+          "nature": "adj."
+        },
+        {
+          "mot": "崩溃",
+          "traduction": "s'effondrer, s'écrouler",
+          "pinyin": "bēngkuì",
+          "nature": "v."
+        },
+        {
+          "mot": "果断",
+          "traduction": "résolu, décisif",
+          "pinyin": "guǒduàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "斩钉截铁",
+          "traduction": "ferme et décisif",
+          "pinyin": "zhǎndīng-jiétiě",
+          "nature": "adj."
+        },
+        {
+          "mot": "思维",
+          "traduction": "pensée, réflexion",
+          "pinyin": "sīwéi",
+          "nature": "n."
+        },
+        {
+          "mot": "搭",
+          "traduction": "correspondre, aller avec",
+          "pinyin": "dā",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“而已”，particule, est utilisée à la fin d'une phrase déclarative pour minimiser ou alléger la portée de l'énoncé. Elle est souvent utilisée avec des mots tels que “不过 (búguò), 只 (zhǐ), 只是 (zhǐshì), 仅 (jǐn)”. On dit aussi “罢了 (bàle), 就是了 (jiùshì le)”.",
+      "sous_points": [
+        {
+          "structure": "[...] + 而已",
+          "description": "“而已”，particule, est utilisée à la fin d'une phrase déclarative pour minimiser ou alléger la portée de l'énoncé. Elle est souvent utilisée avec des mots tels que “不过 (búguò), 只 (zhǐ), 只是 (zhǐshì), 仅 (jǐn)”. On dit aussi “罢了 (bàle), 就是了 (jiùshì le)”.",
+          "exemples": [
+            {
+              "texte": "你怎么做的，谁心里都明白，大家不过嘴上说说而已。",
+              "traduction": "Comment tu as fait, tout le monde le sait, tout le monde ne fait que le dire du bout des lèvres.",
+              "pinyin": "Nǐ zěnme zuò de, shéi xīnli dōu míngbai, dàjiā búguò zuǐshàng shuōshuo éryǐ."
+            },
+            {
+              "texte": "他的工作是警察，写小说仅仅是他的业余爱好而已。",
+              "traduction": "Son travail est policier, écrire des romans n'est qu'un de ses passe-temps.",
+              "pinyin": "Tā de gōngzuò shì jǐngchá, xiě xiǎoshuō jǐnjǐn shì tā de yèyú àihào éryǐ."
+            },
+            {
+              "texte": "我没什么具体目标。就是找一个班插班听课，随意学学而已。",
+              "traduction": "Je n'ai pas d'objectif précis. C'est juste trouver une classe pour m'y insérer et suivre les cours, apprendre un peu au hasard, c'est tout.",
+              "pinyin": "Wǒ méishénme jùtǐ mùbiāo. Jiùshì zhǎo yī ge bān chābān tīngkè, suíyì xuéxué éryǐ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“固然” (gùrán), conjonction, sert à confirmer un fait. Elle est placée dans la première proposition.",
+      "sous_points": [
+        {
+          "structure": "固然..., 可是/但是/却/然而...",
+          "description": "La proposition suivante exprime un tournant, présentant un fait opposé. La deuxième proposition est souvent accompagnée de mots tels que “可是 (kěshì), 但是 (dànshì), 却 (què), 然而 (rán'ér)”.",
+          "exemples": [
+            {
+              "texte": "没有目标就缺乏动力，这道理我固然懂，可是，我的确说不出她所说的目标。",
+              "traduction": "Sans objectif, il manque de motivation, j'admets que je comprends ce principe, mais je ne pouvais vraiment pas énoncer l'objectif qu'elle mentionnait.",
+              "pinyin": "Méiyǒu mùbiāo jiù quēfá dònglì, zhè dàolǐ wǒ gùrán dǒng, kěshì, wǒ díquè shuō bu chū tā suǒ shuō de mùbiāo."
+            },
+            {
+              "texte": "这么做，好固然是好，可是又费时间，成本又高，肯定不行。",
+              "traduction": "Faire cela, c'est bien, certes, mais cela prend du temps et coûte cher, ce n'est certainement pas faisable.",
+              "pinyin": "Zhème zuò, hǎo gùrán shì hǎo, kěshì yòu fèi shíjiān, chéngběn yòu gāo, kěndìng bùxíng."
+            }
+          ]
+        },
+        {
+          "structure": "固然..., 也...",
+          "description": "La proposition suivante fait suite à la première, présentant un autre fait qui doit également être reconnu. Le sens de la transition est plus léger, l'accent est mis sur la deuxième proposition, souvent accompagnée de “也 (yě)”, et parfois de “但是 (dànshì), 可是 (kěshì)”.",
+          "exemples": [
+            {
+              "texte": "考上大学固然好，没考上大学也不是就没有出路了。",
+              "traduction": "Réussir l'examen d'entrée à l'université est certes bien, mais ne pas le réussir ne signifie pas qu'il n'y a pas d'issue.",
+              "pinyin": "Kǎo shàng dàxué gùrán hǎo, méi kǎo shàng dàxué yě bù shì jiù méiyǒu chūlù le."
+            },
+            {
+              "texte": "上世纪末兴起的积极心理学运动，固然有心理学自身发展要求的原因，另一方面也是时代发展的必然。",
+              "traduction": "Le mouvement de psychologie positive qui a émergé à la fin du siècle dernier, bien qu'il y ait des raisons liées aux exigences de développement de la psychologie elle-même, est d'autre part une conséquence inévitable du développement de l'époque.",
+              "pinyin": "Shàng shìjì mò xīngqǐ de jījí xīnlǐxué yùndòng, gùrán yǒu xīnlǐxué zìshēn fāzhǎn yāoqiú de yuányīn, lìng yī fāngmiàn yě shì shídài fāzhǎn de bìrán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“无非” (wúfēi), adverbe, indique que la portée ne dépassera pas une certaine limite, signifiant “seulement, rien d'autre que”. Il a la connotation de minimiser ou d'alléger l'importance d'une affaire.",
+      "sous_points": [
+        {
+          "structure": "无非 + [verbe/phrase]",
+          "description": "“无非” (wúfēi), adverbe, indique que la portée ne dépassera pas une certaine limite, signifiant “seulement, rien d'autre que”. Il a la connotation de minimiser ou d'alléger l'importance d'une affaire.",
+          "exemples": [
+            {
+              "texte": "他这么努力地工作，无非想多挣些钱，让妻子、孩子生活得更舒适。",
+              "traduction": "Il travaille si dur, ce n'est rien d'autre que pour gagner plus d'argent et permettre à sa femme et à ses enfants de vivre plus confortablement.",
+              "pinyin": "Tā zhème nǔlì de gōngzuò, wúfēi xiǎng duō zhèng xiē qián, ràng qīzi, háizi shēnghuó de gèng shūshì."
+            },
+            {
+              "texte": "我喜欢这个国家的文化，学习语言无非是为了看原文电影、读文学作品……",
+              "traduction": "J'aime la culture de ce pays, et apprendre la langue n'est rien d'autre que pour regarder des films en version originale et lire des œuvres littéraires...",
+              "pinyin": "Wǒ xǐhuan zhè ge guójiā de wénhuà, xuéxí yǔyán wúfēi shì wèile kàn yuánwén diànyǐng, dú wénxué zuòpǐn……"
+            },
+            {
+              "texte": "我们把汉语口语称作“说的汉语”，把汉语书面语称作“看的汉语”，无非是强调汉语两种不同的语言形式具有不同的特性和使用场合。",
+              "traduction": "Nous appelons le chinois parlé \"le chinois que l'on parle\" et le chinois écrit \"le chinois que l'on lit\", ce n'est rien d'autre que pour souligner que les deux formes linguistiques différentes du chinois possèdent des caractéristiques et des contextes d'utilisation différents.",
+              "pinyin": "Wǒmen bǎ Hànyǔ kǒuyǔ chēngzuò “shuō de Hànyǔ”, bǎ Hànyǔ shūmiànyǔ chēngzuò “kàn de Hànyǔ”, wúfēi shì qiángdiào Hànyǔ liǎng zhǒng bùtóng de yǔyán xíngshì jùyǒu bùtóng de tèxìng hé shǐyòng chǎnghé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "« Composants manquants » (成分残缺) désigne l'omission de parties qui ne devraient pas être omises dans une phrase, ce qui rend la structure de la phrase incomplète et affecte la précision de l'expression.",
+      "sous_points": [
+        {
+          "structure": "成分残缺 (chénfèn cánquē)",
+          "description": "Ce type de phrase erronée est caractérisé par l'omission d'éléments essentiels, ce qui rend la structure de la phrase incomplète et nuit à l'exactitude du sens. Par exemple, il peut s'agir de l'omission du sujet, du prédicat, du complément ou de l'objet.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

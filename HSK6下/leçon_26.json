@@ -1,0 +1,340 @@
+{
+  "leçon": 26,
+  "titre": "奇异的灯光",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "传说古代有个爱书如命的读书人，每当他捧起书本就像是走进了知识的海洋，天文地理、儒家经典、传记散文、历代诗词，都会使他着迷。历史文化的长期熏陶，使他思维敏捷，胸怀宽广。冬季使人不堪忍受的严寒以及炎热夏天蚊子的骚扰都没有影响他读书的热情，唯独让他发愁的是家境贫乏，日子过得艰难，晚上看书别说蜡烛了，就是灯油也要节省着用。",
+          "traduction": "La légende raconte qu'il y avait un érudit dans l'Antiquité qui aimait les livres plus que sa propre vie. Chaque fois qu'il prenait un livre, c'était comme s'il entrait dans un océan de connaissances. L'astronomie, la géographie, les classiques confucéens, les biographies, les essais et la poésie des dynasties passées le fascinaient. Le long bain dans la culture et l'histoire lui avait donné une pensée agile et un esprit ouvert. Le froid insupportable de l'hiver et le harcèlement des moustiques pendant les étés chauds n'affectaient pas son enthousiasme pour la lecture. La seule chose qui le préoccupait était sa pauvreté, rendant sa vie difficile. Le soir, pour lire, sans parler des bougies, même l'huile de lampe devait être utilisée avec parcimonie.",
+          "pinyin": "Chuánshuō gǔdài yǒu ge àishū rùmìng de dúshūrén, měidāng tā pěngqǐ shūběn jiù xiàngshì zǒujìn le zhīshí de hǎiyáng, tiānwén dìlǐ, rújiā jīngdiǎn, zhuànjì sǎnwén, lìdài shīcí, dōu huì shǐ tā zháomí. Lìshǐ wénhuà de chángqī xūntáo, shǐ tā sīwéi mínjié, xiōnghuái kuāngguǎng. Dōngjì shǐ rén bùkān rěshòu de yánhán yǐjí yánrè xiàtiān wénzi de sāorǎo dōu méiyǒu yǐngxiǎng tā dúshū de rèqíng, wéidú ràng tā fāchóu de shì jiājìng pínfá, rìzi guò de jiānnán, wǎnshàng kànshū biéshuō làzhú le, jiùshì dēngyóu yě yào jiéshěng zheyòng."
+        },
+        {
+          "personnage": null,
+          "texte": "又是一个闷热的夏夜，窗外阵阵热浪袭来，汗珠顺着脸往下流，脸上痒痒的，像有蚂蚁在爬，他用手擦了擦汗，依然沉醉在书本里。由于坐得太久，他的颈椎有些麻木，屁股酸痛，他晃了晃头，用手揉了揉麻木的脖子，掷了掷屁股，换个姿势，顿时麻木的部位恢复了知觉，他依旧沉浸在读书的快乐中。是啊，只要有书读，挨饿受冻他都不怕；只要有书陪伴，他就感觉幸福、美满，像是生活在天堂。",
+          "traduction": "C'était encore une nuit d'été étouffante. Des vagues de chaleur venaient de la fenêtre, la sueur coulait le long de son visage, qui le démangeait comme si des fourmis y grimpaient. Il essuya sa sueur avec la main, toujours absorbé par son livre. Ayant été assis trop longtemps, ses vertèbres cervicales étaient un peu engourdies et son derrière lui faisait mal. Il secoua la tête, frotta son cou engourdi, et remua son derrière pour changer de position. Soudain, les parties engourdies retrouvèrent leur sensation, et il continua de s'immerger dans la joie de la lecture. Oui, tant qu'il avait des livres à lire, il n'avait pas peur de la faim ni du froid; tant qu'il avait des livres pour compagnie, il se sentait heureux et comblé, comme s'il vivait au paradis.",
+          "pinyin": "Yòu shì yī ge mènrè de xiàyè, chuāngwài zhènzhèn rèlàng xílái, hànzhū shùnzhe liǎn wǎng xià liú, liǎnshàng yǎngyǎng de, xiàng yǒu mǎyǐ zài pá, tā yòng shǒu cā le cā hàn, yīrán chénzuì zài shūběn lǐ. Yóuyú zuò de tàijiǔ, tā de jǐngzhuī yǒuxiē mámù, pìgu suāntòng, tā huàng le huàng tóu, yòng shǒu róu le róu mámù de bózi, zhì le zhì pìgu, huàn ge zīshì, dùnshí mámù de bùwèi huīfù le zhījué, tā yījiù chénjìn zài dúshū de kuàilè zhōng. Shì a, zhǐyào yǒu shū dú, ái'è shòudòng tā dōu bùpà; zhǐyào yǒu shū péibàn, tā jiù gǎnjué xìngfú, měimǎn, xiàngshì shēnghuó zài tiāntáng."
+        },
+        {
+          "personnage": null,
+          "texte": "忽然，油灯无力地跳了两下，无声地熄灭了，眼前顿时陷入了黑暗。糟了，一定是灯油没有了，他有些泄气。黑暗中他眯起双眼，极力使自己尽快适应眼前的黑暗。他拿起油灯在耳边摇了摇，灯油耗空了。他放下灯，绝望地凝视着眼前的茫茫黑暗，不知道怎样打发这个漫漫长夜。",
+          "traduction": "Soudain, la lampe à huile vacilla faiblement deux fois, puis s'éteignit sans un bruit, et l'obscurité l'enveloppa instantanément. Zut, il n'y avait plus d'huile de lampe, il était un peu découragé. Dans l'obscurité, il plissa les yeux, s'efforçant de s'adapter le plus rapidement possible à l'obscurité devant lui. Il prit la lampe à huile et la secoua près de son oreille ; l'huile de lampe était épuisée. Il reposa la lampe, fixant désespérément l'immense obscurité devant lui, ne sachant pas comment passer cette longue, longue nuit.",
+          "pinyin": "Hūrán, yóudēng wúlì de tiàole liǎng xià, wúshēng de xīmiè le, yǎnqián dùnshí xiànrù le hēi'àn. Zāole, yīdìng shì dēngyóu méiyǒu le, tā yǒuxiē xièqì. Hēi'àn zhōng tā mīqǐ shuāngyǎn, jí lì shǐ zìjǐ jǐnkuài shìyìng yǎnqián de hēi'àn. Tā náqǐ yóudēng zài ěrbian yáo le yáo, dēngyóu hàokōng le. Tā fàngxià dēng, juéwàng de níngshìzhe yǎnqián de mángmáng hēi'àn, bù zhīdào zěnyàng dǎfā zhège mànmàn chángyè."
+        },
+        {
+          "personnage": null,
+          "texte": "屋子里闷热的空气像是凝固了，烦躁在他身体中蔓延开来，他努力克制着自己的情绪，默默地背诵着刚刚读过的古诗，在头脑中编织着诗中描绘的动人画面，可这种强制的办法没有效果，于是，他打开房门走入了沉沉夜色。",
+          "traduction": "L'air étouffant de la pièce semblait s'être solidifié, et l'irritation se répandait dans son corps. Il s'efforça de maîtriser ses émotions, récitant silencieusement les poèmes anciens qu'il venait de lire, tissant dans son esprit les scènes émouvantes décrites dans les poèmes. Mais cette méthode forcée n'eut aucun effet, alors il ouvrit la porte de sa chambre et s'enfonça dans la nuit profonde.",
+          "pinyin": "Wūzi lǐ mènrè de kōngqì xiàngshì nínggù le, fánzào zài tā shēntǐ zhōng mànyán kāilái, tā nǔlì kèzhìzhe zìjǐ de qíngxù, mòmò de bèisòngzhe gānggāng dúguò de gǔshī, zài tóunǎo zhōng biānzhīzhe shī zhōng miáohuì de dòngrén huàmiàn, kě zhè zhǒng qiángzhì de bàndú méiyǒu xiàoguǒ, yúshì, tā dǎkāi fángmén zǒurù le chénchén yèsè."
+        },
+        {
+          "personnage": null,
+          "texte": "夏日的夜十分美丽，一闪一闪的星星镶嵌在夜空中，偶尔还会吹来一阵凉风。他漫步在田野中，欣赏着美丽的夜景，忽然他被眼前的情形吸引住了，只见一大群萤火虫在低空盘旋飞舞，来来回回地飞。萤火虫的尾巴都有亮光在闪烁，成为黑暗中唯一耀眼的光芒。",
+          "traduction": "La nuit d'été était d'une grande beauté, des étoiles scintillantes incrustées dans le ciel nocturne, et parfois une brise fraîche soufflait. Il se promenait dans les champs, admirant le magnifique paysage nocturne. Soudain, il fut attiré par la scène devant ses yeux : il vit un grand groupe de lucioles tourbillonner et voler à basse altitude, allant et venant. Les queues des lucioles scintillaient de lumière, devenant la seule lueur éblouissante dans l'obscurité.",
+          "pinyin": "Xiàrì de yè shífēn měilì, yī shǎn yī shǎn de xīngxīng xiāngqiàn zài yèkōng zhōng, ǒu'ěr hái huì chuīlái yīzhèn liángfēng. Tā mànbù zài tiányě zhōng, xīnshǎngzhe měilì de yèjǐng, hūrán tā bèi yǎnqián de qíngxíng xīyǐn zhù le, zhǐ jiàn yī dàqún yínghuǒchóng zài dīkōng pánxuán fēiwǔ, lái lái huíhuí de fēi. Yínghuǒchóng de wěibā dōu yǒu liàngguāng zài shǎnshuò, chéngwéi hēi'àn zhōng wéiyī yàoyǎn de guāngmáng."
+        },
+        {
+          "personnage": null,
+          "texte": "他跟在萤火虫后面。忽然一只萤火虫飞到了眼前，他伸手一捞，把它握在了手心，摊开手掌，哇，萤火虫还老老实实地待在那里，尾部依旧闪着亮光，也许那亮光只能用毫米计算，可却还算明亮。瞬间，他头脑中迸发出一个想法：“如果将许多萤火虫集中在一起，不就成灯了吗？”他决定试一试。他找了个薄布做的布兜，抓了一些萤火虫放在里面，然后将柴口扎住，把口袋吊起来，一个“灯笼”就做成啦，虽然没有油灯亮，看书还是勉强可以的，从此，萤火虫做成的“灯”就夜夜陪伴着他。",
+          "traduction": "Il suivit les lucioles. Soudain, une luciole vola devant lui. Il tendit la main, l'attrapa et la tint dans sa paume. Il ouvrit sa main, et wow, la luciole restait docilement là, sa queue scintillait toujours. Peut-être que cette lumière ne pouvait être mesurée qu'en millimètres, mais elle était tout de même assez brillante. Instantanément, une idée jaillit dans son esprit : « Si je rassemble beaucoup de lucioles, cela ne ferait-il pas une lampe ? » Il décida d'essayer. Il trouva une petite pochette en tissu fin, y attrapa quelques lucioles, puis en noua l'ouverture et suspendit le sac. Une « lanterne » était faite ! Bien qu'elle ne soit pas aussi lumineuse qu'une lampe à huile, elle permettait tout juste de lire. À partir de ce jour, la « lampe » faite de lucioles l'accompagna chaque nuit.",
+          "pinyin": "Tā gēn zài yínghuǒchóng hòumiàn. Hūrán yī zhī yínghuǒchóng fēidào le yǎnqián, tā shēnshǒu yī lāo, bǎ tā wò zài le shǒuxīn, tānkāi shǒuzhǎng, wā, yínghuǒchóng hái lǎolǎoshíshí de dàizài nàlǐ, wěibù yījiù shǎnzhe liàngguāng, yěxǔ nà liàngguāng zhǐnéng yòng háomǐ jìsuàn, kě què hái suàn míngliàng. Shùnjiān, tā tóunǎo zhōng bèngfā chū yī ge xiǎngfǎ: “Rúguǒ jiāng xǔduō yínghuǒchóng jízhōng zài yīqǐ, bù jiù chéng dēng le ma?” Tā juédìng shì yī shì. Tā zhǎo le ge báobù zuò de bùdōu, zhuā le yīxiē yínghuǒchóng fàng zài lǐmiàn, ránhòu jiāng chái kǒu zāzhù, bǎ kǒudài diàoqǐlái, yī ge “dēnglóng” jiù zuòchéng la, suīrán méiyǒu yóudēng liàng, kànshū háishì miǎnqiáng kěyǐ de, cóngcǐ, yínghuǒchóng zuòchéng de “dēng” jiù yèyè péibànzhe tā."
+        },
+        {
+          "personnage": null,
+          "texte": "他虽然不是天才，没有过人的天赋，但是日复一日的努力，使他的学识与日俱增，最后终于成为知名学者。",
+          "traduction": "Bien qu'il ne fût pas un génie et n'eût pas de talent extraordinaire, ses efforts quotidiens firent croître ses connaissances de jour en jour, et il finit par devenir un érudit renommé.",
+          "pinyin": "Tā suīrán búshì tiāncái, méiyǒu guòrén de tiānfù, dànshì rìfùyīrì de nǔlì, shǐ tā de xuéshí yǔrìjùzēng, zuìhòu zhōngyú chéngwéi zhīmíng xuézhě."
+        },
+        {
+          "personnage": null,
+          "texte": "生活贫困并不可怕，可怕的是思想贫困、精神贫困、智慧贫困。贫困的经历在有些人那儿可以成为财富，成为奋斗拼搏的动力和源泉。",
+          "traduction": "La pauvreté matérielle n'est pas effrayante ; ce qui est effrayant, c'est la pauvreté de pensée, la pauvreté spirituelle et la pauvreté de sagesse. Pour certaines personnes, l'expérience de la pauvreté peut devenir une richesse, une force motrice et une source d'inspiration pour lutter et persévérer.",
+          "pinyin": "Shēnghuó pínkùn bìng bù kěpà, kěpà de shì sīxiǎng pínkùn, jīngshén pínkùn, zhìhuì pínkùn. Pínkùn de jīnglì zài yǒuxiē rén nà'er kěyǐ chéngwéi cáifù, chéngwéi fèndòu pīnbó de dònglì hé yuánquán."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "蚂蚁",
+      "traduction": "fourmi",
+      "pinyin": "mǎyǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "蚊子",
+      "traduction": "moustique",
+      "pinyin": "wénzi",
+      "nature": "n."
+    },
+    {
+      "mot": "萤火虫",
+      "traduction": "luciole",
+      "pinyin": "yínghuǒchóng",
+      "nature": "n."
+    },
+    {
+      "mot": "油灯",
+      "traduction": "lampe à huile",
+      "pinyin": "yóudēng",
+      "nature": "n."
+    },
+    {
+      "mot": "蜡烛",
+      "traduction": "bougie",
+      "pinyin": "làzhú",
+      "nature": "n."
+    },
+    {
+      "mot": "捧",
+      "traduction": "tenir à deux mains",
+      "pinyin": "pěng",
+      "nature": "v."
+    },
+    {
+      "mot": "天文",
+      "traduction": "astronomie",
+      "pinyin": "tiānwén",
+      "nature": "n."
+    },
+    {
+      "mot": "儒家",
+      "traduction": "confucianisme",
+      "pinyin": "Rújiā",
+      "nature": "n."
+    },
+    {
+      "mot": "传记",
+      "traduction": "biographie",
+      "pinyin": "zhuànjì",
+      "nature": "n."
+    },
+    {
+      "mot": "散文",
+      "traduction": "prose",
+      "pinyin": "sǎnwén",
+      "nature": "n."
+    },
+    {
+      "mot": "历代",
+      "traduction": "dynasties successives, à travers les âges, de tout temps",
+      "pinyin": "lìdài",
+      "nature": "n."
+    },
+    {
+      "mot": "着迷",
+      "traduction": "être fasciné, être captivé",
+      "pinyin": "zháomí",
+      "nature": "v."
+    },
+    {
+      "mot": "熏陶",
+      "traduction": "cultiver, édifier",
+      "pinyin": "xūntáo",
+      "nature": "v."
+    },
+    {
+      "mot": "胸怀",
+      "traduction": "esprit, cœur, ambition",
+      "pinyin": "xiōnghuái",
+      "nature": "n."
+    },
+    {
+      "mot": "不堪",
+      "traduction": "ne pas pouvoir supporter, ne pas pouvoir endurer",
+      "pinyin": "bùkān",
+      "nature": "v."
+    },
+    {
+      "mot": "炎热",
+      "traduction": "canicule, brûlant",
+      "pinyin": "yánrè",
+      "nature": "adj."
+    },
+    {
+      "mot": "骚扰",
+      "traduction": "harceler",
+      "pinyin": "sāorǎo",
+      "nature": "v."
+    },
+    {
+      "mot": "贫乏",
+      "traduction": "pauvre, insuffisant",
+      "pinyin": "pínfá",
+      "nature": "adj."
+    },
+    {
+      "mot": "艰难",
+      "traduction": "difficile, ardu",
+      "pinyin": "jiānnán",
+      "nature": "adj."
+    },
+    {
+      "mot": "颈椎",
+      "traduction": "vertèbres cervicales",
+      "pinyin": "jǐngzhuī",
+      "nature": "n."
+    },
+    {
+      "mot": "揉",
+      "traduction": "frotter",
+      "pinyin": "róu",
+      "nature": "v."
+    },
+    {
+      "mot": "挪",
+      "traduction": "déplacer, bouger",
+      "pinyin": "nuó",
+      "nature": "v."
+    },
+    {
+      "mot": "屁股",
+      "traduction": "hanche, fesses",
+      "pinyin": "pìgu",
+      "nature": "n."
+    },
+    {
+      "mot": "知觉",
+      "traduction": "conscience, sensation",
+      "pinyin": "zhījué",
+      "nature": "n."
+    },
+    {
+      "mot": "挨",
+      "traduction": "souffrir, endurer",
+      "pinyin": "ái",
+      "nature": "v."
+    },
+    {
+      "mot": "美满",
+      "traduction": "heureux, parfaitement satisfaisant",
+      "pinyin": "měimǎn",
+      "nature": "adj."
+    },
+    {
+      "mot": "天堂",
+      "traduction": "paradis, ciel",
+      "pinyin": "tiāntáng",
+      "nature": "n."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le mot \"别说\" (biéshuō), une conjonction, est utilisée dans des phrases complexes pour exprimer une concession. Elle met l'accent sur une personne ou une chose en réduisant l'importance d'une autre. Elle est souvent utilisée avec \"连…\", \"就是/即使…\" et est principalement employée dans la langue parlée.",
+      "sous_points": [
+        {
+          "structure": "别说 A 了，就是/连 B 也…",
+          "description": "Utilisé pour indiquer que quelque chose est vrai pour B, et encore plus vrai pour A.",
+          "exemples": [
+            {
+              "texte": "晚上看书别说蜡烛了，就是灯油也要节省着用。",
+              "traduction": "Le soir, pour lire, sans parler des bougies, même l'huile de lampe devait être utilisée avec parcimonie.",
+              "pinyin": "Wǎnshàng kànshū biéshuō làzhú le, jiùshì dēngyóu yě yào jiéshěng zheyòng."
+            },
+            {
+              "texte": "我认识的那点儿字，别说写小说了，看小说都看不下来。",
+              "traduction": "Les quelques caractères que je connais, sans parler d'écrire des romans, je ne peux même pas lire de romans.",
+              "pinyin": "Wǒ rènshí de nà diǎnr zì, biéshuō xiě xiǎoshuō le, kàn xiǎoshuō dōu kànbuxiàlái."
+            },
+            {
+              "texte": "工厂管理很严，别说外人，即使本厂的人也不能在各个车间乱跑。",
+              "traduction": "La gestion de l'usine est très stricte ; sans parler des étrangers, même le personnel de l'usine n'est pas autorisé à courir dans les différents ateliers.",
+              "pinyin": "Gōngchǎng guǎnlǐ hěn yán, biéshuō wàirén, jíshǐ běnchǎng de rén yě bùnéng zài gège chējiān luànpǎo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Certains verbes peuvent être redoublés en suivant le modèle AABB, comme “打打闹闹” (dǎdǎ nàonào), “进进出出” (jīnjīn chūchū), “来来往往” (lái lái wǎngwǎng), “拉拉扯扯” (lālā chěchě), “比比划划” (bǐbǐ huàhuà), etc. Parfois, deux mots sémantiquement liés peuvent aussi être utilisés de cette manière, comme “嘻嘻哈哈” (xīxī hāhā), “磕磕碰碰” (kēkē pèngpèng), “拖拖拉拉” (tuōtuō lālā), etc. Lorsque les verbes sont utilisés ainsi, leur forme et leur fonction sont très similaires à celles des adjectifs. Quand ils sont le prédicat, ils sont souvent suivis de “的” (de) ; quand ils sont l'adverbe, ils sont souvent suivis de “地” (de).",
+      "sous_points": [
+        {
+          "structure": "AABB (verbe redoublé)",
+          "description": "Verbes ou paires de mots liés redoublés pour décrire une action continue, répétée ou une manière d'être, souvent avec une nuance informelle ou légère. Ils peuvent fonctionner comme adjectifs ou adverbes.",
+          "exemples": [
+            {
+              "texte": "小孩子就喜欢打打闹闹，磕磕碰碰是难免的，过几天就好了，别担心。",
+              "traduction": "Les enfants aiment juste jouer et se chamailler, les bosses et les égratignures sont inévitables, ils iront mieux dans quelques jours, ne vous inquiétez pas.",
+              "pinyin": "Xiǎoháizi jiù xǐhuān dǎdǎ nàonào, kēkē pèngpèng shì nánmiǎn de, guò jǐ tiān jiù hǎo le, bié dānxīn."
+            },
+            {
+              "texte": "虽说她已经是大人了，可整天还是蹦蹦跳跳，说说笑笑的。",
+              "traduction": "Bien qu'elle soit déjà adulte, elle saute et bondit, bavarde et rit toute la journée.",
+              "pinyin": "Suīshuō tā yǐjīng shì dàrén le, kě zhěngtiān háishì bèngbèng tiàotiào, shuōshuō xiàoxiào de."
+            },
+            {
+              "texte": "只见一大群萤火虫在低空盘旋飞舞，来来回回地飞。",
+              "traduction": "On vit un grand groupe de lucioles tourbillonner et voler à basse altitude, allant et venant.",
+              "pinyin": "Zhǐ jiàn yī dàqún yínghuǒchóng zài dīkōng pánxuán fēiwǔ, lái lái huíhuí de fēi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Bien que '挨' (ái) et '受' (shòu) puissent tous deux signifier 'souffrir' ou 'endurer', ils ont des nuances différentes. '挨' implique souvent d'être passivement soumis à quelque chose de désagréable, une difficulté physique ou une punition. '受' est plus général, signifiant 'recevoir' ou 'expérimenter' un état, une action ou une conséquence, qui peut être positive ou négative, et est souvent utilisé dans des contextes plus formels ou pour des expériences générales.",
+      "sous_points": [
+        {
+          "structure": "Distinction entre 挨 (ái) et 受 (shòu)",
+          "description": "Distinction des usages entre les verbes '挨' et '受' à travers des exemples.",
+          "exemples": [
+            {
+              "texte": "这次地震中，人民的生命财产受到很大损失。",
+              "traduction": "Lors de ce tremblement de terre, les vies et les biens du peuple ont subi de grandes pertes.",
+              "pinyin": "Zhè cì dìzhèn zhōng, rénmín de shēngmìng cáichǎn shòudào hěn dà sǔnshī."
+            },
+            {
+              "texte": "记得儿时去野外玩儿常常挨蚊子咬。",
+              "traduction": "Je me souviens qu'enfant, quand j'allais jouer à la campagne, je me faisais souvent piquer par les moustiques.",
+              "pinyin": "Jìde érshí qù yěwài wán'er chángcháng ái wénzi yǎo."
+            },
+            {
+              "texte": "因为撒谎，他挨了父亲一顿打。",
+              "traduction": "À cause de son mensonge, il a reçu une fessée de son père.",
+              "pinyin": "Yīnwèi sāhuǎng, tā ái le fùqīn yī dùn dǎ."
+            },
+            {
+              "texte": "您受累，帮我照顾一下孩子好吗？",
+              "traduction": "Vous seriez fatigué, pourriez-vous m'aider à garder l'enfant ?",
+              "pinyin": "Nín shòulèi, bāng wǒ zhàogù yīxià háizi hǎo ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "La figure de style appelée '比喻' (bǐyù), ou comparaison/métaphore, consiste à ne pas décrire directement une chose, mais à utiliser les caractéristiques similaires entre les choses pour la représenter par une image concrète.",
+      "sous_points": [
+        {
+          "structure": "比喻 (Bǐyù) - Comparaison / Métaphore",
+          "description": "Utiliser une image concrète pour décrire une chose en se basant sur les similarités entre elles.",
+          "exemples": [
+            {
+              "texte": "传说古代有个爱书如命的读书人，每当他捧起书本就像是走进了知识的海洋。",
+              "traduction": "La légende raconte qu'il y avait un érudit dans l'Antiquité qui aimait les livres plus que sa propre vie ; chaque fois qu'il prenait un livre, c'était comme s'il entrait dans un océan de connaissances.",
+              "pinyin": "Chuánshuō gǔdài yǒu ge àishū rùmìng de dúshūrén, měidāng tā pěngqǐ shūběn jiù xiàngshì zǒujìn le zhīshí de hǎiyáng."
+            },
+            {
+              "texte": "别人批评你的缺点，就像医生治病一样，是为你好，绝不是和你过不去。",
+              "traduction": "Lorsque les autres critiquent tes défauts, c'est comme un médecin qui soigne une maladie ; c'est pour ton bien, ce n'est absolument pas pour te contrarier.",
+              "pinyin": "Biérén pīpíng nǐ de quēdiǎn, jiù xiàng yīshēng zhìbìng yīyàng, shì wèi nǐ hǎo, jué búshì hé nǐ guòbuqu."
+            },
+            {
+              "texte": "远远的街灯明了，好像闪着无数的明星。天上的明星现了，好像点着无数的街灯。",
+              "traduction": "Les lampadaires lointains s'éclairèrent, comme s'ils scintillaient de millions d'étoiles. Les étoiles dans le ciel apparurent, comme si elles allumaient des millions de lampadaires.",
+              "pinyin": "Yuǎnyuǎn de jiēdēng míng le, hǎoxiàng shǎnzhe wúshù de míngxīng. Tiānshàng de míngxīng xiàn le, hǎoxiàng diǎnzhe wúshù de jiēdēng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

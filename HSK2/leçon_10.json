@@ -1,0 +1,264 @@
+{
+  "leçon": 10,
+  "titre": "别找了，手机在桌子上呢",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "不要看电视了，明天上午还有汉语课呢。",
+          "traduction": "Arrête de regarder la télévision. Demain matin, tu as encore un cours de chinois.",
+          "pinyin": "Búyào kàn diànshì le, míngtiān shàngwǔ hái yǒu Hànyǔ kè ne."
+        },
+        {
+          "personnage": "B",
+          "texte": "看电视对学汉语有帮助。",
+          "traduction": "Regarder la télévision aide à apprendre le chinois.",
+          "pinyin": "Kàn diànshì duì xué Hànyǔ yǒu bāngzhù."
+        },
+        {
+          "personnage": "A",
+          "texte": "明天的课你都准备好了吗？",
+          "traduction": "Es-tu bien préparé(e) pour le cours de demain ?",
+          "pinyin": "Míngtiān de kè nǐ dōu zhǔnbèi hǎo le ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "都准备好了。",
+          "traduction": "Je suis tout à fait préparé(e).",
+          "pinyin": "Dōu zhǔnbèi hǎo le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "课",
+          "traduction": "cours, leçon",
+          "pinyin": "kè",
+          "nature": "n."
+        },
+        {
+          "mot": "帮助",
+          "traduction": "aider",
+          "pinyin": "bāngzhù",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "别看报纸了，医生说你要多休息。",
+          "traduction": "Arrête de lire le journal. Le médecin a dit que tu devais te reposer davantage.",
+          "pinyin": "Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi."
+        },
+        {
+          "personnage": "B",
+          "texte": "好，不看了。给我一杯茶吧。",
+          "traduction": "D'accord, je ne lis plus. Donne-moi une tasse de thé.",
+          "pinyin": "Hǎo, bú kàn le. Gěi wǒ yì bēi chá ba."
+        },
+        {
+          "personnage": "A",
+          "texte": "医生说吃药后两个小时不要喝茶。",
+          "traduction": "Le médecin a dit de ne pas boire de thé pendant les deux heures après avoir pris le médicament.",
+          "pinyin": "Yīshēng shuō chī yào hòu liǎng ge xiǎoshí búyào hē chá."
+        },
+        {
+          "personnage": "B",
+          "texte": "医生还说什么了？",
+          "traduction": "Qu'est-ce que le médecin a dit d'autre ?",
+          "pinyin": "Yīshēng hái shuō shénme le?"
+        },
+        {
+          "personnage": "A",
+          "texte": "医生让你听我的。",
+          "traduction": "Le médecin t'a dit de m'écouter.",
+          "pinyin": "Yīshēng ràng nǐ tīng wǒ de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "别",
+          "traduction": "ne pas faire (impératif négatif)",
+          "pinyin": "bié",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你怎么买了这么多东西啊？",
+          "traduction": "Comment se fait-il que tu aies acheté tant de choses ?",
+          "pinyin": "Nǐ zěnme mǎi le zhème duō dōngxi a?"
+        },
+        {
+          "personnage": "B",
+          "texte": "哥哥今天中午回来吃饭。",
+          "traduction": "Notre grand frère revient déjeuner ce midi.",
+          "pinyin": "Gēge jīntiān zhōngwǔ huílái chī fàn."
+        },
+        {
+          "personnage": "A",
+          "texte": "我看看买什么了。羊肉、鸡蛋、面条、西瓜……真不少! 妈妈呢？",
+          "traduction": "Laisse-moi voir ce qui a été acheté. Agneau, œufs, nouilles, pastèque... C'est beaucoup ! Où est maman ?",
+          "pinyin": "Wǒ kànkan mǎi shénme le. Yángròu, jīdàn, miàntiáo, xīguā... zhēn bù shǎo! Māma ne?"
+        },
+        {
+          "personnage": "B",
+          "texte": "正在准备午饭呢!",
+          "traduction": "Elle est en train de préparer le déjeuner !",
+          "pinyin": "Zhèngzài zhǔnbèi wǔfàn ne!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "哥哥",
+          "traduction": "grand frère",
+          "pinyin": "gēge",
+          "nature": "n."
+        },
+        {
+          "mot": "鸡蛋",
+          "traduction": "œuf (de poule)",
+          "pinyin": "jīdàn",
+          "nature": "n."
+        },
+        {
+          "mot": "西瓜",
+          "traduction": "pastèque",
+          "pinyin": "xīguā",
+          "nature": "n."
+        },
+        {
+          "mot": "正在",
+          "traduction": "être en train de",
+          "pinyin": "zhèngzài",
+          "nature": "adv."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "你在找什么？",
+          "traduction": "Que cherches-tu ?",
+          "pinyin": "Nǐ zài zhǎo shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "你看见我的手机了吗？白色的。",
+          "traduction": "As-tu vu mon téléphone portable ? Le blanc.",
+          "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma? Báisè de."
+        },
+        {
+          "personnage": "A",
+          "texte": "别找了，手机在桌子上呢，电脑旁边。",
+          "traduction": "Arrête de chercher, ton téléphone portable est sur la table, à côté de l'ordinateur.",
+          "pinyin": "Bié zhǎo le, shǒujī zài zhuōzi shàng ne, diànnǎo pángbiān."
+        },
+        {
+          "personnage": "B",
+          "texte": "你看见我的衣服了吗？红色的那件。",
+          "traduction": "As-tu vu mes vêtements ? Le vêtement rouge.",
+          "pinyin": "Nǐ kànjiàn wǒ de yīfu le ma? Hóngsè de nà jiàn."
+        },
+        {
+          "personnage": "A",
+          "texte": "那件衣服我帮你洗了，在外边呢。",
+          "traduction": "Je t'ai lavé ce vêtement, il est dehors.",
+          "pinyin": "Nà jiàn yīfu wǒ bāng nǐ xǐ le, zài wàibian ne."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "手机",
+          "traduction": "téléphone portable",
+          "pinyin": "shǒujī",
+          "nature": "n."
+        },
+        {
+          "mot": "洗",
+          "traduction": "laver, baigner",
+          "pinyin": "xǐ",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 5,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "中国人喜欢喝茶。茶不仅好喝，而且对身体有好处。它可以提神醒脑、抵抗衰老、预防疾病，还有减肥的功效。中国茶有很多种，比如，红茶、绿茶、青茶、花茶等。随着季节的不同，人们会选择喝不同的茶。一般来说，春天的时候喝花茶，夏天的时候喝绿茶，秋天的时候喝青茶，冬天的时候喝红茶。\n如果你有机会来中国，一定要体验一下中国的茶文化。",
+          "traduction": "Les Chinois aiment boire du thé. Le thé n'est pas seulement bon à boire, mais il est aussi bon pour la santé. Il peut rafraîchir l'esprit, résister au vieillissement, prévenir les maladies, et a également des effets amincissants. Il existe de nombreux types de thé chinois, par exemple, le thé noir, le thé vert, le thé Oolong (thé bleu-vert), le thé parfumé, etc. Selon les différentes saisons, les gens choisiront de boire des thés différents. En général, on boit du thé parfumé au printemps, du thé vert en été, du thé Oolong en automne et du thé noir en hiver.\nSi vous avez l'occasion de venir en Chine un jour, vous devez absolument faire l'expérience de la culture du thé chinoise.",
+          "pinyin": "Zhōngguórén xǐhuan hē chá. Chá bùjǐn hǎohē, érqiě duì shēntǐ yǒu hǎochu. Tā kěyǐ tíshén xǐngnǎo, dǐkàng shuāilǎo, yùfáng jíbiàng, hái yǒu jiǎnfèi de gōngxiào. Zhōngguó chá yǒu hěnduō zhǒng, bǐrú, hóngchá, lǜchá, qīngchá, huāchá děng. Suízhe jìjié de bùtóng, rénmen huì xuǎnzé hē bùtóng de chá. Yībān lái shuō, chūntiān de shíhou hē huāchá, xiàtiān de shíhou hē lǜchá, qiūtiān de shíhou hē qīngchá, dōngtiān de shíhou hē hóngchá.\nRúguǒ nǐ yǒu jīhuì lái Zhōngguó, yīdìng yào tǐyàn yíxià Zhōngguó de chá wénhuà."
+        }
+      ],
+      "vocabulaire": []
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La phrase impérative “不要……了/别……了”",
+      "sous_points": [
+        {
+          "structure": "不要...了 / 别...了",
+          "description": "Cette structure de phrase est utilisée pour dissuader ou interdire à quelqu'un de faire quelque chose.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La préposition “对”",
+      "sous_points": [
+        {
+          "structure": "对",
+          "description": "La préposition “对” peut indiquer une relation sujet-cible entre des personnes ou des choses.",
+          "exemples": []
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "L'intonation d'une question spécifique",
+      "sous_points": [
+        {
+          "structure": null,
+          "description": "Le pronom interrogatif est accentué, et l'intonation de la partie de la phrase suivant l'accent baisse progressivement.",
+          "exemples": [
+            {
+              "texte": "这是谁的笔？",
+              "traduction": "C'est le stylo de qui ?",
+              "pinyin": "Zhè shì shéi de bǐ?"
+            },
+            {
+              "texte": "你们学校有多少学生？",
+              "traduction": "Combien y a-t-il d'élèves dans votre école ?",
+              "pinyin": "Nǐmen xuéxiào yǒu duōshǎo xuésheng?"
+            },
+            {
+              "texte": "你在找什么？",
+              "traduction": "Que cherches-tu ?",
+              "pinyin": "Nǐ zài zhǎo shénme?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

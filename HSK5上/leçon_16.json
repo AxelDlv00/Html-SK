@@ -1,0 +1,450 @@
+{
+  "leçon": 16,
+  "titre": "体重与节食",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "据报道，医学专家进行了一项新研究，研究发现：由于人们在一周内的营养摄入和饮食模式会影响到他们的体重变化，因此节食者的体重会在一周内上下波动。",
+          "traduction": "Selon les rapports, des experts médicaux ont mené une nouvelle étude, qui a révélé que : comme l'apport nutritionnel et les habitudes alimentaires des gens au cours d'une semaine affectent leurs variations de poids, le poids des personnes au régime fluctue de haut en bas au cours de la semaine.",
+          "pinyin": "Jù bàodào, yīxué zhuānjiā jìnxíng le yī xiàng xīn yánjiū, yánjiū fāxiàn: Yóuyú rénmen zài yī zhōu nèi de yíngyǎng shè'rù hé yǐnshí móshì huì yǐngxiǎng dào tāmen de tǐzhòng biànhuà, yīncǐ jiéshízhě de tǐzhòng huì zài yī zhōu nèi shàngxià bōdòng."
+        },
+        {
+          "personnage": null,
+          "texte": "总共有80名年龄在25-62岁之间的成年人参与了这项研究。研究人员根据他们的相对体重变化将其分为三种类型：体重减轻者、体重增加者和体重保持者。",
+          "traduction": "Au total, 80 adultes âgés de 25 à 62 ans ont participé à cette étude. Les chercheurs les ont classés en trois types selon leurs variations de poids relatives : ceux qui perdent du poids, ceux qui prennent du poids et ceux qui maintiennent leur poids.",
+          "pinyin": "Zǒnggòng yǒu bāshí míng niánlíng zài èrshíwǔ dào liùshí'èr suì zhī jiān de chéngniánrén cānyù le zhè xiàng yánjiū. Yánjiū rényuán gēnjù tāmen de xiāngduì tǐzhòng biànhuà jiāng qí fēn wéi sān zhǒng lèixíng: Tǐzhòng jiǎnqīngzhě, tǐzhòng zēngjiāzhě hé tǐzhòng bǎochízhě."
+        },
+        {
+          "personnage": null,
+          "texte": "这些成年人在每天起床之后、早餐之前称一下自己的体重，为了保证可靠性，只有那些至少连续7天以上称过体重的人才会被纳入分析。",
+          "traduction": "Ces adultes pesaient leur poids chaque jour après le lever et avant le petit-déjeuner. Pour garantir la fiabilité, seuls ceux qui s'étaient pesés pendant au moins 7 jours consécutifs ou plus ont été inclus dans l'analyse.",
+          "pinyin": "Zhèxiē chéngniánrén zài měitiān qǐchuáng zhīhòu, zǎocān zhīqián chēng yī xià zìjǐ de tǐzhòng, wèile bǎozhèng kěkàoxìng, zhǐyǒu nàxiē zhìshǎo liánxù qī tiān yǐshàng chēng guò tǐzhòng de rén cái huì bèi nàrù fēnxī."
+        },
+        {
+          "personnage": null,
+          "texte": "对这些志愿者的跟踪调查时间最短为15天，最长为330天。",
+          "traduction": "Le temps de suivi et d'enquête pour ces volontaires était d'au moins 15 jours et d'au plus 330 jours.",
+          "pinyin": "Duì zhèxiē zhìyuànzhě de gēnzōng diàochá shíjiān zuì duǎn wéi shíwǔ tiān, zuì cháng wéi sānbǎi sāshí tiān."
+        },
+        {
+          "personnage": null,
+          "texte": "研究成果显示：这些人的体重变化表现出清晰的模式，即周末之后体重升高，在工作日体重减轻（周五达到最低点）。",
+          "traduction": "Les résultats de l'étude montrent que les variations de poids de ces personnes présentent un schéma clair : le poids augmente après le week-end et diminue les jours de semaine (atteignant le point le plus bas le vendredi).",
+          "pinyin": "Yánjiū chéngguǒ xiǎnshì: Zhèxiē rén de tǐzhòng biànhuà biǎoxiàn chū qīngxī de móshì, jí zhōumò zhīhòu tǐzhòng shēnggāo, zài gōngzuòrì tǐzhòng jiǎnqīng (Zhōuwǔ dá dào zuìdīdiǎn)."
+        },
+        {
+          "personnage": null,
+          "texte": "研究人员还意外地发现，体重减轻者和体重增加者在体重波动模式上存在着明显不同。",
+          "traduction": "Les chercheurs ont également découvert de manière inattendue qu'il existe des différences significatives dans les schémas de fluctuation du poids entre les personnes qui perdent du poids et celles qui en prennent.",
+          "pinyin": "Yánjiū rényuán hái yìwài de fāxiàn, tǐzhòng jiǎnqīngzhě hé tǐzhòng zēngjiāzhě zài tǐzhòng bōdòng móshì shàng cúnzài zhe míngxiǎn bùtóng."
+        },
+        {
+          "personnage": null,
+          "texte": "体重减轻者会表现出较强的补偿模式，即在周末之后体重立即下降，这一下降趋势直至周五结束；而体重增加者每天的体重都会存在差异，他们在工作日的体重并无明显减轻。",
+          "traduction": "Ceux qui perdent du poids montrent un schéma de compensation plus fort, c'est-à-dire que leur poids diminue immédiatement après le week-end, et cette tendance à la baisse se poursuit jusqu'à la fin de la semaine de travail (vendredi) ; tandis que pour ceux qui prennent du poids, il y a des différences de poids chaque jour, et leur poids ne diminue pas de manière significative les jours de semaine.",
+          "pinyin": "Tǐzhòng jiǎnqīngzhě huì biǎoxiàn chū jiào qiáng de bǔcháng móshì, jí zài zhōumò zhīhòu tǐzhòng lìjí xiàjiàng, zhè yī xiàjiàng qūshì zhízhì Zhōuwǔ jiéshù; ér tǐzhòng zēngjiāzhě měitiān de tǐzhòng dōu huì cúnzài chāyì, tāmen zài gōngzuòrì de tǐzhòng bìng wú míngxiǎn jiǎnqīng."
+        },
+        {
+          "personnage": null,
+          "texte": "这项联合多所医学院校所做的研究发现，除了个别人以外，多数人体重的增加会从周六开始，而体重减轻则会从周二开始，特别是对于那些体重减轻者和体重保持者来说更是如此。",
+          "traduction": "Cette étude menée conjointement par plusieurs écoles de médecine a révélé que, à l'exception de quelques individus, la prise de poids pour la plupart des gens commence le samedi, tandis que la perte de poids commence le mardi, ce qui est particulièrement vrai pour les personnes qui perdent du poids et celles qui maintiennent leur poids.",
+          "pinyin": "Zhè xiàng liánhé duō suǒ yīxué yuànxiào suǒ zuò de yánjiū fāxiàn, chúle gèbiérén yǐwài, duōshù rén tǐzhòng de zēngjiā huì cóng Zhōuliù kāishǐ, ér tǐzhòng jiǎnqīng zé huì cóng Zhōu'èr kāishǐ, tèbié shì duìyú nàxiē tǐzhòng jiǎnqīngzhě hé tǐzhòng bǎochízhě lái shuō gèng shì rúcǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "它表明人们的体重变化在一周内会显示出一种明显的规律，工作日和周末体重的临时变化应该被视为正常现象，而非真正的体重增加，这是由于人们在周末会有更多的时间外出就餐。",
+          "traduction": "Cela indique que les changements de poids des gens présentent un schéma clair au cours de la semaine, les changements temporaires de poids les jours de semaine et le week-end devraient être considérés comme un phénomène normal, et non une véritable prise de poids, c'est parce que les gens ont plus de temps pour manger à l'extérieur le week-end.",
+          "pinyin": "Tā biǎomíng rénmen de tǐzhòng biànhuà zài yī zhōu nèi huì xiǎnshì chū yī zhǒng míngxiǎn de guīlǜ, gōngzuòrì hé zhōumò tǐzhòng de línshí biànhuà yīnggāi bèi shìwéi zhèngcháng xiànxiàng, érfēi zhēnzhèng de tǐzhòng zēngjiā, zhè shì yóuyú rénmen zài zhōumò huì yǒu gèng duō de shíjiān wàichū jiùcān."
+        },
+        {
+          "personnage": null,
+          "texte": "周末对饮食稍微有些放纵影响不大，但为了能成功减轻体重，想要变苗条的节食者应注意到这种变化规律，周末之后不要再找任何吃美食的借口，应及时采取措施阻止这一上升趋势。",
+          "traduction": "Un peu d'indulgence alimentaire le week-end n'a pas beaucoup d'impact, mais pour réussir à perdre du poids, les personnes au régime qui veulent être minces devraient prêter attention à ce schéma de changement, et après le week-end, elles ne devraient plus chercher d'excuses pour manger de la bonne nourriture, et devraient prendre des mesures opportunes pour arrêter cette tendance à la hausse.",
+          "pinyin": "Zhōumò duì yǐnshí shāowéi yǒuxiē fàngzòng yǐngxiǎng bù dà, dàn wèile néng chénggōng jiǎnqīng tǐzhòng, xiǎngyào biàn miáotiáo de jiéshízhě yīng zhùyì dào zhè zhǒng biànhuà guīlǜ, zhōumò zhīhòu bùyào zài zhǎo rènhé chī měishí de jièkǒu, yīng jíshí cǎiqǔ cuòshī zǔzhǐ zhè yī shàngshēng qūshì."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "节食",
+          "traduction": "faire un régime",
+          "pinyin": "jiéshí",
+          "nature": "v."
+        },
+        {
+          "mot": "报道",
+          "traduction": "rapporter, couvrir; rapport",
+          "pinyin": "bàodào",
+          "nature": "n./v."
+        },
+        {
+          "mot": "营养",
+          "traduction": "nutrition",
+          "pinyin": "yíngyǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "摄入",
+          "traduction": "ingérer, assimiler",
+          "pinyin": "shèrù",
+          "nature": "v."
+        },
+        {
+          "mot": "模式",
+          "traduction": "modèle, schéma",
+          "pinyin": "móshì",
+          "nature": "n."
+        },
+        {
+          "mot": "波动",
+          "traduction": "fluctuer, onduler",
+          "pinyin": "bōdòng",
+          "nature": "v."
+        },
+        {
+          "mot": "总共",
+          "traduction": "au total, en tout",
+          "pinyin": "zǒnggòng",
+          "nature": "adv."
+        },
+        {
+          "mot": "参与",
+          "traduction": "participer à",
+          "pinyin": "cānyù",
+          "nature": "v."
+        },
+        {
+          "mot": "人员",
+          "traduction": "personnel, membre du personnel",
+          "pinyin": "rényuán",
+          "nature": "n."
+        },
+        {
+          "mot": "相对",
+          "traduction": "relatif, comparatif",
+          "pinyin": "xiāngduì",
+          "nature": "adj."
+        },
+        {
+          "mot": "类型",
+          "traduction": "type, catégorie",
+          "pinyin": "lèixíng",
+          "nature": "n."
+        },
+        {
+          "mot": "称",
+          "traduction": "peser",
+          "pinyin": "chēng",
+          "nature": "v."
+        },
+        {
+          "mot": "可靠",
+          "traduction": "fiable, digne de confiance",
+          "pinyin": "kěkào",
+          "nature": "adj."
+        },
+        {
+          "mot": "纳入",
+          "traduction": "inclure, incorporer dans",
+          "pinyin": "nàrù",
+          "nature": "v."
+        },
+        {
+          "mot": "分析",
+          "traduction": "analyser",
+          "pinyin": "fēnxī",
+          "nature": "v."
+        },
+        {
+          "mot": "志愿者",
+          "traduction": "volontaire",
+          "pinyin": "zhìyuànzhě",
+          "nature": "n."
+        },
+        {
+          "mot": "跟踪",
+          "traduction": "suivre, traquer",
+          "pinyin": "gēnzōng",
+          "nature": "v."
+        },
+        {
+          "mot": "成果",
+          "traduction": "résultat, succès",
+          "pinyin": "chéngguǒ",
+          "nature": "n."
+        },
+        {
+          "mot": "清晰",
+          "traduction": "clair, distinct",
+          "pinyin": "qīngxī",
+          "nature": "adj."
+        },
+        {
+          "mot": "即",
+          "traduction": "être; à savoir, c'est-à-dire",
+          "pinyin": "jí",
+          "nature": "v./adv."
+        },
+        {
+          "mot": "升",
+          "traduction": "monter, s'élever",
+          "pinyin": "shēng",
+          "nature": "v."
+        },
+        {
+          "mot": "达到",
+          "traduction": "atteindre",
+          "pinyin": "dá dào",
+          "nature": "v."
+        },
+        {
+          "mot": "意外",
+          "traduction": "inattendu; accident",
+          "pinyin": "yìwài",
+          "nature": "adj./n."
+        },
+        {
+          "mot": "存在",
+          "traduction": "exister",
+          "pinyin": "cúnzài",
+          "nature": "v."
+        },
+        {
+          "mot": "明显",
+          "traduction": "évident, apparent",
+          "pinyin": "míngxiǎn",
+          "nature": "adj."
+        },
+        {
+          "mot": "补偿",
+          "traduction": "compenser",
+          "pinyin": "bǔcháng",
+          "nature": "v."
+        },
+        {
+          "mot": "立即",
+          "traduction": "immédiatement, sur-le-champ",
+          "pinyin": "lìjí",
+          "nature": "adv."
+        },
+        {
+          "mot": "趋势",
+          "traduction": "tendance",
+          "pinyin": "qūshì",
+          "nature": "n."
+        },
+        {
+          "mot": "差异",
+          "traduction": "différence",
+          "pinyin": "chāyì",
+          "nature": "n."
+        },
+        {
+          "mot": "联合",
+          "traduction": "s'unir, s'allier; conjoint, combiné",
+          "pinyin": "liánhé",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "个别",
+          "traduction": "un ou deux; exceptionnel",
+          "pinyin": "gèbié",
+          "nature": "adv./adj."
+        },
+        {
+          "mot": "表明",
+          "traduction": "indiquer, manifester",
+          "pinyin": "biǎomíng",
+          "nature": "v."
+        },
+        {
+          "mot": "临时",
+          "traduction": "pour une courte durée; temporaire",
+          "pinyin": "línshí",
+          "nature": "adv./adj."
+        },
+        {
+          "mot": "放纵",
+          "traduction": "s'adonner à, se laisser aller; indulgent",
+          "pinyin": "fàngzòng",
+          "nature": "v./adj."
+        },
+        {
+          "mot": "苗条",
+          "traduction": "mince, svelte",
+          "pinyin": "miáotiáo",
+          "nature": "adj."
+        },
+        {
+          "mot": "借口",
+          "traduction": "excuse; prendre pour prétexte",
+          "pinyin": "jièkǒu",
+          "nature": "n./v."
+        },
+        {
+          "mot": "措施",
+          "traduction": "mesure",
+          "pinyin": "cuòshī",
+          "nature": "n."
+        },
+        {
+          "mot": "阻止",
+          "traduction": "arrêter, empêcher",
+          "pinyin": "zǔzhǐ",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“即” peut être un verbe en langue écrite signifiant “c'est-à-dire”, ou un adverbe signifiant “alors”, “tout de suite”.",
+      "sous_points": [
+        {
+          "structure": "即 (v.) = 就是",
+          "description": "Utilisé en langue écrite, “即” signifie “c'est-à-dire” ou “est”.",
+          "exemples": [
+            {
+              "texte": "“旦”是象形字，即太阳从地平线上升起。",
+              "traduction": "“旦” est un caractère pictographique, c'est-à-dire que le soleil se lève de l'horizon.",
+              "pinyin": "“Dàn” shì xiàngxíngzì, jí tàiyáng cóng dìpíngxiàn shàngshēng qǐ."
+            },
+            {
+              "texte": "这些人的体重变化表现出清晰的模式，即周末之后体重升高，在工作日体重减轻（周五达到最低点）。",
+              "traduction": "Les changements de poids de ces personnes montrent un schéma clair, c'est-à-dire que le poids augmente après le week-end et diminue les jours de semaine (atteignant le point le plus bas le vendredi).",
+              "pinyin": "Zhèxiē rén de tǐzhòng biànhuà biǎoxiàn chū qīngxī de móshì, jí zhōumò zhīhòu tǐzhòng shēnggāo, zài gōngzuòrì tǐzhòng jiǎnqīng (Zhōuwǔ dá dào zuìdīdiǎn)."
+            }
+          ]
+        },
+        {
+          "structure": "即 (adv.) = 就 / 便",
+          "description": "“即” peut également être un adverbe, signifiant “alors”, “tout de suite”, “dès que”.",
+          "exemples": [
+            {
+              "texte": "不懂即问是他最大的优点，也是他成功的主要原因。",
+              "traduction": "Demander dès qu'il ne comprend pas est sa plus grande qualité et aussi la principale raison de son succès.",
+              "pinyin": "Bù dǒng jí wèn shì tā zuì dà de yōudiǎn, yě shì tā chénggōng de zhǔyào yuányīn."
+            },
+            {
+              "texte": "在办公司这件事上，两人早都有打算，这次的机会让他俩一拍即合。",
+              "traduction": "Concernant la création de l'entreprise, les deux avaient déjà des plans, et cette opportunité les a fait s'entendre immédiatement.",
+              "pinyin": "Zài bàn gōngsī zhè jiàn shì shàng, liǎng rén zǎo dōu yǒu dǎsuàn, zhè cì de jīhuì ràng tā liǎ yī pāi jí hé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“个别” est un adjectif signifiant “individuel, particulier”, et peut aussi indiquer “très peu nombreux, rare”.",
+      "sous_points": [
+        {
+          "structure": "个别 (adj.) = 单个 / 各个",
+          "description": "“个别” est un adjectif qui signifie “individuel”, “spécifique”, “particulier”.",
+          "exemples": [
+            {
+              "texte": "他经常采取个别谈话的方式了解情况和解决问题。",
+              "traduction": "Il adopte souvent la méthode d'entretiens individuels pour comprendre la situation et résoudre les problèmes.",
+              "pinyin": "Tā jīngcháng cǎiqǔ gèbié tánhuà de fāngshì liáojiě qíngkuàng hé jiějué wèntí."
+            },
+            {
+              "texte": "教练针对他的技术特点进行了个别训练，达到了比较好的效果。",
+              "traduction": "L'entraîneur a mené un entraînement individuel ciblant ses caractéristiques techniques, obtenant de meilleurs résultats.",
+              "pinyin": "Jiàoliàn zhēnduì tā de jìshù tèdiǎn jìnxíng le gèbié xùnliàn, dá dào le bǐjiào hǎo de xiàoguǒ."
+            }
+          ]
+        },
+        {
+          "structure": "个别 (adj.) = 极少数 / 少有",
+          "description": "“个别” peut également signifier “quelques-uns”, “rare”, “très peu nombreux”.",
+          "exemples": [
+            {
+              "texte": "……除了个别人以外，多数人体重的增加会从周六开始，……",
+              "traduction": "...sauf pour quelques individus, la prise de poids pour la plupart des gens commence le samedi...",
+              "pinyin": "Chúle gèbiérén yǐwài, duōshù rén tǐzhòng de zēngjiā huì cóng Zhōuliù kāishǐ..."
+            },
+            {
+              "texte": "天气预报说今晚有小到中雨，个别地区可能有大雨。",
+              "traduction": "Les prévisions météorologiques annoncent de la pluie légère à modérée ce soir, avec de fortes pluies possibles dans certaines régions.",
+              "pinyin": "Tiānqì yùbào shuō jīn wǎn yǒu xiǎo dào zhōngyǔ, gèbié dìqū kěnéng yǒu dàyǔ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“非” peut être un préfixe indiquant la non-appartenance, un verbe signifiant “n'est pas”, ou un adverbe exprimant l'insistance ou la nécessité, notamment dans la structure “非…不可”.",
+      "sous_points": [
+        {
+          "structure": "非 + nom",
+          "description": "En tant que préfixe, “非” est utilisé avant un élément nominal pour indiquer qu'il n'appartient pas à une certaine catégorie ou n'est pas de ce type.",
+          "exemples": [
+            {
+              "texte": "在非语言的交流中，眼睛起着重要的作用。",
+              "traduction": "Dans la communication non verbale, les yeux jouent un rôle important.",
+              "pinyin": "Zài fēi yǔyán de jiāoliú zhōng, yǎnjīng qǐ zhe zhòngyào de zuòyòng."
+            },
+            {
+              "texte": "我们公司的技术部门都是专业人员，工资高；非专业人员做服务工作，工资不高。",
+              "traduction": "Le service technique de notre entreprise est composé de personnel professionnel, avec des salaires élevés; le personnel non professionnel effectue des travaux de service, avec des salaires moins élevés.",
+              "pinyin": "Wǒmen gōngsī de jìshù bùmén dōu shì zhuānyè rényuán, gōngzī gāo; fēi zhuānyè rényuán zuò fúwù gōngzuò, gōngzī bù gāo."
+            }
+          ]
+        },
+        {
+          "structure": "A + 非 + B",
+          "description": "“非” peut être un verbe signifiant “n'est pas”. C'est une forme plus littéraire de “不是”.",
+          "exemples": [
+            {
+              "texte": "……工作日和周末的体重临时变化应该被视为正常现象，而非真正的体重增加，……",
+              "traduction": "...les changements temporaires de poids les jours de semaine et le week-end devraient être considérés comme un phénomène normal, et non une véritable prise de poids...",
+              "pinyin": "Gōngzuòrì hé zhōumò de tǐzhòng línshí biànhuà yīnggāi bèi shìwéi zhèngcháng xiànxiàng, érfēi zhēnzhèng de tǐzhòng zēngjiā..."
+            },
+            {
+              "texte": "成功有时候并非想象中那么难。",
+              "traduction": "Le succès n'est parfois pas aussi difficile qu'on l'imagine.",
+              "pinyin": "Chénggōng yǒu shíhou bìngfēi xiǎngxiàng zhōng nàme nán."
+            }
+          ]
+        },
+        {
+          "structure": "非 + Verbe (insistance / rhétorique)",
+          "description": "En tant qu'adverbe, “非” exprime une insistance délibérée, la détermination de faire quelque chose, ou peut être utilisé dans une question rhétorique pour nier la nécessité de faire quelque chose.",
+          "exemples": [
+            {
+              "texte": "他非要离婚，我们谁拦也拦不住。",
+              "traduction": "Il insiste pour divorcer, personne ne peut l'arrêter.",
+              "pinyin": "Tā fēi yào líhūn, wǒmen shuí lán yě lán bu zhù."
+            },
+            {
+              "texte": "我本不想提这件事，你又何必非要我说出来呢？",
+              "traduction": "Je ne voulais pas mentionner cette affaire, pourquoi insistes-tu pour que je la dise ?",
+              "pinyin": "Wǒ běn bù xiǎng tí zhè jiàn shì, nǐ yòu hébì fēi yào wǒ shuō chūlái ne?"
+            }
+          ]
+        },
+        {
+          "structure": "非 + Verbe + 不可",
+          "description": "“非” peut être combiné avec un verbe pour former la structure courante “非…不可”, signifiant “devoir absolument”, “être impératif”.",
+          "exemples": [
+            {
+              "texte": "有些家长已经习惯了这种竞争，非让自家的孩子考第一名不可。",
+              "traduction": "Certains parents sont habitués à cette compétition et insistent absolument pour que leurs enfants soient premiers.",
+              "pinyin": "Yǒuxiē jiāzhǎng yǐjīng xíguàn le zhè zhǒng jìngzhēng, fēi ràng zì jiā de háizi kǎo dì yī míng bùkě."
+            },
+            {
+              "texte": "补办学生证的事非你本人去不可。",
+              "traduction": "C'est impératif que vous y alliez personnellement pour refaire votre carte d'étudiant.",
+              "pinyin": "Bǔbàn xuéshēngzhèng de shì fēi nǐ běnrén qù bùkě."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "leçon": 21,
+  "titre": "未来商店",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "如今喜欢网络购物的人急剧增加，买东西不用在川流不息的人群中奔走，仅需登录网站，动几下手指，下几道指令就可以把东西买回家，人类根深蒂固的购物习惯正在改变。",
+          "traduction": "De nos jours, le nombre de personnes qui aiment faire des achats en ligne augmente considérablement. Pour acheter des choses, on n'a pas besoin de courir au milieu des foules incessantes, il suffit de se connecter à un site web, de bouger quelques doigts, de donner quelques instructions pour ramener les choses à la maison. Les habitudes d'achat profondément enracinées de l'humanité sont en train de changer.",
+          "pinyin": "Rújīn xǐhuan wǎngluò gòuwù de rén jíjù zēngjiā, mǎi dōngxi bùyòng zài chuānliú-bùxī de rénqún zhōng bēnzǒu, jǐnxū dēnglù wǎngzhàn, dòng jǐ xià shǒuzhǐ, xià jǐ dào zhǐlìng jiù kěyǐ bǎ dōngxi mǎi huí jiā, rénlèi gēnshēn-dìgù de gòuwù xíguàn zhèngzài gǎibiàn."
+        },
+        {
+          "personnage": null,
+          "texte": "我们不免要问：网上购物如此方便，未来实体商店还会存在吗？",
+          "traduction": "Nous ne pouvons nous empêcher de demander : Le shopping en ligne est si pratique, les magasins physiques existeront-ils encore à l'avenir ?",
+          "pinyin": "Wǒmen bùmiǎn yào wèn: Wǎngshàng gòuwù rúcǐ fāngbiàn, wèilái shítǐ shāngdiàn hái huì cúnzài ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "有人这样预言：实体商店若想存在，必须进行根本性的革命，而不是改良，否则实体店昔日的欣欣向荣终将一去不复还。",
+          "traduction": "Certains prédisent ceci : Si les magasins physiques veulent exister, ils doivent subir une révolution fondamentale, et non une simple amélioration, sinon la prospérité passée des magasins physiques disparaîtra à jamais.",
+          "pinyin": "Yǒurén zhèyàng yùyán: Shítǐ shāngdiàn ruò xiǎng cúnzài, bìxū jìnxíng gēnběnxìng de gémìng, ér bùshì gǎiliáng, fǒuzé shítǐ diàn xīrì de xīnxīn-xiàngróng zhōng jiāng yī qù bù fù hái."
+        },
+        {
+          "personnage": null,
+          "texte": "有人这样描述未来商店：那里的仓库货物储备管理、销售结算、客户关系管理等，全部实现电子化。",
+          "traduction": "Certains décrivent ainsi les magasins du futur : la gestion des stocks en entrepôt, le règlement des ventes, la gestion de la relation client, etc., seront tous entièrement numérisés.",
+          "pinyin": "Yǒurén zhèyàng miáoshù wèilái shāngdiàn: Nàlǐ de cāngkù huòwù chǔbèi guǎnlǐ, xiāoshòu jiésuàn, kèhù guānxì guǎnlǐ děng, quánbù shíxiàn diànzǐhuà."
+        },
+        {
+          "personnage": null,
+          "texte": "在那儿几乎见不到工作人员，顾客可以自己动手完成整个购物过程。",
+          "traduction": "On y verra à peine de personnel, les clients pourront effectuer l'ensemble du processus d'achat par eux-mêmes.",
+          "pinyin": "Zài nà'er jīhū jiànbudào gōngzuò rényuán, gùkè kěyǐ zìjǐ dòngshǒu wánchéng zhěnggè gòuwù guòchéng."
+        },
+        {
+          "personnage": null,
+          "texte": "未来商店实行的将是一种全新的商业模式。",
+          "traduction": "Les magasins du futur mettront en œuvre un tout nouveau modèle commercial.",
+          "pinyin": "Wèilái shāngdiàn shíxíng de jiāng shì yī zhǒng quánxīn de shāngyè móshì."
+        },
+        {
+          "personnage": null,
+          "texte": "未来商店的购物车把手上装有购物助手——一个可随意装卸的无线电脑工具。",
+          "traduction": "Sur le guidon des caddies des magasins du futur est installé un assistant d'achat — un outil informatique sans fil qui peut être monté et démonté à volonté.",
+          "pinyin": "Wèilái shāngdiàn de gòuwù chē bǎshǒu shàng zhuāng yǒu gòuwù zhùshǒu — yī gè kě suíyì zhuāngxiè de wúxiàn diànnǎo gōngjù."
+        },
+        {
+          "personnage": null,
+          "texte": "消费者想买哪种商品，小屏幕上就会显示商品所在的位置，当消费者走到相应货架时，仪器会发出提示音，以免消费者错过商品。",
+          "traduction": "Si un consommateur veut acheter un certain article, son emplacement s'affichera sur le petit écran. Lorsque le consommateur arrive au rayon correspondant, l'appareil émettra un signal sonore, de peur que le consommateur ne manque l'article.",
+          "pinyin": "Xiāofèi zhě xiǎng mǎi nǎ zhǒng shāngpǐn, xiǎo píngmù shàng jiù huì xiǎnshì shāngpǐn suǒzài de wèizhì, dāng xiāofèi zhě zǒu dào xiāngyìng huòjià shí, yíqì huì fāchū tíshì yīn, yǐmiǎn xiāofèi zhě cuòguò shāngpǐn."
+        },
+        {
+          "personnage": null,
+          "texte": "如果你想吃鲜鱼，又嫌腥，不愿自己加工，可以在触摸屏上留言，等店员把鱼清理好后，再去领取，不必排队等候。",
+          "traduction": "Si vous voulez manger du poisson frais, mais que vous n'aimez pas l'odeur de poisson et ne voulez pas le préparer vous-même, vous pouvez laisser un message sur l'écran tactile, et après que le personnel du magasin aura nettoyé le poisson, vous pourrez aller le récupérer sans faire la queue.",
+          "pinyin": "Rúguǒ nǐ xiǎng chī xiānyú, yòu xián xīng, bù yuàn zìjǐ jiāgōng, kěyǐ zài chùmō píng shàng liúyán, děng diànyuán bǎ yú qīnglǐ hǎo hòu, zài qù lǐngqǔ, bùbì páiduì děnghòu."
+        },
+        {
+          "personnage": null,
+          "texte": "如果想买手机，又不了解哪一款性能更适合自己，也无须烦恼，电子便利站会为你把关，在那儿一系列选择题会为你提供决策支持和购买建议。",
+          "traduction": "Si vous voulez acheter un téléphone portable, et que vous ne savez pas quel modèle de performance vous convient le mieux, vous n'aurez pas non plus à vous inquiéter. La station de commodité électronique vérifiera pour vous, et une série de questions à choix multiples vous y fournira un soutien à la décision et des conseils d'achat.",
+          "pinyin": "Rúguǒ xiǎng mǎi shǒujī, yòu bù liǎojiě nǎ yī kuǎn xìngnéng gèng shìhé zìjǐ, yě wúxū fánnǎo, diànzǐ biànlì zhàn huì wèi nǐ bǎguān, zài nà'er yī xìliè xuǎnzétí huì wèi nǐ tígōng juécè zhīchí hé gòumǎi jiànyì."
+        },
+        {
+          "personnage": null,
+          "texte": "购物完毕，该结账了，未来商店无须人工过秤，带有摄像头的结账系统可以识别商品的重量和体积，迅速运算，之后给出消费钱数的总和，自动收款机则可接受现金和刷卡支付。",
+          "traduction": "Une fois les achats terminés, il est temps de payer. Les magasins du futur n'auront pas besoin de peser manuellement les articles. Le système de caisse avec caméra pourra identifier le poids et le volume des articles, effectuer rapidement les calculs, puis donner le montant total des dépenses, et la machine de caisse automatique pourra accepter les paiements en espèces et par carte.",
+          "pinyin": "Gòuwù wánbì, gāi jiézhàng le, wèilái shāngdiàn wúxū réngōng guòchèng, dàiyǒu shèxiàngtóu de jiézhàng xìtǒng kěyǐ shíbié shāngpǐn de zhòngliàng hé tǐjī, xùnsù yùnsuàn, zhīhòu gěichū xiāofèi qiánshù de zǒnghé, zìdòng shōukuǎnjī zé kě jiēshòu xiànjīn hé shuākǎ zhīfù."
+        },
+        {
+          "personnage": null,
+          "texte": "消费者加入设计队伍，是未来商店着重推荐的服务，譬如，你想买衣服，可是你觉得市场上的几款都不太满意，那就参与设计吧。",
+          "traduction": "Les consommateurs qui rejoignent l'équipe de conception est un service que les magasins du futur recommandent particulièrement. Par exemple, si vous voulez acheter des vêtements, mais que vous trouvez que quelques modèles sur le marché ne vous satisfont pas, alors participez à la conception.",
+          "pinyin": "Xiāofèi zhě jiārù shèjì duìwǔ, shì wèilái shāngdiàn zhuózhòng tuījiàn de fúwù, pìrú, nǐ xiǎng mǎi yīfu, kěshì nǐ juédé shìchǎng shàng de jǐ kuǎn dōu bù tài mǎnyì, nà jiù cānyù shèjì ba."
+        },
+        {
+          "personnage": null,
+          "texte": "你登录到虚拟设计室，进入设计过程，对颜色、外观等设计内容进行投票，这样设计出来的衣服保管你满意。",
+          "traduction": "Vous vous connectez à un studio de design virtuel, entrez dans le processus de conception, et votez sur le contenu du design comme la couleur et l'apparence. Les vêtements conçus de cette manière vous satisferont à coup sûr.",
+          "pinyin": "Nǐ dēnglù dào xūnǐ shèjì shì, jìnrù shèjì guòchéng, duì yánsè, wàiguān děng shèjì nèiróng jìnxíng tóupiào, zhèyàng shèjì chūlái de yīfu bǎoguǎn nǐ mǎnyì."
+        },
+        {
+          "personnage": null,
+          "texte": "在未来商店，商家和消费者的互动非常活跃。",
+          "traduction": "Dans les magasins du futur, l'interaction entre les commerçants et les consommateurs est très active.",
+          "pinyin": "Zài wèilái shāngdiàn, shāngjiā hé xiāofèi zhě de hùdòng fēicháng huóyuè."
+        },
+        {
+          "personnage": null,
+          "texte": "不管你是想买样式新颖的羽绒服、旗袍，还是想买你中意的音响、收音机、水龙头或者只是几枚纽扣儿、一个插座，再或者是勘探矿产的工具，你只要把照片发送到专门的网站，就能得到反馈：“您查询的商品在某某店有售，那里有多种款式供您选购。”",
+          "traduction": "Que vous vouliez acheter une doudoune ou un qipao au style nouveau, ou un système stéréo, une radio, un robinet qui vous plaît, ou même juste quelques boutons, une prise de courant, ou encore des outils d'exploration minière, il vous suffit d'envoyer la photo à un site web dédié, et vous recevrez un retour : « L'article que vous recherchez est en vente dans tel magasin, et il y a plusieurs styles disponibles pour votre sélection. »",
+          "pinyin": "Bùguǎn nǐ shì xiǎng mǎi yàngshì xīnyǐng de yǔróngfú, qípáo, háishì xiǎng mǎi nǐ zhòngyì de yīnxiǎng, shōuyīnjī, shuǐlóngtóu huòzhě zhǐshì jǐ méi niǔkòur, yī gè chāzuò, zài huòzhě shì kāntàn kuàngchǎn de gōngjù, nǐ zhǐyào bǎ zhàopiàn fāsòng dào zhuānmén de wǎngzhàn, jiù néng dédào fǎnkuì: “Nín cháxún de shāngpǐn zài mǒumǒu diàn yǒu shòu, nàlǐ yǒu duōzhǒng kuǎnshì gōng nín xuǎngòu.”"
+        },
+        {
+          "personnage": null,
+          "texte": "这样的互动方便了顾客，也为商家带来了生意。",
+          "traduction": "Une telle interaction facilite la vie des clients et apporte également des affaires aux commerçants.",
+          "pinyin": "Zhèyàng de hùdòng fāngbiàn le gùkè, yě wèi shāngjiā dàilái le shēngyì."
+        },
+        {
+          "personnage": null,
+          "texte": "未来商店对消费者的关怀可谓无微不至，他们根据消费者的个人生活习惯，把握消费者的需求，将商店变为以消费者为主导的店铺。",
+          "traduction": "L'attention des magasins du futur envers les consommateurs est méticuleuse. Ils s'appuient sur les habitudes de vie personnelles des consommateurs, saisissent leurs besoins, et transforment les magasins en des boutiques axées sur le consommateur.",
+          "pinyin": "Wèilái shāngdiàn duì xiāofèi zhě de guānhuái kěwèi wúwēi-bùzhì, tāmen gēnjù xiāofèi zhě de gèrén shēnghuó xíguàn, bǎwò xiāofèi zhě de xúqiú, jiāng shāngdiàn biàn wèi yǐ xiāofèi zhě wéi zhǔdǎo de diànpù."
+        },
+        {
+          "personnage": null,
+          "texte": "努力使整个购物过程轻松、快捷、便利，是未来商店每一项设计的宗旨。",
+          "traduction": "S'efforcer de rendre l'ensemble du processus d'achat facile, rapide et pratique est le principe de chaque conception des magasins du futur.",
+          "pinyin": "Nǔlì shǐ zhěnggè gòuwù guòchéng qīngsōng, kuàijié, biànlì, shì wèilái shāngdiàn měi yī xiàng shèjì de zōngzhǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "试想，这样的商店怎么能不生意兴隆呢！",
+          "traduction": "Imaginez, comment de tels magasins ne pourraient-ils pas être florissants !",
+          "pinyin": "Shìxiǎng, zhèyàng de shāngdiàn zěnme néng bù shēngyì xīnglóng ne!"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "急剧",
+          "traduction": "rapide, brusque, soudain",
+          "pinyin": "jíjù",
+          "nature": "adj."
+        },
+        {
+          "mot": "川流不息",
+          "traduction": "aller et venir constamment",
+          "pinyin": "chuānliú-bùxī",
+          "nature": null
+        },
+        {
+          "mot": "登录",
+          "traduction": "se connecter, s'enregistrer",
+          "pinyin": "dēnglù",
+          "nature": "v."
+        },
+        {
+          "mot": "指令",
+          "traduction": "ordre, instruction",
+          "pinyin": "zhǐlìng",
+          "nature": "n."
+        },
+        {
+          "mot": "根深蒂固",
+          "traduction": "profondément enraciné, ancré",
+          "pinyin": "gēnshēn-dìgù",
+          "nature": null
+        },
+        {
+          "mot": "不免",
+          "traduction": "inévitablement",
+          "pinyin": "bùmiǎn",
+          "nature": "adv."
+        },
+        {
+          "mot": "预言",
+          "traduction": "prédire, prophétiser",
+          "pinyin": "yùyán",
+          "nature": "v."
+        },
+        {
+          "mot": "革命",
+          "traduction": "révolution",
+          "pinyin": "gémìng",
+          "nature": "v."
+        },
+        {
+          "mot": "改良",
+          "traduction": "améliorer, réformer",
+          "pinyin": "gǎiliáng",
+          "nature": "v."
+        },
+        {
+          "mot": "欣欣向荣",
+          "traduction": "florissant, prospère",
+          "pinyin": "xīnxīn-xiàngróng",
+          "nature": null
+        },
+        {
+          "mot": "仓库",
+          "traduction": "entrepôt",
+          "pinyin": "cāngkù",
+          "nature": "n."
+        },
+        {
+          "mot": "储备",
+          "traduction": "stocker pour une utilisation future",
+          "pinyin": "chǔbèi",
+          "nature": "v."
+        },
+        {
+          "mot": "结算",
+          "traduction": "régler un compte, clôturer un compte",
+          "pinyin": "jiésuàn",
+          "nature": "v."
+        },
+        {
+          "mot": "模式",
+          "traduction": "mode, modèle",
+          "pinyin": "móshì",
+          "nature": "n."
+        },
+        {
+          "mot": "把手",
+          "traduction": "poignée",
+          "pinyin": "bǎshou",
+          "nature": "n."
+        },
+        {
+          "mot": "装卸",
+          "traduction": "charger et décharger",
+          "pinyin": "zhuāngxiè",
+          "nature": "v."
+        },
+        {
+          "mot": "屏幕",
+          "traduction": "écran",
+          "pinyin": "píngmù",
+          "nature": "n."
+        },
+        {
+          "mot": "相应",
+          "traduction": "correspondant",
+          "pinyin": "xiāngyìng",
+          "nature": "v."
+        },
+        {
+          "mot": "仪器",
+          "traduction": "instrument, appareil",
+          "pinyin": "yíqì",
+          "nature": "n."
+        },
+        {
+          "mot": "以免",
+          "traduction": "de peur que, afin d'éviter que",
+          "pinyin": "yǐmiǎn",
+          "nature": "conj."
+        },
+        {
+          "mot": "嫌",
+          "traduction": "ne pas aimer, reprocher, se plaindre de",
+          "pinyin": "xián",
+          "nature": "v."
+        },
+        {
+          "mot": "腥",
+          "traduction": "ayant l'odeur du poisson, des fruits de mer, etc.",
+          "pinyin": "xīng",
+          "nature": "adj."
+        },
+        {
+          "mot": "清理",
+          "traduction": "nettoyer",
+          "pinyin": "qīnglǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "等候",
+          "traduction": "attendre",
+          "pinyin": "děnghòu",
+          "nature": "v."
+        },
+        {
+          "mot": "性能",
+          "traduction": "fonction (d'une machine, etc.), performance",
+          "pinyin": "xìngnéng",
+          "nature": "n."
+        },
+        {
+          "mot": "便利",
+          "traduction": "pratique",
+          "pinyin": "biànlì",
+          "nature": "adj."
+        },
+        {
+          "mot": "把关",
+          "traduction": "contrôler, vérifier",
+          "pinyin": "bǎ guān",
+          "nature": "v."
+        },
+        {
+          "mot": "人工",
+          "traduction": "main-d'œuvre, travail manuel",
+          "pinyin": "réngōng",
+          "nature": "n."
+        },
+        {
+          "mot": "秤",
+          "traduction": "balance, pèse-personne",
+          "pinyin": "chèng",
+          "nature": "n."
+        },
+        {
+          "mot": "运算",
+          "traduction": "calculer",
+          "pinyin": "yùnsuàn",
+          "nature": "v."
+        },
+        {
+          "mot": "总和",
+          "traduction": "somme, total",
+          "pinyin": "zǒnghé",
+          "nature": "n."
+        },
+        {
+          "mot": "着重",
+          "traduction": "en insistant sur, particulièrement",
+          "pinyin": "zhuózhòng",
+          "nature": "v."
+        },
+        {
+          "mot": "虚拟",
+          "traduction": "virtuel",
+          "pinyin": "xūnǐ",
+          "nature": "adj."
+        },
+        {
+          "mot": "投票",
+          "traduction": "voter",
+          "pinyin": "tóu piào",
+          "nature": "v."
+        },
+        {
+          "mot": "保管",
+          "traduction": "garantir",
+          "pinyin": "bǎoguǎn",
+          "nature": "v."
+        },
+        {
+          "mot": "新颖",
+          "traduction": "à la mode, novateur",
+          "pinyin": "xīnyǐng",
+          "nature": "adj."
+        },
+        {
+          "mot": "羽绒服",
+          "traduction": "doudoune",
+          "pinyin": "yǔróngfú",
+          "nature": "n."
+        },
+        {
+          "mot": "旗袍",
+          "traduction": "qipao (robe chinoise moulante avec col haut et fente latérale)",
+          "pinyin": "qípáo",
+          "nature": "n."
+        },
+        {
+          "mot": "中意",
+          "traduction": "aimer, être satisfait de",
+          "pinyin": "zhòngyì",
+          "nature": "v."
+        },
+        {
+          "mot": "音响",
+          "traduction": "chaîne stéréo",
+          "pinyin": "yīnxiāng",
+          "nature": "n."
+        },
+        {
+          "mot": "收音机",
+          "traduction": "radio",
+          "pinyin": "shōuyīnjī",
+          "nature": "n."
+        },
+        {
+          "mot": "水龙头",
+          "traduction": "robinet",
+          "pinyin": "shuǐlóngtóu",
+          "nature": "n."
+        },
+        {
+          "mot": "枚",
+          "traduction": "pièce (classificateur pour petits objets)",
+          "pinyin": "méi",
+          "nature": "m."
+        },
+        {
+          "mot": "纽扣儿",
+          "traduction": "bouton",
+          "pinyin": "niǔkòur",
+          "nature": "n."
+        },
+        {
+          "mot": "插座",
+          "traduction": "prise de courant",
+          "pinyin": "chāzuò",
+          "nature": "n."
+        },
+        {
+          "mot": "勘探",
+          "traduction": "prospecter (ressources minérales)",
+          "pinyin": "kāntàn",
+          "nature": "v."
+        },
+        {
+          "mot": "矿产",
+          "traduction": "ressources minérales",
+          "pinyin": "kuàngchǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "反馈",
+          "traduction": "donner un retour, un feedback",
+          "pinyin": "fǎnkuì",
+          "nature": "v."
+        },
+        {
+          "mot": "款式",
+          "traduction": "modèle, style, design",
+          "pinyin": "kuǎnshì",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 以免 » (yǐmiǎn) est une conjonction qui exprime l'évitement d'une situation indésirable. Elle apparaît souvent au début de la proposition suivante et est principalement utilisée dans le langage écrit.",
+      "sous_points": [
+        {
+          "structure": "以免",
+          "description": "Utilisé pour introduire une clause expliquant la raison d'une action, dans le but d'éviter un résultat négatif ou indésirable. Se traduit par 'de peur que', 'afin d'éviter que'.",
+          "exemples": [
+            {
+              "texte": "重要的是，要学会从失败中吸取教训，以免今后再发生类似的问题。",
+              "traduction": "L'important est d'apprendre des leçons de l'échec, afin d'éviter que des problèmes similaires ne se reproduisent à l'avenir.",
+              "pinyin": "Zhòngyào de shì, yào xuéhuì cóng shībài zhōng xīqǔ jiàoxùn, yǐmiǎn jīnhòu zài fāshēng lèisì de wèntí."
+            },
+            {
+              "texte": "感冒时应尽量少去公共场所，必须去的话，最好戴上口罩，以免传染别人。",
+              "traduction": "Lorsque l'on a un rhume, on devrait éviter autant que possible les lieux publics ; si l'on doit y aller, il est préférable de porter un masque pour éviter de contaminer les autres.",
+              "pinyin": "Gǎnmào shí yīng jǐnliàng shǎo qù gōnggòng chǎngsuǒ, bìxū qù de huà, zuìhǎo dài shàng kǒuzhào, yǐmiǎn chuánrǎn biérén."
+            },
+            {
+              "texte": "消费者想买哪种商品，小屏幕上就会显示商品所在的位置，当消费者走到相应货架时，仪器会发出提示音，以免消费者错过商品。",
+              "traduction": "Si un consommateur veut acheter un certain article, son emplacement s'affichera sur le petit écran ; lorsque le consommateur arrive au rayon correspondant, l'appareil émettra un signal sonore, de peur que le consommateur ne manque l'article.",
+              "pinyin": "Xiāofèi zhě xiǎng mǎi nǎ zhǒng shāngpǐn, xiǎo píngmù shàng jiù huì xiǎnshì shāngpǐn suǒzài de wèizhì, dāng xiāofèi zhě zǒu dào xiāngyìng huòjià shí, yíqì huì fāchū tíshì yīn, yǐmiǎn xiāofèi zhě cuòguò shāngpǐn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 嫌 » (xián), verbe, exprime le dégoût ou le mécontentement. Le format courant est « 嫌 + nom / adjectif / phrase courte ».",
+      "sous_points": [
+        {
+          "structure": "嫌 + 名词 / 形容词 / 小句",
+          "description": "Utilisé pour exprimer une aversion ou un mécontentement envers quelque chose ou quelqu'un.",
+          "exemples": [
+            {
+              "texte": "我从来没嫌你，也没嫌过孩子哭。",
+              "traduction": "Je ne t'ai jamais reproché quoi que ce soit, et je n'ai jamais non plus reproché à l'enfant de pleurer.",
+              "pinyin": "Wǒ cónglái méi xián nǐ, yě méi xiánguò háizi kū."
+            },
+            {
+              "texte": "如果你想吃鲜鱼、又嫌腥、不愿自己加工、可以在触摸屏上留言、等店员把鱼清理好后，再去领取，不必排队等候。",
+              "traduction": "Si vous voulez manger du poisson frais, mais que vous n'aimez pas l'odeur de poisson et ne voulez pas le préparer vous-même, vous pouvez laisser un message sur l'écran tactile, et après que le personnel du magasin aura nettoyé le poisson, vous pourrez aller le récupérer sans faire la queue.",
+              "pinyin": "Rúguǒ nǐ xiǎng chī xiānyú, yòu xián xīng, bù yuàn zìjǐ jiāgōng, kěyǐ zài chùmō píng shàng liúyán, děng diànyuán bǎ yú qīnglǐ hǎo hòu, zài qù lǐngqǔ, bùbì páiduì děnghòu."
+            },
+            {
+              "texte": "大家都嫌这个旅行计划不够合理，几个最值得去的地方都不在计划之内。",
+              "traduction": "Tout le monde trouve que ce plan de voyage n'est pas assez raisonnable, plusieurs des endroits les plus intéressants à visiter ne sont pas inclus dans le plan.",
+              "pinyin": "Dàjiā dōu xián zhège lǚxíng jìhuà bùgòu hélǐ, jǐ gè zuì zhídé qù de dìfang dōu bù zài jìhuà zhī nèi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "不免 (bùmiǎn) et 未免 (wèimiǎn) sont tous deux des adverbes qui expriment une certaine inévitabilité ou un caractère inéluctable, mais avec des nuances d'usage différentes.",
+      "sous_points": [
+        {
+          "structure": "不免 + Verbe / Adjectif",
+          "description": "Exprime l'inéluctabilité d'une situation ou d'une émotion, souvent liée à des sentiments ou des réactions naturelles et compréhensibles. Il signifie 'ne pas pouvoir s'empêcher de', 'inévitablement'.",
+          "exemples": [
+            {
+              "texte": "旧地重游，感慨万千，让人不免想起往事。",
+              "traduction": "Revoir cet ancien lieu, rempli de mille émotions, fait inévitablement penser aux événements passés.",
+              "pinyin": "Jiùdì chóngyóu, gǎnkǎi wànqiān, ràng rén bùmiǎn xiǎngqǐ wǎngshì."
+            },
+            {
+              "texte": "星期天，我不免有些闷闷不乐。",
+              "traduction": "Le dimanche, je suis inévitablement un peu mélancolique.",
+              "pinyin": "Xīngqītiān, wǒ bùmiǎn yǒuxiē mènmèn-bùlè."
+            }
+          ]
+        },
+        {
+          "structure": "未免 + Adjectif / Verbe",
+          "description": "Exprime que quelque chose est 'un peu trop', 'excessif', ou 'à l'excès', souvent avec une connotation de désapprobation, de critique ou de surprise. Il suggère qu'une situation ou une action dépasse les limites acceptables.",
+          "exemples": [
+            {
+              "texte": "真是的，他未免太不会关心人了，干脆分手算了。",
+              "traduction": "Vraiment, il est un peu trop peu prévenant envers les gens, autant rompre.",
+              "pinyin": "Zhēnshi de, tā wèimiǎn tài bù huì guānxīn rén le, gāncuì fēnshǒu suànle."
+            },
+            {
+              "texte": "听到老师表扬他，他未免高兴起来，手舞足蹈的。",
+              "traduction": "En entendant le professeur le féliciter, il était un peu trop heureux, il dansait de joie.",
+              "pinyin": "Tīngdào lǎoshī biǎoyáng tā, tā wèimiǎn gāoxìng qǐlái, shǒuwǔ-zúdǎo de."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "L'ellipse (省略, shěnglüè) est un phénomène courant en chinois. Lorsque le sujet des propositions précédentes et suivantes est le même, le sujet des propositions suivantes peut généralement être omis après avoir été mentionné une première fois.",
+      "sous_points": [
+        {
+          "structure": "[Sujet] + Proposition 1, (Sujet) + Proposition 2, ...",
+          "description": "L'omission du sujet dans les phrases consécutives quand il est le même que celui de la première phrase, ou évident d'après le contexte, est une caractéristique courante de la langue chinoise pour rendre le discours plus concis.",
+          "exemples": [
+            {
+              "texte": "如果你想吃鲜鱼，又嫌腥，不愿自己加工，可以在触摸屏上留言，等店员把鱼清理好后，再去领取，不必排队等候。",
+              "traduction": "Si vous voulez manger du poisson frais, (vous) n'aimez pas l'odeur de poisson, (vous) ne voulez pas le préparer vous-même, (vous) pouvez laisser un message sur l'écran tactile, (vous) attendez que le personnel du magasin nettoie le poisson, puis (vous) allez le récupérer, (vous) n'avez pas besoin de faire la queue.",
+              "pinyin": "Rúguǒ nǐ xiǎng chī xiānyú, yòu xián xīng, bù yuàn zìjǐ jiāgōng, kěyǐ zài chùmō píng shàng liúyán, děng diànyuán bǎ yú qīnglǐ hǎo hòu, zài qù lǐngqǔ, bùbì páiduì děnghòu."
+            },
+            {
+              "texte": "你登录到虚拟设计室，进入设计过程，对颜色、外观等设计内容进行投票，这样设计出来的衣服保管你满意。",
+              "traduction": "Vous vous connectez au studio de design virtuel, (vous) entrez dans le processus de conception, (vous) votez sur le contenu du design comme la couleur et l'apparence. Les vêtements conçus de cette manière vous satisferont à coup sûr.",
+              "pinyin": "Nǐ dēnglù dào xūnǐ shèjì shì, jìnrù shèjì guòchéng, duì yánsè, wàiguān děng shèjì nèiróng jìnxíng tóupiào, zhèyàng shèjì chūlái de yīfu bǎoguǎn nǐ mǎnyì."
+            },
+            {
+              "texte": "他们先从学校去了车站，然后坐了6个小时的火车到了林县，又从林县坐了2个小时的大巴才终于到了红旗梁。",
+              "traduction": "Ils sont d'abord allés de l'école à la gare, puis (ils) ont pris le train pendant 6 heures pour arriver à Linxian, et (ils) ont ensuite pris le bus pendant 2 heures de Linxian pour enfin arriver à Hongqiliang.",
+              "pinyin": "Tāmen xiān cóng xuéxiào qùle chēzhàn, ránhòu zuòle liù gè xiǎoshí de huǒchē dàole Línxiàn, yòu cóng Línxiàn zuòle liǎng gè xiǎoshí de dàbā cái zhōngyú dàole Hóngqí Liáng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "leçon": 1,
+  "titre": "周末你有什么打算",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "周末你有什么打算？",
+          "traduction": "Qu'as-tu prévu pour le week-end ?",
+          "pinyin": "Xiǎolì: Zhōumò nǐ yǒu shénme dǎsuàn?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我早就想好了，请你吃饭、看电影、喝咖啡。",
+          "traduction": "J'ai déjà tout prévu : je t'invite à manger, à voir un film et à boire un café.",
+          "pinyin": "Xiǎogāng: Wǒ zǎo jiù xiǎng hǎo le, qǐng nǐ chī fàn, kàn diànyǐng, hē kāfēi."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "请我？",
+          "traduction": "M'inviter, moi ?",
+          "pinyin": "Xiǎolì: Qǐng wǒ?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "是啊，我已经找好饭馆了，电影票也买好了。",
+          "traduction": "Oui, j'ai déjà trouvé un restaurant et acheté les billets de cinéma.",
+          "pinyin": "Xiǎogāng: Shì a, wǒ yǐjīng zhǎo hǎo fànguǎn le, diànyǐngpiào yě mǎi hǎo le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我还没想好要不要跟你去呢。",
+          "traduction": "Je n'ai pas encore décidé si je voulais y aller avec toi.",
+          "pinyin": "Xiǎolì: Wǒ hái méi xiǎng hǎo yào bu yào gēn nǐ qù ne."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "周末",
+          "traduction": "week-end",
+          "pinyin": "zhōumò",
+          "nature": "n."
+        },
+        {
+          "mot": "打算",
+          "traduction": "planifier ; intention",
+          "pinyin": "dǎsuàn",
+          "nature": "n./v."
+        },
+        {
+          "mot": "啊",
+          "traduction": "particule modale (indique la confirmation ou la défense)",
+          "pinyin": "a",
+          "nature": "part."
+        },
+        {
+          "mot": "跟",
+          "traduction": "avec",
+          "pinyin": "gēn",
+          "nature": "prep."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "妈妈",
+          "texte": "你一直玩儿电脑游戏，作业写完了吗？",
+          "traduction": "Tu as joué aux jeux vidéo tout le temps, as-tu fini tes devoirs ?",
+          "pinyin": "Māma: Nǐ yìzhí wánr diànnǎo yóuxì, zuòyè xiě wán le ma?"
+        },
+        {
+          "personnage": "儿子",
+          "texte": "都写完了。",
+          "traduction": "Je les ai tous finis.",
+          "pinyin": "Érzi: Dōu xiě wán le."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "明天不是有考试吗？你怎么一点儿也不着急？",
+          "traduction": "N'y a-t-il pas un examen demain ? Pourquoi n'es-tu pas du tout inquiet ?",
+          "pinyin": "Māma: Míngtiān bú shì yǒu kǎoshì ma? Nǐ zěnme yìdiǎnr yě bù zháojí?"
+        },
+        {
+          "personnage": "儿子",
+          "texte": "我早就复习好了。",
+          "traduction": "J'ai déjà révisé depuis longtemps.",
+          "pinyin": "Érzi: Wǒ zǎo jiù fùxí hǎo le."
+        },
+        {
+          "personnage": "妈妈",
+          "texte": "那也不能一直玩儿啊。",
+          "traduction": "Tu ne peux pas non plus jouer tout le temps.",
+          "pinyin": "Māma: Nà yě bù néng yìzhí wánr a."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "一直",
+          "traduction": "tout le temps, sans interruption",
+          "pinyin": "yìzhí",
+          "nature": "adv."
+        },
+        {
+          "mot": "游戏",
+          "traduction": "jeu",
+          "pinyin": "yóuxì",
+          "nature": "n."
+        },
+        {
+          "mot": "作业",
+          "traduction": "devoirs, travail scolaire",
+          "pinyin": "zuòyè",
+          "nature": "n."
+        },
+        {
+          "mot": "着急",
+          "traduction": "inquiet, anxieux",
+          "pinyin": "zháojí",
+          "nature": "adj."
+        },
+        {
+          "mot": "复习",
+          "traduction": "réviser",
+          "pinyin": "fùxí",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "下个月我去旅游，你能跟我一起去吗？",
+          "traduction": "Le mois prochain, je pars en voyage, peux-tu venir avec moi ?",
+          "pinyin": "Xiǎolì: Xià ge yuè wǒ qù lǚyóu, nǐ néng gēn wǒ yìqǐ qù ma?"
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我还没想好呢。你觉得哪儿最好玩儿？",
+          "traduction": "Je n'ai pas encore décidé. Où penses-tu que ce soit le plus amusant ?",
+          "pinyin": "Xiǎogāng: Wǒ hái méi xiǎng hǎo ne. Nǐ juéde nǎr zuì hǎowánr?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "南方啊，我们去年就是这个时候去的。",
+          "traduction": "Le Sud ! Nous y sommes allés à cette époque l'année dernière.",
+          "pinyin": "Xiǎolì: Nánfāng a, wǒmen qùnián jiù shì zhège shíhou qù de."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "南方太热了，北方好一些，不冷也不热。",
+          "traduction": "Le Sud est trop chaud. Le Nord est un peu mieux, il ne fait ni froid ni chaud.",
+          "pinyin": "Xiǎogāng: Nánfāng tài rè le, běifāng hǎo yìxiē, bù lěng yě bú rè."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "南方",
+          "traduction": "le sud, la partie sud",
+          "pinyin": "nánfāng",
+          "nature": "n."
+        },
+        {
+          "mot": "北方",
+          "traduction": "le nord, la partie nord",
+          "pinyin": "běifāng",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小刚",
+          "texte": "水果、面包、茶都准备好了，我们还带什么？",
+          "traduction": "Fruits, pain, thé sont tous prêts, qu'est-ce que nous emportons d'autre ?",
+          "pinyin": "Xiǎogāng: Shuǐguǒ, miànbāo, chá dōu zhǔnbèi hǎo le, wǒmen hái dài shénme?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "手机、电脑、地图，一个也不能少。",
+          "traduction": "Téléphone portable, ordinateur, carte, pas un seul ne peut manquer.",
+          "pinyin": "Xiǎolì: Shǒujī, diànnǎo, dìtú, yí ge yě bù néng shǎo."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "这些我昨天下午就准备好了。",
+          "traduction": "J'ai préparé tout ça hier après-midi.",
+          "pinyin": "Xiǎogāng: Zhèxiē wǒ zuótiān xiàwǔ jiù zhǔnbèi hǎo le."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "再多带几件衣服吧。",
+          "traduction": "Apportons encore quelques vêtements.",
+          "pinyin": "Xiǎolì: Zài duō dài jǐ jiàn yīfu ba."
+        },
+        {
+          "personnage": "小刚",
+          "texte": "我们是去旅游，不是搬家，还是少带一些吧。",
+          "traduction": "Nous partons en voyage, pas en déménagement, il vaut mieux en apporter un peu moins.",
+          "pinyin": "Xiǎogāng: Wǒmen shì qù lǚyóu, bú shì bān jiā, háishì shǎo dài yìxiē ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "面包",
+          "traduction": "pain",
+          "pinyin": "miànbāo",
+          "nature": "n."
+        },
+        {
+          "mot": "带",
+          "traduction": "apporter, emporter",
+          "pinyin": "dài",
+          "nature": "v."
+        },
+        {
+          "mot": "地图",
+          "traduction": "carte géographique",
+          "pinyin": "dìtú",
+          "nature": "n."
+        },
+        {
+          "mot": "搬",
+          "traduction": "déménager, transporter",
+          "pinyin": "bān",
+          "nature": "v."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le complément de résultat “好” (hǎo) suit un verbe pour indiquer que l'action est accomplie de manière satisfaisante. Contrairement à “完了” (wán le) qui indique simplement l'achèvement d'une action, “好” implique que l'action est terminée et que le résultat est satisfaisant ou prêt.",
+      "sous_points": [
+        {
+          "structure": "Verbe + 好",
+          "description": "Indique que l'action est terminée et que le résultat est satisfaisant, ou que quelque chose est prêt. Souvent traduit par \"bien fait\", \"prêt\", \"terminé de manière satisfaisante\".",
+          "exemples": [
+            {
+              "texte": "今晚的电影小刚已经买好票了。",
+              "traduction": "Xiǎogāng a déjà acheté les billets pour le film de ce soir.",
+              "pinyin": "Jīnwǎn de diànyǐng Xiǎogāng yǐjīng mǎi hǎo piào le."
+            },
+            {
+              "texte": "饭还没做好，请你等一会儿。",
+              "traduction": "Le repas n'est pas encore prêt, veuillez patienter un instant.",
+              "pinyin": "Fàn hái méi zuò hǎo, qǐng nǐ děng yīhuìr."
+            },
+            {
+              "texte": "去旅游的东西准备好了吗？",
+              "traduction": "Les affaires pour le voyage sont-elles prêtes ?",
+              "pinyin": "Qù lǚyóu de dōngxi zhǔnbèi hǎo le ma?"
+            },
+            {
+              "texte": "我还没想好要不要跟你去呢。",
+              "traduction": "Je n'ai pas encore décidé si je voulais y aller avec toi.",
+              "pinyin": "Wǒ hái méi xiǎng hǎo yào bu yào gēn nǐ qù ne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Cette structure est utilisée pour exprimer une négation totale ou un déni complet, souvent traduite par \"pas du tout\", \"aucun(e)... ne...\", \"pas même un(e)\".",
+      "sous_points": [
+        {
+          "structure": "一 + Classificateur + Nom + 也/都 + 不/没 + Verbe",
+          "description": "Indique une négation complète concernant une quantité ou une entité spécifique. \"不\" est utilisé pour la négation au présent ou au futur, \"没\" pour la négation au passé.",
+          "exemples": [
+            {
+              "texte": "我一个苹果也不想吃。",
+              "traduction": "Je n'ai pas envie de manger la moindre pomme. / Je ne veux manger aucune pomme.",
+              "pinyin": "Wǒ yí ge píngguǒ yě bù xiǎng chī."
+            },
+            {
+              "texte": "昨天他一件衣服都没买。",
+              "traduction": "Hier, il n'a pas acheté un seul vêtement.",
+              "pinyin": "Zuótiān tā yí jiàn yīfu dōu méi mǎi."
+            },
+            {
+              "texte": "小丽一杯茶也没喝。",
+              "traduction": "Xiǎolì n'a pas bu la moindre tasse de thé.",
+              "pinyin": "Xiǎolì yì bēi chá yě méi hē."
+            },
+            {
+              "texte": "手机、电脑、地图，一个也不能少（带）。",
+              "traduction": "Téléphone portable, ordinateur, carte, pas un seul ne peut manquer (être emporté).",
+              "pinyin": "Shǒujī, diànnǎo, dìtú, yí ge yě bù néng shǎo (dài)."
+            }
+          ]
+        },
+        {
+          "structure": "一点儿 + (Nom) + 也/都 + 不/没 + Verbe",
+          "description": "\"一点儿\" (yīdiǎnr) peut remplacer \"一 + Classificateur\" pour exprimer une négation complète, souvent pour des choses non dénombrables ou lorsque la précision de la quantité n'est pas l'objectif.",
+          "exemples": [
+            {
+              "texte": "我一点儿东西也不想吃。",
+              "traduction": "Je n'ai pas du tout envie de manger quoi que ce soit.",
+              "pinyin": "Wǒ yìdiǎnr dōngxi yě bù xiǎng chī."
+            },
+            {
+              "texte": "这个星期我很忙，一点儿时间也没有。",
+              "traduction": "Cette semaine, je suis très occupé, je n'ai pas du tout de temps.",
+              "pinyin": "Zhège xīngqī wǒ hěn máng, yìdiǎnr shíjiān yě méiyǒu."
+            },
+            {
+              "texte": "今天早上我一点儿咖啡都没喝。",
+              "traduction": "Ce matin, je n'ai pas bu la moindre goutte de café.",
+              "pinyin": "Jīntiān zǎoshang wǒ yìdiǎnr kāfēi dōu méi hē."
+            },
+            {
+              "texte": "我一点儿钱都没带，所以不能买衣服。",
+              "traduction": "Je n'ai pas du tout pris d'argent, donc je ne peux pas acheter de vêtements.",
+              "pinyin": "Wǒ yìdiǎnr qián dōu méi dài, suǒyǐ bù néng mǎi yīfu."
+            }
+          ]
+        },
+        {
+          "structure": "一点儿 + 也/都 + 不 + Adjectif",
+          "description": "Lorsqu'un adjectif est le prédicat, cette structure est utilisée pour exprimer une négation complète de l'adjectif.",
+          "exemples": [
+            {
+              "texte": "他一点儿也不累。",
+              "traduction": "Il n'est pas du tout fatigué.",
+              "pinyin": "Tā yìdiǎnr yě bù lèi."
+            },
+            {
+              "texte": "南方一点儿都不冷。",
+              "traduction": "Le Sud n'est pas du tout froid.",
+              "pinyin": "Nánfāng yìdiǎnr dōu bù lěng."
+            },
+            {
+              "texte": "那个地方一点儿也不远。",
+              "traduction": "Cet endroit n'est pas du tout loin.",
+              "pinyin": "Nà ge dìfang yìdiǎnr yě bù yuǎn."
+            },
+            {
+              "texte": "你怎么一点儿也不着急？",
+              "traduction": "Comment se fait-il que tu ne sois pas du tout inquiet ?",
+              "pinyin": "Nǐ zěnme yìdiǎnr yě bù zháojí?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le mot “那” (nà), placé au début d'une phrase, sert de conjonction pour introduire une conséquence ou une conclusion basée sur ce qui a été dit précédemment. Il peut être traduit par \"dans ce cas\", \"alors\", \"si c'est le cas\".",
+      "sous_points": [
+        {
+          "structure": "那 + (phrase)",
+          "description": "Introduit une réaction, une suggestion, ou une conséquence découlant logiquement de la phrase précédente.",
+          "exemples": [
+            {
+              "texte": "A: 我不想去看电影。 B: 那我也不去了。",
+              "traduction": "A: Je n'ai pas envie d'aller voir un film. B: Alors moi non plus je n'irai pas.",
+              "pinyin": "A: Wǒ bù xiǎng qù kàn diànyǐng. B: Nà wǒ yě bú qù le."
+            },
+            {
+              "texte": "A:（明天的考试）我早就复习好了。 B: 那也不能一直玩儿啊。",
+              "traduction": "A: (Pour l'examen de demain) J'ai révisé depuis longtemps. B: Mais tu ne peux pas non plus jouer tout le temps.",
+              "pinyin": "A: (Míngtiān de kǎoshì) Wǒ zǎo jiù fùxí hǎo le. B: Nà yě bù néng yìzhí wánr a."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

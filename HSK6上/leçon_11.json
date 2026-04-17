@@ -1,0 +1,270 @@
+{
+  "leçon": 11,
+  "titre": "我不在时，猫在干什么",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "钱小奇养了3只猫。大黄原本是只流浪猫，那天，淋着大雨来钱小奇家拜访，下完雨就不走了。见多识广的大黄虽有流浪史，却很有教养，它既不懒惰，也不馋，天天趴在窗台上晒太阳，一副知足常乐的样子。每次钱小奇出门回来，它都恭恭敬敬地在门口迎接，不失君子风度。白白是个男孩儿，嗅觉灵敏，动作敏捷，快活而好动。钱小奇一回家，它就扑上来，亲热地撞主人的腿，还要把钱小奇和他带回来的东西统统闻一遍。喜儿是个人见人爱的女孩儿，每天大部分时间都在整理自己的毛发，把自己梳理得漂亮而迷人。",
+          "traduction": "Qian Xiaoqi élève 3 chats. Dahuang était à l'origine un chat errant. Ce jour-là, sous une forte pluie, il est venu rendre visite à la maison de Qian Xiaoqi, et après la pluie, il n'est plus reparti. Bien que Dahuang, très expérimenté et bien informé, ait un passé de chat errant, il est très bien éduqué ; il n'est ni paresseux ni gourmand, et il reste allongé tous les jours sur le rebord de la fenêtre pour prendre le soleil, l'air satisfait de son sort. Chaque fois que Qian Xiaoqi revient de l'extérieur, il l'accueille respectueusement à la porte, ne perdant rien de sa dignité de gentleman. Baibai est un garçon, à l'odorat sensible, aux mouvements agiles, joyeux et actif. Dès que Qian Xiaoqi rentre à la maison, il bondit sur lui, frappe affectueusement ses jambes, et renifle tout ce que Qian Xiaoqi a rapporté. Xi'er est une fille adorable, qui passe la plupart de son temps à se toiletter, se rendant belle et charmante.",
+          "pinyin": "Qián Xiǎoqí yǎng le 3 zhī māo. Dàhuáng yuánběn shì zhī liúlàngmāo, nà tiān, lín zhe dàyǔ lái Qián Xiǎoqí jiā bàifǎng, xià wán yǔ jiù bù zǒu le. Jiànduōshíguǎng de Dàhuáng suī yǒu liúlàng shǐ, què hěn yǒu jiàoyǎng, tā jì bù lǎnduò, yě bù chán, tiāntiān pā zài chuāngtái shàng shài tàiyáng, yī fù zhīzúchánglè de yàngzi. Měicì Qián Xiǎoqí chūmén huílái, tā dōu gōnggōngjìngjìng de zài ménkǒu yíngjiē, bù shī jūnzǐ fēngdù. Báibái shì gè nánháir, xiùjué língmǐn, dòngzuò mínjié, kuàihuo ér hào dòng. Qián Xiǎoqí yī huí jiā, tā jiù pū shànglái, qīnrè de zhuàng zhǔrén de tuǐ, hái yào bǎ Qián Xiǎoqí hé tā dàihuílái de dōngxī tǒngtǒng wén yī biàn. Xǐ'er shì gè rénjiànrén'ài de nǚháir, měitiān dà bùfèn shíjiān dōu zài zhěnglǐ zìjǐ de máofà, bǎ zìjǐ shūlǐ de piàoliang ér mírén."
+        },
+        {
+          "personnage": null,
+          "texte": "钱小奇是个模范饲养员，每天早起第一件事就是伺候猫：清洁猫舍，喂水，喂饭。他虽然工作繁忙，但每天最急切盼望的就是回家开门的那一刻——大黄和白白在门口等候他，喜儿则毫无例外地站在远处，用凝视表达着它深沉的热情。",
+          "traduction": "Qian Xiaoqi est un gardien modèle. Chaque jour, la première chose qu'il fait en se levant est de s'occuper des chats : nettoyer la litière, donner de l'eau, donner à manger. Bien qu'il ait un emploi du temps chargé, le moment qu'il attend le plus impatiemment chaque jour est celui où il rentre à la maison et ouvre la porte – Dahuang et Baibai l'attendent à la porte, tandis que Xi'er, sans exception, se tient à distance, exprimant sa profonde affection par un regard fixe.",
+          "pinyin": "Qián Xiǎoqí shì gè mófàn sìyǎngyuán, měitiān zǎoqǐ dì yī jiàn shì jiùshì cìhou māo: Qīngjié māoshě, wèi shuǐ, wèi fàn. Tā suīrán gōngzuò fánmáng, dàn měitiān zuì jíqiè pànwàng de jiùshì huí jiā kāimén de nà yī kè — Dàhuáng hé Báibái zài ménkǒu děnghòu tā, Xǐ'er zé háowú lìwài de zhàn zài yuǎnchù, yòng níngshì biǎodá zhe tā shēnchén de rèqíng."
+        },
+        {
+          "personnage": null,
+          "texte": "钱小奇很好奇，自己不在家时猫在做什么？那么长时间，猫们多无聊，会不会忧郁得生病？为了弄清楚这事，他在家里安了个摄像头，监视猫的一举一动。很快，他发现这个不能移动的摄像头有缺陷，拍下的很多镜头都是空的，于是，他增加了设备，并决定自力更生安装一套尖端玩意儿。他边钻研边安装，经过三个多月的努力，安装好的设备不仅能够对猫的动态进行抓拍并储存下图像，钱小奇在外面时还能通过互联网遥控摄像头，对家里的猫进行即时监控，同时能通过操纵、移动摄像头，跟踪到家里的任何一个角落。",
+          "traduction": "Qian Xiaoqi était très curieux de savoir ce que faisaient les chats quand il n'était pas à la maison. Pendant si longtemps, les chats devaient être si ennuyés, ne risquaient-ils pas de tomber malades de tristesse ? Pour éclaircir cela, il a installé une caméra chez lui pour surveiller les moindres faits et gestes des chats. Bientôt, il a découvert que cette caméra fixe avait des défauts, beaucoup des séquences filmées étaient vides. Alors, il a ajouté des équipements et a décidé d'installer lui-même un ensemble d'appareils de pointe. Il a étudié et installé en même temps, et après plus de trois mois d'efforts, l'équipement installé pouvait non seulement capturer et stocker des images des mouvements des chats, mais Qian Xiaoqi, quand il était dehors, pouvait aussi contrôler la caméra à distance via Internet pour surveiller les chats en temps réel, et en même temps, il pouvait suivre les chats dans n'importe quel coin de la maison en manipulant et en déplaçant la caméra.",
+          "pinyin": "Qián Xiǎoqí hěn hàoqí, zìjǐ bù zài jiā shí māo zài zuò shénme? Nàme cháng shíjiān, māomen duō wúliáo, huì bù huì yōuyù de shēngbìng? Wèile nòng qīngchu zhè shì, tā zài jiālǐ ān le gè shèxiàngtóu, jiānshì māo de yī jǔ yī dòng. Hěn kuài, tā fāxiàn zhè ge bù néng yídòng de shèxiàngtóu yǒu quēxiàn, pāi xià de hěn duō jìngtóu dōu shì kōng de, yúshì, tā zēngjiā le shèbèi, bìng juédìng zìlìgēngshēng ānzhuāng yī tào jiānduān wányìr. Tā biān zuānyán biān ānzhuāng, jīngguò sān ge duō yuè de nǔlì, ānzhuāng hǎo de shèbèi bùjǐn nénggòu duì māo de dòngtài jìnxíng zhuāpāi bìng chǔcún xià túxiàng, Qián Xiǎoqí zài wàimiàn shí hái néng tōngguò hùliánwǎng yáokòng shèxiàngtóu, duì jiālǐ de māo jìnxíng jíshí jiānkòng, tóngshí néng tōngguò cāozòng, yídòng shèxiàngtóu, gēnzōng dào jiālǐ de rènhé yī gè jiǎoluò."
+        },
+        {
+          "personnage": null,
+          "texte": "通过对大量数据和图片进行分析，钱小奇发现，这三只猫大多数时间都在睡觉。除了睡觉，猫们的行动很有规律，以其中一只猫为例，它每天下午两点左右吃饭喝水，时间误差平均不到5分钟。更有趣的是，每次回家时，守在门口的大黄和白白也不是长时间在门口等他，而是在屋里该干吗干吗，听到主人的脚步声和钥匙响后，才会跑到门口来迎接。",
+          "traduction": "En analysant une grande quantité de données et d'images, Qian Xiaoqi a découvert que ces trois chats dormaient la plupart du temps. Outre le sommeil, les actions des chats étaient très régulières. Prenons l'exemple de l'un d'eux : il mangeait et buvait tous les jours vers deux heures de l'après-midi, avec une erreur de temps moyenne de moins de 5 minutes. Ce qui est encore plus intéressant, c'est que chaque fois qu'il rentrait chez lui, Dahuang et Baibai, qui l'attendaient à la porte, ne l'attendaient pas longtemps : ils faisaient ce qu'ils avaient à faire à l'intérieur, et ce n'est qu'après avoir entendu les pas de leur maître et le bruit des clés qu'ils couraient à la porte pour l'accueillir.",
+          "pinyin": "Tōngguò duì dàliàng shùjù hé túpiàn jìnxíng fēnxī, Qián Xiǎoqí fāxiàn, zhè sān zhī māo dà duōshù shíjiān dōu zài shuìjiào. Chúle shuìjiào, māomen de xíngdòng hěn yǒu guīlǜ, yǐ qízhōng yī zhī māo wéi lì, tā měitiān xiàwǔ liǎng diǎn zuǒyòu chīfàn hēshuǐ, shíjiān wùchā píngjūn bù dào 5 fēnzhōng. Gèng yǒuqù de shì, měicì huí jiā shí, shǒu zài ménkǒu de Dàhuáng hé Báibái yě bùshì cháng shíjiān zài ménkǒu děng tā, ér shì zài wū lǐ gāi gànmá gànmá, tīng dào zhǔrén de jiǎobùshēng hé yàoshi xiǎng hòu, cái huì pǎodào ménkǒu lái yíngjiē."
+        },
+        {
+          "personnage": null,
+          "texte": "这套系统除了帮钱小奇了解了猫的踪迹以外，还帮过钱小奇不少忙。一次，他在办公室上网遥控摄像头，找到了掉在家里桌子下的钱包。如今，只要家里稍有动静，操作系统就能将图像记录下来，并把拍下的照片即时发到他的邮箱里“报警”。",
+          "traduction": "En plus d'aider Qian Xiaoqi à connaître les traces des chats, ce système l'a aussi beaucoup aidé. Une fois, il a utilisé la caméra à distance depuis son bureau pour retrouver son portefeuille tombé sous la table chez lui. Aujourd'hui, dès qu'il y a le moindre mouvement à la maison, le système d'exploitation peut enregistrer l'image et envoyer immédiatement les photos prises à son adresse e-mail pour donner l'alerte.",
+          "pinyin": "Zhè tào xìtǒng chúle bāng Qián Xiǎoqí liǎojiě le māo de zōngjī yǐwài, hái bāng guò Qián Xiǎoqí bù shǎo máng. Yī cì, tā zài bàngōngshì shàngwǎng yáokòng shèxiàngtóu, zhǎodào le diào zài jiālǐ zhuōzi xià de qiánbāo. Rújīn, zhǐyào jiālǐ shāo yǒu dòngjìng, cāozuò xìtǒng jiù néng jiāng túxiàng jìlù xiàlái, bìng bǎ pāi xià de zhàopiàn jíshí fā dào tā de yóuxiāng lǐ “bàojǐng”."
+        },
+        {
+          "personnage": null,
+          "texte": "这是一套多么有用的远程遥控家庭安全机器人啊。",
+          "traduction": "C'est un robot de sécurité domestique télécommandé tellement utile !",
+          "pinyin": "Zhè shì yī tào duōme yǒuyòng de yuǎnchéng yáokòng jiātíng ānquán jīqìrén a."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "流浪",
+      "traduction": "errer, vagabonder",
+      "pinyin": "liúlàng",
+      "nature": "v."
+    },
+    {
+      "mot": "淋",
+      "traduction": "verser, arroser; être trempé",
+      "pinyin": "lín",
+      "nature": "v."
+    },
+    {
+      "mot": "拜访",
+      "traduction": "rendre visite à, faire une visite",
+      "pinyin": "bàifǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "见多识广",
+      "traduction": "expérimenté et bien informé",
+      "pinyin": "jiànduōshíguǎng",
+      "nature": "id."
+    },
+    {
+      "mot": "教养",
+      "traduction": "éducation, culture, bonnes manières",
+      "pinyin": "jiàoyǎng",
+      "nature": "n."
+    },
+    {
+      "mot": "懒惰",
+      "traduction": "paresseux, indolent",
+      "pinyin": "lǎnduò",
+      "nature": "adj."
+    },
+    {
+      "mot": "馋",
+      "traduction": "gourmand, glouton",
+      "pinyin": "chán",
+      "nature": "adj."
+    },
+    {
+      "mot": "趴",
+      "traduction": "s'allonger sur le ventre, s'allonger à plat ventre",
+      "pinyin": "pā",
+      "nature": "v."
+    },
+    {
+      "mot": "知足常乐",
+      "traduction": "le bonheur consiste dans le contentement",
+      "pinyin": "zhīzúchánglè",
+      "nature": "id."
+    },
+    {
+      "mot": "恭敬",
+      "traduction": "respectueux, avec beaucoup de respect",
+      "pinyin": "gōngjìng",
+      "nature": "adj."
+    },
+    {
+      "mot": "君子",
+      "traduction": "gentleman, homme vertueux",
+      "pinyin": "jūnzǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "嗅觉",
+      "traduction": "sens de l'odorat, olfaction",
+      "pinyin": "xiùjué",
+      "nature": "n."
+    },
+    {
+      "mot": "灵敏",
+      "traduction": "sensible, vif, aiguisé",
+      "pinyin": "língmǐn",
+      "nature": "adj."
+    },
+    {
+      "mot": "敏捷",
+      "traduction": "rapide, agile, alerte",
+      "pinyin": "mínjié",
+      "nature": "adj."
+    },
+    {
+      "mot": "快活",
+      "traduction": "joyeux, gai, heureux",
+      "pinyin": "kuàihuo",
+      "nature": "adj."
+    },
+    {
+      "mot": "扑",
+      "traduction": "se jeter sur, bondir sur",
+      "pinyin": "pū",
+      "nature": "v."
+    },
+    {
+      "mot": "亲热",
+      "traduction": "affectueux, intime",
+      "pinyin": "qīnrè",
+      "nature": "adj."
+    },
+    {
+      "mot": "统统",
+      "traduction": "tout, complètement",
+      "pinyin": "tǒngtǒng",
+      "nature": "adv."
+    },
+    {
+      "mot": "踪迹",
+      "traduction": "trace, piste, vestige",
+      "pinyin": "zōngjī",
+      "nature": "n."
+    },
+    {
+      "mot": "动静",
+      "traduction": "bruit, mouvement",
+      "pinyin": "dòngjìng",
+      "nature": "n."
+    },
+    {
+      "mot": "操作",
+      "traduction": "opérer, manipuler",
+      "pinyin": "cāozuò",
+      "nature": "v."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 统统 », adverbe, indique que l'action concerne tous les objets, signifiant « sans exception, pas un seul n'est laissé ». Généralement utilisé dans la langue parlée. On peut aussi dire « 通通 ».",
+      "sous_points": [
+        {
+          "structure": "统统 (tǒngtǒng)",
+          "description": "Adverbe signifiant « tout, complètement, sans exception ».",
+          "exemples": [
+            {
+              "texte": "我把随身携带着的DV小摄像机、录音机以及照相机统统从包里取了出来。",
+              "traduction": "J'ai tout sorti de mon sac : la petite caméra DV, l'enregistreur et l'appareil photo que je portais sur moi.",
+              "pinyin": "Wǒ bǎ suíshēn xiédài zhe de DV xiǎo shèxiàngjī, lùyīnjī yǐjí zhàoxiàngjī tǒngtǒng cóng bāo lǐ qǔ le chūlái."
+            },
+            {
+              "texte": "钱小奇一回家，它就扑上来，亲热地撞主人的腿，还要把钱小奇和他带回来的东西统统闻一遍。",
+              "traduction": "Dès que Qian Xiaoqi rentre à la maison, il (le chat) bondit sur lui, frappe affectueusement ses jambes, et renifle tout ce que Qian Xiaoqi a rapporté.",
+              "pinyin": "Qián Xiǎoqí yī huí jiā, tā jiù pū shànglái, qīnrè de zhuàng zhǔrén de tuǐ, hái yào bǎ Qián Xiǎoqí hé tā dàihuílái de dōngxī tǒngtǒng wén yī biàn."
+            },
+            {
+              "texte": "他不抽烟、不喝酒、不喝茶、不喝咖啡、不讲究饮食，什么电影院、酒吧，统统与他无缘。",
+              "traduction": "Il ne fume pas, ne boit pas d'alcool, ne boit pas de thé, ne boit pas de café, ne fait pas attention à son alimentation ; tous les cinémas, bars, lui sont étrangers.",
+              "pinyin": "Tā bù chōuyān, bù hējiǔ, bù hēchá, bù hēkāfēi, bù jiǎngjiu yǐnshí, shénme diànyǐngyuàn, jiǔbā, tǒngtǒng yǔ tā wúyuán."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La structure « 以……为…… » est une expression écrite, équivalente à « 把/拿……作为/当作…… » dans la langue parlée. Lorsque deux « 以……为…… » sont utilisés consécutivement, le deuxième « 以 » peut être omis.",
+      "sous_points": [
+        {
+          "structure": "以……为…… (yǐ...wéi...)",
+          "description": "Structure indiquant « prendre... comme... » ou « considérer... comme... ».",
+          "exemples": [
+            {
+              "texte": "猫们的行动很有规律，以其中一只猫为例，它每天下午两点左右吃饭喝水，时间误差平均不到5分钟。",
+              "traduction": "Les actions des chats sont très régulières. Prenons l'exemple de l'un d'eux : il mange et boit tous les jours vers deux heures de l'après-midi, avec une erreur de temps moyenne de moins de 5 minutes.",
+              "pinyin": "Māomen de xíngdòng hěn yǒu guīlǜ, yǐ qízhōng yī zhī māo wéi lì, tā měitiān xiàwǔ liǎng diǎn zuǒyòu chīfàn hēshuǐ, shíjiān wùchā píngjūn bù dào 5 fēnzhōng."
+            },
+            {
+              "texte": "普通话以北京语音为标准音，以北方话为基础方言，以典范的现代白话文著作为语法规范。",
+              "traduction": "Le mandarin prend le dialecte de Pékin comme prononciation standard, les dialectes du nord comme base dialectale, et les œuvres exemplaires de la langue vernaculaire moderne comme norme grammaticale.",
+              "pinyin": "Pǔtōnghuà yǐ Běijīng yǔyīn wèi biāozhǔnyīn, yǐ běifānghuà wèi jīchǔ fāngyán, yǐ diǎnfàn de xiàndài báihuàwén zhùzuò wèi yǔfǎ guīfàn."
+            },
+            {
+              "texte": "今天的晚会大伙准备了不少节目，当然以学生为主，老师为辅。",
+              "traduction": "Pour la soirée d'aujourd'hui, tout le monde a préparé de nombreux numéros. Bien sûr, les étudiants sont les principaux, et les enseignants sont des seconds rôles.",
+              "pinyin": "Jīntiān de wǎnhuì dàhuǒ zhǔnbèi le bù shǎo jiémù, dāngrán yǐ xuéshēng wéi zhǔ, lǎoshī wéi fǔ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 该干吗干吗 » est une forme abrégée de la structure orale « 该VO还/就得VO » (par exemple : « 该学汉语还得学汉语 »), exprimant que les choses se déroulent comme d'habitude et que rien ne peut les changer. Les « VO » avant et après sont des verbes ou des groupes verbaux identiques, et « 还/就得 » est souvent omis. L'utilisation de cette structure orale est très flexible et peut être transformée en « 该VV » (par exemple : « 该吃吃，该玩儿玩儿 »), « 该VOVO » (par exemple : « 该打球打球 »), « 该O还VO » (par exemple : « 该什么结果还是什么结果 ». Lorsque le verbe est « 是 », le « 是 » précédent est omis) etc.",
+      "sous_points": [
+        {
+          "structure": "该干吗干吗 (gāi gànmá gànmá)",
+          "description": "Faire ce qu'il y a à faire, continuer comme d'habitude (malgré les circonstances); s'en moquer.",
+          "exemples": [
+            {
+              "texte": "在中国，过年过节商店最忙了，哪儿有假呀，该开门就得开门。",
+              "traduction": "En Chine, les magasins sont les plus occupés pendant le Nouvel An et les fêtes. Où trouver des vacances ? Quand il faut ouvrir, il faut ouvrir.",
+              "pinyin": "Zài Zhōngguó, guònián guòjié shāngdiàn zuì máng le, nǎr yǒu jià ya, gāi kāimén jiù děi kāimén."
+            },
+            {
+              "texte": "每次回家时，守在门口的大黄和白白也不是长时间在门口等他，而是在屋里该干吗干吗。",
+              "traduction": "Chaque fois qu'il rentrait à la maison, Dahuang et Baibai, qui l'attendaient à la porte, ne l'attendaient pas longtemps ; ils faisaient ce qu'ils avaient à faire à l'intérieur.",
+              "pinyin": "Měicì huí jiā shí, shǒu zài ménkǒu de Dàhuáng hé Báibái yě bùshì cháng shíjiān zài ménkǒu děng tā, ér shì zài wū lǐ gāi gànmá gànmá."
+            },
+            {
+              "texte": "哭、着急都不管用，该什么结果还是什么结果。",
+              "traduction": "Pleurer et s'inquiéter ne servent à rien, le résultat sera ce qu'il doit être.",
+              "pinyin": "Kū, zháojí dōu bù guǎnyòng, gāi shénme jiéguǒ háishì shénme jiéguǒ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Ce qu'on appelle « ambiguïté de sens » (表意不明) signifie que le lecteur ne comprend pas le sens exact de cette phrase, ce qui est très déroutant. Cela se manifeste souvent par des références peu claires.",
+      "sous_points": [
+        {
+          "structure": "表意不明 (biǎoyì bùmíng)",
+          "description": "Désigne un type d'erreur où le sens d'une phrase est ambigu ou peu clair pour le lecteur, souvent dû à des pronoms ou références indéfinis.",
+          "exemples": []
+        }
+      ]
+    }
+  ]
+}

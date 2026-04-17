@@ -1,0 +1,598 @@
+{
+  "leçon": 14,
+  "titre": "保护地球形象",
+  "textes": [
+    {
+      "texte_numero": "14-1",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "王静",
+          "texte": "这是明天你出差要带的毛巾、牙膏和牙刷，把它们放到箱子里吧。",
+          "traduction": "Voici la serviette, le dentifrice et la brosse à dents que tu dois emporter pour ton voyage d'affaires de demain. Mets-les dans la valise.",
+          "pinyin": "Wáng Jìng: Zhè shì míngtiān nǐ chū chāi yào dài de máojīn, yágāo hé yáshuā, bǎ tāmen fàng dào xiāngzi lǐ ba."
+        },
+        {
+          "personnage": "李进",
+          "texte": "不用拿这些，宾馆都会免费提供的。再说，箱子已经够重的了！",
+          "traduction": "Inutile d'emporter ça, les hôtels les fournissent gratuitement. D'ailleurs, la valise est déjà assez lourde !",
+          "pinyin": "Lǐ Jìn: Búyòng ná zhèxiē, bīnguǎn dōu huì miǎnfèi tígōng de. Zàishuō, xiāngzi yǐjīng gòu zhòng de le!"
+        },
+        {
+          "personnage": "王静",
+          "texte": "我当然知道宾馆里有。你不是一直说要保护环境吗？现在就从身边的小事做起吧。",
+          "traduction": "Bien sûr que je sais qu'il y en a dans les hôtels. Ne dis-tu pas toujours qu'il faut protéger l'environnement ? Alors commence par les petites choses autour de toi.",
+          "pinyin": "Wáng Jìng: Wǒ dāngrán zhīdào bīngguǎn lǐ yǒu. Nǐ bú shì yìzhí shuō yào bǎohù huánjìng ma? Xiànzài jiù cóng shēnbiān de xiǎo shì zuò qǐ ba."
+        },
+        {
+          "personnage": "李进",
+          "texte": "行，没问题。我明天上午10点的飞机，你能开车把我送到机场吗？",
+          "traduction": "D'accord, pas de problème. Mon avion est demain à 10 heures du matin, peux-tu me conduire à l'aéroport ?",
+          "pinyin": "Lǐ Jìn: Xíng, méi wèntí. Wǒ míngtiān shàngwǔ shí diǎn de fēijī, nǐ néng kāi chē bǎ wǒ sòng dào jīchǎng ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "那个时间路上堵车多严重啊！你还是坐地铁去机场吧。这样不仅省油钱，而且还不会污染空气。",
+          "traduction": "À cette heure-là, les embouteillages sont si graves ! Tu ferais mieux de prendre le métro pour aller à l'aéroport. De cette façon, non seulement tu économiseras de l'argent sur l'essence, mais en plus tu ne pollueras pas l'air.",
+          "pinyin": "Wáng Jìng: Nàge shíjiān lù shang dǔ chē duō yánzhòng a! Nǐ háishì zuò dìtiě qù jīchǎng ba. Zhèyàng bùjǐn shěng yóuqián, érqiě hái bú huì wūrǎn kōngqì."
+        },
+        {
+          "personnage": "李进",
+          "texte": "好，那就听你的。",
+          "traduction": "D'accord, je t'écoute.",
+          "pinyin": "Lǐ Jìn: Hǎo, nà jiù tīng nǐ de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "出差",
+          "traduction": "partir en voyage d'affaires",
+          "pinyin": "chū chāi",
+          "nature": "v."
+        },
+        {
+          "mot": "毛巾",
+          "traduction": "serviette",
+          "pinyin": "máojīn",
+          "nature": "n."
+        },
+        {
+          "mot": "牙膏",
+          "traduction": "dentifrice",
+          "pinyin": "yágāo",
+          "nature": "n."
+        },
+        {
+          "mot": "重",
+          "traduction": "lourd",
+          "pinyin": "zhòng",
+          "nature": "adj."
+        },
+        {
+          "mot": "行",
+          "traduction": "ça va, d'accord",
+          "pinyin": "xíng",
+          "nature": "v."
+        },
+        {
+          "mot": "省",
+          "traduction": "économiser",
+          "pinyin": "shěng",
+          "nature": "v."
+        },
+        {
+          "mot": "污染",
+          "traduction": "polluer",
+          "pinyin": "wūrǎn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": "14-2",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "经理",
+          "texte": "小王，卫生间怎么那么脏啊？这会给客人留下不好的印象，快去打扫一下。",
+          "traduction": "Xiao Wang, pourquoi les toilettes sont-elles si sales ? Cela laissera une mauvaise impression aux clients, va vite les nettoyer.",
+          "pinyin": "Jīnglǐ: Xiǎo Wáng, wèishēngjiān zěnme nàme zāng a? Zhè huì gěi kèren liúxià bù hǎo de yìnxiàng, kuài qù dǎsǎo yīxià."
+        },
+        {
+          "personnage": "服务员",
+          "texte": "经理，实在抱歉。今天店里太忙了，我还没来得及打扫。",
+          "traduction": "Directeur, je suis vraiment désolé. Aujourd'hui, il y a eu trop de monde dans le magasin, je n'ai pas eu le temps de nettoyer.",
+          "pinyin": "Fúwùyuán: Jīnglǐ, shízài bàoqiàn. Jīntiān diàn lǐ tài máng le, wǒ hái méi láidejí dǎsǎo."
+        },
+        {
+          "personnage": "经理",
+          "texte": "那张桌子下面还有一些空饮料瓶子和纸盒子。",
+          "traduction": "Sous cette table, il y a encore des bouteilles de boisson vides et des boîtes en papier.",
+          "pinyin": "Jīnglǐ: Nà zhāng zhuōzi xiàmiàn hái yǒu yīxiē kōng yǐnliào píngzi hé zhǐ hézi."
+        },
+        {
+          "personnage": "服务员",
+          "texte": "好的，我马上就去把它们扔掉。",
+          "traduction": "D'accord, je vais tout de suite les jeter.",
+          "pinyin": "Fúwùyuán: Hǎo de, wǒ mǎshàng jiù qù bǎ tāmen rēng diào."
+        },
+        {
+          "personnage": "经理",
+          "texte": "以后你一定得注意这个问题，不管客人多，生意多忙，我们都要保证餐厅干净卫生。",
+          "traduction": "À l'avenir, tu dois absolument faire attention à ce problème. Peu importe le nombre de clients, ou à quel point le commerce est occupé, nous devons garantir que le restaurant est propre et hygiénique.",
+          "pinyin": "Jīnglǐ: Yǐhòu nǐ yídìng děi zhùyì zhège wèntí, bùguǎn kèren duō, shēngyì duō máng, wǒmen dōu yào bǎozhèng cāntīng gānjìng wèishēng."
+        },
+        {
+          "personnage": "服务员",
+          "texte": "经理您放心，我一定以最快的速度完成。不过咱们真的应该再多招聘几个服务员了。",
+          "traduction": "Directeur, ne vous inquiétez pas, je terminerai cela à la vitesse la plus rapide. Mais nous devrions vraiment recruter quelques serveurs supplémentaires.",
+          "pinyin": "Fúwùyuán: Jīnglǐ nín fàng xīn, wǒ yídìng yǐ zuì kuài de sùdù wánchéng. Búguò zánmen zhēn de yīnggāi zài duō zhāopìn jǐ ge fúwùyuán le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "抱歉",
+          "traduction": "être désolé, s'excuser",
+          "pinyin": "bàoqiàn",
+          "nature": "v."
+        },
+        {
+          "mot": "空",
+          "traduction": "vide",
+          "pinyin": "kōng",
+          "nature": "adj."
+        },
+        {
+          "mot": "盒子",
+          "traduction": "boîte, étui",
+          "pinyin": "hézi",
+          "nature": "n."
+        },
+        {
+          "mot": "扔",
+          "traduction": "jeter",
+          "pinyin": "réng",
+          "nature": "v."
+        },
+        {
+          "mot": "速度",
+          "traduction": "vitesse",
+          "pinyin": "sùdù",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": "14-3",
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "孙月",
+          "texte": "早上听新闻说明天有一个叫“地球一小时”的活动，你对这个活动了解吗？",
+          "traduction": "Ce matin, j'ai entendu aux informations qu'il y aura demain un événement appelé « Une heure pour la Terre ». Connais-tu cet événement ?",
+          "pinyin": "Sūn Yuè: Zǎoshang tīng xīnwén shuō míngtiān yǒu yí ge jiào “Dìqiú Yì Xiǎoshí” de huódòng, nǐ duì zhège huódòng liǎojiě ma?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "这个活动年年都有，最早是从2007年开始的。明天晚上很多人都会关灯一小时，支持这个活动。你没看到门口的通知吗？我们公司也参加。",
+          "traduction": "Cet événement a lieu chaque année, il a commencé en 2007. Demain soir, beaucoup de gens éteindront les lumières pendant une heure pour soutenir cet événement. N'as-tu pas vu la notification à l'entrée ? Notre entreprise y participe aussi.",
+          "pinyin": "Wáng Jìng: Zhège huódòng niánnián dōu yǒu, zuì zǎo shì cóng èr líng líng qī nián kāishǐ de. Míngtiān wǎnshang hěn duō rén dōu huì guān dēng yì xiǎoshí, zhīchí zhège huódòng. Nǐ méi kàndào ménkǒu de tōngzhī ma? Wǒmen gōngsī yě cānjiā."
+        },
+        {
+          "personnage": "孙月",
+          "texte": "真的吗？太好了！既然明天晚上公司会关灯停电，那么我们肯定不用加班了。",
+          "traduction": "Vraiment ? C'est super ! Puisque demain soir l'entreprise éteindra les lumières et coupera l'électricité, alors nous n'aurons certainement pas besoin de faire d'heures supplémentaires.",
+          "pinyin": "Sūn Yuè: Zhēn de ma? Tài hǎo le! Jìrán míngtiān wǎnshang gōngsī huì guān dēng tíng diàn, nàme wǒmen kěndìng búyòng jiā bān le."
+        },
+        {
+          "personnage": "王静",
+          "texte": "看你得意的样子！还以为你高兴是为了支持环保，原来是因为不用加班啊！",
+          "traduction": "Regarde ton air satisfait ! Je pensais que tu étais contente pour soutenir la protection de l'environnement, il s'avère que c'est parce que tu n'auras pas à faire d'heures supplémentaires !",
+          "pinyin": "Wáng Jìng: Kàn nǐ déyì de yàngzi! Hái yǐwéi nǐ gāoxìng shì wèile zhīchí huánbǎo, yuánlái shì yīnwèi búyòng jiā bān a!"
+        },
+        {
+          "personnage": "孙月",
+          "texte": "环境保护我当然也支持了！对了，为什么会有这么一个活动啊？",
+          "traduction": "Bien sûr que je soutiens aussi la protection de l'environnement ! Au fait, pourquoi y a-t-il un tel événement ?",
+          "pinyin": "Sūn Yuè: Huánjìng bǎohù wǒ dāngrán yě zhīchí le! Duì le, wèi shénme huì yǒu zhème yí ge huódòng a?"
+        },
+        {
+          "personnage": "王静",
+          "texte": "其实目的挺简单的，就是提醒人们节约用电，希望引起人们对气候变暖问题的关注。",
+          "traduction": "En fait, l'objectif est assez simple : c'est pour rappeler aux gens d'économiser l'électricité et espérer attirer l'attention des gens sur le problème du réchauffement climatique.",
+          "pinyin": "Wáng Jìng: Qíshí mùdì tǐng jiǎndān de, jiù shì tíxǐng rénmen jiéyuē yòng diàn, xīwàng yǐnqǐ rénmen duì qìhòu biàn nuǎn wèntí de guānzhù."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "地球",
+          "traduction": "Terre, globe",
+          "pinyin": "dìqiú",
+          "nature": "n."
+        },
+        {
+          "mot": "停",
+          "traduction": "arrêter, cesser",
+          "pinyin": "tíng",
+          "nature": "v."
+        },
+        {
+          "mot": "得意",
+          "traduction": "satisfait, triomphant",
+          "pinyin": "déyì",
+          "nature": "adj."
+        },
+        {
+          "mot": "目的",
+          "traduction": "but, objectif",
+          "pinyin": "mùdì",
+          "nature": "n."
+        },
+        {
+          "mot": "暖",
+          "traduction": "chaud, tiède",
+          "pinyin": "nuǎn",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": "14-4",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "塑料袋给人们的生活带来方便，受到人们的普遍欢迎，可是，它的大量使用也带来了严重的环境污染问题。于是，一些国家规定，超市、商场不能为顾客提供免费塑料袋，并且鼓励大家购买可以多次使用的购物袋。我们每个人都有责任保护环境，因此，请大家节约使用塑料袋，或者购物时自备购物袋，甚至拒绝使用塑料袋。虽然这是一件很小的事，但这样做可以减少塑料袋的使用数量，对环境保护有很大的作用。",
+          "traduction": "Les sacs en plastique apportent de la commodité dans la vie des gens et sont généralement bien accueillis. Cependant, leur utilisation massive a également entraîné de graves problèmes de pollution environnementale. C'est pourquoi certains pays ont réglementé que les supermarchés et les centres commerciaux ne peuvent pas fournir de sacs en plastique gratuits aux clients, et encouragent tout le monde à acheter des sacs réutilisables. Chacun de nous a la responsabilité de protéger l'environnement. Par conséquent, veuillez utiliser les sacs en plastique avec modération, ou apporter vos propres sacs lorsque vous faites vos courses, voire refuser d'utiliser des sacs en plastique. Bien que ce soit une petite chose, cela peut réduire la quantité de sacs en plastique utilisés et a un grand impact sur la protection de l'environnement.",
+          "pinyin": "Sùliàodài gěi rénmen de shēnghuó dàilái fāngbiàn, shòudào rénmen de pǔbiàn huānyíng, kěshì, tā de dàliàng shǐyòng yě dàiláile yánzhòng de huánjìng wūrǎn wèntí. Yúshì, yīxiē guójiā guīdìng, chāoshì, shāngchǎng bù néng wèi gùkè tígōng miǎnfèi sùliàodài, bìngqiě gǔlì dàjiā gòumǎi kěyǐ duō cì shǐyòng de gòuwùdài. Wǒmen měi ge rén dōu yǒu zérén bǎohù huánjìng, yīncǐ, qǐng dàjiā jiéyuē shǐyòng sùliàodài, huòzhě gòuwù shí zìbèi gòuwùdài, shènzhì jùjué shǐyòng sùliàodài. Suīrán zhè shì yí jiàn hěn xiǎo de shì, dàn zhèyàng zuò kěyǐ jiǎnshǎo sùliàodài de shǐyòng shùliàng, duì huánjìng bǎohù yǒu hěn dà de zuòyòng."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": "14-5",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "保护地球环境，并不是一件离我们很远、很难做到的事情。实际上，我们只需注意一下身边的小事就可以。例如，夏天把空调的温度开得高一些，出门时记得关空调和电脑，这样可以节约用电；少开车，多骑车或者乘坐地铁和公共汽车，这样能降低空气污染；还有养成把垃圾丢进垃圾桶的习惯什么的。这些是我们每个人都能够做到的小事，但却有实实在在的效果。地球是我们共同的家，只有大家共同努力，减少污染、保护环境，才能使我们的家变得更美丽。",
+          "traduction": "Protéger l'environnement de la Terre n'est pas une chose lointaine ou difficile à réaliser. En fait, il suffit de prêter attention aux petites choses autour de nous. Par exemple, en été, régler la température de la climatisation un peu plus haut, et se souvenir d'éteindre la climatisation et l'ordinateur en sortant, cela permet d'économiser de l'électricité; moins conduire, plus faire du vélo ou prendre le métro et le bus, cela peut réduire la pollution de l'air; et aussi prendre l'habitude de jeter les ordures dans la poubelle, et ainsi de suite. Ce sont de petites choses que chacun de nous peut faire, mais elles ont un effet réel. La Terre est notre maison commune, ce n'est qu'en travaillant tous ensemble, en réduisant la pollution et en protégeant l'environnement, que nous pourrons rendre notre maison plus belle.",
+          "pinyin": "Bǎohù dìqiú huánjìng, bìng bù shì yí jiàn lí wǒmen hěn yuǎn, hěn nán zuòdào de shìqing. Shíjì shang, wǒmen zhī xū zhùyì yīxià shēnbiān de xiǎo shì jiù kěyǐ. Lírú, xiàtiān bǎ kōngtiáo de wēndù kāi de gāo yīxiē, chū mén shí jìde guān kōngtiáo hé diànnǎo, zhèyàng kěyǐ jiéyuē yòng diàn; shǎo kāi chē, duō qí chē huòzhě chéngzuò dìtiě hé gōnggòng qìchē, zhèyàng néng jiàngdī kōngqì wūrǎn; hái yǒu yǎngchéng bǎ lājī diūjìn lājītǒng de xíguàn shénme de. Zhèxiē shì wǒmen měi ge rén dōu nénggòu zuòdào de xiǎo shì, dàn què yǒu shíshí zàizài de xiàoguǒ. Dìqiú shì wǒmen gòngtóng de jiā, zhǐyǒu dàjiā gòngtóng nǔlì, jiǎnshǎo wūrǎn, bǎohù huánjìng, cái néng shǐ wǒmen de jiā biànde gèng měilì."
+        }
+      ],
+      "vocabulaire": []
+    },
+    {
+      "texte_numero": "14-6",
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "“天人合一”是中国哲学中关于人与自然关系的一种观点，意思是人与大自然要“合一”，要和平共处。它最早是由庄子（公元前369–公元前286）提出的。当代著名学者季羡林先生将其解释为：天，就是大自然；人，就是人类；合，就是互相理解，结成友谊。古人告诉我们，人类只是天地万物中的一个部分，人与自然是息息相通的一体。随着经济的发展，环境保护问题也越来越引起人们的重视。世界环境日为每年的6月5日，它的确立反映了世界各国人民对环境问题的认识和态度，表达了人类对美好环境的向往和追求。",
+          "traduction": "« L'unité du Ciel et de l'Homme » est une conception des relations entre l'homme et la nature dans la philosophie chinoise, signifiant que l'homme et la grande nature doivent être « unis » et coexister pacifiquement. Elle a été proposée pour la première fois par Zhuangzi (369-286 av. J.-C.). Le célèbre érudit contemporain, Monsieur Ji Xianlin, l'a interprétée comme suit : le Ciel est la grande nature ; l'homme est l'humanité ; l'union (合) signifie se comprendre mutuellement et nouer une amitié. Les anciens nous ont dit que l'humanité n'est qu'une partie de toutes les créatures du ciel et de la terre, et que l'homme et la nature sont intimement liés. Avec le développement économique, la question de la protection de l'environnement suscite de plus en plus l'attention des gens. La Journée mondiale de l'environnement a lieu chaque année le 5 juin ; son établissement reflète la compréhension et l'attitude des peuples du monde entier envers les problèmes environnementaux, et exprime l'aspiration et la quête de l'humanité pour un bel environnement.",
+          "pinyin": "“Tiānrén Héyī” shì Zhōngguó zhéxué zhōng guānyú rén yǔ zìrán guānxì de yì zhǒng guāndiǎn, yìsi shì rén yǔ dà zìrán yào “héyī”, yào hépíng gòngchǔ. Tā zuì zǎo shì yóu Zhuāngzi (gōngyuán qián sān bǎi liùshí jiǔ – gōngyuán qián èr bǎi bāshí liù) tíchū de. Dāngdài zhùmíng xuézhě Jì Xiànlín xiānshēng jiāng qí jiěshì wèi: Tiān, jiù shì dà zìrán; rén, jiù shì rénlèi; hé, jiù shì hùxiāng lǐjiě, jiéchéng yǒuyì. Gǔrén gàosu wǒmen, rénlèi zhī shì tiāndì wànwù zhōng de yí ge bùfen, rén yǔ zìrán shì xīxī xiāngtōng de yì tǐ. Suízhe jīngjì de fāzhǎn, huánjìng bǎohù wèntí yě yuè lái yuè yǐnqǐ rénmen de zhòngshì. Shìjiè Huánjìng Rì wèi měinián de liù yuè wǔ rì, tā de quèlì fǎnyìng le shìjiè gè guó rénmín duì huánjìng wèntí de rènshi hé tàidu, biǎodá le rénlèi duì měihǎo huánjìng de xiàngwǎng hé zhuīqiú."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "哲学",
+          "traduction": "philosophie",
+          "pinyin": "zhéxué",
+          "nature": "n."
+        },
+        {
+          "mot": "观点",
+          "traduction": "point de vue",
+          "pinyin": "guāndiǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "和平",
+          "traduction": "paix, pacifique",
+          "pinyin": "hépíng",
+          "nature": "adj./n."
+        },
+        {
+          "mot": "共处",
+          "traduction": "coexister",
+          "pinyin": "gòngchǔ",
+          "nature": "v."
+        },
+        {
+          "mot": "当代",
+          "traduction": "contemporain",
+          "pinyin": "dāngdài",
+          "nature": "n./adj."
+        },
+        {
+          "mot": "学者",
+          "traduction": "savant, érudit",
+          "pinyin": "xuézhě",
+          "nature": "n."
+        },
+        {
+          "mot": "友谊",
+          "traduction": "amitié",
+          "pinyin": "yǒuyì",
+          "nature": "n."
+        },
+        {
+          "mot": "万物",
+          "traduction": "toutes choses, la création",
+          "pinyin": "wànwù",
+          "nature": "n."
+        },
+        {
+          "mot": "息息相通",
+          "traduction": "être étroitement lié/interconnecté",
+          "pinyin": "xīxī xiāngtōng",
+          "nature": "idm."
+        },
+        {
+          "mot": "引起",
+          "traduction": "causer, provoquer",
+          "pinyin": "yǐnqǐ",
+          "nature": "v."
+        },
+        {
+          "mot": "重视",
+          "traduction": "accorder de l'importance à, valoriser",
+          "pinyin": "zhòngshì",
+          "nature": "v."
+        },
+        {
+          "mot": "确立",
+          "traduction": "établir, fixer",
+          "pinyin": "quèlì",
+          "nature": "v."
+        },
+        {
+          "mot": "反映",
+          "traduction": "refléter, rapporter",
+          "pinyin": "fǎnyìng",
+          "nature": "v."
+        },
+        {
+          "mot": "认识",
+          "traduction": "compréhension, connaissance",
+          "pinyin": "rènshi",
+          "nature": "n."
+        },
+        {
+          "mot": "表达",
+          "traduction": "exprimer",
+          "pinyin": "biǎodá",
+          "nature": "v."
+        },
+        {
+          "mot": "向往",
+          "traduction": "aspirer à, désirer ardemment",
+          "pinyin": "xiàngwǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "追求",
+          "traduction": "poursuivre, chercher",
+          "pinyin": "zhuīqiú",
+          "nature": "v."
+        },
+        {
+          "mot": "掉",
+          "traduction": "tomber, perdre (ex: des clés)",
+          "pinyin": "diào",
+          "nature": "v."
+        },
+        {
+          "mot": "温度",
+          "traduction": "température",
+          "pinyin": "wēndù",
+          "nature": "n."
+        },
+        {
+          "mot": "态度",
+          "traduction": "attitude",
+          "pinyin": "tàidu",
+          "nature": "n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "“够” est un verbe qui indique une quantité suffisante, et un adverbe qui indique qu'un degré a atteint un certain standard. Lorsqu'il est utilisé comme adverbe avec un adjectif dans une phrase affirmative, l'adjectif est souvent suivi de “的”.",
+      "sous_points": [
+        {
+          "structure": "够 (verbe)",
+          "description": "Indique qu'une quantité est suffisante pour satisfaire un besoin.",
+          "exemples": [
+            {
+              "texte": "客人来了，中国人一定要把家里最好吃的东西拿出来请客人吃，并且让客人吃够、吃饱。",
+              "traduction": "Quand des invités arrivent, les Chinois doivent absolument sortir les meilleurs plats de la maison pour les leur offrir, et s'assurer qu'ils mangent à satiété, qu'ils soient rassasiés.",
+              "pinyin": "Kèren lái le, Zhōngguó rén yídìng yào bǎ jiālǐ zuì hǎochī de dōngxi ná chūlái qǐng kèren chī, bìngqiě ràng kèren chī gòu, chī bǎo."
+            },
+            {
+              "texte": "医生提醒我们，睡觉时间太长并不好，有时甚至会引起头疼，一般睡够八小时就可以了。",
+              "traduction": "Le médecin nous rappelle qu'un temps de sommeil trop long n'est pas bon, il peut même parfois causer des maux de tête. En général, dormir huit heures suffit.",
+              "pinyin": "Yīshēng tíxǐng wǒmen, shuìjiào shíjiān tài cháng bìng bù hǎo, yǒushí shènzhì huì yǐnqǐ tóuténg, yìbān shuì gòu bā xiǎoshí jiù kěyǐ le."
+            }
+          ]
+        },
+        {
+          "structure": "够 + Adjectif + (的) (adverbe)",
+          "description": "Indique que le degré atteint un certain standard. Dans une phrase affirmative, l'adjectif est souvent suivi de “的”.",
+          "exemples": [
+            {
+              "texte": "不用拿这些，宾馆都会免费提供的。再说，箱子已经够重的了！",
+              "traduction": "Inutile d'emporter ça, les hôtels les fournissent gratuitement. D'ailleurs, la valise est déjà assez lourde !",
+              "pinyin": "Búyòng ná zhèxiē, bīngguǎn dōu huì miǎnfèi tígōng de. Zàishuō, xiāngzi yǐjīng gòu zhòng de le!"
+            },
+            {
+              "texte": "有的人害怕失败，无法接受失败。这不仅是因为他们不够勇敢，还因为他们对自己要求太高。",
+              "traduction": "Certaines personnes ont peur de l'échec et ne peuvent pas l'accepter. Ce n'est pas seulement parce qu'elles ne sont pas assez courageuses, mais aussi parce qu'elles sont trop exigeantes envers elles-mêmes.",
+              "pinyin": "Yǒu de rén hàipà shībài, wúfǎ jiēshòu shībài. Zhè bùjǐn shì yīnwèi tāmen bú gòu yǒnggǎn, hái yīnwèi tāmen duì zìjǐ yāoqiú tài gāo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“以” peut être une préposition signifiant 's'appuyer sur', 'utiliser', 'prendre' (structure '以...V'), une structure ('以...为...') signifiant 'prendre...comme...' ou 'considérer...comme...', ou une conjonction indiquant un but (équivalent à '用来, 为的是'), placée généralement en début de la deuxième proposition avec le même sujet.",
+      "sous_points": [
+        {
+          "structure": "以...V (préposition)",
+          "description": "Signifie 'en utilisant', 'en prenant', 'au moyen de'.",
+          "exemples": [
+            {
+              "texte": "经理您放心，我一定以最快的速度完成。",
+              "traduction": "Directeur, ne vous inquiétez pas, je terminerai cela à la vitesse la plus rapide.",
+              "pinyin": "Jīnglǐ nín fàng xīn, wǒ yídìng yǐ zuì kuài de sùdù wánchéng."
+            },
+            {
+              "texte": "事情做到“差不多”就觉得满意的人往往不会成功，只有以严格的标准来要求自己才会让自己变得更优秀。",
+              "traduction": "Les personnes qui se contentent de faire les choses 'à peu près' échouent souvent. Ce n'est qu'en s'imposant des normes strictes qu'on peut devenir meilleur.",
+              "pinyin": "Shìqíng zuò dào “chābùduō” jiù juéde mǎnyì de rén wǎngwǎng bú huì chénggōng, zhǐyǒu yǐ yángé de biāozhǔn lái yāoqiú zìjǐ cái huì ràng zìjǐ biànde gèng yōuxiù."
+            }
+          ]
+        },
+        {
+          "structure": "以...为... (structure)",
+          "description": "Signifie 'prendre...comme...' ou 'considérer...comme...'.",
+          "exemples": [
+            {
+              "texte": "我们应该以那些敢说真话的人为镜子，这样才能及时发现自己的缺点。",
+              "traduction": "Nous devrions prendre comme miroir ceux qui osent dire la vérité, c'est ainsi que nous pourrons découvrir nos propres défauts à temps.",
+              "pinyin": "Wǒmen yīnggāi yǐ nàxiē gǎn shuō zhēnhuà de rén wéi jìngzi, zhèyàng cái néng jíshí fāxiàn zìjǐ de quēdiǎn."
+            }
+          ]
+        },
+        {
+          "structure": "以 (conjonction)",
+          "description": "Indique un but, équivalent à '用来, 为的是'. Généralement placé au début de la deuxième proposition, le sujet doit être le même.",
+          "exemples": [
+            {
+              "texte": "如果是十分重要的朋友，中国人往往会请他们去饭店或餐厅吃饭，以表示对客人的尊重和礼貌。",
+              "traduction": "S'il s'agit d'amis très importants, les Chinois les invitent souvent à manger dans un restaurant pour montrer leur respect et leur politesse envers les invités.",
+              "pinyin": "Rúguǒ shì shífēn zhòngyào de péngyǒu, Zhōngguó rén wǎngwǎng huì qǐng tāmen qù fàndiàn huò cāntīng chīfàn, yǐ biǎoshì duì kèren de zūnzhòng hé lǐmào."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "“既然” est une conjonction utilisée dans la première proposition d'une phrase complexe, signifiant 'puisque le fait est déjà tel'. La deuxième proposition est souvent coordonnée avec des mots comme '就', '也', ou '还' pour indiquer la conclusion tirée de la situation mentionnée.",
+      "sous_points": [
+        {
+          "structure": "既然... (就/也/还)...",
+          "description": "Utilisé pour introduire une situation ou un fait connu, puis en tirer une conclusion logique.",
+          "exemples": [
+            {
+              "texte": "A: 你既然不愿意打球，为什么还要打?\nB: 我是不得不打啊，因为这些天我又胖了好几斤。",
+              "traduction": "A: Puisque tu ne veux pas jouer au ballon, pourquoi joues-tu quand même ?\nB: Je suis obligé de jouer, car ces jours-ci j'ai encore pris plusieurs kilos.",
+              "pinyin": "A: Nǐ jìrán bú yuànyì dǎ qiú, wèishénme hái yào dǎ?\nB: Wǒ shì bùdébù dǎ a, yīnwèi zhèxiē tiān wǒ yòu pàng le hǎo jǐ jīn."
+            },
+            {
+              "texte": "A: 真抱歉，明天我得出差，不能参加明天的会议了。\nB: 既然这样，就只好安排在下周了。",
+              "traduction": "A: Je suis vraiment désolé, demain je dois partir en voyage d'affaires et je ne pourrai pas assister à la réunion de demain.\nB: Puisque c'est comme ça, il faudra l'organiser la semaine prochaine.",
+              "pinyin": "A: Zhēn bàoqiàn, míngtiān wǒ děi chū chāi, bù néng cānjiā míngtiān de huìyì le.\nB: Jìrán zhèyàng, jiù zhǐhǎo ānpái zài xià zhōu le."
+            },
+            {
+              "texte": "既然明天晚上公司会关灯停电，那么我们肯定不用加班了。",
+              "traduction": "Puisque demain soir l'entreprise éteindra les lumières et coupera l'électricité, alors nous n'aurons certainement pas besoin de faire d'heures supplémentaires.",
+              "pinyin": "Jìrán míngtiān wǎnshang gōngsī huì guān dēng tíng diàn, nàme wǒmen kěndìng búyòng jiā bān le."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "“于是” est une conjonction utilisée dans la deuxième proposition d'une phrase complexe, indiquant qu'un événement survient immédiatement après l'événement mentionné précédemment, impliquant généralement une relation successive.",
+      "sous_points": [
+        {
+          "structure": "A, 于是 B (conjonction)",
+          "description": "Indique que l'événement B suit immédiatement l'événement A, souvent avec une relation de succession.",
+          "exemples": [
+            {
+              "texte": "听爷爷奶奶说，我妹妹出生那天，正好下了一场大雪，于是我爸妈就给她取名叫夏雪。",
+              "traduction": "En écoutant mes grands-parents, le jour où ma petite sœur est née, il est justement tombé une forte neige, alors mes parents lui ont donné le nom de Xia Xue.",
+              "pinyin": "Tīng yéye nǎinai shuō, wǒ mèimei chūshēng nà tiān, zhènghǎo xià le yì chǎng dàxuě, yúshì wǒ bà mā jiù gěi tā qǔ míng jiào Xià Xuě."
+            },
+            {
+              "texte": "他是一位著名的记者，五年里，他去了亚洲许多国家，尝遍了各地的美食。回国后，他用一年的时间整理材料，于是就有了这本关于亚洲美食的书。",
+              "traduction": "C'est un journaliste célèbre. En cinq ans, il est allé dans de nombreux pays d'Asie et a goûté toutes les spécialités locales. Après être rentré, il a passé un an à organiser ses matériaux, et ainsi est né ce livre sur la cuisine asiatique.",
+              "pinyin": "Tā shì yí wèi zhùmíng de jìzhě, wǔ nián lǐ, tā qù le Yàzhōu xǔduō guójiā, cháng biàn le gè dì de měishí. Huí guó hòu, tā yòng yì nián de shíjiān zhěnglǐ cáiliào, yúshì jiù yǒu le zhè běn guānyú Yàzhōu měishí de shū."
+            },
+            {
+              "texte": "……可是，它的大量使用也带来了严重的环境污染问题。于是，一些国家规定，超市、商场不能为顾客提供免费塑料袋，并且鼓励大家购买可以多次使用的购物袋。",
+              "traduction": "...Cependant, son utilisation massive a également entraîné de graves problèmes de pollution environnementale. C'est pourquoi certains pays ont réglementé que les supermarchés et les centres commerciaux ne peuvent pas fournir de sacs en plastique gratuits aux clients, et encouragent tout le monde à acheter des sacs réutilisables.",
+              "pinyin": "Kěshì, tā de dàliàng shǐyòng yě dàiláile yánzhòng de huánjìng wūrǎn wèntí. Yúshì, yīxiē guójiā guīdìng, chāoshì, shāngchǎng bù néng wèi gùkè tígōng miǎnfèi sùliàodài, bìngqiě gǔlì dàjiā gòumǎi kěyǐ duō cì shǐyòng de gòuwùdài."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 5,
+      "description_globale": "Comparaison entre “于是” et “因此”. Similarités : Les deux sont des conjonctions qui peuvent être utilisées dans la structure \"A, 于是/因此 B\", signifiant que A cause B. Différences : \"于是\" met l'accent sur le fait que A se produit avant B (succession temporelle), tandis que \"因此\" met l'accent sur le fait que A est la raison et B le résultat (cause à effet).",
+      "sous_points": [
+        {
+          "structure": "Similarités : A, 于是/因此 B",
+          "description": "Les deux sont des conjonctions qui peuvent être utilisées dans la structure \"A, 于是/因此 B\", signifiant que A cause B.",
+          "exemples": [
+            {
+              "texte": "小时候，他经常生病，于是/因此每天都去跑步锻炼身体。",
+              "traduction": "Quand il était petit, il tombait souvent malade, c'est pourquoi il allait courir tous les jours pour faire de l'exercice.",
+              "pinyin": "Xiǎoshíhou, tā jīngcháng shēngbìng, yúshì/yīncǐ měitiān dōu qù páobù duànliàn shēntǐ."
+            }
+          ]
+        },
+        {
+          "structure": "Différences : 于是 vs 因此",
+          "description": "\"于是\" met l'accent sur la succession temporelle (A se produit avant B) ; \"因此\" met l'accent sur la relation de cause à effet (A est la raison, B le résultat).",
+          "exemples": [
+            {
+              "texte": "大家都同意寒假去旅行，于是，我们开始讨论去哪里旅行的问题。",
+              "traduction": "Tout le monde a accepté de voyager pendant les vacances d'hiver, alors nous avons commencé à discuter de l'endroit où voyager.",
+              "pinyin": "Dàjiā dōu tóngyì hánjià qù lǚxíng, yúshì, wǒmen kāishǐ tǎolùn qù nǎlǐ lǚxíng de wèntí."
+            },
+            {
+              "texte": "他三岁跟父亲母亲一起来到这儿，就再也没离开过这里。因此，他对这个地方感情很深。",
+              "traduction": "Il est venu ici à l'âge de trois ans avec ses parents, et n'a plus jamais quitté cet endroit. C'est pourquoi il a des sentiments très profonds pour cet endroit.",
+              "pinyin": "Tā sān suì gēn fùqīn mǔqīn yì qǐ lái dào zhèr, jiù zài yě méi líkāiguo zhèlǐ. Yīncǐ, tā duì zhège dìfang gǎnqíng hěn shēn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 6,
+      "description_globale": "La particule “什么的” est utilisée après un ou plusieurs exemples énumérés, indiquant qu'il existe d'autres choses similaires aux exemples listés. Elle est généralement utilisée dans le langage parlé.",
+      "sous_points": [
+        {
+          "structure": "[Exemple 1]、[Exemple 2]什么的 (particule)",
+          "description": "Indique qu'il y a d'autres éléments similaires à ceux mentionnés, souvent utilisé dans le langage parlé.",
+          "exemples": [
+            {
+              "texte": "既然你不喜欢新闻专业，那就考虑考虑其他专业吧，中文、国际关系什么的，我和你爸都不反对。",
+              "traduction": "Puisque tu n'aimes pas la filière journalisme, alors envisage d'autres filières, comme le chinois, les relations internationales, etc., ton père et moi ne nous y opposerons pas.",
+              "pinyin": "Jìrán nǐ bù xǐhuan xīnwén zhuānyè, nà jiù kǎolǜ kǎolǜ qítā zhuānyè ba, Zhōngwén, guójì guānxì shénme de, wǒ hé nǐ bà dōu bù fǎnduì."
+            },
+            {
+              "texte": "A: 我们去趟超市吧，明天出去玩儿得买点儿饼干和面包。\nB: 好，还有矿泉水、果汁什么的。",
+              "traduction": "A: Allons au supermarché, demain nous sortons et nous devons acheter des biscuits et du pain.\nB: D'accord, et aussi de l'eau minérale, du jus de fruits, etc.",
+              "pinyin": "A: Wǒmen qù tàng chāoshì ba, míngtiān chūqù wánr děi mǎi diǎnr bǐnggān hé miànbāo.\nB: Hǎo, hái yǒu kuàngquánshuǐ, guǒzhī shénme de."
+            },
+            {
+              "texte": "实际上，我们只需注意一下身边的小事就可以。例如，夏天把空调的温度开得高一些，出门时记得关空调和电脑，这样可以节约用电；少开车，多骑车或者乘坐地铁和公共汽车，这样能降低空气污染；还有养成把垃圾丢进垃圾桶的习惯什么的。",
+              "traduction": "En fait, il suffit de prêter attention aux petites choses autour de nous. Par exemple, en été, régler la température de la climatisation un peu plus haut, et se souvenir d'éteindre la climatisation et l'ordinateur en sortant, cela permet d'économiser de l'électricité; moins conduire, plus faire du vélo ou prendre le métro et le bus, cela peut réduire la pollution de l'air; et aussi prendre l'habitude de jeter les ordures dans la poubelle, et ainsi de suite.",
+              "pinyin": "Shíjì shang, wǒmen zhī xū zhùyì yīxià shēnbiān de xiǎo shì jiù kěyǐ. Lírú, xiàtiān bǎ kōngtiáo de wēndù kāi de gāo yīxiē, chū mén shí jìde guān kōngtiáo hé diànnǎo, zhèyàng kěyǐ jiéyuē yòng diàn; shǎo kāi chē, duō qí chē huòzhě chéngzuò dìtiě hé gōnggòng qìchē, zhèyàng néng jiàngdī kōngqì wūrǎn; hái yǒu yǎngchéng bǎ lājī diūjìn lājītǒng de xíguàn shénme de."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "leçon": 8,
+  "titre": "遇见原来的我",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "如果有一天，你看到自己婴儿时期的一张照片，你能认出自己吗？",
+          "traduction": "Si un jour, tu vois une photo de toi quand tu étais bébé, pourras-tu te reconnaître ?",
+          "pinyin": "Rúguǒ yǒu yī tiān, nǐ kàn dào zìjǐ yīng'ér shíqí de yī zhāng zhàopiàn, nǐ néng rèn chū zìjǐ ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "也许你会一下子认出自己，因为你觉得你一直都是你，但实际上，从拍照片的那一刻起，你的身上已经发生了翻天覆地的变化。",
+          "traduction": "Peut-être te reconnaîtras-tu tout de suite, car tu as l'impression d'avoir toujours été toi, mais en réalité, depuis le moment où la photo a été prise, des changements radicaux se sont produits en toi.",
+          "pinyin": "Yěxǔ nǐ huì yī xiàzi rèn chū zìjǐ, yīnwèi nǐ juéde nǐ yīzhí dōu shì nǐ, dàn shíjì shang, cóng pāi zhàopiàn de nà yī kè qǐ, nǐ de shēnshang yǐjīng fāshēng le fāntiān-fùdì de biànhuà."
+        },
+        {
+          "personnage": null,
+          "texte": "比如说，你的皮肤自你出生以来已经被更新130多次了。你的酒窝不见了，5岁那年，你从高处往下蹦，跌倒了，脸上留下的疤痕掩盖了它。你的大脑已经比拍照时增加了 2~3 倍的重量。",
+          "traduction": "Par exemple, ta peau a été renouvelée plus de 130 fois depuis ta naissance. Tes fossettes ont disparu, l'année de tes 5 ans, tu as sauté d'un endroit élevé, tu es tombé, et la cicatrice laissée sur ton visage l'a recouverte. Ton cerveau a déjà augmenté de 2 à 3 fois son poids depuis la photo.",
+          "pinyin": "Bǐrú shuō, nǐ de pífū zì nǐ chūshēng yǐlái yǐjīng bèi gēngxīn 130 duō cì le. Nǐ de jiǔwō bú jiàn le, 5 suì nà nián, nǐ cóng gāochù wǎng xià bèng, diēdǎo le, liǎn shàng liú xià de bāhén yǎngài le tā. Nǐ de dànǎo yǐjīng bǐ pāi zhàopiàn shí zēngjiā le èr sān bèi de zhòngliàng."
+        },
+        {
+          "personnage": null,
+          "texte": "如果你确信你就是你，不管怎样变化，那么，照片上的婴儿到底是不是你？是现在的你，还是一个不同的过去的你？如果是过去的你，那么，有多少个过去的你？是不是还会有更多的不同的你？你用电脑生成了一张你50岁时的图片，对你而言，就像看一个陌生人。",
+          "traduction": "Si tu es certain que tu es toi, quels que soient les changements, alors, le bébé sur la photo est-il vraiment toi ? Est-ce le toi actuel, ou un toi passé différent ? Si c'est le toi passé, alors, combien de toi passés y a-t-il ? Y aura-t-il encore plus de toi différents ? Tu as généré une image de toi à 50 ans avec un ordinateur, pour toi, c'est comme regarder un étranger.",
+          "pinyin": "Rúguǒ nǐ quèxìn nǐ jiù shì nǐ, bùguǎn zěnyàng biànhuà, nàme, zhàopiàn shàng de yīng'ér dàodǐ shì bu shì nǐ? Shì xiànzài de nǐ, háishì yī ge bùtóng de guòqù de nǐ? Rúguǒ shì guòqù de nǐ, nàme, yǒu duōshǎo ge guòqù de nǐ? Shì bu shì hái huì yǒu gèng duō de bùtóng de nǐ? Nǐ yòng diànnǎo shēngchéng le yī zhāng nǐ 50 suì shí de túpiàn, duì nǐ ér yán, jiù xiàng kàn yī ge mòshēngrén."
+        },
+        {
+          "personnage": null,
+          "texte": "有关本体的问题，困扰了哲学家2500多年。什么是本体？这里说的本体就是我们的思想或身体。",
+          "traduction": "La question de l'identité a troublé les philosophes pendant plus de 2500 ans. Qu'est-ce que l'identité ? L'identité dont il est question ici est notre esprit ou notre corps.",
+          "pinyin": "Yǒuguān běntǐ de wèntí, kùnrǎo le zhéxuéjiā èrqiān wǔbǎi duō nián. Shénme shì běntǐ? Zhèlǐ shuō de běntǐ jiù shì wǒmen de sīxiǎng huò shēntǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "赫拉克利特①把自我比喻为一条河，河流流动时会呈现出不同的状态，但它始终是固有的那条河。他将自己的观点阐述为：不管你变化了多少，始终只有一个你。",
+          "traduction": "Héraclite a comparé le soi à une rivière. Quand la rivière coule, elle présente différents états, mais elle reste toujours la même rivière intrinsèque. Il a exposé son point de vue ainsi : peu importe combien tu as changé, il n'y a toujours qu'un seul toi.",
+          "pinyin": "Hèlākèlìtè bǎ zìwǒ bǐyù wèi yī tiáo hé, héliú liúdòng shí huì chéngxiàn chū bùtóng de zhuàngtài, dàn tā shǐzhōng shì gùyǒu de nà tiáo hé. Tā jiāng zìjǐ de guāndiǎn chǎnshù wèi: Bùguǎn nǐ biànhuà le duōshǎo, shǐzhōng zhǐ yǒu yī ge nǐ."
+        },
+        {
+          "personnage": null,
+          "texte": "大卫·休谟②不同意“连续的自我”的观点。他是这样陈述自己的见解的：“我们的思想，是连续不断的认知组成的演变过程”。而你可以推测，譬如，婴儿大卫的油画呈现的是一个与成年大卫类似的人，并非完全相同。",
+          "traduction": "David Hume n'était pas d'accord avec le point de vue du « soi continu ». Il a exposé ainsi sa conception : « Nos pensées sont un processus d'évolution composé de cognitions continues. » Et tu peux en déduire, par exemple, que le tableau de David bébé représente une personne similaire à David adulte, mais pas totalement identique.",
+          "pinyin": "Dàwèi Xiūmó bù tóngyì “liánxù de zìwǒ” de guāndiǎn. Tā shì zhèyàng chénshù zìjǐ de jiànjiě de: “Wǒmen de sīxiǎng, shì liánxù bùduàn de rènzhī zǔchéng de yǎnbian guòchéng.” Ér nǐ kěyǐ tuīcè, pìrú, yīng'ér Dàwèi de yóuhuà chéngxiàn de shì yī ge yǔ chéngnián Dàwèi lèisì de rén, bìngfēi wánquán xiāngtóng."
+        },
+        {
+          "personnage": null,
+          "texte": "哲学家们对本体的问题各抒己见，我们却在想一些更为实际的问题，假如休谟是对的，那么从现在开始，10年后你就会成为另一个人，你还需要遵守现在的你做出的承诺吗？或者说，一个被通缉了15年的罪犯，今天还应该为当初触犯法律的行为受到惩罚吗？",
+          "traduction": "Les philosophes expriment des opinions diverses sur la question de l'identité, mais nous, nous pensons à des questions plus pratiques : si Hume avait raison, alors à partir de maintenant, dans 10 ans, tu deviendras une autre personne. Devras-tu encore respecter les promesses que tu as faites en tant que personne actuelle ? Ou encore, un criminel recherché depuis 15 ans devrait-il encore être puni aujourd'hui pour les actes illégaux qu'il a commis à l'époque ?",
+          "pinyin": "Zhéxuéjiā men duì běntǐ de wèntí gè shū jǐ jiàn, wǒmen què zài xiǎng yī xiē gèng wéi shíjì de wèntí, jiǎrú Xiūmó shì duì de, nàme cóng xiànzài kāishǐ, shí nián hòu nǐ jiù huì chéngwéi lìng yī ge rén, nǐ hái xūyào zūnshǒu xiànzài de nǐ zuò chū de chéngnuò ma? Huòzhě shuō, yī ge bèi tōngjī le shíwǔ nián de zuìfàn, jīntiān hái yīnggāi wèi dāngchū chùfàn fǎlǜ de xíngwéi shòudào chéngfá ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "我们每个人都会发生变化。譬如，你去整形，你因为过于忧郁而吃药，你做心、肺或者其他器官移植手术，这些都会逐渐改变你的面貌、情绪和行为，你还是你吗？",
+          "traduction": "Chacun de nous subira des changements. Par exemple, si tu as recours à la chirurgie esthétique, si tu prends des médicaments parce que tu es trop déprimé, si tu subis une transplantation cardiaque, pulmonaire ou d'autres organes, tout cela modifiera progressivement ton apparence, tes émotions et ton comportement. Es-tu toujours toi ?",
+          "pinyin": "Wǒmen měi ge rén dōu huì fāshēng biànhuà. Pìrú, nǐ qù zhěngxíng, nǐ yīnwèi guòyú yōuyù ér chī yào, nǐ zuò xīn, fèi huòzhě qítā qìguān yízhí shǒushù, zhèxiē dōu huì zhújiàn gǎibiàn nǐ de miànmào, qíngxù hé xíngwéi, nǐ háishì nǐ ma?"
+        },
+        {
+          "personnage": null,
+          "texte": "德里克·帕菲特③有一个极端得空前绝后的假设，例如将他的大脑一分为二，移植进另外两个身体中，两个人术后从昏迷中清醒过来，都会认为：“我是德里克。”但是，德里克不可能是两个人，他也不可能只是其中的一个。由此，他得出结论：“个人的本体并不是真正重要的事情。”",
+          "traduction": "Derek Parfit a une hypothèse extrême et sans précédent, par exemple diviser son cerveau en deux, et le transplanter dans deux autres corps. Les deux personnes, après l'opération, se réveillent du coma et penseront toutes : « Je suis Derek. » Mais Derek ne peut pas être deux personnes, et il ne peut pas non plus n'être qu'une seule d'entre elles. Il en a donc conclu que « l'identité personnelle n'est pas la chose réellement importante. »",
+          "pinyin": "Délīkè Pàfēitè yǒu yī ge jíduān de kōngqián-juéhòu de jiǎshè, lìrú jiāng tā de dànǎo yī fēn wéi èr, yízhí jìn lìngwài liǎng ge shēntǐ zhōng, liǎng ge rén shù hòu cóng hūnmí zhōng qīngxǐng guòlái, dōu huì rènwéi: “Wǒ shì Délīkè.” Dànshì, Délīkè bù kěnéng shì liǎng ge rén, tā yě bù kěnéng zhǐ shì qízhōng de yī ge. Yóucǐ, tā dé chū jiélùn: “Gèrén de běntǐ bìng bù shì zhēnzhèng zhòngyào de shìqíng.”"
+        },
+        {
+          "personnage": null,
+          "texte": "不瞒你说，对这个问题，我是这样想的：哲学家们的言论、学说离我们十分遥远，我们不会陷入本体的思索，我们也不会设想将大脑移植给两个人，那简直就是拿自己的性命开玩笑，我们只想无忧无虑地过日子。可是，会不会有一天，你醒来，感觉今天的我不像原来的我，而像是一个崭新的我了呢？",
+          "traduction": "Pour être honnête, voici ce que j'en pense : les discours et les théories des philosophes nous sont très lointains, nous ne nous perdrons pas dans la méditation sur l'identité, et nous n'imaginerons pas non plus transplanter un cerveau à deux personnes ; ce serait tout simplement jouer avec sa propre vie. Nous voulons juste vivre des jours sans soucis. Mais, n'y aura-t-il pas un jour où tu te réveilleras en sentant que le toi d'aujourd'hui ne ressemble pas au toi d'avant, mais plutôt à un tout nouveau toi ?",
+          "pinyin": "Bù mán nǐ shuō, duì zhè ge wèntí, wǒ shì zhèyàng xiǎng de: Zhéxuéjiā men de yánlùn, xuéshuō lí wǒmen shífēn yáoyuǎn, wǒmen bù huì xiànrù běntǐ de sīsuǒ, wǒmen yě bù huì shèxiǎng jiāng dànǎo yízhí gěi liǎng ge rén, nà jiǎnzhí jiù shì ná zìjǐ de xìngmìng kāi wánxiào, wǒmen zhǐ xiǎng wúyōu-wúlǜ de guò rìzi. Kěshì, huì bù huì yǒu yī tiān, nǐ xǐng lái, gǎnjué jīntiān de wǒ bù xiàng yuánlái de wǒ, ér xiàng shì yī ge zhǎnxīn de wǒ le ne?"
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "婴儿",
+      "traduction": "bébé, nourrisson",
+      "pinyin": "yīng'ér",
+      "nature": "n."
+    },
+    {
+      "mot": "翻天覆地",
+      "traduction": "bouleversant, radical",
+      "pinyin": "fāntiān-fùdì",
+      "nature": "id."
+    },
+    {
+      "mot": "更新",
+      "traduction": "renouveler, régénérer",
+      "pinyin": "gēngxīn",
+      "nature": "v."
+    },
+    {
+      "mot": "酒窝",
+      "traduction": "fossette",
+      "pinyin": "jiǔwō",
+      "nature": "n."
+    },
+    {
+      "mot": "蹦",
+      "traduction": "sauter, bondir",
+      "pinyin": "bèng",
+      "nature": "v."
+    },
+    {
+      "mot": "跌",
+      "traduction": "tomber, chuter",
+      "pinyin": "diē",
+      "nature": "v."
+    },
+    {
+      "mot": "疤",
+      "traduction": "cicatrice",
+      "pinyin": "bā",
+      "nature": "n."
+    },
+    {
+      "mot": "掩盖",
+      "traduction": "couvrir, masquer",
+      "pinyin": "yǎngài",
+      "nature": "v."
+    },
+    {
+      "mot": "大脑",
+      "traduction": "cerveau",
+      "pinyin": "dànǎo",
+      "nature": "n."
+    },
+    {
+      "mot": "确信",
+      "traduction": "être certain, être sûr",
+      "pinyin": "quèxìn",
+      "nature": "v."
+    },
+    {
+      "mot": "比喻",
+      "traduction": "comparer, faire une analogie",
+      "pinyin": "bǐyù",
+      "nature": "v."
+    },
+    {
+      "mot": "呈现",
+      "traduction": "présenter, apparaître",
+      "pinyin": "chéngxiàn",
+      "nature": "v."
+    },
+    {
+      "mot": "固有",
+      "traduction": "intrinsèque, inhérent",
+      "pinyin": "gùyǒu",
+      "nature": "adj."
+    },
+    {
+      "mot": "阐述",
+      "traduction": "exposer, développer",
+      "pinyin": "chǎnshù",
+      "nature": "v."
+    },
+    {
+      "mot": "陈述",
+      "traduction": "énoncer, déclarer",
+      "pinyin": "chénshù",
+      "nature": "v."
+    },
+    {
+      "mot": "困扰",
+      "traduction": "tourmenter, troubler, perturber",
+      "pinyin": "kùnrǎo",
+      "nature": "v."
+    },
+    {
+      "mot": "昏迷",
+      "traduction": "s'évanouir, être dans le coma",
+      "pinyin": "hūnmí",
+      "nature": "v."
+    },
+    {
+      "mot": "清醒",
+      "traduction": "reprendre conscience, se réveiller",
+      "pinyin": "qīngxǐng",
+      "nature": "v."
+    },
+    {
+      "mot": "言论",
+      "traduction": "opinion sur les affaires publiques, discours",
+      "pinyin": "yánlùn",
+      "nature": "n."
+    },
+    {
+      "mot": "学说",
+      "traduction": "théorie, doctrine",
+      "pinyin": "xuéshuō",
+      "nature": "n."
+    },
+    {
+      "mot": "遥远",
+      "traduction": "lointain, éloigné, distant",
+      "pinyin": "yáoyuǎn",
+      "nature": "adj."
+    },
+    {
+      "mot": "陷入",
+      "traduction": "être plongé dans, être perdu dans",
+      "pinyin": "xiànrù",
+      "nature": "v."
+    },
+    {
+      "mot": "思索",
+      "traduction": "réfléchir profondément, méditer",
+      "pinyin": "sīsuǒ",
+      "nature": "v."
+    },
+    {
+      "mot": "设想",
+      "traduction": "imaginer, concevoir",
+      "pinyin": "shèxiǎng",
+      "nature": "v."
+    },
+    {
+      "mot": "性命",
+      "traduction": "vie",
+      "pinyin": "xìngmìng",
+      "nature": "n."
+    },
+    {
+      "mot": "无忧无虑",
+      "traduction": "insouciant, libre de soucis",
+      "pinyin": "wúyōu-wúlǜ",
+      "nature": "id."
+    },
+    {
+      "mot": "崭新",
+      "traduction": "tout neuf, entièrement nouveau",
+      "pinyin": "zhǎnxīn",
+      "nature": "adj."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "« 对……而言 » indique un point de vue de quelqu'un ou quelque chose. Utilisé à l'écrit. À l'oral, on dit souvent « 对……来说 » ou « 对……说来 ».",
+      "sous_points": [
+        {
+          "structure": "对……而言 (Duì... éryán)",
+          "description": null,
+          "exemples": [
+            {
+              "texte": "对今天的中国而言，经济发展必须坚持走可持续发展的道路。",
+              "traduction": "Pour la Chine d'aujourd'hui, le développement économique doit s'engager sur la voie du développement durable.",
+              "pinyin": "Duì jīntiān de Zhōngguó éryán, jīngjì fāzhǎn bìxū jiānchí zǒu kě chíxù fāzhǎn de dàolù."
+            },
+            {
+              "texte": "对年轻的我们而言，面对困难是件快乐的事情——那意味着挑战。",
+              "traduction": "Pour nous, les jeunes, faire face aux difficultés est une chose joyeuse – cela signifie un défi.",
+              "pinyin": "Duì niánqīng de wǒmen éryán, miànduì kùnnan shì jiàn kuàilè de shìqíng — nà yìwèi zhe tiǎozhàn."
+            },
+            {
+              "texte": "你用电脑生成了一张你50岁时的图片，对你而言，就像看一个陌生人。",
+              "traduction": "Tu as généré une image de toi à 50 ans avec un ordinateur, pour toi, c'est comme regarder un étranger.",
+              "pinyin": "Nǐ yòng diànnǎo shēngchéng le yī zhāng nǐ wǔshí suì shí de túpiàn, duì nǐ éryán, jiù xiàng kàn yī ge mòshēngrén."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "« 有关 » peut être un verbe ou une préposition.",
+      "sous_points": [
+        {
+          "structure": "有关 (Yǒuguān) - verbe",
+          "description": "Signifie « être lié à », « avoir un rapport avec ».",
+          "exemples": [
+            {
+              "texte": "对于这次出现的情况，有关方面做了及时说明。",
+              "traduction": "Concernant la situation apparue cette fois-ci, les parties concernées ont fourni des explications en temps voulu.",
+              "pinyin": "Duìyú zhè cì chūxiàn de qíngkuàng, yǒuguān fāngmiàn zuò le jíshí shuōmíng."
+            },
+            {
+              "texte": "中国的语文教学向来重视识字，这固然和汉字的特点有关。",
+              "traduction": "L'enseignement de la langue chinoise a toujours accordé de l'importance à la reconnaissance des caractères, ce qui est bien sûr lié aux caractéristiques des caractères chinois.",
+              "pinyin": "Zhōngguó de yǔwén jiàoxué xiànglái zhòngshì shí zì, zhè gùrán hé Hànzì de tèdiǎn yǒuguān."
+            }
+          ]
+        },
+        {
+          "structure": "有关 (Yǒuguān) - préposition",
+          "description": "Signifie « impliquer », « concerner ».",
+          "exemples": [
+            {
+              "texte": "手术前，他仔细研究了中外有关病例的文字记载。",
+              "traduction": "Avant l'opération, il a étudié attentivement les documents écrits concernant les cas médicaux chinois et étrangers.",
+              "pinyin": "Shǒushù qián, tā zǐxì yánjiū le zhōngwài yǒuguān bìnglì de wénzì jìzǎi."
+            },
+            {
+              "texte": "有关本体的问题，困扰了哲学家2500多年。",
+              "traduction": "La question de l'identité a tourmenté les philosophes pendant plus de 2500 ans.",
+              "pinyin": "Yǒuguān běntǐ de wèntí, kùnrǎo le zhéxuéjiā èrqiān wǔbǎi duō nián."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "« 不瞒你说 », une incise, est utilisée pour exprimer les pensées, points de vue, opinions ou attitudes subjectives du locuteur. D'autres incises couramment utilisées de ce type incluent « 我看 » (à mon avis), « 我想 » (je pense), « 说实在的 » (pour être franc), « 说真的 » (sérieusement), « 依我说 » (selon moi), « 依我之见 » (à mon avis), etc.",
+      "sous_points": [
+        {
+          "structure": "不瞒你说 (Bù mán nǐ shuō) et expressions similaires",
+          "description": null,
+          "exemples": [
+            {
+              "texte": "不瞒你说，对这个问题，我是这样想的。",
+              "traduction": "Pour être honnête avec toi, voici ce que j'en pense.",
+              "pinyin": "Bù mán nǐ shuō, duì zhè ge wèntí, wǒ shì zhèyàng xiǎng de."
+            },
+            {
+              "texte": "不瞒你说，书法方面，本人虽称不上“家”，但水平还是有一些的。",
+              "traduction": "Pour être honnête avec toi, en matière de calligraphie, bien que je ne puisse pas me qualifier de « maître », j'ai tout de même un certain niveau.",
+              "pinyin": "Bù mán nǐ shuō, shūfǎ fāngmiàn, běnrén suī chēng bu shàng “jiā”, dàn shuǐpíng háishì yǒu yī xiē de."
+            },
+            {
+              "texte": "说真的，这次真是孩子给我上了一课：我深深地感到，想象父母，首先要约束好自己的言行。",
+              "traduction": "Pour être honnête, cette fois, ce sont vraiment les enfants qui m'ont donné une leçon : j'ai profondément senti que, en pensant aux parents (ou en imaginant être un parent), il fallait d'abord bien contrôler ses propres paroles et actions.",
+              "pinyin": "Shuō zhēnde, zhè cì zhēnshi háizi gěi wǒ shàng le yī kè: Wǒ shēnshēn de gǎndào, xiǎngxiàng fùmǔ, shǒuxiān yào yuēshù hǎo zìjǐ de yánxíng."
+            },
+            {
+              "texte": "说实在的，她的问题涉及了我的隐私，我很反感，话也变得蒜味十足。",
+              "traduction": "Pour être franc, sa question touchait à ma vie privée, j'étais très irrité, et mes paroles sont devenues très aigres (litt. « pleines de goût d'ail »).",
+              "pinyin": "Shuō shízài de, tā de wèntí shèjí le wǒ de yīnsī, wǒ hěn fǎngǎn, huà yě biàn de suànwèi shízú."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Discrimination des mots : 极端 (extrême) – 极度 (extrêmement)",
+      "sous_points": []
+    }
+  ]
+}

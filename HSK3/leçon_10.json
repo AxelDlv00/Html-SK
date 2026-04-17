@@ -1,0 +1,406 @@
+{
+  "leçon": 10,
+  "titre": "数学比历史难多了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "大山，你和马可谁个子高？",
+          "traduction": "Dàshān, toi et Marco, qui est le plus grand ?",
+          "pinyin": "Péngyou: Dàshān, nǐ hé Mǎkě shéi gèzi gāo?"
+        },
+        {
+          "personnage": "大山",
+          "texte": "马可比我高，我比马可矮一点儿。",
+          "traduction": "Marco est plus grand que moi, je suis un peu plus petit que Marco.",
+          "pinyin": "Dàshān: Mǎkě bǐ wǒ gāo, wǒ bǐ Mǎkě ǎi yìdiǎnr."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "那你们谁大？",
+          "traduction": "Alors qui de vous deux est l'aîné ?",
+          "pinyin": "Péngyou: Nà nǐmen shéi dà?"
+        },
+        {
+          "personnage": "大山",
+          "texte": "我比马可大两岁。",
+          "traduction": "J'ai deux ans de plus que Marco.",
+          "pinyin": "Dàshān: Wǒ bǐ Mǎkě dà liǎng suì."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "你们谁的汉语说得更好？",
+          "traduction": "Qui de vous deux parle le mieux chinois ?",
+          "pinyin": "Péngyou: Nǐmen shéi de Hànyǔ shuō de gèng hǎo?"
+        },
+        {
+          "personnage": "大山",
+          "texte": "马可比我说得好一些，我的汉语没有他好。",
+          "traduction": "Marco parle un peu mieux que moi, mon chinois n'est pas aussi bon que le sien.",
+          "pinyin": "Dàshān: Mǎkě bǐ wǒ shuō de hǎo yìxiē, wǒ de Hànyǔ méiyǒu tā hǎo."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "个子",
+          "traduction": "taille, stature",
+          "pinyin": "gèzi",
+          "nature": "n."
+        },
+        {
+          "mot": "矮",
+          "traduction": "petit (de taille)",
+          "pinyin": "ǎi",
+          "nature": "adj."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "我喜欢历史课、体育课，不喜欢数学课。",
+          "traduction": "J'aime les cours d'histoire et d'éducation physique, je n'aime pas les cours de maths.",
+          "pinyin": "Xiǎomíng: Wǒ xǐhuān lìshǐ kè, tǐyù kè, bù xǐhuān shùxué kè."
+        },
+        {
+          "personnage": "同学",
+          "texte": "为什么？数学也很有意思啊。",
+          "traduction": "Pourquoi ? Les maths sont aussi très intéressantes.",
+          "pinyin": "Tóngxué: Wèi shénme? Shùxué yě hěn yǒu yìsi a."
+        },
+        {
+          "personnage": "小明",
+          "texte": "我觉得数学比历史难多了，我听不懂。",
+          "traduction": "Je trouve que les maths sont beaucoup plus difficiles que l'histoire, je ne comprends pas.",
+          "pinyin": "Xiǎomíng: Wǒ juéde shùxué bǐ lìshǐ nánduō le, wǒ tīng bu dǒng."
+        },
+        {
+          "personnage": "同学",
+          "texte": "别担心，我可以帮你。",
+          "traduction": "Ne t'inquiète pas, je peux t'aider.",
+          "pinyin": "Tóngxué: Bié dān xīn, wǒ kěyǐ bāng nǐ."
+        },
+        {
+          "personnage": "小明",
+          "texte": "好啊，我们每天学多长时间？",
+          "traduction": "D'accord, combien de temps étudions-nous chaque jour ?",
+          "pinyin": "Xiǎomíng: Hǎo a, wǒmen měi tiān xué duō cháng shíjiān?"
+        },
+        {
+          "personnage": "同学",
+          "texte": "一两个小时吧。",
+          "traduction": "Une ou deux heures.",
+          "pinyin": "Tóngxué: Yì-liǎng ge xiǎoshí ba."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "历史",
+          "traduction": "histoire",
+          "pinyin": "lìshǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "体育",
+          "traduction": "éducation physique, sport",
+          "pinyin": "tǐyù",
+          "nature": "n."
+        },
+        {
+          "mot": "数学",
+          "traduction": "mathématiques",
+          "pinyin": "shùxué",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "同事",
+          "texte": "你最近比以前来得早多了，搬家了？",
+          "traduction": "Tu arrives beaucoup plus tôt que d'habitude ces derniers temps, tu as déménagé ?",
+          "pinyin": "Tóngshì: Nǐ zuìjìn bǐ yǐqián lái de zǎo duō le, bān jiā le?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "是啊，你不知道？我上个月就搬家了，走路二十分钟就到。",
+          "traduction": "Oui, tu ne savais pas ? J'ai déménagé le mois dernier, j'arrive en vingt minutes à pied.",
+          "pinyin": "Xiǎolì: Shì a, nǐ bù zhīdào? Wǒ shàng ge yuè jiù bān jiā le, zǒu lù èrshí fēnzhōng jiù dào."
+        },
+        {
+          "personnage": "同事",
+          "texte": "那很方便啊。",
+          "traduction": "C'est très pratique alors.",
+          "pinyin": "Tóngshì: Nà hěn fāngbiàn a."
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我还打算买辆自行车，骑车七八分钟就能到。",
+          "traduction": "J'ai aussi l'intention d'acheter un vélo, en sept ou huit minutes à vélo, j'y serai.",
+          "pinyin": "Xiǎolì: Wǒ hái dǎsuàn mǎi liàng zìxíngchē, qí chē qī-bā fēnzhōng jiù néng dào."
+        },
+        {
+          "personnage": "同事",
+          "texte": "你不是有一辆吗？",
+          "traduction": "Tu n'en avais pas déjà un ?",
+          "pinyin": "Tóngshì: Nǐ bú shì yǒu yí liàng ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "那辆太旧了，要换一辆，很便宜，两三百块钱。",
+          "traduction": "Celui-là est trop vieux, je dois en changer, il est très bon marché, deux ou trois cents yuans.",
+          "pinyin": "Xiǎolì: Nà liàng tài jiù le, yào huàn yí liàng, hěn piányi, liǎng-sān bǎi kuài qián."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "方便",
+          "traduction": "pratique, commode",
+          "pinyin": "fāngbiàn",
+          "nature": "adj."
+        },
+        {
+          "mot": "自行车",
+          "traduction": "bicyclette",
+          "pinyin": "zìxíngchē",
+          "nature": "n."
+        },
+        {
+          "mot": "骑",
+          "traduction": "monter (à cheval, à vélo)",
+          "pinyin": "qí",
+          "nature": "v."
+        },
+        {
+          "mot": "旧",
+          "traduction": "vieux, usagé (pour un objet)",
+          "pinyin": "jiù",
+          "nature": "adj."
+        },
+        {
+          "mot": "换",
+          "traduction": "changer, remplacer",
+          "pinyin": "huàn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "大山",
+          "texte": "这两个地方的房子一样吗？",
+          "traduction": "Les maisons de ces deux endroits sont-elles les mêmes ?",
+          "pinyin": "Dàshān: Zhè liǎng ge dìfang de fángzi yíyàng ma?"
+        },
+        {
+          "personnage": "中介",
+          "texte": "不一样。您看，学校外边的房子比学校里边的大一些。",
+          "traduction": "Non, elles ne sont pas les mêmes. Regardez, les maisons à l'extérieur de l'école sont un peu plus grandes que celles à l'intérieur de l'école.",
+          "pinyin": "Zhōngjiè: Bù yíyàng. Nín kàn, xuéxiào wàibian de fángzi bǐ xuéxiào lǐbian de dà yìxiē."
+        },
+        {
+          "personnage": "大山",
+          "texte": "大小没关系，主要是环境，哪个更安静？",
+          "traduction": "La taille n'a pas d'importance, l'environnement est le principal. Lequel est le plus calme ?",
+          "pinyin": "Dàshān: Dàxiǎo méi guānxi, zhǔyào shì huánjìng, nǎge gèng ānjìng?"
+        },
+        {
+          "personnage": "中介",
+          "texte": "学校里边的没有学校外边的那么安静。",
+          "traduction": "Ceux de l'intérieur de l'école ne sont pas aussi calmes que ceux de l'extérieur de l'école.",
+          "pinyin": "Zhōngjiè: Xuéxiào lǐbian de méiyǒu xuéxiào wàibian de nàme ānjìng."
+        },
+        {
+          "personnage": "大山",
+          "texte": "哪个方便一些呢？",
+          "traduction": "Lequel est un peu plus pratique ?",
+          "pinyin": "Dàshān: Nǎge fāngbiàn yìxiē ne?"
+        },
+        {
+          "personnage": "中介",
+          "texte": "学校里边比学校外边方便，附近有三四个车站。",
+          "traduction": "L'intérieur de l'école est plus pratique que l'extérieur, il y a trois ou quatre arrêts de bus à proximité.",
+          "pinyin": "Zhōngjiè: Xuéxiào lǐbian bǐ xuéxiào wàibian fāngbiàn, fùjìn yǒu sān-sì ge chēzhàn."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "地方",
+          "traduction": "endroit, lieu",
+          "pinyin": "dìfang",
+          "nature": "n."
+        },
+        {
+          "mot": "中介",
+          "traduction": "intermédiaire, agent",
+          "pinyin": "zhōngjiè",
+          "nature": "n."
+        },
+        {
+          "mot": "主要",
+          "traduction": "principal, essentiel",
+          "pinyin": "zhǔyào",
+          "nature": "adj."
+        },
+        {
+          "mot": "环境",
+          "traduction": "environnement",
+          "pinyin": "huánjìng",
+          "nature": "n."
+        },
+        {
+          "mot": "附近",
+          "traduction": "proche, aux alentours",
+          "pinyin": "fùjìn",
+          "nature": "n."
+        },
+        {
+          "mot": "安静",
+          "traduction": "calme, tranquille",
+          "pinyin": "ānjìng",
+          "nature": "adj."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Phrases comparatives 2 : A 比 B + Adj (+ 一点儿/一些/得多/多了)",
+      "sous_points": [
+        {
+          "structure": "A 比 B + Adjectif (+ 一点儿/一些/得多/多了)",
+          "description": "“A 比 B + Adjectif” est utilisé pour comparer deux choses (A et B) en indiquant que A possède un certain attribut à un degré plus élevé que B. On peut ajouter 一点儿 (yìdiǎnr), 一些 (yìxiē), 得多 (de duō) ou 多了 (duō le) après l'adjectif pour préciser la différence. 一点儿/一些 indique une petite différence ('un peu plus'), tandis que 得多/多了 indique une grande différence ('beaucoup plus'). Une différence numérique spécifique peut également être ajoutée après l'adjectif.",
+          "exemples": [
+            {
+              "texte": "马可比我高。",
+              "traduction": "Marco est plus grand que moi.",
+              "pinyin": "Mǎkě bǐ wǒ gāo."
+            },
+            {
+              "texte": "我比马可矮一点儿。",
+              "traduction": "Je suis un peu plus petit que Marco.",
+              "pinyin": "Wǒ bǐ Mǎkě ǎi yìdiǎnr."
+            },
+            {
+              "texte": "我比马可大两岁。",
+              "traduction": "J'ai deux ans de plus que Marco.",
+              "pinyin": "Wǒ bǐ Mǎkě dà liǎng suì."
+            },
+            {
+              "texte": "数学比历史难多了。",
+              "traduction": "Les maths sont beaucoup plus difficiles que l'histoire.",
+              "pinyin": "Shùxué bǐ lìshǐ nánduō le."
+            },
+            {
+              "texte": "你最近比以前来得早多了。",
+              "traduction": "Tu arrives beaucoup plus tôt que d'habitude ces derniers temps.",
+              "pinyin": "Nǐ zuìjìn bǐ yǐqián lái de zǎo duō le."
+            },
+            {
+              "texte": "学校外边的房子比学校里边的大一些。",
+              "traduction": "Les maisons à l'extérieur de l'école sont un peu plus grandes que celles à l'intérieur de l'école.",
+              "pinyin": "Xuéxiào wàibian de fángzi bǐ xuéxiào lǐbian de dà yìxiē."
+            },
+            {
+              "texte": "大山比大卫矮一点儿。",
+              "traduction": "Dashan est un peu plus petit que David.",
+              "pinyin": "Dàshān bǐ Dàwèi ǎi yìdiǎnr."
+            },
+            {
+              "texte": "我今天起得比昨天晚一些。",
+              "traduction": "Aujourd'hui, je me suis levé un peu plus tard qu'hier.",
+              "pinyin": "Wǒ jīntiān qǐ de bǐ zuótiān wǎn yìxiē."
+            },
+            {
+              "texte": "今天的作业比昨天多得多。",
+              "traduction": "Les devoirs d'aujourd'hui sont beaucoup plus nombreux qu'hier.",
+              "pinyin": "Jīntiān de zuòyè bǐ zuótiān duō de duō."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Phrases comparatives 3 : A 没有 B + (那么/这么) + Adj",
+      "sous_points": [
+        {
+          "structure": "A 没有 B + (那么/这么) + Adjectif",
+          "description": "“A 没有 B + (那么/这么) + Adjectif” est utilisé pour indiquer que A ne possède pas un attribut au même degré que B, ou que B a plus de cet attribut que A. Cela exprime une infériorité ou une non-équivalence. 那么 (nàme) ou 这么 (zhème) peuvent être omis si le contexte est clair. Cette structure peut également être utilisée avec des verbes suivis d'un complément de degré pour exprimer une comparaison négative sur la manière dont une action est effectuée (par exemple, '好喝' est 'bon à boire').",
+          "exemples": [
+            {
+              "texte": "我的汉语没有他好。",
+              "traduction": "Mon chinois n'est pas aussi bon que le sien.",
+              "pinyin": "Wǒ de Hànyǔ méiyǒu tā hǎo."
+            },
+            {
+              "texte": "学校里边的没有学校外边的那么安静。",
+              "traduction": "Ceux de l'intérieur de l'école ne sont pas aussi calmes que ceux de l'extérieur de l'école.",
+              "pinyin": "Xuéxiào lǐbian de méiyǒu xuéxiào wàibian de nàme ānjìng."
+            },
+            {
+              "texte": "咖啡没有茶好喝。",
+              "traduction": "Le café n'est pas aussi bon que le thé.",
+              "pinyin": "Kāfēi méiyǒu chá hǎohē."
+            },
+            {
+              "texte": "他没有我这么高。",
+              "traduction": "Il n'est pas aussi grand que moi.",
+              "pinyin": "Tā méiyǒu wǒ zhème gāo."
+            },
+            {
+              "texte": "这个电影没有那个电影那么有意思。",
+              "traduction": "Ce film n'est pas aussi intéressant que celui-là.",
+              "pinyin": "Zhège diànyǐng méiyǒu nàge diànyǐng nàme yǒu yìsi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Expression des nombres approximatifs 1 : Chiffres adjacents",
+      "sous_points": [
+        {
+          "structure": "相邻两个数词连用 (utilisation de deux chiffres adjacents)",
+          "description": "En chinois, deux chiffres adjacents peuvent être utilisés ensemble pour indiquer un nombre approximatif. Par exemple, '一二(两) (un ou deux)', '两三 (deux ou trois)', '三四 (trois ou quatre)', '五六 (cinq ou six)', '七八 (sept ou huit)' et '八九 (huit ou neuf)'.",
+          "exemples": [
+            {
+              "texte": "我每天学习一两个小时汉语。",
+              "traduction": "J'étudie le chinois une ou deux heures chaque jour.",
+              "pinyin": "Wǒ měi tiān xuéxí yì-liǎng ge xiǎoshí Hànyǔ."
+            },
+            {
+              "texte": "你都喝了三四杯咖啡了，别再喝了！",
+              "traduction": "Tu as déjà bu trois ou quatre tasses de café, n'en bois plus !",
+              "pinyin": "Nǐ dōu hē le sān-sì bēi kāfēi le, bié zài hē le!"
+            },
+            {
+              "texte": "从小丽家到公司骑车七八分钟就能到。",
+              "traduction": "De la maison de Xiaoli à l'entreprise, on peut y arriver en sept ou huit minutes à vélo.",
+              "pinyin": "Cóng Xiǎolì jiā dào gōngsī qí chē qī-bā fēnzhōng jiù néng dào."
+            },
+            {
+              "texte": "学校里边比学校外边方便，附近有三四个车站。",
+              "traduction": "L'intérieur de l'école est plus pratique que l'extérieur, il y a trois ou quatre arrêts de bus à proximité.",
+              "pinyin": "Xuéxiào lǐbian bǐ xuéxiào wàibian fāngbiàn, fùjìn yǒu sān-sì ge chēzhàn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

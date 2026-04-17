@@ -1,0 +1,348 @@
+{
+  "leçon": 34,
+  "titre": "鸟儿的护肤术",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "大家都接触过鸟儿吧？那你知道鸟儿最重要的特征是什么吗？是有翅膀会飞？还是吃昆虫？",
+          "traduction": "Tout le monde a déjà été en contact avec des oiseaux, n'est-ce pas ? Alors, savez-vous quelle est la caractéristique la plus importante des oiseaux ? Est-ce d'avoir des ailes pour voler ? Ou de manger des insectes ?",
+          "pinyin": "Dàjiā dōu jiēchù guò niǎo'ér ba? Nà nǐ zhīdào niǎo'ér zuì zhòngyào de tèzhēng shì shénme ma? Shì yǒu chìbǎng huì fēi? Háishì chī kūnchóng?"
+        },
+        {
+          "personnage": null,
+          "texte": "作为一只鸟儿，不管是天空中飞的，陆地上走的，或者能入水的，都必须拥有羽毛。没错儿，区分鸟儿和其他动物的唯一特征就是羽毛，而不是会不会飞！羽毛的作用很多，既可以保暖，又可以保护皮肤；羽毛上的颜色和斑还能充当保护色；当然，更关键的是，羽毛有助于飞行；甚至还有一些鸟儿的部分羽毛有“触觉”。",
+          "traduction": "En tant qu'oiseau, qu'il vole dans le ciel, marche sur terre, ou puisse entrer dans l'eau, il doit posséder des plumes. C'est exact, la seule caractéristique qui distingue les oiseaux des autres animaux est la plume, et non la capacité de voler ou non ! Les plumes ont de nombreuses fonctions : elles peuvent à la fois réchauffer et protéger la peau ; les couleurs et les taches sur les plumes peuvent également servir de camouflage ; bien sûr, le plus crucial est que les plumes sont utiles au vol ; et même certaines parties des plumes d'oiseaux ont un \"sens du toucher\".",
+          "pinyin": "Zuòwéi yī zhī niǎo'ér, bùguǎn shì tiānkōng zhōng fēi de, lùdì shàng zǒu de, huòzhě néng rù shuǐ de, dōu bìxū yǒngyǒu yǔmáo. Méicuòr, qūfēn niǎo'ér hé qítā dòngwù de wéiyī tèzhēng jiù shì yǔmáo, ér bùshì huì bù huì fēi! Yǔmáo de zuòyòng hěnduō, jì kěyǐ bǎonuǎn, yòu kěyǐ bǎohù pífū; yǔmáo shàng de yánsè hé bān hái néng chōngdāng bǎohùsè; dāngrán, gèng guānjiàn de shì, yǔmáo yǒuzhù yú fēixíng; shènzhì hái yǒu yīxiē niǎo'ér de bùfen yǔmáo yǒu “chùjué”."
+        },
+        {
+          "personnage": null,
+          "texte": "总之，在鸟儿的生活中，羽毛充当着十分重要的角色。所以，鸟儿非常爱惜羽毛，每天都会花很长时间来保养自己的“羽衣”。",
+          "traduction": "En bref, dans la vie des oiseaux, les plumes jouent un rôle très important. C'est pourquoi les oiseaux chérissent beaucoup leurs plumes et passent beaucoup de temps chaque jour à entretenir leur \"vêtement de plumes\".",
+          "pinyin": "Zǒngzhī, zài niǎo'ér de shēnghuó zhōng, yǔmáo chōngdāngzhe shífēn zhòngyào de juésè. Suǒyǐ, niǎo'ér fēicháng àixī yǔmáo, měitiān dōu huì huā hěn cháng shíjiān lái bǎoyǎng zìjǐ de “yǔyī”."
+        },
+        {
+          "personnage": null,
+          "texte": "整理羽毛是保养的基本功，它们只要有时间，就会情不自禁地背过头去，反复地啄着羽毛，就像随身带了一把梳子梳头发一样，顺便上上油，让羽毛更光滑。另外，鸟儿在理毛的时候，还会抓出一点儿寄生虫。",
+          "traduction": "L'entretien des plumes est une compétence de base pour la toilette. Dès qu'ils ont le temps, ils tournent la tête involontairement et se picorent les plumes à plusieurs reprises, comme s'ils avaient un peigne sur eux pour se coiffer, et en profitent pour les huiler, rendant leurs plumes plus lisses. De plus, lorsqu'ils se toilettent, les oiseaux enlèvent aussi quelques parasites.",
+          "pinyin": "Zhěnglǐ yǔmáo shì bǎoyǎng de jīběngōng, tāmen zhǐyào yǒu shíjiān, jiù huì qíngbùzìjīn de bèi guòtóu qù, fǎnfù de zhuó zhe yǔmáo, jiù xiàng suíshēn dài le yī bǎ shūzi shū tóufà yīyàng, shùnbiàn shàng shàng yóu, ràng yǔmáo gèng guānghuá. Lìngwài, niǎo'ér zài lǐ máo de shíhou, hái huì zhuā chū yīdiǎnr jìshēngchóng."
+        },
+        {
+          "personnage": null,
+          "texte": "毫无疑问，洗澡也是保养的一大基本项目。不过，鸟儿洗澡用不着肥皂，而且不同种类的鸟儿选择的“澡堂”也不一样，概括来说，就是以方便为原则。比如，海鸟在岛屿上生活，就会选择海水；知更鸟喜欢路旁的浅水坑；寒带的鸟呢，因为江河池塘不好找，只好以雪代水；而老鹰的洗澡方式更是直接，它们会在雨中张开双翅痛快地迎接洗礼！沙浴也是一些鸟儿喜欢的保养方式。所谓沙浴，就是用沙子洗澡，它们之所以放弃了用水洗澡，在很大程度上和它们的生活环境有关，它们大多生活在沙漠等干燥的环境，爱在地面上活动。",
+          "traduction": "Sans aucun doute, le bain est aussi un élément essentiel de l'entretien. Cependant, les oiseaux n'ont pas besoin de savon pour se baigner, et les \"salles de bain\" choisies par les différentes espèces d'oiseaux varient également. En général, c'est le principe de la commodité qui prévaut. Par exemple, les oiseaux de mer vivant sur des îles choisiront l'eau de mer ; les rouges-gorges aiment les flaques d'eau peu profondes au bord des routes ; quant aux oiseaux des régions froides, comme les rivières et les étangs sont difficiles à trouver, ils doivent se contenter de la neige comme substitut de l'eau ; et la façon de se baigner des aigles est encore plus directe : ils ouvrent leurs ailes sous la pluie pour accueillir joyeusement le baptême ! Le bain de sable est également une méthode d'entretien appréciée par certains oiseaux. Le soi-disant bain de sable, c'est se laver avec du sable. La raison pour laquelle ils ont renoncé au bain d'eau est en grande partie liée à leur environnement de vie. La plupart d'entre eux vivent dans des environnements secs comme les déserts et aiment se déplacer au sol.",
+          "pinyin": "Háowú yíwèn, xǐzǎo yě shì bǎoyǎng de yī dà jīběn xiàngmù. Bùguò, niǎo'ér xǐzǎo yòng bùzháo féizào, érqiě bùtóng zhǒnglèi de niǎo'ér xuǎnzé de “zǎotáng” yě bù yīyàng, gàikuò lái shuō, jiù shì yǐ fāngbiàn wéi yuánzé. Bǐrú, hǎiniǎo zài dǎoyǔ shàng shēnghuó, jiù huì xuǎnzé hǎishuǐ; zhīgēngniǎo xǐhuān lù páng de qiǎn shuǐkēng; hándài de niǎo ne, yīnwèi jiānghé chítáng bù hǎo zhǎo, zhǐhǎo yǐ xuě dài shuǐ; ér lǎoyīng de xǐzǎo fāngshì gèng shì zhíjiē, tāmen huì zài yǔ zhōng zhāng kāi shuāngchì tòngkuài de yíngjiē xǐlǐ! Shāyù yě shì yīxiē niǎo'ér xǐhuān de bǎoyǎng fāngshì. Suǒwèi shāyù, jiù shì yòng shāzi xǐzǎo, tāmen zhīsuǒyǐ fàngqì le yòng shuǐ xǐzǎo, zài hěn dà chéngdù shàng hé tāmen de shēnghuó huánjìng yǒuguān, tāmen dàduō shēnghuó zài shāmò děng gānzào de huánjìng, ài zài dìmiàn shàng huódòng."
+        },
+        {
+          "personnage": null,
+          "texte": "另外，睡眠是鸟儿们最佳的保养方式，虽然我们很少看到睡眠中的鸟儿，那是因为它们通常会寻找一处秘密的地方休息。大多数鸟儿1天大约睡8小时，有些鸟儿差不多要睡1天，而另一些鸟儿最多会通过昆虫取代睡眠。",
+          "traduction": "De plus, le sommeil est la meilleure méthode d'entretien pour les oiseaux. Bien que nous voyions rarement des oiseaux dormir, c'est parce qu'ils cherchent généralement un endroit secret pour se reposer. La plupart des oiseaux dorment environ 8 heures par jour, certains oiseaux dorment presque toute la journée, tandis que d'autres remplaceront le sommeil par des insectes au maximum.",
+          "pinyin": "Lìngwài, shuìmián shì niǎo'érmen zuì jiā de bǎoyǎng fāngshì, suīrán wǒmen hěn shǎo kàndào shuìmián zhōng de niǎo'ér, nà shì yīnwèi tāmen tōngcháng huì xúnzhǎo yī chù mìmì de dìfang xiūxī. Dàduōshù niǎo'ér yī tiān dàyuē shuì bā xiǎoshí, yǒuxiē niǎo'ér chàbùduō yào shuì yī tiān, ér lìng yīxiē niǎo'ér zuìduō huì tōngguò kūnchóng qǔdài shuìmián."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "接触",
+          "traduction": "contacter, entrer en contact avec",
+          "pinyin": "jiēchù",
+          "nature": "v."
+        },
+        {
+          "mot": "特征",
+          "traduction": "caractéristique, particularité",
+          "pinyin": "tèzhēng",
+          "nature": "n."
+        },
+        {
+          "mot": "翅膀",
+          "traduction": "aile",
+          "pinyin": "chìbǎng",
+          "nature": "n."
+        },
+        {
+          "mot": "昆虫",
+          "traduction": "insecte",
+          "pinyin": "kūnchóng",
+          "nature": "n."
+        },
+        {
+          "mot": "天空",
+          "traduction": "ciel",
+          "pinyin": "tiānkōng",
+          "nature": "n."
+        },
+        {
+          "mot": "区分",
+          "traduction": "distinguer, différencier",
+          "pinyin": "qūfēn",
+          "nature": "v."
+        },
+        {
+          "mot": "唯一",
+          "traduction": "unique, seul",
+          "pinyin": "wéiyī",
+          "nature": "adj."
+        },
+        {
+          "mot": "斑",
+          "traduction": "tache, moucheture, rayure",
+          "pinyin": "bān",
+          "nature": "n."
+        },
+        {
+          "mot": "充当",
+          "traduction": "servir de, jouer le rôle de",
+          "pinyin": "chōngdāng",
+          "nature": "v."
+        },
+        {
+          "mot": "总之",
+          "traduction": "en bref, en un mot",
+          "pinyin": "zǒngzhī",
+          "nature": "conj."
+        },
+        {
+          "mot": "角色",
+          "traduction": "rôle, personnage",
+          "pinyin": "juésè",
+          "nature": "n."
+        },
+        {
+          "mot": "爱惜",
+          "traduction": "chérir, prendre soin de",
+          "pinyin": "àixī",
+          "nature": "v."
+        },
+        {
+          "mot": "保养",
+          "traduction": "entretenir, prendre soin de",
+          "pinyin": "bǎoyǎng",
+          "nature": "v."
+        },
+        {
+          "mot": "反复",
+          "traduction": "à plusieurs reprises, maintes fois",
+          "pinyin": "fǎnfù",
+          "nature": "adv."
+        },
+        {
+          "mot": "啄",
+          "traduction": "picorer",
+          "pinyin": "zhuó",
+          "nature": "v."
+        },
+        {
+          "mot": "随身",
+          "traduction": "avec soi, personnellement",
+          "pinyin": "suíshēn",
+          "nature": "adj."
+        },
+        {
+          "mot": "梳子",
+          "traduction": "peigne",
+          "pinyin": "shūzi",
+          "nature": "n."
+        },
+        {
+          "mot": "光滑",
+          "traduction": "lisse, brillant",
+          "pinyin": "guānghuá",
+          "nature": "adj."
+        },
+        {
+          "mot": "抓",
+          "traduction": "saisir, attraper",
+          "pinyin": "zhuā",
+          "nature": "v."
+        },
+        {
+          "mot": "寄生",
+          "traduction": "vivre en parasite, être parasitaire",
+          "pinyin": "jìshēng",
+          "nature": "v."
+        },
+        {
+          "mot": "肥皂",
+          "traduction": "savon",
+          "pinyin": "féizào",
+          "nature": "n."
+        },
+        {
+          "mot": "种类",
+          "traduction": "sorte, catégorie",
+          "pinyin": "zhǒnglèi",
+          "nature": "n."
+        },
+        {
+          "mot": "概括",
+          "traduction": "bref et concis ; résumer",
+          "pinyin": "gàikuò",
+          "nature": "adj./v."
+        },
+        {
+          "mot": "岛屿",
+          "traduction": "île",
+          "pinyin": "dǎoyǔ",
+          "nature": "n."
+        },
+        {
+          "mot": "知更鸟",
+          "traduction": "rouge-gorge",
+          "pinyin": "zhīgēngniǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "坑",
+          "traduction": "fosse, creux",
+          "pinyin": "kēng",
+          "nature": "n."
+        },
+        {
+          "mot": "池塘",
+          "traduction": "étang",
+          "pinyin": "chítáng",
+          "nature": "n."
+        },
+        {
+          "mot": "老鹰",
+          "traduction": "aigle, faucon",
+          "pinyin": "lǎoyīng",
+          "nature": "n."
+        },
+        {
+          "mot": "痛快",
+          "traduction": "à cœur joie, à son aise",
+          "pinyin": "tòngkuài",
+          "nature": "adj."
+        },
+        {
+          "mot": "迎接",
+          "traduction": "recevoir, accueillir, saluer",
+          "pinyin": "yíngjiē",
+          "nature": "v."
+        },
+        {
+          "mot": "洗礼",
+          "traduction": "baptême, cérémonie de lavage",
+          "pinyin": "xǐlǐ",
+          "nature": "n."
+        },
+        {
+          "mot": "沙子",
+          "traduction": "sable",
+          "pinyin": "shāzi",
+          "nature": "n."
+        },
+        {
+          "mot": "干燥",
+          "traduction": "sec, aride",
+          "pinyin": "gānzào",
+          "nature": "adj."
+        },
+        {
+          "mot": "秘密",
+          "traduction": "secret",
+          "pinyin": "mìmì",
+          "nature": "adj./n."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "La conjonction “总之” (zǒngzhī) est utilisée pour résumer le contenu précédent ou pour dire 'en bref', 'en un mot'.",
+      "sous_points": [
+        {
+          "structure": "总之 + Phrase",
+          "description": "Utilisé pour introduire une conclusion ou un résumé général.",
+          "exemples": [
+            {
+              "texte": "暑假我可能去上海、南京，还有杭州，总之，想去南方几个城市转转。",
+              "traduction": "Pendant les vacances d'été, je pourrais aller à Shanghai, Nanjing, et aussi Hangzhou. En bref, je veux faire un tour dans plusieurs villes du sud.",
+              "pinyin": "Shǔjià wǒ kěnéng qù Shànghǎi, Nánjīng, háiyǒu Hángzhōu, zǒngzhī, xiǎng qù nánfāng jǐ ge chéngshì zhuǎnzhuǎn."
+            },
+            {
+              "texte": "总之，网络的确带给我们以前无法想象的方便，但同时它也带来了一定的危害。",
+              "traduction": "En bref, Internet nous a en effet apporté une commodité auparavant inimaginable, mais en même temps, il a également entraîné certains dangers.",
+              "pinyin": "Zǒngzhī, wǎngluò díquè dài gěi wǒmen yǐqián wúfǎ xiǎngxiàng de fāngbiàn, dàn tóngshí tā yě dàilái le yīdìng de wéihài."
+            },
+            {
+              "texte": "总之，在鸟儿的生活中，羽毛充当着十分重要的角色。",
+              "traduction": "En bref, dans la vie des oiseaux, les plumes jouent un rôle très important.",
+              "pinyin": "Zǒngzhī, zài niǎo'ér de shēnghuó zhōng, yǔmáo chōngdāngzhe shífēn zhòngyào de juésè."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "Le suffixe directionnel 过 (guò) après un verbe indique que l'action entraîne un changement de direction ou de position de la personne ou de l'objet.",
+      "sous_points": [
+        {
+          "structure": "Verbe + 过 (changement de direction)",
+          "description": "Indique qu'une action entraîne un changement d'orientation de la personne ou de l'objet.",
+          "exemples": [
+            {
+              "texte": "他转过身，一句话也不说。",
+              "traduction": "Il s'est retourné sans dire un mot.",
+              "pinyin": "Tā zhuǎnguò shēn, yī jù huà yě bù shuō."
+            },
+            {
+              "texte": "……它们只要有时间，就会情不自禁地背过头去，反复地啄着羽毛，……",
+              "traduction": "...Dès qu'ils ont le temps, ils tournent la tête involontairement et se picorent les plumes à plusieurs reprises...",
+              "pinyin": "...tāmen zhǐyào yǒu shíjiān, jiù huì qíngbùzìjīn de bèi guòtóu qù, fǎnfù de zhuó zhe yǔmáo,..."
+            }
+          ]
+        },
+        {
+          "structure": "Verbe + 过 (changement de position)",
+          "description": "Indique qu'une action entraîne un déplacement de la personne ou de l'objet.",
+          "exemples": [
+            {
+              "texte": "接过书的那一刻，老王突然明白了自己失败的原因。",
+              "traduction": "Au moment où il a pris le livre, Lao Wang a soudainement compris la raison de son échec.",
+              "pinyin": "Jiēguò shū de nà yī kè, Lǎo Wáng túrán míngbái le zìjǐ shībài de yuányīn."
+            },
+            {
+              "texte": "短短的几分钟里，我的脑子里闪过了很多想法。",
+              "traduction": "En quelques minutes seulement, de nombreuses idées ont traversé mon esprit.",
+              "pinyin": "Duǎnduǎn de jǐ fēnzhōng lǐ, wǒ de nǎozǐ lǐ shǎnguò le hěn duō xiǎngfǎ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le suffixe directionnel 开 (kāi) après un verbe exprime l'action d'étendre, d'ouvrir ou de déplier.",
+      "sous_points": [
+        {
+          "structure": "Verbe + 开",
+          "description": "Indique une action d'ouverture, d'étirement ou de dépliage.",
+          "exemples": [
+            {
+              "texte": "孩子突然站了起来，张开手臂（shǒubì, arm），抱住了管理员。",
+              "traduction": "L'enfant s'est soudainement levé, a ouvert les bras et a serré le gérant dans ses bras.",
+              "pinyin": "Háizi túrán zhàn le qǐlái, zhāngkāi shǒubì, bàozhù le guǎnlǐyuán."
+            },
+            {
+              "texte": "《清明上河图》在我们的面前慢慢展开。",
+              "traduction": "Le tableau 'Au bord de la rivière pendant la Fête de Qingming' s'est lentement déroulé devant nous.",
+              "pinyin": "《Qīngmíng Shànghé Tú》 zài wǒmen de miànqián mànman zhǎnkāi."
+            },
+            {
+              "texte": "而老鹰的洗澡方式更是直接，它们会在雨中张开双翅痛快地迎接洗礼！",
+              "traduction": "Et la façon de se baigner des aigles est encore plus directe : ils ouvrent leurs ailes sous la pluie pour accueillir joyeusement le baptême !",
+              "pinyin": "Ér lǎoyīng de xǐzǎo fāngshì gèng shì zhíjiē, tāmen huì zài yǔ zhōng zhāngkāi shuāngchì tòngkuài de yíngjiē xǐlǐ!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

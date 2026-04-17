@@ -1,0 +1,385 @@
+{
+  "leçon": 10,
+  "titre": "我能坐这儿吗",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "桌子上有什么？",
+          "traduction": "Qu'y a-t-il sur le bureau ?",
+          "pinyin": "Zhuōzi shàng yǒu shénme?"
+        },
+        {
+          "personnage": "B",
+          "texte": "桌子上有一个电脑和一本书。",
+          "traduction": "Il y a un ordinateur et un livre sur le bureau.",
+          "pinyin": "Zhuōzi shàng yǒu yí ge diànnǎo hé yì běn shū."
+        },
+        {
+          "personnage": "A",
+          "texte": "杯子在哪儿？",
+          "traduction": "Où est la tasse ?",
+          "pinyin": "Bēizi zài nǎr?"
+        },
+        {
+          "personnage": "B",
+          "texte": "杯子在桌子里。",
+          "traduction": "La tasse est dans le bureau.",
+          "pinyin": "Bēizi zài zhuōzi lǐ."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "桌子",
+          "traduction": "bureau, table",
+          "pinyin": "zhuōzi",
+          "nature": "n."
+        },
+        {
+          "mot": "上",
+          "traduction": "sur, au-dessus",
+          "pinyin": "shàng",
+          "nature": "n."
+        },
+        {
+          "mot": "电脑",
+          "traduction": "ordinateur",
+          "pinyin": "diànnǎo",
+          "nature": "n."
+        },
+        {
+          "mot": "和",
+          "traduction": "et",
+          "pinyin": "hé",
+          "nature": "conj."
+        },
+        {
+          "mot": "本",
+          "traduction": "classificateur pour les livres",
+          "pinyin": "běn",
+          "nature": "m."
+        },
+        {
+          "mot": "里",
+          "traduction": "dedans, à l'intérieur",
+          "pinyin": "lǐ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "前面那个人叫什么名字?",
+          "traduction": "Qui est la personne de devant ?",
+          "pinyin": "Qiánmiàn nàge rén jiào shénme míngzi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "她叫王方，在医院工作。",
+          "traduction": "Elle s'appelle Wang Fang, elle travaille à l'hôpital.",
+          "pinyin": "Tā jiào Wáng Fāng, zài yīyuàn gōngzuò."
+        },
+        {
+          "personnage": "A",
+          "texte": "后面那个人呢？他叫什么名字？",
+          "traduction": "Et la personne de derrière ? Comment s'appelle-t-il ?",
+          "pinyin": "Hòumiàn nàge rén ne? Tā jiào shénme míngzi?"
+        },
+        {
+          "personnage": "B",
+          "texte": "他叫谢朋，在商店工作。",
+          "traduction": "Il s'appelle Xie Peng, il travaille dans un magasin.",
+          "pinyin": "Tā jiào Xiè Péng, zài shāngdiàn gōngzuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "前面",
+          "traduction": "devant",
+          "pinyin": "qiánmiàn",
+          "nature": "n."
+        },
+        {
+          "mot": "后面",
+          "traduction": "derrière",
+          "pinyin": "hòumiàn",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "A",
+          "texte": "这儿有人吗?",
+          "traduction": "Y a-t-il quelqu'un ici ?",
+          "pinyin": "Zhèr yǒu rén ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "没有。",
+          "traduction": "Non.",
+          "pinyin": "Méiyǒu."
+        },
+        {
+          "personnage": "A",
+          "texte": "我能坐这儿吗?",
+          "traduction": "Puis-je m'asseoir ici ?",
+          "pinyin": "Wǒ néng zuò zhèr ma?"
+        },
+        {
+          "personnage": "B",
+          "texte": "请坐。",
+          "traduction": "Veuillez vous asseoir.",
+          "pinyin": "Qǐng zuò."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "没有",
+          "traduction": "il n'y a pas",
+          "pinyin": "méiyǒu",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "vocabulaire": [
+    {
+      "mot": "能",
+      "traduction": "pouvoir, être capable de",
+      "pinyin": "néng",
+      "nature": "mod."
+    },
+    {
+      "mot": "坐",
+      "traduction": "s'asseoir",
+      "pinyin": "zuò",
+      "nature": "v."
+    },
+    {
+      "mot": "这儿",
+      "traduction": "ici",
+      "pinyin": "zhèr",
+      "nature": "pron."
+    },
+    {
+      "mot": "桌子",
+      "traduction": "bureau, table",
+      "pinyin": "zhuōzi",
+      "nature": "n."
+    },
+    {
+      "mot": "上",
+      "traduction": "sur, au-dessus",
+      "pinyin": "shàng",
+      "nature": "n."
+    },
+    {
+      "mot": "电脑",
+      "traduction": "ordinateur",
+      "pinyin": "diànnǎo",
+      "nature": "n."
+    },
+    {
+      "mot": "和",
+      "traduction": "et",
+      "pinyin": "hé",
+      "nature": "conj."
+    },
+    {
+      "mot": "本",
+      "traduction": "classificateur pour les livres",
+      "pinyin": "běn",
+      "nature": "m."
+    },
+    {
+      "mot": "书",
+      "traduction": "livre",
+      "pinyin": "shū",
+      "nature": "n."
+    },
+    {
+      "mot": "里",
+      "traduction": "dedans, à l'intérieur",
+      "pinyin": "lǐ",
+      "nature": "n."
+    },
+    {
+      "mot": "看",
+      "traduction": "regarder, lire",
+      "pinyin": "kàn",
+      "nature": "v."
+    },
+    {
+      "mot": "妈妈",
+      "traduction": "mère",
+      "pinyin": "māma",
+      "nature": "n."
+    },
+    {
+      "mot": "前面",
+      "traduction": "devant",
+      "pinyin": "qiánmiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "后面",
+      "traduction": "derrière",
+      "pinyin": "hòumiàn",
+      "nature": "n."
+    },
+    {
+      "mot": "没有",
+      "traduction": "il n'y a pas",
+      "pinyin": "méiyǒu",
+      "nature": "adv."
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "Le verbe '有' (yǒu) peut être utilisé dans une phrase existentielle pour indiquer la présence d'une personne ou d'une chose à un certain endroit ou position.",
+      "sous_points": [
+        {
+          "structure": "Affirmative",
+          "description": "Utilisation de '有' pour indiquer l'existence.",
+          "exemples": [
+            {
+              "texte": "椅子下有小狗。",
+              "traduction": "Il y a un chiot sous la chaise.",
+              "pinyin": "Yǐzi xià yǒu xiǎogǒu."
+            },
+            {
+              "texte": "学校里有商店。",
+              "traduction": "Il y a un magasin dans l'école.",
+              "pinyin": "Xuéxiào lǐ yǒu shāngdiàn."
+            },
+            {
+              "texte": "桌子上有电脑和书。",
+              "traduction": "Il y a un ordinateur et des livres sur la table.",
+              "pinyin": "Zhuōzi shàng yǒu diànnǎo hé shū."
+            }
+          ]
+        },
+        {
+          "structure": "Negative: 没有",
+          "description": "La forme négative des phrases avec '有' est '没有' (méiyǒu). L'objet ne peut pas être précédé d'un classificateur numéral.",
+          "exemples": [
+            {
+              "texte": "椅子下面没有小狗。",
+              "traduction": "Il n'y a pas de chiot sous la chaise.",
+              "pinyin": "Yǐzi xiàmiàn méiyǒu xiǎogǒu."
+            },
+            {
+              "texte": "学校里没有商店。",
+              "traduction": "Il n'y a pas de magasin dans l'école.",
+              "pinyin": "Xuéxiào lǐ méiyǒu shāngdiàn."
+            },
+            {
+              "texte": "桌子上没有电脑和书。",
+              "traduction": "Il n'y a pas d'ordinateur ni de livres sur la table.",
+              "pinyin": "Zhuōzi shàng méiyǒu diànnǎo hé shū."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "La conjonction '和' (hé) est utilisée pour relier deux éléments ou plus en parallèle, indiquant une relation de coordination.",
+      "sous_points": [
+        {
+          "structure": "[A 和 B]",
+          "description": "Utilisation de '和' pour lier des éléments.",
+          "exemples": [
+            {
+              "texte": "我有一个中国朋友和一个美国朋友。",
+              "traduction": "J'ai un ami chinois et un ami américain.",
+              "pinyin": "Wǒ yǒu yí ge Zhōngguó péngyou hé yí ge Měiguó péngyou."
+            },
+            {
+              "texte": "我家有三口人，爸爸、妈妈和我。",
+              "traduction": "Il y a trois personnes dans ma famille : papa, maman et moi.",
+              "pinyin": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ."
+            },
+            {
+              "texte": "桌子上有一个电脑和一本书。",
+              "traduction": "Il y a un ordinateur et un livre sur la table.",
+              "pinyin": "Zhuōzi shàng yǒu yí ge diànnǎo hé yì běn shū."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 3,
+      "description_globale": "Le verbe modal '能' (néng) est généralement utilisé avant un verbe pour former le prédicat, indiquant une capacité ou une possibilité. La structure interrogative '能...吗?' est souvent utilisée pour exprimer une demande ou l'espoir d'obtenir une permission.",
+      "sous_points": [
+        {
+          "structure": "能 + Verbe",
+          "description": "Exprimer une capacité ou une possibilité.",
+          "exemples": [
+            {
+              "texte": "明天下午我能去商店。",
+              "traduction": "Demain après-midi, je peux aller au magasin.",
+              "pinyin": "Míngtiān xiàwǔ wǒ néng qù shāngdiàn."
+            }
+          ]
+        },
+        {
+          "structure": "能...吗?",
+          "description": "Exprimer une demande ou solliciter une permission.",
+          "exemples": [
+            {
+              "texte": "你能在这儿写你的名字吗？",
+              "traduction": "Peux-tu écrire ton nom ici ?",
+              "pinyin": "Nǐ néng zài zhèr xiě nǐ de míngzi ma?"
+            },
+            {
+              "texte": "我能坐这儿吗？",
+              "traduction": "Puis-je m'asseoir ici ?",
+              "pinyin": "Wǒ néng zuò zhèr ma?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 4,
+      "description_globale": "Lorsque le verbe '请' (qǐng) est utilisé avant un autre verbe, une phrase impérative est formée, indiquant une suggestion polie ou un souhait.",
+      "sous_points": [
+        {
+          "structure": "请 + Verbe",
+          "description": "Former une phrase impérative polie.",
+          "exemples": [
+            {
+              "texte": "请写您的名字。",
+              "traduction": "Veuillez écrire votre nom.",
+              "pinyin": "Qǐng xiě nín de míngzi."
+            },
+            {
+              "texte": "请喝茶。",
+              "traduction": "Veuillez boire du thé.",
+              "pinyin": "Qǐng hē chá."
+            },
+            {
+              "texte": "请坐。",
+              "traduction": "Veuillez vous asseoir.",
+              "pinyin": "Qǐng zuò."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

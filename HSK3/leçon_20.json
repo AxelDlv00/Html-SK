@@ -1,0 +1,346 @@
+{
+  "leçon": 20,
+  "titre": "我被他影响了",
+  "textes": [
+    {
+      "texte_numero": 1,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小丽",
+          "texte": "我的照相机被谁拿走了？怎么找不到了？",
+          "traduction": "Mon appareil photo a été pris par qui ? Comment se fait-il que je ne le trouve plus ?",
+          "pinyin": "Wǒ de zhàoxiàngjī bèi shéi názǒu le? Zěnme zhǎo bu dào le?"
+        },
+        {
+          "personnage": "同事",
+          "texte": "你再找找。是不是没带来？",
+          "traduction": "Cherche encore. Ne l'aurais-tu pas apporté ?",
+          "pinyin": "Nǐ zài zhǎozha. Shì bu shì méi dàilai?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "我找了，没找到啊。",
+          "traduction": "J'ai cherché, mais je ne l'ai pas trouvé.",
+          "pinyin": "Wǒ zhǎo le, méi zhǎodào a."
+        },
+        {
+          "personnage": "同事",
+          "texte": "别难过，再买一个吧，公司东门外不就有一个大商场吗？",
+          "traduction": "Ne sois pas triste, achète-en un autre, n'y a-t-il pas un grand centre commercial juste à l'extérieur de la porte Est de l'entreprise ?",
+          "pinyin": "Bié nánguò, zài mǎi yí ge ba, gōngsī dōngmén wài bú jiù yǒu yí ge dà shāngchǎng ma?"
+        },
+        {
+          "personnage": "小丽",
+          "texte": "但是我这个月信用卡里的钱已经花得差不多了。",
+          "traduction": "Mais l'argent sur ma carte de crédit ce mois-ci est déjà presque entièrement dépensé.",
+          "pinyin": "Dànshì wǒ zhège yuè xìnyòngkǎ li de qián yǐjīng huā de chà bu duō le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "照相机",
+          "traduction": "Appareil photo",
+          "pinyin": "zhàoxiàngjī",
+          "nature": "n."
+        },
+        {
+          "mot": "被",
+          "traduction": "Utilisé pour indiquer la voix passive",
+          "pinyin": "bèi",
+          "nature": "prep."
+        },
+        {
+          "mot": "难过",
+          "traduction": "Triste",
+          "pinyin": "nánguò",
+          "nature": "adj."
+        },
+        {
+          "mot": "东",
+          "traduction": "Est",
+          "pinyin": "dōng",
+          "nature": "n."
+        },
+        {
+          "mot": "信用卡",
+          "traduction": "Carte de crédit",
+          "pinyin": "xìnyòngkǎ",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 2,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "小明",
+          "texte": "你怎么突然关心起体育来了？",
+          "traduction": "Comment se fait-il que tu t'intéresses soudainement au sport ?",
+          "pinyin": "Nǐ zěnme túrán guānxīn qǐ tǐyù lái le?"
+        },
+        {
+          "personnage": "朋友",
+          "texte": "我的男朋友喜欢看足球比赛，我被他影响的。",
+          "traduction": "Mon petit ami aime regarder les matchs de football, j'ai été influencée par lui.",
+          "pinyin": "Wǒ de nánpéngyou xǐhuan kàn zúqiú bǐsài, wǒ bèi tā yǐngxiǎng de."
+        },
+        {
+          "personnage": "小明",
+          "texte": "看来只有爱，才能让人有变化。",
+          "traduction": "Il semble que seul l'amour puisse faire changer les gens.",
+          "pinyin": "Kàn lái zhīyǒu ài, cái néng ràng rén yǒu biànhuà."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "是啊，为了和他的爱好一样，我天天看球赛。",
+          "traduction": "Oui, pour avoir les mêmes loisirs que lui, je regarde des matchs tous les jours.",
+          "pinyin": "Shì a, wèile hé tā de àihào yíyàng, wǒ tiāntiān kàn qiúsài."
+        },
+        {
+          "personnage": "小明",
+          "texte": "除了足球，他还影响你什么了？",
+          "traduction": "À part le football, qu'est-ce qu'il a d'autre influencé chez toi ?",
+          "pinyin": "Chú le zúqiú, tā hái yǐngxiǎng nǐ shénme le?"
+        },
+        {
+          "personnage": "朋友",
+          "texte": "我最近天天上网玩儿游戏，我的成绩差极了。",
+          "traduction": "Dernièrement, je passe tous les jours sur internet à jouer à des jeux, mes résultats sont exécrables.",
+          "pinyin": "Wǒ zuìjìn tiāntiān shàng wǎng wánr yóuxì, wǒ de chéngjì chà jí le."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "关心",
+          "traduction": "Se soucier de, s'intéresser à",
+          "pinyin": "guānxīn",
+          "nature": "v."
+        },
+        {
+          "mot": "只有……才……",
+          "traduction": "Seulement... (alors...)",
+          "pinyin": "zhīyǒu……cái……",
+          "nature": "conj."
+        },
+        {
+          "mot": "成绩",
+          "traduction": "Note, performance, résultat",
+          "pinyin": "chéngjì",
+          "nature": "n."
+        }
+      ]
+    },
+    {
+      "texte_numero": 3,
+      "type": "dialogue",
+      "lignes": [
+        {
+          "personnage": "朋友",
+          "texte": "那个拿着碗吃饭的人是你哥哥吗？他和你长得真像。",
+          "traduction": "La personne qui mange avec un bol, c'est ton grand frère ? Il te ressemble vraiment.",
+          "pinyin": "Nàge názhe wǎn chī fàn de rén shì nǐ gēge ma? Tā hé nǐ zhǎng de zhēn xiàng."
+        },
+        {
+          "personnage": "大卫",
+          "texte": "我们经常被别人认错。",
+          "traduction": "Nous sommes souvent pris l'un pour l'autre par les autres.",
+          "pinyin": "Wǒmen jīngcháng bèi biérén rèn cuò."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "只有你们的爸爸妈妈才能分出来哪个是哥哥，哪个是弟弟吧。",
+          "traduction": "Seuls vos parents peuvent distinguer qui est le grand frère et qui est le petit frère, n'est-ce pas ?",
+          "pinyin": "Zhǐyǒu nǐmen de bàba māma cái néng fēn chulai nǎge shì gēge, nǎge shì dìdi ba."
+        },
+        {
+          "personnage": "大卫",
+          "texte": "除了父母以外，还有我们自己也能啊。",
+          "traduction": "À part nos parents, nous-mêmes aussi le pouvons.",
+          "pinyin": "Chú le fùmǔ yǐwài, hái yǒu wǒmen zìjǐ yě néng a."
+        },
+        {
+          "personnage": "朋友",
+          "texte": "你们两个除了长得像，还有什么相同的地方？",
+          "traduction": "À part le fait que vous vous ressemblez, quels autres points communs avez-vous ?",
+          "pinyin": "Nǐmen liǎng ge chú le zhǎng de xiàng, hái yǒu shénme xiāngtóng de dìfang?"
+        },
+        {
+          "personnage": "大卫",
+          "texte": "我们住在同一个楼、同一个房间……",
+          "traduction": "Nous habitons dans le même immeuble, la même chambre...",
+          "pinyin": "Wǒmen zhù zài tóng yí ge lóu, tóng yí ge fángjiān……"
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "碗",
+          "traduction": "Bol",
+          "pinyin": "wǎn",
+          "nature": "n."
+        },
+        {
+          "mot": "分",
+          "traduction": "Distinguer",
+          "pinyin": "fēn",
+          "nature": "v."
+        }
+      ]
+    },
+    {
+      "texte_numero": 4,
+      "type": "monologue",
+      "lignes": [
+        {
+          "personnage": null,
+          "texte": "年轻人遇到难题，常常很着急，不知道怎么办。",
+          "traduction": "Les jeunes rencontrent souvent des problèmes difficiles, ils sont souvent pressés et ne savent pas quoi faire.",
+          "pinyin": "Niánqīng rén yùdào nántí, chángcháng hěn zhāojí, bù zhīdào zěnme bàn."
+        },
+        {
+          "personnage": null,
+          "texte": "其实，不同的问题有不同的解决办法。",
+          "traduction": "En fait, différents problèmes ont différentes façons de les résoudre.",
+          "pinyin": "Qíshí, bù tóng de wèntí yǒu bù tóng de jiějué bànfǎ."
+        },
+        {
+          "personnage": null,
+          "texte": "有些问题看上去很难，但是做起来非常简单，所以得试着做做。",
+          "traduction": "Certains problèmes semblent très difficiles, mais sont très simples à faire, il faut donc essayer de les faire.",
+          "pinyin": "Yǒuxiē wèntí kànshàngqu hěn nán, dànshì zuò qǐlái fēicháng jiǎndān, suǒyǐ děi shìzhe zuòzuo."
+        },
+        {
+          "personnage": null,
+          "texte": "有些问题看上去虽然简单，但是解决起来难极了。",
+          "traduction": "Certains problèmes, bien qu'ils paraissent simples, sont extrêmement difficiles à résoudre.",
+          "pinyin": "Yǒuxiē wèntí kànshàngqu suīrán jiǎndān, dànshì jiějué qǐlái nán jí le."
+        },
+        {
+          "personnage": null,
+          "texte": "所以只有真正做事情的时候，才能了解有多难。",
+          "traduction": "C'est pourquoi ce n'est qu'en faisant les choses que l'on peut vraiment comprendre à quel point c'est difficile.",
+          "pinyin": "Suǒyǐ zhīyǒu zhēnzhèng zuò shìqing de shíhou, cái néng liǎojiě yǒu duō nán."
+        },
+        {
+          "personnage": null,
+          "texte": "不过，我们一定要相信：多么难的问题，都会被解决的。",
+          "traduction": "Cependant, nous devons absolument croire que peu importe la difficulté du problème, il sera résolu.",
+          "pinyin": "Búguò, wǒmen yídìng yào xiāngxìn: duōme nán de wèntí, dōu huì bèi jiějué de."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "mot": "解决",
+          "traduction": "Résoudre",
+          "pinyin": "jiějué",
+          "nature": "v."
+        },
+        {
+          "mot": "试",
+          "traduction": "Essayer",
+          "pinyin": "shì",
+          "nature": "v."
+        },
+        {
+          "mot": "真正",
+          "traduction": "Vraiment, véritablement",
+          "pinyin": "zhēnzhèng",
+          "nature": "adv."
+        },
+        {
+          "mot": "多么",
+          "traduction": "Très, à un grand degré",
+          "pinyin": "duōme",
+          "nature": "adv."
+        }
+      ]
+    }
+  ],
+  "points_de_grammaire": [
+    {
+      "point": 1,
+      "description_globale": "En chinois, une phrase avec “被” peut exprimer la voix passive, sa structure étant “Sujet + 被/叫/让 + Objet + Verbe + Autres éléments”. Le sujet est généralement le receveur de l'action, et l'objet est généralement l'exécuteur de l'action. L'objet après “被” peut être omis, tandis que l'objet après “叫” ou “让” doit être présent. Les adverbes négatifs et les verbes modaux doivent précéder “被”.",
+      "sous_points": [
+        {
+          "structure": "Sujet + 被/叫/让 + Objet + Verbe + Autres éléments",
+          "description": "Indique la voix passive. Le sujet est le patient de l'action, et l'objet est l'agent. L'objet après '被' peut être omis, mais il est obligatoire après '叫' ou '让'. Les adverbes négatifs et les verbes modaux doivent précéder “被”.",
+          "exemples": [
+            {
+              "texte": "我的照相机被他拿走了。",
+              "traduction": "Mon appareil photo a été pris par lui.",
+              "pinyin": "Wǒ de zhàoxiàngjī bèi tā názǒu le."
+            },
+            {
+              "texte": "我被他影响了。",
+              "traduction": "J'ai été influencé par lui.",
+              "pinyin": "Wǒ bèi tā yǐngxiǎng le."
+            },
+            {
+              "texte": "电视被妈妈关了。",
+              "traduction": "La télévision a été éteinte par maman.",
+              "pinyin": "Diànshì bèi māma guān le."
+            },
+            {
+              "texte": "他叫/让同学把作业拿走了。",
+              "traduction": "Il a fait en sorte que le camarade de classe emporte les devoirs.",
+              "pinyin": "Tā jiào/ràng tóngxué bǎ zuòyè názǒu le."
+            },
+            {
+              "texte": "问题还没有被解决呢。",
+              "traduction": "Le problème n'a pas encore été résolu.",
+              "pinyin": "Wèntí hái méiyǒu bèi jiějué ne."
+            },
+            {
+              "texte": "病人还没被送到医院呢。",
+              "traduction": "Le patient n'a pas encore été envoyé à l'hôpital.",
+              "pinyin": "Bìngrén hái méi bèi sòng dào yīyuàn ne."
+            },
+            {
+              "texte": "下个月她会被妈妈送到美国。",
+              "traduction": "Le mois prochain, elle sera envoyée aux États-Unis par sa mère.",
+              "pinyin": "Xià ge yuè tā huì bèi māma sòng dào Měiguó."
+            },
+            {
+              "texte": "我们经常被别人认错。",
+              "traduction": "Nous sommes souvent pris l'un pour l'autre par les autres.",
+              "pinyin": "Wǒmen jīngcháng bèi biérén rèn cuò."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "description_globale": "“只有……才……” connecte une phrase complexe conditionnelle, “只有” est suivi de la condition unique, “才” est suivi du résultat qui n'apparaîtra que si ladite condition est remplie.",
+      "sous_points": [
+        {
+          "structure": "只有……才……",
+          "description": "Exprime une condition unique et le résultat qui en découle. '只有' introduit la seule condition nécessaire, et '才' introduit le résultat qui se produit uniquement si cette condition est remplie.",
+          "exemples": [
+            {
+              "texte": "只有写完作业，才能看电视。",
+              "traduction": "Ce n'est qu'après avoir fini tes devoirs que tu pourras regarder la télévision.",
+              "pinyin": "Zhīyǒu xiě wán zuòyè, cái néng kàn diànshì."
+            },
+            {
+              "texte": "只有妈妈做的饭，她才爱吃。",
+              "traduction": "Ce n'est que la nourriture préparée par maman qu'elle aime manger.",
+              "pinyin": "Zhīyǒu māma zuò de fàn, tā cái ài chī."
+            },
+            {
+              "texte": "只有爸爸、妈妈才能分出来。",
+              "traduction": "Seuls papa et maman peuvent les distinguer.",
+              "pinyin": "Zhīyǒu bàba, māma cái néng fēn chulai."
+            },
+            {
+              "texte": "看来只有爱，才能让人有变化。",
+              "traduction": "Il semble que seul l'amour puisse faire changer les gens.",
+              "pinyin": "Kàn lái zhīyǒu ài, cái néng ràng rén yǒu biànhuà."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
